@@ -1,4 +1,4 @@
-# OPO v4.0 & RedComm XG+ Software Stack (`v1.1.0`)
+# OPO v4.0 & RedComm XG+ Software Stack (`v1.3.0`)
 
 Zero-dependency, pure-Python stdlib-first CLI (`opo`) across **Windows, Linux, macOS, and Termux (Android ARM64)**.
 
@@ -43,3 +43,15 @@ Repository raw base URL: `https://raw.githubusercontent.com/X3DevBlake/opo-v4-re
   - **macOS Desktop:** `osascript` (System Events click/keystroke/focus), `screencapture`, `open -a`.
   - **Windows Desktop:** PowerShell launcher (`Start-Process`), `SendKeys`, and `System.Drawing` screen capture.
 - Strictly gated behind `/permissions trust` + explicit confirmation, with automatic dry-run fallback when native binaries are absent.
+
+## v1.2.0 — Antigravity-Style TUI Overhaul & P1 Frontier Parity
+
+- Rounded box-drawing welcome card, color-coded live/offline badges, cognitive pulse line, cleanly word-wrapped response panels, framed composer prompt, and non-truncating shortcut bar / responsive statusline tuned for 45–60 col Termux phones and 80–120+ col desktops (`NO_COLOR` + `classic` ASCII safe).
+- Added Nov 2026 frontier & Termux presets to `omni_router.py`: `claude-fable-5.2`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gemini-4-neon`, `gemini-4-carbon`, `nemotron-3.5-super`, `qwen3.8:27b`, `lfm3:1.7b`, `functiongemma:270m`.
+- Upgraded `mcp_client.py` to MCP `2026-07-28` `server/discover` probe + stateless `_meta` capability headers with automatic legacy `initialize` fallback.
+
+## v1.3.0 — Exact Antigravity CLI 1.5.32 Visual Parity & Live `/` Picker
+
+- Truecolor 24-bit half-block gradient **OPO** emblem (`▀`/`▄`/`█`), clean left-aligned header, amber left-bar Agent Mode notice card, full-width magenta hairline composer (`? for shortcuts` + right-aligned `<model> · <effort>`).
+- New `slash_picker.py`: stdlib raw-mode (`termios`/`tty`) scrollable `/` dropdown with live filtering, `↑ N more` / `↓ N more`, `Tab` autocomplete, `Esc` cancel, and `Shift+Tab` agent-mode cycling (`Auto` → `Plan` → `Ask` → `Skynet`).
+- Interactive sub-views: `/agents`, `/artifact`, and `/usage` (`/quota` — `L Models & Quota`), plus `/schedule`, `/grill-me`, and full Antigravity command alias parity.

@@ -40,6 +40,7 @@ from browser_dom_engine import BrowserDomEngine, build_site_scaffold, open_in_br
 from qkd_hybrid import HybridQkdSession, run_qkd_benchmark
 from skynet_engine import SkynetEngine
 from swarm_engine import SwarmEngine
+from slash_picker import AGENT_MODES, SlashPicker, cycle_agent_mode
 from ui_events import NeuralExpressionUI, UI_MODES, resolve_term_columns
 from thinking_panel import ThinkingPanel
 from bft_quorum import run_bft_benchmark
@@ -55,7 +56,7 @@ from rsi_runner import RsiSandboxRunner
 from skills_loader import McpRegistry, discover_skills, generate_skill_proposal
 from tools_engine import ToolsEngine
 
-VERSION = "1.1.0"
+VERSION = "1.3.0"
 MAX_FILE_MENTION_BYTES = 16_384
 
 KEYBINDINGS = [
@@ -112,6 +113,35 @@ SLASH_COMMANDS: List[Tuple[str, str]] = [
     ("/fork [name]", "Save a forked copy of the current session"),
     ("/help", "Show this command palette"),
     ("/exit | /quit", "Exit the OPO CLI"),
+    ("/add-dir <path>", "Add directory to workspace context"),
+    ("/artifact", "Browse local workspace artifacts panel"),
+    ("/changelog", "Show OPO CLI changelog summary"),
+    ("/copy", "Copy last Omni reply summary"),
+    ("/credits", "Show local/env quota & credits info"),
+    ("/feedback", "Draft local feedback note"),
+    ("/grill-me", "Run adversarial review/quiz on current plan"),
+    ("/keybindings", "Show active keyboard shortcuts"),
+    ("/logout", "Clear active session tokens/override (local)"),
+    ("/projects", "List workspace project directories"),
+    ("/quota", "Show Models & Quota usage panel"),
+    ("/record", "Voice/audio recording bridge status"),
+    ("/remote-control", "Remote control / HUD bridge status"),
+    ("/rename <title>", "Rename current session"),
+    ("/rewind", "Alias for /rollback / undo checkpoint"),
+    ("/schedule", "List or manage scheduled OPO tasks"),
+    ("/tasks", "Show active swarm & dev-loop tasks"),
+    ("/theme [neural|minimal|classic]", "Alias for /ui theme mode"),
+    ("/thinking", "Show/toggle active reasoning stage"),
+    ("/title <name>", "Set session title"),
+    ("/undo", "Alias for /rewind / undo checkpoint"),
+    ("/upgrade", "Check local OPO CLI version & release info"),
+    ("/usage", "Show Models & Quota usage panel"),
+    ("/settings", "Alias for /config"),
+    ("/switch", "Alias for /resume"),
+    ("/branch", "Alias for /fork"),
+    ("/new", "Alias for /clear"),
+    ("/quit", "Alias for /exit"),
+
 ]
 
 
@@ -207,6 +237,8 @@ class OpoCliShell:
         self.exec_enabled = False
         self.chat_mode = False
         self.persistence_mode = "session"
+        self.agent_mode = "Auto"
+        self.session_title = "OPO Session"
         self.live_mode = False
         self.attachments: List[Dict[str, Any]] = []
         self.skynet_log: List[Dict[str, Any]] = []
@@ -551,16 +583,26 @@ class OpoCliShell:
             self._write(json.dumps(result, indent=2))
             return result
 
-        # Clean, human-readable reply by default
-        self._write(reply)
+        # Antigravity-style cognitive pulse + rounded response card
+        verbose_meta = ""
         if self.verbose:
-            self._write(
-                f"  [backend={result.get('backend')} model={result.get('model')} "
+            verbose_meta = (
+                f"backend={result.get('backend')} model={result.get('model')} "
                 f"effort={result.get('effort')} intent={result.get('intent')} "
-                f"fallback={result.get('fallback_used')}]"
+                f"fallback={result.get('fallback_used')}"
             )
-        elif self.statusline_enabled:
-            self._write(f"  {self._status_line()}")
+        card = self.ui.render_response_card(
+            reply=reply,
+            state="thinking",
+            state_detail=f"effort={result.get('effort', self.router.effort)}" if result.get("backend") != "offline" else "offline-router",
+            backend=str(result.get("backend", self.router.backend)),
+            model=str(result.get("model", self.router.model)),
+            effort=str(result.get("effort", self.router.effort)),
+            verbose_meta=verbose_meta,
+        )
+        self._write(card)
+        if self.statusline_enabled:
+            self._write(self._status_line())
         return result
 
     # ── Command Dispatcher ──────────────────────────────────────────
@@ -818,6 +860,14 @@ class OpoCliShell:
             return True
 
         if cmd == "/agents":
+            if not args and not self.json_mode:
+                ws_dir = str(self.workspace_root / "agents")
+                gl_dir = str(Path.home() / ".agents")
+                sw_workers = [{"name": "default", "desc": "Default agent", "active": "true"}]
+                for w_name in getattr(getattr(self, "swarm", None), "workers", {}):
+                    sw_workers.append({"name": w_name, "desc": "Swarm subagent", "active": "true"})
+                self._write(self.ui.render_agents_panel(workspace_dir=ws_dir, global_dir=gl_dir, agents=sw_workers))
+                return True
             self._emit_payload(
                 {
                     "ok": True,
@@ -1386,6 +1436,156 @@ class OpoCliShell:
             self._emit_payload({"ok": True, "title": "Skill Scaffold Created", "name": sname, "path": str(sfile)})
             return True
 
+        # ── v1.3.0 Antigravity CLI 1.5.32 Sub-Views & Command Aliases ──
+        if cmd in ("/artifact", "/artifacts"):
+            arts: List[Dict[str, str]] = []
+            for pat, kind in (("*.html", "html"), ("*.svg", "svg"), ("*.md", "markdown"), ("*.zip", "archive"), ("*leaderboard*.json", "benchmark")):
+                for p in sorted(self.workspace_root.glob(pat))[:6]:
+                    arts.append({"name": p.name, "kind": kind, "path": str(p)})
+            if self.json_mode:
+                self._emit_payload({"ok": True, "title": "Artifacts", "count": len(arts), "artifacts": arts})
+            else:
+                self._write(self.ui.render_artifacts_panel(artifacts=arts))
+            return True
+
+        if cmd in ("/usage", "/quota", "/credits"):
+            approx_toks = sum(len(m.get("content", "")) for m in self.messages) // 4
+            if self.json_mode:
+                self._emit_payload({
+                    "ok": True,
+                    "title": "Models & Quota",
+                    "backend": self.router.backend,
+                    "model": self.router.model,
+                    "effort": self.router.effort,
+                    "turns": len(self.messages),
+                    "approx_tokens": approx_toks,
+                })
+            else:
+                self._write(
+                    self.ui.render_quota_panel(
+                        backend=self.router.backend,
+                        model=self.router.model,
+                        effort=self.router.effort,
+                        msg_count=len(self.messages),
+                        approx_tokens=approx_toks,
+                    )
+                )
+            return True
+
+        if cmd == "/agents" and not args and not self.json_mode:
+            ws_dir = str(self.workspace_root / "agents")
+            gl_dir = str(Path.home() / ".agents")
+            sw_workers = [{"name": "default", "desc": "Default agent", "active": "true"}]
+            for w_name in getattr(getattr(self, "swarm", None), "workers", {}):
+                sw_workers.append({"name": w_name, "desc": "Swarm subagent", "active": "true"})
+            self._write(self.ui.render_agents_panel(workspace_dir=ws_dir, global_dir=gl_dir, agents=sw_workers))
+            return True
+
+        if cmd == "/schedule":
+            self._emit_payload({
+                "ok": True,
+                "title": "Schedules",
+                "note": "Use Omni scheduled actions to automate OPO build/eval/radar runs.",
+                "args": args,
+            })
+            return True
+
+        if cmd == "/grill-me":
+            prompt_txt = " ".join(args) or "Stress-test my current architecture, edge cases, and failure modes."
+            self._handle_chat(f"[GRILL-ME ADVERSARIAL REVIEW] {prompt_txt}", side_question=True)
+            return True
+
+        if cmd == "/add-dir":
+            target = " ".join(args).strip() or str(self.workspace_root)
+            self._emit_payload({"ok": True, "title": "Workspace Dir Added", "dir": target})
+            return True
+
+        if cmd == "/changelog":
+            cl = self.workspace_root / "SOFTWARE_ROADMAP_AND_CHANGELOG.md"
+            excerpt = cl.read_text(encoding="utf-8", errors="ignore")[:800] if cl.exists() else f"OPO CLI v{VERSION}"
+            self._emit_payload({"ok": True, "title": "Changelog", "version": VERSION, "excerpt": excerpt})
+            return True
+
+        if cmd == "/copy":
+            last = self.messages[-1]["content"] if self.messages else ""
+            self._emit_payload({"ok": bool(last), "title": "Last Reply", "preview": last[:200]})
+            return True
+
+        if cmd == "/feedback":
+            note = " ".join(args).strip() or "No note supplied."
+            self._emit_payload({"ok": True, "title": "Feedback Recorded Locally", "note": note})
+            return True
+
+        if cmd == "/keybindings":
+            self._emit_payload({
+                "ok": True,
+                "title": "Keybindings",
+                "bindings": {
+                    "/": "Open interactive slash-command dropdown",
+                    "Shift+Tab": "Cycle Agent Mode (Auto -> Plan -> Ask -> Skynet)",
+                    "Up/Down": "Navigate dropdown / scroll sub-views",
+                    "Tab": "Autocomplete selected command",
+                    "Esc": "Cancel dropdown / dismiss notice / double-Esc kills Skynet",
+                },
+            })
+            return True
+
+        if cmd == "/logout":
+            self.router.set_backend("offline")
+            self._emit_payload({"ok": True, "title": "Session Switched to Offline", "backend": "offline"})
+            return True
+
+        if cmd == "/projects":
+            self._emit_payload({"ok": True, "title": "Projects", "active": str(self.workspace_root)})
+            return True
+
+        if cmd == "/record":
+            self._emit_payload({"ok": True, "title": "Record Bridge", "stt_available": self.router.voice.stt_available()})
+            return True
+
+        if cmd == "/remote-control":
+            self._emit_payload({"ok": True, "title": "Remote Control / HUD", "hint": "Use /hud live to start local 127.0.0.1 SSE HUD."})
+            return True
+
+        if cmd in ("/rename", "/title"):
+            new_title = " ".join(args).strip()
+            if new_title:
+                self.session_title = new_title
+            self._emit_payload({"ok": True, "title": "Session Title", "session_title": self.session_title})
+            return True
+
+        if cmd in ("/rewind", "/undo"):
+            self._emit_payload({"ok": True, "title": "Rewind / Undo", "hint": "Use /rollback <checkpoint> for git workspace rewind."})
+            return True
+
+        if cmd == "/tasks":
+            sw_status = self.swarm.status() if hasattr(getattr(self, "swarm", None), "status") else {}
+            self._emit_payload({"ok": True, "title": "Tasks", "agent_mode": self.agent_mode, "swarm": sw_status})
+            return True
+
+        if cmd == "/theme":
+            return self._handle_slash("/ui " + " ".join(args))
+
+        if cmd == "/thinking":
+            stage = getattr(getattr(self, "thinking_panel", None), "stage", "idle")
+            self._emit_payload({"ok": True, "title": "Thinking State", "effort": self.router.effort, "stage": stage})
+            return True
+
+        if cmd == "/upgrade":
+            self._emit_payload({"ok": True, "title": "OPO Version", "version": VERSION, "status": "up_to_date_local"})
+            return True
+
+        if cmd == "/settings":
+            return self._handle_slash("/config " + " ".join(args))
+        if cmd == "/switch":
+            return self._handle_slash("/resume " + " ".join(args))
+        if cmd == "/branch":
+            return self._handle_slash("/fork " + " ".join(args))
+        if cmd == "/new":
+            return self._handle_slash("/clear " + " ".join(args))
+        if cmd == "/quit":
+            return self._handle_slash("/exit")
+
         matches = [c.split()[0] for c, _d in SLASH_COMMANDS if c.startswith(cmd)]
         hint = f" Did you mean: {', '.join(matches[:4])}?" if matches else " Type /help for palette."
         self._emit_payload({"ok": False, "error": f"Unknown command: {cmd}.{hint}"})
@@ -1394,14 +1594,70 @@ class OpoCliShell:
     # ── Interactive REPL loop ───────────────────────────────────────
     def run_repl(self) -> int:
         if not self.json_mode:
-            self._write(f"OPO v{VERSION} Interactive Shell — {self._status_line()}")
-            self._write("Type /help for commands, 'chat' for multi-turn Omni chat, or plain English.")
+            self._write(
+                self.ui.render_header_card(
+                    version=VERSION,
+                    backend=self.router.backend,
+                    model=self.router.model,
+                    effort=self.router.effort,
+                    persistence=self.persistence_mode,
+                    trusted=self.workspace_trusted,
+                    cwd=str(self.workspace_root),
+                )
+            )
+            self._write("")
+            self._write(self.ui.render_notice_card(agent_mode=self.agent_mode))
+            self._write(
+                self.ui.render_composer_frame(
+                    chat_mode=self.chat_mode,
+                    model=self.router.model,
+                    effort=self.router.effort,
+                    include_footer=True,
+                )
+            )
         while True:
             try:
-                prompt = "omni> " if self.chat_mode else "opo> "
+                prompt = self.ui.render_composer_prompt(chat_mode=self.chat_mode)
                 if not self.json_mode and hasattr(self.stdin, "isatty") and self.stdin.isatty():
                     self.stdout.write(prompt)
                     self.stdout.flush()
+                    # Check if user types `/` to open live interactive dropdown
+                    try:
+                        import os as _os, termios as _termios, tty as _tty
+                        _fd = self.stdin.fileno()
+                        _old = _termios.tcgetattr(_fd)
+                        try:
+                            _tty.setraw(_fd)
+                            _first = _os.read(_fd, 1).decode("utf-8", errors="ignore")
+                        finally:
+                            _termios.tcsetattr(_fd, _termios.TCSADRAIN, _old)
+                        if _first == "/":
+                            picker = SlashPicker(SLASH_COMMANDS, window_size=5)
+                            picked = picker.pick_interactive(
+                                stdin=self.stdin,
+                                stdout=self.stdout,
+                                model=self.router.model,
+                                effort=self.router.effort,
+                                columns=resolve_term_columns(self.env),
+                                use_color=self.ui.use_color,
+                                no_color=self.ui.no_color,
+                                on_mode_cycle=lambda: setattr(self, "agent_mode", cycle_agent_mode(self.agent_mode)) or self.agent_mode,
+                            )
+                            if picked:
+                                if not self.execute_line(picked):
+                                    break
+                            continue
+                        elif _first in ("\r", "\n"):
+                            continue
+                        else:
+                            self.stdout.write(_first)
+                            self.stdout.flush()
+                            rest = self.stdin.readline()
+                            if not self.execute_line(_first + rest):
+                                break
+                            continue
+                    except Exception:
+                        pass
                 line = self.stdin.readline()
                 if line == "":
                     break

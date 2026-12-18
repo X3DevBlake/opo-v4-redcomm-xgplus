@@ -1216,5 +1216,63 @@
     "mode": "dry_run",
     "executed": false,
     "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T02:10:28.313721+00:00",
+    "platform": "termux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "adb",
+      "shell",
+      "input",
+      "tap",
+      "1",
+      "2"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T02:10:28.315437+00:00",
+    "platform": "termux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "termux-open",
+      "q1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T02:10:28.316783+00:00",
+    "platform": "termux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "adb",
+      "shell",
+      "input",
+      "tap",
+      "12",
+      "34"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
   }
 ]

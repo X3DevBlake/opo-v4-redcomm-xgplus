@@ -11,3 +11,12 @@
 ### v1.1.0 — Live Skynet Device & Vision Bridges
 - Added `skynet_bridges.py` (4-platform modular drivers + `probe_bridges()` + trust/confirmation gating + dry-run fallback).
 - Added `test_v11_skynet_bridges.py` (mocked subprocess tests, zero real GUI clicks).
+
+### v1.2.0 — Antigravity-Style TUI Overhaul & P1 Frontier Parity
+- Upgraded `ui_events.py` + `opo_cli.py` with rounded Antigravity-style TUI cards, ANSI palette aligned to `assets/thinking_hud.html`, word wrapping, and non-truncating narrow Termux statusline/footer.
+- Added 9 Nov 2026 frontier & Termux `MODEL_PRESETS` in `omni_router.py`.
+- Upgraded `mcp_client.py` with MCP `2026-07-28` `server/discover` + stateless `_meta` + legacy fallback.
+
+### v1.3.0 — Antigravity CLI 1.5.32 Visual Parity & Interactive `/` Picker
+- Added `slash_picker.py` + `test_v13_antigravity_parity.py`.
+- Upgraded `ui_events.py`, `opo_cli.py`, and `install_termux.sh` to match Termux Antigravity CLI 1.5.32 aesthetic and sub-views (`/agents`, `/artifact`, `/usage`/`/quota`).
