@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opo-redcomm-stack"
+version = "0.1.0"
+description = "OPO v4.0 & RedComm XG+ Real-World Software Stack (Zero-Bloat Cross-Platform Core)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+opo = "opo_cli:main"
+redcomm-failover = "redcomm_xgplus_failover:main"
+
+[tool.setuptools]
+py-modules = ["opo_cli", "redcomm_xgplus_failover"]
