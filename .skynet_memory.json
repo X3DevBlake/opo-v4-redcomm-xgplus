@@ -688,5 +688,35 @@
       "text": "step_3"
     },
     "outcome_ok": true
+  },
+  {
+    "timestamp_utc": "2026-12-18T02:18:28.478467+00:00",
+    "goal": "check_ui",
+    "step": 1,
+    "action": "screenshot",
+    "params": {
+      "label": "obs_1"
+    },
+    "outcome_ok": true
+  },
+  {
+    "timestamp_utc": "2026-12-18T02:18:28.489743+00:00",
+    "goal": "check_ui",
+    "step": 2,
+    "action": "type",
+    "params": {
+      "text": "step_2"
+    },
+    "outcome_ok": true
+  },
+  {
+    "timestamp_utc": "2026-12-18T02:18:28.491364+00:00",
+    "goal": "check_ui",
+    "step": 3,
+    "action": "type",
+    "params": {
+      "text": "step_3"
+    },
+    "outcome_ok": true
   }
 ]

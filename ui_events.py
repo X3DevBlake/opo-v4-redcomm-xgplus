@@ -1,5 +1,5 @@
 """
-Neural Expression UI & Exact Antigravity CLI 1.5.32 Visual Parity Renderer (v1.3.0)
+Neural Expression UI, Neon OPO Code Art, UFO Beam & Antigravity Live Trace (v1.3.2)
 
 Pure-Python stdlib-first truecolor ANSI + Unicode half-block renderer:
 - Vibrant 24-bit gradient half-block OPO emblem (▀/▄/█) — zero heavy deps, NO_COLOR-safe
@@ -18,6 +18,7 @@ import os
 import re
 import shutil
 import textwrap
+import time
 from typing import Any, Callable, Dict, List, Optional
 
 
@@ -34,6 +35,11 @@ _MAGENTA = "\033[38;2;180;110;235m"
 _GREEN = "\033[92m"
 _AMBER = "\033[38;2;245;180;65m"
 _RED = "\033[91m"
+_CORAL = "\033[38;2;255;107;107m"
+_NEON_MAGENTA = "\033[38;2;224;86;253m"
+_NEON_VIOLET = "\033[38;2;140;94;255m"
+UFO_FRAME_COUNT = 8
+UFO_TAGLINE = "Beam locked: opo online!"
 _BLUE = "\033[38;2;115;165;255m"
 _SLATE = "\033[38;2;140;150;170m"
 
@@ -78,23 +84,169 @@ def _rgb_bg(r: int, g: int, b: int) -> str:
 
 
 def _grad_color(t: float, row_t: float) -> tuple[int, int, int]:
-    """Smooth vibrant gradient inspired by Antigravity Termux banner (amber -> violet -> cyan -> blue)."""
-    if t < 0.35:
-        u = t / 0.35
-        r = int(250 - 70 * u)
-        g = int(175 - 65 * u + 40 * row_t)
-        b = int(65 + 175 * u)
-    elif t < 0.7:
-        u = (t - 0.35) / 0.35
-        r = int(180 - 125 * u)
-        g = int(110 + 100 * u)
-        b = int(240 + 15 * u)
+    """Coral-red -> magenta -> violet neon digital gradient matching Antigravity CLI screenshot."""
+    if t < 0.5:
+        u = t / 0.5
+        r = int(255 - 31 * u)
+        g = int(107 - 21 * u + 12 * row_t)
+        b = int(107 + 146 * u)
     else:
-        u = (t - 0.7) / 0.3
-        r = int(55 - 20 * u)
-        g = int(210 - 95 * u)
-        b = int(255)
+        u = (t - 0.5) / 0.5
+        r = int(224 - 84 * u)
+        g = int(86 + 8 * u + 10 * row_t)
+        b = int(253 + 2 * u)
     return (max(0, min(255, r)), max(0, min(255, g)), max(0, min(255, b)))
+
+
+def _stamp_cow(
+    canvas: List[List[tuple[int, int, int]]],
+    ox: int,
+    oy: int,
+    facing: int = 1,
+    floating: bool = False,
+) -> None:
+    """Stamp a clear spotted pixel cow (horns, head, pink muzzle, body, spots, 4 legs)."""
+    h, w = len(canvas), len(canvas[0])
+    white = (248, 250, 252)
+    spot = (24, 28, 42)
+    pink = (255, 168, 200)
+    horn = (240, 214, 150)
+    # Local 9x5 sprite facing right
+    sprite = [
+        (7, 0, horn), (8, 0, horn),
+        (5, 1, white), (6, 1, white), (7, 1, spot), (8, 1, pink),
+        (0, 2, white), (1, 2, spot), (2, 2, white), (3, 2, white), (4, 2, spot), (5, 2, white), (6, 2, white),
+        (0, 3, white), (1, 3, white), (2, 3, spot), (3, 3, white), (4, 3, white), (5, 3, white),
+        (0, 4, white), (2, 4, white), (4, 4, white), (5, 4, white),
+    ]
+    if floating:
+        # Slight dangling-legs tilt while lifted in tractor beam
+        sprite = [
+            (7, 0, horn), (8, 0, horn),
+            (5, 1, white), (6, 1, white), (7, 1, spot), (8, 1, pink),
+            (0, 2, white), (1, 2, spot), (2, 2, white), (3, 2, white), (4, 2, spot), (5, 2, white), (6, 2, white),
+            (0, 3, white), (1, 3, white), (2, 3, spot), (3, 3, white), (4, 3, white), (5, 3, white),
+            (1, 4, white), (3, 4, white), (5, 4, white), (6, 4, white),
+        ]
+    for dx, dy, col in sprite:
+        lx = dx if facing >= 0 else (8 - dx)
+        px, py = ox + lx, oy + dy
+        if 0 <= py < h and 0 <= px < w:
+            canvas[py][px] = col
+
+
+def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
+    """Build a 48x20 RGB pixel canvas: night sky, stars, domed UFO, wide beam, spotted cows."""
+    w, h = 48, 20
+    f = frame % UFO_FRAME_COUNT
+    sky_top = (7, 8, 22)
+    sky_bot = (18, 14, 42)
+    canvas: List[List[tuple[int, int, int]]] = [
+        [
+            (
+                int(sky_top[0] + (sky_bot[0] - sky_top[0]) * (y / max(1, h - 1))),
+                int(sky_top[1] + (sky_bot[1] - sky_top[1]) * (y / max(1, h - 1))),
+                int(sky_top[2] + (sky_bot[2] - sky_top[2]) * (y / max(1, h - 1))),
+            )
+            for _x in range(w)
+        ]
+        for y in range(h)
+    ]
+
+    # Twinkling stars across night sky
+    stars = [
+        (2, 1), (8, 2), (14, 1), (36, 1), (44, 2),
+        (4, 6), (11, 8), (40, 6), (45, 9), (3, 12), (43, 13), (9, 14),
+    ]
+    for idx, (sx, sy) in enumerate(stars):
+        bright = ((f + idx) % 4) in (0, 1)
+        canvas[sy][sx] = (232, 244, 255) if bright else (92, 110, 152)
+
+    # Clear pasture horizon ground line
+    for x in range(w):
+        canvas[17][x] = (52, 178, 132)
+        canvas[18][x] = (26, 98, 76)
+        canvas[19][x] = (14, 54, 44)
+
+    # Wide angled glowing trajectory/tractor beam
+    cx = 24 + (-1 if f in (2, 3) else (1 if f in (6, 7) else 0))
+    pulse = 1.0 if (f % 2 == 0) else 0.80
+    for y in range(6, 17):
+        span = 3 + int((y - 6) * 1.05)
+        for x in range(max(0, cx - span), min(w, cx + span + 1)):
+            dist = abs(x - cx) / max(1, span)
+            t = (y - 6) / 10.0
+            br, bg, bb = _grad_color(t * 0.92, dist)
+            edge_boost = 0.22 if abs(x - cx) >= span - 1 else 0.0
+            chevron = 0.14 if ((y + f) % 3 == 0 and abs(x - cx) < span - 1) else 0.0
+            mix = min(0.92, (0.56 - 0.26 * dist + edge_boost + chevron) * pulse)
+            sr, sg, sb = canvas[y][x]
+            canvas[y][x] = (
+                max(0, min(255, int(sr * (1 - mix) + br * mix))),
+                max(0, min(255, int(sg * (1 - mix) + bg * mix))),
+                max(0, min(255, int(sb * (1 - mix) + bb * mix))),
+            )
+
+    # Floating spotted pixel cow rising cleanly up the tractor beam
+    lift_y = 12 - (f % 6)
+    cow_x = cx - 4 + (1 if (f % 2 == 1) else 0)
+    _stamp_cow(canvas, cow_x, lift_y, facing=1, floating=True)
+
+    # Grounded spotted cow watching from right pasture edge
+    _stamp_cow(canvas, 37, 12, facing=-1, floating=False)
+    # Tiny second grounded calf on left pasture edge
+    if f < 4:
+        _stamp_cow(canvas, 2, 12, facing=1, floating=False)
+    else:
+        _stamp_cow(canvas, 4, 12, facing=1, floating=False)
+
+    # Crisp domed UFO saucer with beveled hull & cycling neon rim lights
+    ufo_y = 2 if f not in (3, 4, 5) else 1
+    dome_hi = (176, 248, 255)
+    dome_mid = (96, 222, 255)
+    hull_hi = (212, 226, 244)
+    hull_mid = (138, 156, 194)
+    hull_dk = (74, 86, 124)
+    rim_palette = [
+        (255, 107, 107),
+        (224, 86, 253),
+        (140, 94, 255),
+        (92, 245, 232),
+    ]
+    for dx in range(-3, 4):
+        if 0 <= cx + dx < w:
+            canvas[ufo_y][cx + dx] = dome_hi if abs(dx) <= 1 else dome_mid
+    for dx in range(-4, 5):
+        if 0 <= cx + dx < w:
+            canvas[ufo_y + 1][cx + dx] = dome_mid if abs(dx) <= 3 else hull_hi
+    for dx in range(-8, 9):
+        if 0 <= cx + dx < w:
+            canvas[ufo_y + 2][cx + dx] = hull_hi if abs(dx) <= 4 else hull_mid
+    for dx in range(-10, 11):
+        if 0 <= cx + dx < w:
+            canvas[ufo_y + 3][cx + dx] = hull_mid if abs(dx) <= 6 else hull_dk
+    for dx in range(-8, 9):
+        if 0 <= cx + dx < w:
+            canvas[ufo_y + 4][cx + dx] = hull_dk
+    for idx, dx in enumerate((-7, -4, -1, 2, 5, 7)):
+        if 0 <= cx + dx < w:
+            canvas[ufo_y + 3][cx + dx] = rim_palette[(idx + f) % len(rim_palette)]
+
+    return canvas
+
+
+_NEON_OPO_LINES: List[str] = [
+    "  ██████╗   ██████╗    ██████╗   ",
+    " ██╔═══██╗  ██╔══██╗  ██╔═══██╗  ",
+    " ██║   ██║  ██████╔╝  ██║   ██║  ",
+    " ██║   ██║  ██╔═══╝   ██║   ██║  ",
+    " ╚██████╔╝  ██║       ╚██████╔╝  ",
+]
+
+
+def _neon_opo_grid() -> List[str]:
+    """Crisp multi-line neon digital-code OPO block rows (fits 44-52 cols)."""
+    return list(_NEON_OPO_LINES)
 
 
 @dataclasses.dataclass
@@ -211,41 +363,83 @@ class NeuralExpressionUI:
         return ev
 
     def render_emblem_banner(self) -> str:
-        """Render vibrant 24-bit gradient half-block OPO emblem (▀/▄/█)."""
-        if self.mode == "classic":
-            return "\n".join(line.rstrip() for line in _OPO_PIXEL_ART if line.strip())
-        rows = _OPO_PIXEL_ART
-        height = len(rows)
-        width = len(rows[0])
+        """Render bold multi-line neon digital-code OPO block letters (coral -> magenta -> violet)."""
+        lines = _neon_opo_grid()
         out: List[str] = []
-        for y in range(0, height, 2):
-            top = rows[y]
-            bot = rows[y + 1] if y + 1 < height else " " * width
-            line_chars: List[str] = []
-            for x in range(width):
-                tp = top[x] != " "
-                bt = bot[x] != " "
-                if not tp and not bt:
-                    line_chars.append(" ")
-                    continue
+        if self.use_color and not self.no_color:
+            for r_idx, row in enumerate(lines):
+                parts: List[str] = []
+                n = max(1, len(row) - 1)
+                for c_idx, ch in enumerate(row):
+                    if ch == " ":
+                        parts.append(" ")
+                    else:
+                        rgb = _grad_color(c_idx / n, r_idx / max(1, len(lines) - 1))
+                        parts.append(f"{_BOLD}{_rgb_fg(*rgb)}{ch}{_RESET}")
+                out.append("".join(parts).rstrip())
+        else:
+            out.extend(ln.rstrip() for ln in lines)
+        tick = "0xOPO · 01101111 01110000 01101111"
+        out.append(self._c(f"{_DIM}{_NEON_VIOLET}", tick))
+        return "\n".join(out)
+
+    def render_ufo_banner(self, frame: int = 0, columns: Optional[int] = None) -> str:
+        """Render a 48-col x 10-line truecolor half-block pixel-art UFO cow-abduction scene."""
+        width = columns if columns is not None else resolve_term_columns(self.env)
+        canvas = _build_ufo_canvas(frame)
+        ch, cw = len(canvas), len(canvas[0])
+        draw_w = min(cw, max(32, width))
+        lines: List[str] = []
+        for y in range(0, ch, 2):
+            row_parts: List[str] = []
+            for x in range(draw_w):
+                top = canvas[y][x]
+                bot = canvas[y + 1][x] if y + 1 < ch else (0, 0, 0)
                 if self.use_color and not self.no_color:
-                    tr, tg, tb = _grad_color(x / max(1, width - 1), y / max(1, height - 1))
-                    br, bg, bb = _grad_color(x / max(1, width - 1), (y + 1) / max(1, height - 1))
-                    if tp and bt:
-                        line_chars.append(f"{_rgb_fg(tr, tg, tb)}{_rgb_bg(br, bg, bb)}▀{_RESET}")
-                    elif tp:
-                        line_chars.append(f"{_rgb_fg(tr, tg, tb)}▀{_RESET}")
-                    else:
-                        line_chars.append(f"{_rgb_fg(br, bg, bb)}▄{_RESET}")
+                    row_parts.append(f"{_rgb_fg(*top)}{_rgb_bg(*bot)}▀{_RESET}")
                 else:
-                    if tp and bt:
-                        line_chars.append("█")
-                    elif tp:
-                        line_chars.append("▀")
+                    lt = (top[0] + top[1] + top[2]) // 3
+                    lb = (bot[0] + bot[1] + bot[2]) // 3
+                    if lt > 120 and lb > 120:
+                        row_parts.append("█")
+                    elif lt > 120:
+                        row_parts.append("▀")
+                    elif lb > 120:
+                        row_parts.append("▄")
+                    elif lt > 68 or lb > 68:
+                        row_parts.append("▒")
+                    elif lt > 38 or lb > 38:
+                        row_parts.append("·")
                     else:
-                        line_chars.append("▄")
-            out.append("".join(line_chars).rstrip())
-        return "\n".join(ln for ln in out if ln)
+                        row_parts.append(" ")
+            lines.append("".join(row_parts))
+        tagline = self._c(f"{_BOLD}{_CORAL}", UFO_TAGLINE) if (self.use_color and not self.no_color) else UFO_TAGLINE
+        lines.append(tagline)
+        return "\n".join(lines)
+
+    def animate_ufo_intro(
+        self,
+        stream: Any = None,
+        frames: int = UFO_FRAME_COUNT,
+        delay: float = 0.075,
+        columns: Optional[int] = None,
+    ) -> int:
+        """Play a crisp animated UFO intro on interactive truecolor TTYs; no-op on non-TTY/NO_COLOR."""
+        if stream is None or not self.use_color or self.no_color or self.mode != "neural":
+            return 0
+        if not (hasattr(stream, "isatty") and stream.isatty()):
+            return 0
+        count = max(1, int(frames))
+        first = self.render_ufo_banner(frame=0, columns=columns)
+        n_lines = len(first.splitlines())
+        stream.write(first + "\n")
+        stream.flush()
+        for idx in range(1, count):
+            time.sleep(max(0.0, float(delay)))
+            frame_txt = self.render_ufo_banner(frame=idx, columns=columns)
+            stream.write(f"\033[{n_lines}A\r" + frame_txt + "\n")
+            stream.flush()
+        return count
 
     def render_header_card(
         self,
@@ -259,15 +453,22 @@ class NeuralExpressionUI:
         cwd: Optional[str] = None,
         include_emblem: bool = True,
     ) -> str:
-        """Exact Antigravity CLI 1.5.32 clean left-aligned header (no heavy outer box)."""
+        """Render neon digital-code OPO emblem, UFO cow-beam banner, tagline, and clean header."""
         width = columns if columns is not None else resolve_term_columns(self.env)
-        emblem = self.render_emblem_banner() if (include_emblem and self.mode != "minimal") else ""
-        line1 = self._c(f"{_BOLD}{_BLUE}", f"OPO CLI v{version}")
+        parts: List[str] = []
+        if include_emblem and self.mode == "neural":
+            parts.append(self.render_emblem_banner())
+            parts.append(self.render_ufo_banner(frame=0, columns=width))
+            parts.append("")
+        elif include_emblem and self.mode != "minimal":
+            parts.append(self.render_emblem_banner())
+            parts.append("")
+        line1 = self._c(f"{_BOLD}{_NEON_MAGENTA}", f"OPO CLI v{version}")
         line2 = self._c(_SLATE, "local / env-configured")
         mode_tag = f"{model} ({effort.capitalize()})" if backend != "offline" else f"{backend}:{model} ({effort.capitalize()})"
         line3 = self._c(_SLATE, _truncate(mode_tag, width))
         line4 = self._c(_DIM, _truncate(_short_cwd(cwd), width))
-        parts = ([emblem, ""] if emblem else []) + [line1, line2, line3, line4]
+        parts.extend([line1, line2, line3, line4])
         return "\n".join(parts)
 
     def render_notice_card(
@@ -513,3 +714,94 @@ class NeuralExpressionUI:
         trust_word = "trusted" if trusted else "restricted"
         full = f"OPO v{version} | {backend}:{short_model} | eff={effort} | ui={self.mode} | {msg_count}m/~{approx_tokens}t | {trust_word}"
         return self._c(_SLATE, _truncate(full, width))
+
+    # ── Antigravity Live Execution Trace UI (v1.3.2) ────────────────
+    def render_thought_summary(
+        self,
+        seconds: float,
+        tokens: str | int,
+        summary: str = "",
+        columns: Optional[int] = None,
+    ) -> str:
+        """Collapsible thought summary line matching Antigravity CLI screenshots."""
+        width = columns if columns is not None else resolve_term_columns(self.env)
+        sec_str = f"{int(seconds)}s" if float(seconds).is_integer() else f"{float(seconds):.1f}s"
+        tok_str = str(tokens)
+        head = _truncate(f"▸ Thought for {sec_str}, {tok_str} tokens", width)
+        lines = [self._c(_SLATE, head)]
+        if summary.strip():
+            body = _truncate("  " + summary.strip(), width)
+            lines.append(self._c(_DIM, body))
+        return "\n".join(lines)
+
+    def render_tool_call(
+        self,
+        tool: str,
+        target: str,
+        status: str = "ok",
+        expand_hint: bool = True,
+        columns: Optional[int] = None,
+    ) -> str:
+        """Color-coded tool-call line: ● Read/Edit/Bash(...) with green/amber/red dot."""
+        width = columns if columns is not None else resolve_term_columns(self.env)
+        st = status.strip().lower()
+        dot_color = _GREEN if st in ("ok", "done", "success") else (_RED if st in ("err", "error", "failed") else _AMBER)
+        dot = self._c(dot_color, "●")
+        suffix = " (ctrl+o to expand)" if expand_hint else ""
+        # Budget remaining chars for Tool(target)
+        fixed_len = 2 + len(tool) + 2 + len(suffix)
+        max_tgt = max(8, width - fixed_len)
+        disp_tgt = target if len(target) <= max_tgt else (target[: max(3, max_tgt // 2 - 2)] + "..." + target[-(max_tgt - max(3, max_tgt // 2 - 2) - 3):])
+        label = f"{tool}({disp_tgt})"
+        tail = self._c(_DIM, suffix) if suffix else ""
+        return f"{dot} {label}{tail}"
+
+    def render_compact_divider(
+        self,
+        label: str = "Conversation compacted",
+        columns: Optional[int] = None,
+    ) -> str:
+        """Centered horizontal rule divider emitted on /compact."""
+        width = columns if columns is not None else resolve_term_columns(self.env)
+        core = f" {label.strip()} "
+        if len(core) >= width:
+            return self._c(_DIM, _truncate(label, width))
+        rem = width - len(core)
+        left = rem // 2
+        right = rem - left
+        return self._c(_SLATE, f"{'─' * left}{core}{'─' * right}")
+
+    def render_activity_line(
+        self,
+        label: str = "Running command...",
+        model: str = "",
+        effort: str = "",
+        columns: Optional[int] = None,
+    ) -> str:
+        """Inline activity spinner line + esc/model footer above composer."""
+        width = columns if columns is not None else resolve_term_columns(self.env)
+        spin_glyph = self._c(_CYAN, "✳")
+        status_line = f"{spin_glyph} {self._c(_SLATE, _truncate(label, max(12, width - 2)))}"
+        rule = self._c(_MAGENTA, "─" * width)
+        left = "esc to cancel"
+        right = f"{model} · {effort}" if (model and effort) else (model or effort)
+        gap = width - len(left) - len(right)
+        if gap >= 2:
+            footer = self._c(_DIM, left) + (" " * gap) + self._c(_SLATE, right)
+        else:
+            footer = self._c(_DIM, _truncate(f"{left}  {right}".strip(), width))
+        return f"{status_line}\n{rule}\n{footer}"
+
+    def format_response_markdown(self, text: str, columns: Optional[int] = None) -> str:
+        """Light markdown/code coloring: cyan inline backtick code/paths and magenta numbered headers."""
+        if not self.use_color or self.no_color:
+            return text
+        out_lines: List[str] = []
+        for raw in text.splitlines():
+            if re.match(r"^\s*\d+\.\s+\S+", raw):
+                line = re.sub(r"`([^`]+)`", lambda m: f"{_CYAN}{m.group(1)}{_RESET}{_BOLD}{_NEON_MAGENTA}", raw)
+                out_lines.append(f"{_BOLD}{_NEON_MAGENTA}{line}{_RESET}")
+            else:
+                line = re.sub(r"`([^`]+)`", lambda m: f"{_CYAN}{m.group(1)}{_RESET}", raw)
+                out_lines.append(line)
+        return "\n".join(out_lines)

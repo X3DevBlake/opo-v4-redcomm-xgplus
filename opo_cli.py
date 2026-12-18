@@ -56,7 +56,7 @@ from rsi_runner import RsiSandboxRunner
 from skills_loader import McpRegistry, discover_skills, generate_skill_proposal
 from tools_engine import ToolsEngine
 
-VERSION = "1.3.0"
+VERSION = "1.3.2"
 MAX_FILE_MENTION_BYTES = 16_384
 
 KEYBINDINGS = [
@@ -792,6 +792,8 @@ class OpoCliShell:
             dropped = len(self.messages) - len(kept)
             summary = f"[Compacted {dropped} earlier messages]"
             self.messages = [{"role": "assistant", "content": summary}, *kept]
+            if not self.json_mode:
+                self._write(self.ui.render_compact_divider("Conversation compacted"))
             self._emit_payload({"ok": True, "title": "Context Compacted", "dropped": dropped, "messages": len(self.messages)})
             return True
 
@@ -1594,8 +1596,10 @@ class OpoCliShell:
     # ── Interactive REPL loop ───────────────────────────────────────
     def run_repl(self) -> int:
         if not self.json_mode:
+            played = self.ui.animate_ufo_intro(stream=self.stdout)
             self._write(
                 self.ui.render_header_card(
+                    include_emblem=(played == 0),
                     version=VERSION,
                     backend=self.router.backend,
                     model=self.router.model,

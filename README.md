@@ -1,4 +1,4 @@
-# OPO v4.0 & RedComm XG+ Software Stack (`v1.3.0`)
+# OPO v4.0 & RedComm XG+ Software Stack (`v1.3.2`)
 
 Zero-dependency, pure-Python stdlib-first CLI (`opo`) across **Windows, Linux, macOS, and Termux (Android ARM64)**.
 
@@ -50,7 +50,7 @@ Repository raw base URL: `https://raw.githubusercontent.com/X3DevBlake/opo-v4-re
 - Added Nov 2026 frontier & Termux presets to `omni_router.py`: `claude-fable-5.2`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gemini-4-neon`, `gemini-4-carbon`, `nemotron-3.5-super`, `qwen3.8:27b`, `lfm3:1.7b`, `functiongemma:270m`.
 - Upgraded `mcp_client.py` to MCP `2026-07-28` `server/discover` probe + stateless `_meta` capability headers with automatic legacy `initialize` fallback.
 
-## v1.3.0 — Exact Antigravity CLI 1.5.32 Visual Parity & Live `/` Picker
+## v1.3.2 — Exact Antigravity CLI 1.5.32 Visual Parity & Live `/` Picker
 
 - Truecolor 24-bit half-block gradient **OPO** emblem (`▀`/`▄`/`█`), clean left-aligned header, amber left-bar Agent Mode notice card, full-width magenta hairline composer (`? for shortcuts` + right-aligned `<model> · <effort>`).
 - New `slash_picker.py`: stdlib raw-mode (`termios`/`tty`) scrollable `/` dropdown with live filtering, `↑ N more` / `↓ N more`, `Tab` autocomplete, `Esc` cancel, and `Shift+Tab` agent-mode cycling (`Auto` → `Plan` → `Ask` → `Skynet`).

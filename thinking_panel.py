@@ -176,6 +176,27 @@ class ThinkingPanel:
 
         return "\n".join(lines)
 
+
+    def render_live_trace(self, width: int = 52, use_color: bool = True, max_actions: int = 6) -> str:
+        """Render Antigravity-style collapsible thought summary and colored tool-call dots."""
+        from ui_events import NeuralExpressionUI
+
+        ui = NeuralExpressionUI(mode="neural", use_color=use_color, env={} if use_color else {"NO_COLOR": "1"})
+        lines: List[str] = []
+        tot_ms = sum(float(a.get("duration_ms", 0.0)) for a in self.actions)
+        sec = max(1.0, tot_ms / 1000.0) if tot_ms else 1.0
+        toks = max(120, len(self.detail) * 4 + len(self.actions) * 65)
+        lines.append(ui.render_thought_summary(sec, toks, self.detail or self.stage, columns=width))
+        recent = self.actions[-max(1, int(max_actions)) :]
+        kind_map = {"read": "Read", "file_read": "Read", "edit": "Edit", "write": "Edit", "bash": "Bash", "cmd": "Bash", "exec": "Bash"}
+        for idx, a in enumerate(recent):
+            raw_kind = str(a.get("kind", "Bash")).lower()
+            label = kind_map.get(raw_kind, raw_kind.capitalize())
+            out = str(a.get("outcome", "ok")).lower()
+            st = "ok" if out in ("ok", "done", "pass", "success") else ("err" if "err" in out or "fail" in out else "warn")
+            lines.append(ui.render_tool_call(label, str(a.get("target", "")), status=st, expand_hint=(idx == len(recent) - 1), columns=width))
+        return "\n".join(lines)
+
     def render_trace(self, width: int = 80, use_color: bool = False) -> str:
         w = max(28, int(width))
         if not self.actions:

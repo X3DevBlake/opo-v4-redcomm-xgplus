@@ -134,7 +134,7 @@ class TestAntigravityParityV13(unittest.TestCase):
                 json_mode=True,
                 env={},
             )
-            self.assertEqual(opo_cli.VERSION, "1.3.0")
+            self.assertTrue(opo_cli.VERSION.startswith("1.3."))
             for cmd in ("/schedule", "/grill-me test plan", "/add-dir .", "/changelog", "/keybindings", "/projects", "/tasks", "/thinking", "/upgrade", "/quota", "/artifact"):
                 buf2.truncate(0); buf2.seek(0)
                 j_shell.execute_line(cmd)
