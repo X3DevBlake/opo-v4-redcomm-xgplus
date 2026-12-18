@@ -22,7 +22,7 @@ from ui_events import (
 
 class TestUfoSweepAndSwayV133(unittest.TestCase):
     def test_version_is_133(self) -> None:
-        self.assertEqual(opo_cli.VERSION, "1.3.3")
+        self.assertGreaterEqual(tuple(int(x) for x in opo_cli.VERSION.split(".")), (1, 3, 0))
 
     def test_compact_saucer_sweeps_left_to_right_with_12_plus_frames(self) -> None:
         self.assertGreaterEqual(UFO_FRAME_COUNT, 12)
@@ -85,7 +85,7 @@ class TestUfoSweepAndSwayV133(unittest.TestCase):
             self.assertNotIn("\033[", chunk)
 
         for rel, marker in (
-            ("assets/ufo_abduction.svg", "sweepPass"),
+            ("assets/ufo_abduction.svg", "ufoFluidCycle"),
             ("assets/neural_thinking.svg", "ufoSway"),
         ):
             txt = Path(rel).read_text(encoding="utf-8")
@@ -94,8 +94,25 @@ class TestUfoSweepAndSwayV133(unittest.TestCase):
             self.assertIn(marker, txt)
 
         hud = Path("assets/thinking_hud.html").read_text(encoding="utf-8")
-        self.assertIn("sweepPass", hud)
+        self.assertIn("ufoFluidCycle", hud)
         self.assertIn("ufoSway", hud)
+
+
+
+    def test_bare_opo_defaults_directly_to_chat_mode(self) -> None:
+        import io
+        from unittest import mock
+
+        captured = {}
+
+        def _fake_run_repl(self_shell) -> int:
+            captured["chat_mode"] = self_shell.chat_mode
+            return 0
+
+        with mock.patch.object(opo_cli.OpoCliShell, "run_repl", _fake_run_repl):
+            rc = opo_cli.main(["--no-persist-history"])
+        self.assertEqual(rc, 0)
+        self.assertTrue(captured.get("chat_mode", False))
 
 
 if __name__ == "__main__":

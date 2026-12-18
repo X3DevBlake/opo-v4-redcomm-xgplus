@@ -1,5 +1,5 @@
 """
-Neural Expression UI, Sweeping Compact UFO & Swaying Alien Thinking Icon (v1.3.3)
+Neural Expression UI, Sweeping UFO, Swaying Icon & Idle Aurora Wave (v1.3.4)
 
 Pure-Python stdlib-first truecolor ANSI + Unicode half-block renderer:
 - Vibrant 24-bit gradient half-block OPO emblem (▀/▄/█) — zero heavy deps, NO_COLOR-safe
@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import dataclasses
 import datetime as dt
+import math
 import os
 import re
 import shutil
@@ -38,10 +39,14 @@ _RED = "\033[91m"
 _CORAL = "\033[38;2;255;107;107m"
 _NEON_MAGENTA = "\033[38;2;224;86;253m"
 _NEON_VIOLET = "\033[38;2;140;94;255m"
+_TEAL = "\033[38;2;0;188;212m"
+_TEAL_DARK = "\033[38;2;0;151;167m"
+_AMBER_LIGHT = "\033[38;2;255;152;0m"
 UFO_FRAME_COUNT = 16
 UFO_SAUCER_WIDTH = 11
 UFO_TAGLINE = "Beam locked: opo online!"
 THINKING_UFO_FRAMES = ("  <=o=> ", " <=o=>  ", "<=o=>   ", " <=o=>  ")
+IDLE_WAVE_FRAMES = 12
 _BLUE = "\033[38;2;115;165;255m"
 _SLATE = "\033[38;2;140;150;170m"
 
@@ -85,6 +90,28 @@ def _rgb_bg(r: int, g: int, b: int) -> str:
     return f"\033[48;2;{r};{g};{b}m"
 
 
+
+def _aurora_color(t: float, brightness: float = 1.0) -> tuple[int, int, int]:
+    """Coral (255,107,107) -> magenta (224,86,253) -> violet (140,94,255) -> cyan (72,219,251)."""
+    stops = [
+        (0.0, (255, 107, 107)),
+        (0.33, (224, 86, 253)),
+        (0.66, (140, 94, 255)),
+        (1.0, (72, 219, 251)),
+    ]
+    u = t % 1.0
+    for (p0, c0), (p1, c1) in zip(stops, stops[1:]):
+        if p0 <= u <= p1:
+            f = (u - p0) / max(1e-6, p1 - p0)
+            b = max(0.22, min(1.0, brightness))
+            return (
+                int((c0[0] + (c1[0] - c0[0]) * f) * b),
+                int((c0[1] + (c1[1] - c0[1]) * f) * b),
+                int((c0[2] + (c1[2] - c0[2]) * f) * b),
+            )
+    return (140, 94, 255)
+
+
 def _grad_color(t: float, row_t: float) -> tuple[int, int, int]:
     """Coral-red -> magenta -> violet neon digital gradient matching Antigravity CLI screenshot."""
     if t < 0.5:
@@ -107,31 +134,39 @@ def _stamp_cow(
     facing: int = 1,
     floating: bool = False,
 ) -> None:
-    """Stamp a clear spotted pixel cow (horns, head, pink muzzle, body, spots, 4 legs)."""
+    """Stamp cute spotted cow (white body, black spots, pink snout, amber horns, ears, kicking legs, tufted tail)."""
     h, w = len(canvas), len(canvas[0])
-    white = (248, 250, 252)
-    spot = (24, 28, 42)
-    pink = (255, 168, 200)
-    horn = (240, 214, 150)
-    # Local 9x5 sprite facing right
+    white = (250, 250, 252)
+    spot = (18, 20, 28)
+    pink = (255, 118, 152)
+    horn = (255, 168, 24)
+    ear = (0, 188, 212)
     sprite = [
-        (7, 0, horn), (8, 0, horn),
-        (5, 1, white), (6, 1, white), (7, 1, spot), (8, 1, pink),
-        (0, 2, white), (1, 2, spot), (2, 2, white), (3, 2, white), (4, 2, spot), (5, 2, white), (6, 2, white),
-        (0, 3, white), (1, 3, white), (2, 3, spot), (3, 3, white), (4, 3, white), (5, 3, white),
-        (0, 4, white), (2, 4, white), (4, 4, white), (5, 4, white),
+        # Amber horns + cute ear tips
+        (6, 0, horn), (8, 0, horn), (5, 1, ear), (9, 1, ear),
+        # Head + eyes + pink snout/muzzle
+        (6, 1, white), (7, 1, white), (8, 1, white),
+        (6, 2, white), (7, 2, spot), (8, 2, pink), (9, 2, pink),
+        # Spotted body + tufted tail
+        (0, 1, spot), (1, 2, white),
+        (2, 2, white), (3, 2, spot), (4, 2, white), (5, 2, white),
+        (2, 3, white), (3, 3, white), (4, 3, spot), (5, 3, white), (6, 3, white),
+        # Legs (kicking angle when floating inside beam)
+        (2, 4, white), (4, 4, white), (6, 4, white),
     ]
     if floating:
-        # Slight dangling-legs tilt while lifted in tractor beam
         sprite = [
-            (7, 0, horn), (8, 0, horn),
-            (5, 1, white), (6, 1, white), (7, 1, spot), (8, 1, pink),
-            (0, 2, white), (1, 2, spot), (2, 2, white), (3, 2, white), (4, 2, spot), (5, 2, white), (6, 2, white),
-            (0, 3, white), (1, 3, white), (2, 3, spot), (3, 3, white), (4, 3, white), (5, 3, white),
-            (1, 4, white), (3, 4, white), (5, 4, white), (6, 4, white),
+            (6, 0, horn), (8, 0, horn), (5, 1, ear), (9, 1, ear),
+            (6, 1, white), (7, 1, white), (8, 1, white),
+            (6, 2, white), (7, 2, spot), (8, 2, pink), (9, 2, pink),
+            (0, 0, spot), (1, 1, white),
+            (2, 2, white), (3, 2, spot), (4, 2, white), (5, 2, white),
+            (2, 3, white), (3, 3, white), (4, 3, spot), (5, 3, white), (6, 3, white),
+            # Kicking legs
+            (1, 4, white), (3, 4, white), (5, 4, white), (7, 4, white),
         ]
     for dx, dy, col in sprite:
-        lx = dx if facing >= 0 else (8 - dx)
+        lx = dx if facing >= 0 else (9 - dx)
         px, py = ox + lx, oy + dy
         if 0 <= py < h and 0 <= px < w:
             canvas[py][px] = col
@@ -165,60 +200,146 @@ def ufo_cow_states(frame: int = 0, width: int = 48) -> List[Dict[str, Any]]:
     return states
 
 
+UFO_CYCLE_FRAMES = 48  # 3 cows x 16 frames (approach -> abduct -> fly_away -> return/respawn)
+
+
+def ufo_frame_state(frame: int = 0, width: int = 48) -> Dict[str, Any]:
+    """Return fluid 2D UFO abduction state: (x, y), phase, beam_on, herd_wave, and cow_states."""
+    cows_x = [5, 19, 33]
+    per_cow = 16
+    herd_len = per_cow * len(cows_x)
+    herd_wave = frame // herd_len
+    hf = frame % herd_len
+    target_idx = hf // per_cow
+    sub = hf % per_cow
+    target_ox = cows_x[target_idx]
+    target_cx = target_ox + 5
+    # Alternating approach direction for back-and-forth left/right motion
+    from_left = (target_idx % 2 == 0)
+    entry_x = -6 if from_left else width + 6
+    exit_x = width + 6 if from_left else -6
+    bob = math.sin(frame * 0.65) * 0.9
+
+    if sub <= 3:
+        phase = "approach"
+        beam_on = False
+        t = sub / 3.0
+        ease = t * t * (3.0 - 2.0 * t)
+        sx = entry_x + (target_cx - entry_x) * ease
+        sy = max(0, int(round(0.2 + 1.4 * ease + bob * 0.6)))
+    elif sub <= 9:
+        phase = "abduct"
+        beam_on = True
+        t = (sub - 4) / 5.0
+        sx = target_cx + math.sin(t * math.pi * 2.0) * 1.1
+        sy = max(1, int(round(1.5 + math.sin(t * math.pi) * 0.6 + bob * 0.5)))
+    elif sub <= 12:
+        phase = "fly_away"
+        beam_on = False
+        t = (sub - 10) / 2.0
+        ease = t * t
+        sx = target_cx + (exit_x - target_cx) * ease
+        sy = int(round(1.4 - 4.4 * ease))
+    elif sub == 15 and target_idx == len(cows_x) - 1:
+        phase = "respawn"
+        beam_on = False
+        sx = -6.0
+        sy = -2
+    else:
+        phase = "return"
+        beam_on = False
+        t = (sub - 13) / 2.0
+        sx = exit_x + (entry_x - exit_x) * t
+        sy = int(round(-2.5 + 2.5 * t))
+
+    cow_states: List[Dict[str, Any]] = []
+    for idx, ox in enumerate(cows_x):
+        if phase == "respawn":
+            cow_states.append({"id": idx, "x": ox, "y": 12, "status": "ground"})
+        elif idx < target_idx:
+            cow_states.append({"id": idx, "x": ox, "y": 4, "status": "abducted"})
+        elif idx == target_idx:
+            if phase == "approach":
+                cow_states.append({"id": idx, "x": ox, "y": 12, "status": "ground"})
+            elif phase == "abduct":
+                prog = (sub - 4) / 5.0
+                lift_y = max(5, int(round(12 - 7 * prog)))
+                cow_states.append({"id": idx, "x": ox, "y": lift_y, "status": "lifting"})
+            else:
+                cow_states.append({"id": idx, "x": ox, "y": 4, "status": "abducted"})
+        else:
+            cow_states.append({"id": idx, "x": ox, "y": 12, "status": "ground"})
+
+    return {
+        "frame": frame,
+        "herd_wave": herd_wave,
+        "target_cow": target_idx,
+        "phase": phase,
+        "beam_on": beam_on,
+        "x": float(round(sx, 2)),
+        "y": int(sy),
+        "cow_states": cow_states,
+    }
+
+
 def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
-    """Build a 48x20 RGB pixel canvas: sleek 11px UFO sweeping left-to-right abducting cows."""
+    """Build 48x20 RGB canvas using ufo_frame_state(): fluid 2D swoop, beam-on-only abduction, fly-away, return & respawn."""
     w, h = 48, 20
-    f = frame % UFO_FRAME_COUNT
-    sky_top = (7, 8, 22)
-    sky_bot = (18, 14, 42)
-    canvas: List[List[tuple[int, int, int]]] = [
-        [
-            (
-                int(sky_top[0] + (sky_bot[0] - sky_top[0]) * (y / max(1, h - 1))),
-                int(sky_top[1] + (sky_bot[1] - sky_top[1]) * (y / max(1, h - 1))),
-                int(sky_top[2] + (sky_bot[2] - sky_top[2]) * (y / max(1, h - 1))),
-            )
-            for _x in range(w)
-        ]
-        for y in range(h)
+    st = ufo_frame_state(frame, width=w)
+    f = frame % UFO_CYCLE_FRAMES
+    canvas: List[List[tuple[int, int, int]]] = [[(4, 5, 10) for _x in range(w)] for _y in range(h)]
+
+    cx = int(round(st["x"]))
+    ufo_y = int(st["y"])
+    beam_on = bool(st["beam_on"])
+
+    # Twinkling night-sky stars (always visible)
+    sky_stars = [
+        (3, 2), (12, 4), (24, 1), (35, 2), (44, 5),
+        (6, 9), (16, 7), (31, 6), (42, 10), (2, 13), (45, 14),
     ]
+    for idx, (sx, sy) in enumerate(sky_stars):
+        if 0 <= sx < w and 0 <= sy < h and ((f + idx) % 3 != 0):
+            canvas[sy][sx] = (235, 245, 255) if (idx % 2 == 0) else (130, 152, 190)
 
-    # Twinkling stars across night sky
-    stars = [
-        (2, 1), (8, 2), (14, 1), (22, 2), (31, 1), (38, 2), (45, 1),
-        (4, 6), (12, 8), (27, 6), (40, 7), (45, 9), (3, 11), (44, 12),
-    ]
-    for idx, (sx, sy) in enumerate(stars):
-        bright = ((f + idx) % 4) in (0, 1)
-        canvas[sy][sx] = (232, 244, 255) if bright else (92, 110, 152)
+    # Conical pale-yellow/white glowing beam & oval ground pool ONLY ON when abducting
+    if beam_on:
+        beam_top_y = max(0, ufo_y + 4)
+        beam_bot_y = 17
+        pulse = 1.0 if (f % 2 == 0) else 0.90
+        for y in range(beam_top_y, beam_bot_y + 1):
+            frac = (y - beam_top_y) / max(1, beam_bot_y - beam_top_y)
+            span = 2 + int(round(frac * 6.5))
+            for x in range(max(0, cx - span), min(w, cx + span + 1)):
+                dist = abs(x - cx) / max(1, span)
+                fade = max(0.32, (1.0 - 0.34 * dist - 0.16 * frac) * pulse)
+                r = int(255 * fade)
+                g = int((252 - 14 * frac) * fade)
+                b = int((232 - 64 * frac) * fade)
+                canvas[y][x] = (max(0, min(255, r)), max(0, min(255, g)), max(0, min(255, b)))
 
-    # Clear pasture horizon ground line
-    for x in range(w):
-        canvas[17][x] = (52, 178, 132)
-        canvas[18][x] = (26, 98, 76)
-        canvas[19][x] = (14, 54, 44)
+        pool_rx = 9
+        for dx in range(-pool_rx, pool_rx + 1):
+            px = cx + dx
+            if 0 <= px < w:
+                edge = abs(dx) / float(pool_rx)
+                if edge < 0.45:
+                    canvas[18][px] = (232, 238, 178)
+                    canvas[17][px] = (255, 250, 200)
+                else:
+                    canvas[18][px] = (176, 198, 128)
+                    if edge < 0.85:
+                        canvas[17][px] = (212, 224, 152)
 
-    # Compact sweeping UFO position & angled glowing tractor beam
-    cx = ufo_saucer_x(f, w)
-    pulse = 1.0 if (f % 2 == 0) else 0.82
-    for y in range(5, 17):
-        span = 2 + int((y - 5) * 0.62)
-        for x in range(max(0, cx - span), min(w, cx + span + 1)):
-            dist = abs(x - cx) / max(1, span)
-            t = (y - 5) / 11.0
-            br, bg, bb = _grad_color(t * 0.92, dist)
-            edge_boost = 0.22 if abs(x - cx) >= span - 1 else 0.0
-            chevron = 0.14 if ((y + f) % 3 == 0 and abs(x - cx) < span - 1) else 0.0
-            mix = min(0.92, (0.56 - 0.26 * dist + edge_boost + chevron) * pulse)
-            sr, sg, sb = canvas[y][x]
-            canvas[y][x] = (
-                max(0, min(255, int(sr * (1 - mix) + br * mix))),
-                max(0, min(255, int(sg * (1 - mix) + bg * mix))),
-                max(0, min(255, int(sb * (1 - mix) + bb * mix))),
-            )
+        for idx, (sx, sy) in enumerate([
+            (cx - 8, 7), (cx - 7, 11), (cx - 9, 14),
+            (cx + 8, 8), (cx + 7, 12), (cx + 9, 14),
+        ]):
+            if 0 <= sx < w and 0 <= sy < h and ((f + idx) % 2 == 0):
+                canvas[sy][sx] = (255, 252, 230)
 
-    # Sequential cow abduction as the beam passes overhead
-    for cow in ufo_cow_states(f, w):
+    # Render cute spotted cows (fresh herd spawns on respawn phase)
+    for cow in st["cow_states"]:
         if cow["status"] == "abducted":
             continue
         _stamp_cow(
@@ -229,34 +350,40 @@ def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
             floating=(cow["status"] == "lifting"),
         )
 
-    # Sleek compact 11px domed UFO saucer (dx in -5..+5) with cycling neon rim lights
-    ufo_y = 1 + (1 if (f % 4 in (1, 2)) else 0)
-    dome_hi = (176, 248, 255)
-    dome_mid = (96, 222, 255)
-    hull_hi = (212, 226, 244)
-    hull_mid = (138, 156, 194)
-    hull_dk = (74, 86, 124)
-    rim_palette = [
-        (255, 107, 107),
-        (224, 86, 253),
-        (140, 94, 255),
-        (92, 245, 232),
-    ]
-    for dx in range(-2, 3):
-        if 0 <= cx + dx < w:
-            canvas[ufo_y][cx + dx] = dome_hi if abs(dx) <= 1 else dome_mid
-    for dx in range(-4, 5):
-        if 0 <= cx + dx < w:
-            canvas[ufo_y + 1][cx + dx] = hull_hi if abs(dx) <= 2 else hull_mid
-    for dx in range(-5, 6):
-        if 0 <= cx + dx < w:
-            canvas[ufo_y + 2][cx + dx] = hull_mid if abs(dx) <= 3 else hull_dk
-    for dx in range(-3, 4):
-        if 0 <= cx + dx < w:
-            canvas[ufo_y + 3][cx + dx] = hull_dk
-    for idx, dx in enumerate((-4, -2, 0, 2, 4)):
-        if 0 <= cx + dx < w:
-            canvas[ufo_y + 2][cx + dx] = rim_palette[(idx + f) % len(rim_palette)]
+    # Teal/cyan saucer (#00BCD4 / #0097A7), white glossy dome, 3 amber lights & amber emitter
+    teal_hi = (0, 188, 212)
+    teal_mid = (0, 151, 167)
+    teal_dk = (0, 105, 120)
+    dome_white = (246, 250, 255)
+    amber = (255, 152, 0)
+    amber_hi = (255, 193, 7)
+
+    if -10 <= cx < w + 10 and -4 <= ufo_y < h:
+        for dx in range(-2, 3):
+            px, py = cx + dx, ufo_y
+            if 0 <= px < w and 0 <= py < h:
+                canvas[py][px] = dome_white
+        for dx in range(-3, 4):
+            px, py = cx + dx, ufo_y + 1
+            if 0 <= px < w and 0 <= py < h:
+                canvas[py][px] = dome_white if abs(dx) in (1, 3) else teal_hi
+        for dx in range(-5, 6):
+            px, py = cx + dx, ufo_y + 2
+            if 0 <= px < w and 0 <= py < h:
+                canvas[py][px] = teal_hi if abs(dx) <= 4 else teal_mid
+        for dx in range(-4, 5):
+            px, py = cx + dx, ufo_y + 3
+            if 0 <= px < w and 0 <= py < h:
+                canvas[py][px] = teal_dk
+        if beam_on:
+            for dx in range(-2, 3):
+                px, py = cx + dx, ufo_y + 3
+                if 0 <= px < w and 0 <= py < h:
+                    canvas[py][px] = amber_hi if abs(dx) <= 1 else amber
+        for idx, dx in enumerate((-3, 0, 3)):
+            px, py = cx + dx, ufo_y + 2
+            if 0 <= px < w and 0 <= py < h:
+                canvas[py][px] = amber_hi if ((idx + f) % 3 == 0) else amber
 
     return canvas
 
@@ -747,7 +874,7 @@ class NeuralExpressionUI:
         glyph = THINKING_UFO_FRAMES[frame % len(THINKING_UFO_FRAMES)]
         if not self.use_color or self.no_color:
             return glyph
-        palette = (_CORAL, _NEON_MAGENTA, _NEON_VIOLET, _NEON_MAGENTA)
+        palette = (_TEAL, _AMBER_LIGHT, _TEAL_DARK, _AMBER_LIGHT)
         return self._c(f"{_BOLD}{palette[frame % len(palette)]}", glyph)
 
     def render_thought_summary(
@@ -830,6 +957,42 @@ class NeuralExpressionUI:
         else:
             footer = self._c(_DIM, _truncate(f"{left}  {right}".strip(), width))
         return f"{status_line}\n{rule}\n{footer}"
+
+    def render_idle_prompt_wave(
+        self,
+        frame: int = 0,
+        width: Optional[int] = None,
+    ) -> str:
+        """Render a subtle 2-line Gemini-Studio-style idle aurora/sparkle wave above the prompt box."""
+        w = max(24, int(width if width is not None else resolve_term_columns(self.env)))
+        phase = (frame % IDLE_WAVE_FRAMES) / float(IDLE_WAVE_FRAMES) * 2.0 * math.pi
+        sparkle_glyphs = (" ", "·", "∙", "•", "✦")
+        top_chars: List[str] = []
+        bar_chars: List[str] = []
+        for x in range(w):
+            t = x / max(1, w - 1)
+            wave = 0.5 + 0.5 * math.sin(t * 2.6 * math.pi - phase)
+            shimmer = 0.5 + 0.5 * math.cos(t * 5.2 * math.pi + phase * 1.5)
+            intensity = 0.35 + 0.65 * (0.65 * wave + 0.35 * shimmer)
+            if wave > 0.86 and ((x + frame) % 5 == 0):
+                ch = sparkle_glyphs[4]
+            elif wave > 0.72 and ((x + frame) % 3 == 0):
+                ch = sparkle_glyphs[3]
+            elif wave > 0.52 and ((x + frame) % 2 == 0):
+                ch = sparkle_glyphs[2]
+            elif wave > 0.34 and ((x + frame) % 4 == 0):
+                ch = sparkle_glyphs[1]
+            else:
+                ch = sparkle_glyphs[0]
+            bch = "▔" if wave > 0.55 else "─"
+            if self.use_color and not self.no_color:
+                rgb = _aurora_color(t - frame / float(IDLE_WAVE_FRAMES), brightness=intensity)
+                top_chars.append(f"{_rgb_fg(*rgb)}{ch}{_RESET}" if ch != " " else " ")
+                bar_chars.append(f"{_rgb_fg(*rgb)}{bch}{_RESET}")
+            else:
+                top_chars.append(ch)
+                bar_chars.append(bch)
+        return "".join(top_chars) + "\n" + "".join(bar_chars)
 
     def format_response_markdown(self, text: str, columns: Optional[int] = None) -> str:
         """Light markdown/code coloring: cyan inline backtick code/paths and magenta numbered headers."""

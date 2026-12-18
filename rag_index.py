@@ -126,3 +126,23 @@ class LocalRagIndex:
                 }
             )
         return results
+
+    def ingest_verified_datasets(self, catalog: object) -> int:
+        """Index metadata of provenance-verified open datasets/benchmarks/recipes.
+
+        Strictly indexes structured metadata only (never bulk prose of non-OSI
+        standards tagged metadata_link_only).
+        """
+        added = 0
+        entries_fn = getattr(catalog, "entries", None)
+        if not callable(entries_fn):
+            return 0
+        for entry in entries_fn():
+            if not getattr(entry, "license_verified", False):
+                continue
+            text = entry.searchable_text()
+            self._add_document(f"dataset://{entry.id}", text)
+            added += 1
+        if added:
+            self._recompute_idf()
+        return added

@@ -29,6 +29,8 @@ import shlex
 import shutil
 import subprocess
 import sys
+from datasets_manifest import DatasetCatalog
+from opo_core_service import OpoCoreSDK
 from pathlib import Path
 from typing import Any, Dict, List, Optional, TextIO, Tuple
 
@@ -56,7 +58,7 @@ from rsi_runner import RsiSandboxRunner
 from skills_loader import McpRegistry, discover_skills, generate_skill_proposal
 from tools_engine import ToolsEngine
 
-VERSION = "1.3.3"
+VERSION = "1.4.0"
 MAX_FILE_MENTION_BYTES = 16_384
 
 KEYBINDINGS = [
@@ -136,6 +138,8 @@ SLASH_COMMANDS: List[Tuple[str, str]] = [
     ("/undo", "Alias for /rewind / undo checkpoint"),
     ("/upgrade", "Check local OPO CLI version & release info"),
     ("/usage", "Show Models & Quota usage panel"),
+    ("/datasets", "Search or audit provenance-verified open datasets & RAG catalog"),
+    ("/core", "Inspect OPO-CORE-01 unified service health & telemetry"),
     ("/settings", "Alias for /config"),
     ("/switch", "Alias for /resume"),
     ("/branch", "Alias for /fork"),
@@ -551,6 +555,25 @@ class OpoCliShell:
                 "stage": "verified_offline",
                 **bench,
             }
+        if name == "datasets":
+            cat = DatasetCatalog(include_builtin=True)
+            cat.load_from_workspace(self.workspace_root)
+            return {
+                "ok": True,
+                "title": "OPO Open-Licensed Datasets & RAG Catalog",
+                "audit": cat.audit_summary(),
+                "items": cat.search(limit=20),
+            }
+
+        if name == "core":
+            sdk = OpoCoreSDK(workspace_root=self.workspace_root)
+            return {
+                "ok": True,
+                "title": "OPO-CORE-01 Unified Service Telemetry",
+                "health": sdk.health(),
+                "telemetry": sdk.telemetry(),
+            }
+
         if name == "kvcache":
             bench = run_kvcache_benchmark(num_pages=24, page_size_mb=16.0)
             return {
@@ -654,7 +677,7 @@ class OpoCliShell:
             self._handle_chat(rest)
             return True
 
-        if cmd in ("status", "failover", "benchmarks", "qkd", "bft", "kvcache"):
+        if cmd in ("status", "failover", "benchmarks", "qkd", "bft", "kvcache", "datasets", "core"):
             self._emit_payload(self._run_subsystem(cmd))
             return True
 
@@ -1450,6 +1473,36 @@ class OpoCliShell:
                 self._write(self.ui.render_artifacts_panel(artifacts=arts))
             return True
 
+        if cmd == "/datasets":
+            cat = DatasetCatalog(include_builtin=True)
+            cat.load_from_workspace(self.workspace_root)
+            arg = rest.strip()
+            if arg == "audit":
+                self._emit_payload({"ok": True, "title": "Dataset Provenance Audit", **cat.audit_summary()})
+            else:
+                self._emit_payload({
+                    "ok": True,
+                    "title": "Verified Open Datasets & RAG Catalog",
+                    "query": arg,
+                    "audit": cat.audit_summary(),
+                    "items": cat.search(query=arg, limit=15),
+                })
+            return True
+
+        if cmd == "/core":
+            sdk = OpoCoreSDK(workspace_root=self.workspace_root)
+            sub = rest.strip().lower()
+            if sub == "health":
+                self._emit_payload({"ok": True, "title": "OPO-CORE-01 Health", **sdk.health()})
+            else:
+                self._emit_payload({
+                    "ok": True,
+                    "title": "OPO-CORE-01 Unified Service Telemetry",
+                    "health": sdk.health(),
+                    "telemetry": sdk.telemetry(),
+                })
+            return True
+
         if cmd in ("/usage", "/quota", "/credits"):
             approx_toks = sum(len(m.get("content", "")) for m in self.messages) // 4
             if self.json_mode:
@@ -1611,6 +1664,7 @@ class OpoCliShell:
             )
             self._write("")
             self._write(self.ui.render_notice_card(agent_mode=self.agent_mode))
+            self._write(self.ui.render_idle_prompt_wave(frame=0))
             self._write(
                 self.ui.render_composer_frame(
                     chat_mode=self.chat_mode,
@@ -1700,6 +1754,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     )
 
     if not args.command:
+        shell.chat_mode = True
         return shell.run_repl()
 
     first = args.command[0].lower()

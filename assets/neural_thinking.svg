@@ -104,11 +104,11 @@
 
   <!-- Swaying mini alien ship thinking indicator -->
   <g class="thinking-ufo" aria-label="Swaying alien saucer thinking icon">
-    <ellipse cx="120" cy="24" rx="10" ry="5.5" fill="#67e8f9" filter="url(#softGlow)"/>
-    <ellipse cx="120" cy="29" rx="22" ry="5.5" fill="#e056fd" stroke="#ff6b6b" stroke-width="1"/>
-    <circle cx="108" cy="29" r="1.8" fill="#ff6b6b"/>
-    <circle cx="120" cy="31" r="1.8" fill="#f8fafc"/>
-    <circle cx="132" cy="29" r="1.8" fill="#8c5eff"/>
+    <ellipse cx="120" cy="24" rx="10" ry="5.5" fill="#FFFFFF" filter="url(#softGlow)"/>
+    <ellipse cx="120" cy="29" rx="22" ry="5.5" fill="#00BCD4" stroke="#0097A7" stroke-width="1"/>
+    <circle cx="108" cy="29" r="1.9" fill="#FF9800"/>
+    <circle cx="120" cy="30" r="1.9" fill="#FFC107"/>
+    <circle cx="132" cy="29" r="1.9" fill="#FF9800"/>
   </g>
 
   <text id="svg-state-label" class="state-label" x="120" y="218">IDLE</text>

@@ -14,7 +14,7 @@ from ui_events import NeuralExpressionUI, UFO_FRAME_COUNT, strip_ansi
 
 class TestTraceAndUfoV132(unittest.TestCase):
     def test_version_is_132(self) -> None:
-        self.assertTrue(opo_cli.VERSION.startswith("1.3."))
+        self.assertGreaterEqual(tuple(int(x) for x in opo_cli.VERSION.split(".")), (1, 3, 0))
 
     def test_crisp_multiline_neon_opo_emblem(self) -> None:
         ui = NeuralExpressionUI(mode="neural", use_color=True, env={})

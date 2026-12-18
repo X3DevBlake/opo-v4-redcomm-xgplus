@@ -36,31 +36,43 @@
       background: #020617; border: 1px solid #1e293b; border-radius: 10px;
       padding: 10px; overflow-x: auto; font-size: 0.76rem; color: #93c5fd;
     }
+    .aurora-strip {
+      max-width: 920px; margin: 14px auto 0; padding: 8px 14px; border-radius: 12px;
+      background: #0b1022; border: 1px solid #2b1d45; overflow: hidden;
+    }
+    .aurora-wave {
+      height: 4px; border-radius: 999px;
+      background: linear-gradient(90deg, #ff6b6b, #e056fd, #8c5eff, #48dbfb, #ff6b6b);
+      background-size: 200% 100%;
+      animation: auroraFlow 3.8s linear infinite;
+    }
+    .aurora-sparkles {
+      display: flex; justify-content: space-between; font-size: 0.78rem;
+      color: #c4b5fd; letter-spacing: 0.25em; margin-bottom: 5px;
+      animation: sparklePulse 2.4s ease-in-out infinite;
+    }
+    @keyframes auroraFlow { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+    @keyframes sparklePulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
   </style>
 </head>
 <body>
   <div class="card" style="max-width:920px;margin:0 auto 16px;text-align:center;padding:12px;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="OPO v1.3.3 Neon Digital Code and Compact Sweeping UFO Animation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="OPO v1.3.4 Fluid 2D Teal UFO Abduction Cycle">
   <defs>
-    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#070816"/>
-      <stop offset="72%" stop-color="#0f1028"/>
-      <stop offset="100%" stop-color="#14232c"/>
-    </linearGradient>
     <linearGradient id="neonOpo" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ff6b6b"/>
       <stop offset="50%" stop-color="#e056fd"/>
       <stop offset="100%" stop-color="#8c5eff"/>
     </linearGradient>
     <linearGradient id="beamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ff6b9a" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#d85cff" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#FFFDE7" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#FFF59D" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#DCE775" stop-opacity="0.58"/>
     </linearGradient>
-    <linearGradient id="hullGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#d7e3f4"/>
-      <stop offset="50%" stop-color="#8ca0c4"/>
-      <stop offset="100%" stop-color="#4e5d84"/>
+    <linearGradient id="tealHull" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00BCD4"/>
+      <stop offset="60%" stop-color="#0097A7"/>
+      <stop offset="100%" stop-color="#006978"/>
     </linearGradient>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
@@ -72,114 +84,166 @@
   </defs>
 
   <style>
-    .star { fill: #dbeafe; opacity: 0.7; }
-    .tw1 { animation: twinkle 2.4s ease-in-out infinite; }
-    .tw2 { animation: twinkle 3.1s ease-in-out 0.8s infinite; }
-    .tw3 { animation: twinkle 2.0s ease-in-out 1.4s infinite; }
-    .ufo-pass { animation: sweepPass 7.2s linear infinite; }
-    .cow-lift-1 { animation: abductSeq1 7.2s ease-in-out infinite; }
-    .cow-lift-2 { animation: abductSeq2 7.2s ease-in-out infinite; }
-    .cow-lift-3 { animation: abductSeq3 7.2s ease-in-out infinite; }
-    .rim-dot { animation: rimCycle 1.0s linear infinite; }
-    .code-tick { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #e056fd; opacity: 0.7; }
+    .sparkle { fill: #FFFDE7; }
+    .tw1 { animation: twinkle 2.0s ease-in-out infinite; }
+    .tw2 { animation: twinkle 2.8s ease-in-out 0.6s infinite; }
+    .ufo-cycle { animation: ufoFluidCycle 12s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+    .beam-toggle { animation: beamOnlyAbduct 12s linear infinite; }
+    .cow-lift-1 { animation: herdCow1 12s ease-in-out infinite; }
+    .cow-lift-2 { animation: herdCow2 12s ease-in-out infinite; }
+    .cow-lift-3 { animation: herdCow3 12s ease-in-out infinite; }
+    .porthole { animation: amberPulse 1.1s ease-in-out infinite; }
+    .code-tick { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #e056fd; opacity: 0.78; }
     .opo-text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 62px; font-weight: 800; letter-spacing: 6px; fill: url(#neonOpo); filter: url(#glow); }
     .tagline { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 700; fill: #ff6b6b; }
-    .subtag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #a78bfa; opacity: 0.9; }
+    .subtag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #a78bfa; opacity: 0.92; }
+
     @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
-    @keyframes sweepPass {
-      0%   { transform: translate(235px, 0px); }
-      50%  { transform: translate(395px, -4px); }
-      100% { transform: translate(525px, 0px); }
+    @keyframes amberPulse { 0%, 100% { fill: #FF9800; } 50% { fill: #FFC107; } }
+
+    /* Fluid 2D approach -> hover/abduct -> fly away -> return -> next cow -> respawn */
+    @keyframes ufoFluidCycle {
+      0%   { transform: translate(205px, -60px); }
+      7%   { transform: translate(276px, 0px); }
+      14%  { transform: translate(274px, -6px); }
+      21%  { transform: translate(276px, 2px); }
+      28%  { transform: translate(620px, -68px); }
+      33%  { transform: translate(620px, -74px); }
+      40%  { transform: translate(386px, -2px); }
+      47%  { transform: translate(389px, -8px); }
+      54%  { transform: translate(386px, 2px); }
+      61%  { transform: translate(190px, -70px); }
+      66%  { transform: translate(190px, -74px); }
+      73%  { transform: translate(492px, -2px); }
+      80%  { transform: translate(490px, -7px); }
+      87%  { transform: translate(492px, 1px); }
+      94%  { transform: translate(625px, -72px); }
+      100% { transform: translate(205px, -60px); }
     }
-    @keyframes rimCycle { 0% { fill: #ff6b6b; } 33% { fill: #e056fd; } 66% { fill: #7c5cff; } 100% { fill: #ff6b6b; } }
-    @keyframes abductSeq1 {
-      0%, 6%   { transform: translate(0px, 0px); opacity: 1; }
-      24%      { transform: translate(0px, -110px) scale(0.4); opacity: 0; }
-      100%     { transform: translate(0px, -110px) scale(0.4); opacity: 0; }
+
+    /* Tractor beam + oval ground pool ONLY ON during abduction windows */
+    @keyframes beamOnlyAbduct {
+      0%, 6%    { opacity: 0; }
+      8%, 20%   { opacity: 1; }
+      22%, 39%  { opacity: 0; }
+      41%, 53%  { opacity: 1; }
+      55%, 72%  { opacity: 0; }
+      74%, 86%  { opacity: 1; }
+      88%, 100% { opacity: 0; }
     }
-    @keyframes abductSeq2 {
-      0%, 36%  { transform: translate(0px, 0px); opacity: 1; }
-      58%      { transform: translate(0px, -112px) scale(0.4); opacity: 0; }
-      100%     { transform: translate(0px, -112px) scale(0.4); opacity: 0; }
+
+    /* Sequential abduction + fresh herd respawn at 95-100% */
+    @keyframes herdCow1 {
+      0%, 7%    { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+      20%       { transform: translate(0px, -110px) rotate(-14deg) scale(0.42); opacity: 0; }
+      94%       { transform: translate(0px, -110px) scale(0.42); opacity: 0; }
+      96%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
     }
-    @keyframes abductSeq3 {
-      0%, 68%  { transform: translate(0px, 0px); opacity: 1; }
-      92%      { transform: translate(0px, -110px) scale(0.4); opacity: 0; }
-      100%     { transform: translate(0px, -110px) scale(0.4); opacity: 0; }
+    @keyframes herdCow2 {
+      0%, 40%   { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+      53%       { transform: translate(0px, -112px) rotate(12deg) scale(0.42); opacity: 0; }
+      94%       { transform: translate(0px, -112px) scale(0.42); opacity: 0; }
+      96%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+    }
+    @keyframes herdCow3 {
+      0%, 73%   { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+      86%       { transform: translate(0px, -110px) rotate(-10deg) scale(0.42); opacity: 0; }
+      94%       { transform: translate(0px, -110px) scale(0.42); opacity: 0; }
+      96%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
     }
   </style>
 
-  <rect width="560" height="220" rx="14" fill="url(#skyGrad)" stroke="#3b265c" stroke-width="1.5"/>
-
-  <g class="stars">
-    <rect class="star tw1" x="28" y="22" width="4" height="4"/>
-    <rect class="star tw2" x="114" y="16" width="3" height="3"/>
-    <rect class="star tw3" x="218" y="28" width="4" height="4"/>
-    <rect class="star tw1" x="286" y="18" width="3" height="3"/>
-    <rect class="star tw2" x="360" y="30" width="4" height="4"/>
-    <rect class="star tw3" x="488" y="22" width="4" height="4"/>
-    <rect class="star tw1" x="524" y="54" width="3" height="3"/>
-  </g>
+  <rect width="560" height="220" rx="14" fill="#04050A" stroke="#2d204a" stroke-width="1.5"/>
 
   <g transform="translate(24, 40)">
     <text class="code-tick" x="2" y="12">0xOPO // 01101111 01110000 01101111</text>
     <text class="opo-text" x="0" y="74">OPO</text>
-    <rect x="0" y="84" width="194" height="2.5" rx="1.2" fill="url(#neonOpo)" opacity="0.85"/>
-    <text class="code-tick" x="2" y="102" fill="#8c5eff">10 01 11 :: v1.3.3 :: SWEEP</text>
+    <rect x="0" y="84" width="194" height="2.5" rx="1.2" fill="url(#neonOpo)" opacity="0.9"/>
+    <text class="code-tick" x="2" y="102" fill="#8c5eff">10 01 11 :: v1.3.4 :: CYCLE</text>
     <text class="tagline" x="0" y="140">Beam locked: opo online!</text>
     <text class="subtag" x="0" y="158">coral -&gt; magenta -&gt; violet</text>
   </g>
 
-  <rect x="0" y="188" width="560" height="32" fill="#123832"/>
-  <rect x="0" y="188" width="560" height="3" fill="#29a382" opacity="0.65"/>
+  <!-- Compact teal/cyan saucer with orange portholes & abduction-only conical beam -->
+  <g class="ufo-cycle">
+    <g class="beam-toggle">
+      <polygon points="-14,62 -46,192 46,192 14,62" fill="url(#beamGrad)"/>
+      <ellipse cx="0" cy="192" rx="46" ry="11" fill="#E6EE9C" stroke="#9CCC65" stroke-width="1.2"/>
+      <ellipse cx="0" cy="192" rx="22" ry="4.5" fill="#18221A" opacity="0.28"/>
+      <circle class="sparkle tw1" cx="-36" cy="96" r="2.2"/>
+      <circle class="sparkle tw2" cx="-44" cy="126" r="1.8"/>
+      <circle class="sparkle tw1" cx="-48" cy="158" r="2.0"/>
+      <circle class="sparkle tw2" cx="35" cy="90" r="1.9"/>
+      <circle class="sparkle tw1" cx="43" cy="122" r="2.4"/>
+      <circle class="sparkle tw2" cx="48" cy="154" r="1.8"/>
+      <ellipse cx="0" cy="61" rx="14" ry="3.2" fill="#FFC107" stroke="#FF9800" stroke-width="1"/>
+    </g>
 
-  <!-- 3 spotted cows abducted sequentially as the sleek UFO sweeps left-to-right -->
-  <g class="cow-lift-1" transform="translate(268, 170)">
-    <rect x="19" y="-3" width="2" height="3" fill="#f0d696"/>
-    <rect x="23" y="-3" width="2" height="3" fill="#f0d696"/>
-    <rect x="0" y="2" width="20" height="10" rx="2" fill="#f8fafc"/>
-    <rect x="4" y="4" width="5" height="4" fill="#1e293b"/>
-    <rect x="12" y="6" width="5" height="4" fill="#1e293b"/>
-    <rect x="18" y="0" width="8" height="7" rx="1" fill="#f8fafc"/>
-    <rect x="22" y="3" width="4" height="3.5" fill="#f9a8d4"/>
-    <rect x="3" y="12" width="2.5" height="5" fill="#f8fafc"/>
-    <rect x="15" y="12" width="2.5" height="5" fill="#f8fafc"/>
+    <path d="M -18 44 A 18 16 0 0 1 18 44 Z" fill="#FFFFFF" stroke="#0b0f19" stroke-width="1.2"/>
+    <path d="M -12 41 A 11 9 0 0 1 -1 33" fill="none" stroke="#B2EBF2" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="49" rx="38" ry="10.5" fill="url(#tealHull)" stroke="#004D56" stroke-width="1.4"/>
+    <circle class="porthole" cx="-16" cy="49" r="4.2" stroke="#004D56" stroke-width="1"/>
+    <circle class="porthole" cx="0" cy="50" r="4.4" stroke="#004D56" stroke-width="1" style="animation-delay:0.35s"/>
+    <circle class="porthole" cx="16" cy="49" r="4.2" stroke="#004D56" stroke-width="1" style="animation-delay:0.7s"/>
   </g>
 
-  <g class="cow-lift-2" transform="translate(376, 170)">
-    <rect x="19" y="-3" width="2" height="3" fill="#f0d696"/>
-    <rect x="23" y="-3" width="2" height="3" fill="#f0d696"/>
-    <rect x="0" y="2" width="20" height="10" rx="2" fill="#f8fafc"/>
-    <rect x="4" y="4" width="5" height="4" fill="#1e293b"/>
-    <rect x="12" y="6" width="5" height="4" fill="#1e293b"/>
-    <rect x="18" y="0" width="8" height="7" rx="1" fill="#f8fafc"/>
-    <rect x="22" y="3" width="4" height="3.5" fill="#f9a8d4"/>
-    <rect x="3" y="12" width="2.5" height="5" fill="#f8fafc"/>
-    <rect x="15" y="12" width="2.5" height="5" fill="#f8fafc"/>
+  <!-- Fresh herd of 3 cute spotted cows that respawn continuously after cycle clears -->
+  <g class="cow-lift-1" transform="translate(260, 166)">
+    <path d="M -1 6 Q -9 2 -8 -4" fill="none" stroke="#181a24" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-5" rx="2.6" ry="3.8" fill="#181a24"/>
+    <rect x="2" y="13" width="3" height="6" rx="1.2" transform="rotate(14 3 13)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="7" y="13" width="3" height="6" rx="1.2" transform="rotate(-12 8 13)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="13" y="12" width="3" height="6" rx="1.2" transform="rotate(-24 14 12)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="17" y="11" width="3" height="6" rx="1.2" transform="rotate(-30 18 11)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <ellipse cx="11" cy="9" rx="11" ry="6.5" fill="#FFFFFF" stroke="#181a24" stroke-width="1.2"/>
+    <ellipse cx="6" cy="7" rx="3.2" ry="2.5" fill="#181a24"/>
+    <ellipse cx="13" cy="11" rx="3.4" ry="2.4" fill="#181a24"/>
+    <ellipse cx="22" cy="4" rx="5.5" ry="5" fill="#FFFFFF" stroke="#181a24" stroke-width="1.1"/>
+    <path d="M 19 0 L 18 -4 L 21 -1 Z" fill="#FF9800" stroke="#181a24" stroke-width="0.7"/>
+    <path d="M 24 0 L 26 -4 L 25 -1 Z" fill="#FF9800" stroke="#181a24" stroke-width="0.7"/>
+    <ellipse cx="16.5" cy="2" rx="2.6" ry="1.4" transform="rotate(-25 16.5 2)" fill="#00BCD4" stroke="#181a24" stroke-width="0.8"/>
+    <ellipse cx="27.5" cy="2" rx="2.6" ry="1.4" transform="rotate(25 27.5 2)" fill="#00BCD4" stroke="#181a24" stroke-width="0.8"/>
+    <circle cx="21" cy="2.5" r="0.9" fill="#181a24"/>
+    <circle cx="24" cy="2.5" r="0.9" fill="#181a24"/>
+    <ellipse cx="23.5" cy="6.2" rx="4.2" ry="2.8" fill="#FF80AB" stroke="#181a24" stroke-width="0.9"/>
   </g>
-
-  <g class="cow-lift-3" transform="translate(480, 170)">
-    <rect x="19" y="-3" width="2" height="3" fill="#f0d696"/>
-    <rect x="23" y="-3" width="2" height="3" fill="#f0d696"/>
-    <rect x="0" y="2" width="20" height="10" rx="2" fill="#f8fafc"/>
-    <rect x="4" y="4" width="5" height="4" fill="#1e293b"/>
-    <rect x="12" y="6" width="5" height="4" fill="#1e293b"/>
-    <rect x="18" y="0" width="8" height="7" rx="1" fill="#f8fafc"/>
-    <rect x="22" y="3" width="4" height="3.5" fill="#f9a8d4"/>
-    <rect x="3" y="12" width="2.5" height="5" fill="#f8fafc"/>
-    <rect x="15" y="12" width="2.5" height="5" fill="#f8fafc"/>
+  <g class="cow-lift-2" transform="translate(370, 166)">
+    <path d="M -1 6 Q -9 2 -8 -4" fill="none" stroke="#181a24" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-5" rx="2.6" ry="3.8" fill="#181a24"/>
+    <rect x="2" y="13" width="3" height="6" rx="1.2" transform="rotate(14 3 13)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="7" y="13" width="3" height="6" rx="1.2" transform="rotate(-12 8 13)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="13" y="12" width="3" height="6" rx="1.2" transform="rotate(-24 14 12)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="17" y="11" width="3" height="6" rx="1.2" transform="rotate(-30 18 11)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <ellipse cx="11" cy="9" rx="11" ry="6.5" fill="#FFFFFF" stroke="#181a24" stroke-width="1.2"/>
+    <ellipse cx="6" cy="7" rx="3.2" ry="2.5" fill="#181a24"/>
+    <ellipse cx="13" cy="11" rx="3.4" ry="2.4" fill="#181a24"/>
+    <ellipse cx="22" cy="4" rx="5.5" ry="5" fill="#FFFFFF" stroke="#181a24" stroke-width="1.1"/>
+    <path d="M 19 0 L 18 -4 L 21 -1 Z" fill="#FF9800" stroke="#181a24" stroke-width="0.7"/>
+    <path d="M 24 0 L 26 -4 L 25 -1 Z" fill="#FF9800" stroke="#181a24" stroke-width="0.7"/>
+    <ellipse cx="16.5" cy="2" rx="2.6" ry="1.4" transform="rotate(-25 16.5 2)" fill="#00BCD4" stroke="#181a24" stroke-width="0.8"/>
+    <ellipse cx="27.5" cy="2" rx="2.6" ry="1.4" transform="rotate(25 27.5 2)" fill="#00BCD4" stroke="#181a24" stroke-width="0.8"/>
+    <circle cx="21" cy="2.5" r="0.9" fill="#181a24"/>
+    <circle cx="24" cy="2.5" r="0.9" fill="#181a24"/>
+    <ellipse cx="23.5" cy="6.2" rx="4.2" ry="2.8" fill="#FF80AB" stroke="#181a24" stroke-width="0.9"/>
   </g>
-
-  <!-- Compact sleek UFO gliding left-to-right with sweeping tractor beam -->
-  <g class="ufo-pass">
-    <path d="M -14 58 L -42 188 L 42 188 L 14 58 Z" fill="url(#beamGrad)"/>
-    <ellipse cx="0" cy="44" rx="15" ry="9" fill="#67e8f9" opacity="0.9" filter="url(#glow)"/>
-    <ellipse cx="0" cy="52" rx="34" ry="8.5" fill="url(#hullGrad)" stroke="#d85cff" stroke-width="1"/>
-    <circle class="rim-dot" cx="-22" cy="52" r="2.4"/>
-    <circle class="rim-dot" cx="-11" cy="55" r="2.4" style="animation-delay: 0.2s"/>
-    <circle class="rim-dot" cx="0" cy="56" r="2.4" style="animation-delay: 0.4s"/>
-    <circle class="rim-dot" cx="11" cy="55" r="2.4" style="animation-delay: 0.6s"/>
-    <circle class="rim-dot" cx="22" cy="52" r="2.4" style="animation-delay: 0.8s"/>
+  <g class="cow-lift-3" transform="translate(476, 166)">
+    <path d="M -1 6 Q -9 2 -8 -4" fill="none" stroke="#181a24" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-5" rx="2.6" ry="3.8" fill="#181a24"/>
+    <rect x="2" y="13" width="3" height="6" rx="1.2" transform="rotate(14 3 13)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="7" y="13" width="3" height="6" rx="1.2" transform="rotate(-12 8 13)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="13" y="12" width="3" height="6" rx="1.2" transform="rotate(-24 14 12)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <rect x="17" y="11" width="3" height="6" rx="1.2" transform="rotate(-30 18 11)" fill="#FFFFFF" stroke="#181a24" stroke-width="0.9"/>
+    <ellipse cx="11" cy="9" rx="11" ry="6.5" fill="#FFFFFF" stroke="#181a24" stroke-width="1.2"/>
+    <ellipse cx="6" cy="7" rx="3.2" ry="2.5" fill="#181a24"/>
+    <ellipse cx="13" cy="11" rx="3.4" ry="2.4" fill="#181a24"/>
+    <ellipse cx="22" cy="4" rx="5.5" ry="5" fill="#FFFFFF" stroke="#181a24" stroke-width="1.1"/>
+    <path d="M 19 0 L 18 -4 L 21 -1 Z" fill="#FF9800" stroke="#181a24" stroke-width="0.7"/>
+    <path d="M 24 0 L 26 -4 L 25 -1 Z" fill="#FF9800" stroke="#181a24" stroke-width="0.7"/>
+    <ellipse cx="16.5" cy="2" rx="2.6" ry="1.4" transform="rotate(-25 16.5 2)" fill="#00BCD4" stroke="#181a24" stroke-width="0.8"/>
+    <ellipse cx="27.5" cy="2" rx="2.6" ry="1.4" transform="rotate(25 27.5 2)" fill="#00BCD4" stroke="#181a24" stroke-width="0.8"/>
+    <circle cx="21" cy="2.5" r="0.9" fill="#181a24"/>
+    <circle cx="24" cy="2.5" r="0.9" fill="#181a24"/>
+    <ellipse cx="23.5" cy="6.2" rx="4.2" ry="2.8" fill="#FF80AB" stroke="#181a24" stroke-width="0.9"/>
   </g>
 </svg>
 
@@ -292,11 +356,11 @@
 
   <!-- Swaying mini alien ship thinking indicator -->
   <g class="thinking-ufo" aria-label="Swaying alien saucer thinking icon">
-    <ellipse cx="120" cy="24" rx="10" ry="5.5" fill="#67e8f9" filter="url(#softGlow)"/>
-    <ellipse cx="120" cy="29" rx="22" ry="5.5" fill="#e056fd" stroke="#ff6b6b" stroke-width="1"/>
-    <circle cx="108" cy="29" r="1.8" fill="#ff6b6b"/>
-    <circle cx="120" cy="31" r="1.8" fill="#f8fafc"/>
-    <circle cx="132" cy="29" r="1.8" fill="#8c5eff"/>
+    <ellipse cx="120" cy="24" rx="10" ry="5.5" fill="#FFFFFF" filter="url(#softGlow)"/>
+    <ellipse cx="120" cy="29" rx="22" ry="5.5" fill="#00BCD4" stroke="#0097A7" stroke-width="1"/>
+    <circle cx="108" cy="29" r="1.9" fill="#FF9800"/>
+    <circle cx="120" cy="30" r="1.9" fill="#FFC107"/>
+    <circle cx="132" cy="29" r="1.9" fill="#FF9800"/>
   </g>
 
   <text id="svg-state-label" class="state-label" x="120" y="218">IDLE</text>
@@ -388,5 +452,9 @@
     }
   ]
 }</script>
+  <div class="aurora-strip" aria-label="Idle aurora shimmer wave">
+    <div class="aurora-sparkles"><span>· ∙ • ✦ ·</span><span>IDLE AURORA SHIMMER</span><span>· ✦ • ∙ ·</span></div>
+    <div class="aurora-wave"></div>
+  </div>
 </body>
 </html>

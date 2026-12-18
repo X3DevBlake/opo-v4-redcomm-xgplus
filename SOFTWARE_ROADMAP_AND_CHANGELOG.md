@@ -17,6 +17,16 @@
 - Added 9 Nov 2026 frontier & Termux `MODEL_PRESETS` in `omni_router.py`.
 - Upgraded `mcp_client.py` with MCP `2026-07-28` `server/discover` + stateless `_meta` + legacy fallback.
 
-### v1.3.3 — Antigravity CLI 1.5.32 Visual Parity & Interactive `/` Picker
+### v1.3.4 — Antigravity CLI 1.5.32 Visual Parity & Interactive `/` Picker
 - Added `slash_picker.py` + `test_v13_antigravity_parity.py`.
 - Upgraded `ui_events.py`, `opo_cli.py`, and `install_termux.sh` to match Termux Antigravity CLI 1.5.32 aesthetic and sub-views (`/agents`, `/artifact`, `/usage`/`/quota`).
+
+### v1.4.0 (2026-12-18) — OPO-CORE-01 Unified Service Daemon/SDK & Open-Dataset Provenance Gate
+- Added `datasets_manifest.py` (`DatasetCatalog`, `classify_license()`, built-in `v0.1+v0.2` verified catalog + workspace `*Manifest*.json` auto-loader) enforcing OSI/CC-BY/Public-Domain direct ingestion, `metadata_link_only` tagging for IETF/3GPP standards, and rejection of BSL/proprietary/unlicensed items.
+- Added `opo_core_service.py` (`OpoCoreSDK` + localhost `127.0.0.1` `OpoCoreService` HTTP/JSON daemon exposing `/health`, `/telemetry`, `/datasets`, `/benchmarks`).
+- Upgraded `rag_index.py` with `ingest_verified_datasets()` and wired `opo datasets`, `opo core`, `/datasets`, `/core`, `search_datasets`, and `core_telemetry` into `opo_cli.py`, `tools_engine.py`, `functions_engine.py`, and `pyproject.toml`.
+- Added `test_v14_core_and_datasets.py` covering license gate, RAG ingestion, live localhost HTTP daemon endpoints, tool/function schemas, and CLI commands.
+- Preserved all `v0.1.0`–`v1.3.4` features (fluid teal/amber UFO cycle, neon `OPO` art, swaying saucer thinking icon, idle aurora shimmer wave, bare `opo` auto-chat, `SlashPicker`, Live Trace UI).
+
+### Queued for v1.5.0
+- Live `official_live` BFCL & SWE-bench runner integration in `benchmarks_runner.py` connected to `opo_core_service.py` `/benchmarks` telemetry + `rsi_runner.py` automated candidate diff promotion.
