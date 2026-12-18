@@ -1,0 +1,1104 @@
+[
+  {
+    "timestamp_utc": "2026-12-18T01:21:55.545083+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:21:55.545684+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:21:55.549539+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:23:43.238792+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:23:43.242344+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:23:43.242860+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:05.975493+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:05.979020+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:05.979539+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:26.208914+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:26.209723+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:26.213113+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:53.316255+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:53.320650+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:24:53.321347+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:25:06.345511+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:25:06.352638+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:25:06.353338+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:25:23.717783+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:25:23.718825+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:25:23.722113+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:05.660498+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:05.672840+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:05.673564+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:21.718723+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:21.719765+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:21.723321+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:40.940134+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:40.943999+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:28:40.944803+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:29:05.193750+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:29:05.194812+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:29:05.198255+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:29:24.038165+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:29:24.042222+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:29:24.042973+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:30:34.159555+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:30:34.164504+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:30:34.165455+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:30:50.955391+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:30:50.959761+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:30:50.960965+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:36:16.797729+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:36:16.801722+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:36:16.805049+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:36:53.349373+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:36:53.352960+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:36:53.356284+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:37:50.229983+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:37:50.233787+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:37:50.236867+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:38:43.408012+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:38:43.411976+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:38:43.415989+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:39:37.040033+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 1,
+      "y": 2
+    },
+    "speed_profile": "fast",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "1",
+      "2",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:39:37.044209+00:00",
+    "platform": "linux",
+    "action": "screenshot",
+    "params": {
+      "label": "q1"
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "scrot",
+      "q1.png"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  },
+  {
+    "timestamp_utc": "2026-12-18T01:39:37.048493+00:00",
+    "platform": "linux",
+    "action": "click",
+    "params": {
+      "x": 12,
+      "y": 34
+    },
+    "speed_profile": "balanced",
+    "command_preview": [
+      "xdotool",
+      "mousemove",
+      "12",
+      "34",
+      "click",
+      "1"
+    ],
+    "mode": "dry_run",
+    "executed": false,
+    "status": "simulated"
+  }
+]

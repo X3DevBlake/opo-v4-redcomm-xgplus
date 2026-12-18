@@ -1,82 +1,191 @@
-"""Automated unit and integration tests for the OPO Interactive CLI Terminal (`opo`) v0.1."""
+"""Offline unit tests for v0.3.0 opo_cli (bare opo chat, clean output, /verbose, sessions, palette)."""
+
+from __future__ import annotations
 
 import io
 import json
-import subprocess
-import sys
+import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
+from typing import Any, Dict, Optional
 
-from opo_cli import OpoCliShell
+from omni_router import OmniRouter
+from opo_cli import OpoCliShell, main
 
 
-class TestOpoCliShell(unittest.TestCase):
-    def test_01_help_and_status_discovery(self) -> None:
-        shell = OpoCliShell(json_output=True)
-        code, out = shell.dispatch("help")
-        self.assertEqual(code, 0)
-        data = json.loads(out)
-        for expected in ("failover", "benchmarks", "qkd", "bft", "kvcache", "status", "history", "exit"):
-            self.assertIn(expected, data["commands"])
+class TestOpoCliV03(unittest.TestCase):
+    def _make_shell(self, root: Path, env: Optional[Dict[str, str]] = None, router: Optional[OmniRouter] = None):
+        buf = io.StringIO()
+        shell = OpoCliShell(
+            workspace_root=root,
+            stdout=buf,
+            stdin=io.StringIO(""),
+            history_path=root / ".opo_history",
+            sessions_dir=root / ".opo_sessions",
+            persist_history=False,
+            router=router,
+            env=env if env is not None else {},
+        )
+        return shell, buf
 
-        code_s, out_s = shell.dispatch("status")
-        self.assertEqual(code_s, 0)
-        status_data = json.loads(out_s)
-        self.assertEqual(status_data["version"], "0.1.0")
-        self.assertIn("failover", status_data["modules"])
+    def test_clean_chat_output_and_verbose_toggle(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            shell, buf = self._make_shell(Path(tmp))
+            shell.execute_line("chat check failover")
+            out = buf.getvalue()
+            # Default reply must NOT emit bulky [Omni Chat Response] metadata block
+            self.assertNotIn("[Omni Chat Response]", out)
+            self.assertNotIn("fallback_used", out)
+            self.assertIn("failover", out.lower())
 
-    def test_02_live_failover_and_benchmarks_runner(self) -> None:
-        shell = OpoCliShell(json_output=True)
-        code, out = shell.dispatch("failover")
-        self.assertEqual(code, 0)
-        res = json.loads(out)
-        self.assertEqual(res["state"], "ACTIVE")
-        self.assertLess(res["switchover_p99_ms"], 50.0)
-        self.assertIn("Link:ACTIVE", shell.status_bar())
+            buf.truncate(0)
+            buf.seek(0)
+            shell.execute_line("/verbose on")
+            shell.execute_line("chat check qkd")
+            vout = buf.getvalue()
+            self.assertIn("backend=offline", vout)
+            self.assertIn("intent=qkd", vout)
 
-        code_b, out_b = shell.dispatch("benchmarks")
-        self.assertEqual(code_b, 0)
-        bench = json.loads(out_b)
-        self.assertEqual(bench["budget_status"], "PASS")
+    def test_bare_chat_enters_and_exits_chat_mode(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            shell, buf = self._make_shell(Path(tmp))
+            self.assertFalse(shell.chat_mode)
+            cont = shell.execute_line("chat")
+            self.assertTrue(cont)
+            self.assertTrue(shell.chat_mode)
+            self.assertIn("Entered Omni chat mode", buf.getvalue())
 
-    def test_03_queued_subsystem_commands(self) -> None:
-        shell = OpoCliShell(json_output=True)
-        for cmd in ("qkd", "bft", "kvcache"):
-            code, out = shell.dispatch(cmd)
-            self.assertEqual(code, 0)
-            data = json.loads(out)
-            self.assertTrue(data["ok"])
-            self.assertIn("QUEUED", data["stage"])
+            # First /exit leaves chat mode but keeps CLI alive
+            cont2 = shell.execute_line("/exit")
+            self.assertTrue(cont2)
+            self.assertFalse(shell.chat_mode)
 
-    def test_04_unknown_command_and_history_tracking(self) -> None:
-        shell = OpoCliShell(json_output=True)
-        code, out = shell.dispatch("nonexistent_cmd")
-        self.assertEqual(code, 127)
-        err = json.loads(out)
-        self.assertFalse(err["ok"])
+            # Second /exit quits CLI
+            cont3 = shell.execute_line("/exit")
+            self.assertFalse(cont3)
 
-        code_h, out_h = shell.dispatch("history")
-        self.assertEqual(code_h, 0)
-        hist = json.loads(out_h)["entries"]
-        self.assertEqual(hist, ["nonexistent_cmd", "history"])
+    def test_main_bare_opo_chat_does_not_print_usage_error(self) -> None:
+        import contextlib
 
-    def test_05_interactive_repl_loop_and_clean_exit(self) -> None:
-        shell = OpoCliShell(json_output=False)
-        fake_in = io.StringIO("status\nfailover\nhistory\nexit\n")
-        fake_out = io.StringIO()
-        rc = shell.run_repl(stdin=fake_in, stdout=fake_out)
+        out = io.StringIO()
+        err = io.StringIO()
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            with unittest.mock.patch("sys.stdin", io.StringIO("/exit\n/exit\n")):
+                rc = main(["--no-persist-history", "chat"])
         self.assertEqual(rc, 0)
-        rendered = fake_out.getvalue()
-        self.assertIn("OPO v4.0 & RedComm XG+ Interactive CLI Terminal", rendered)
-        self.assertIn("RedComm XG+ SCION+NTN+MPQUIC Failover Run", rendered)
-        self.assertIn("OPO CLI Session Closed", rendered)
+        self.assertNotIn("usage: chat", out.getvalue().lower())
+        self.assertIn("Entered Omni chat mode", out.getvalue())
 
-    def test_06_cli_subprocess_oneshot_json(self) -> None:
-        script = Path(__file__).parent / "opo_cli.py"
-        out = subprocess.check_output([sys.executable, str(script), "--json", "benchmarks"], text=True)
-        parsed = json.loads(out)
-        self.assertEqual(parsed["budget_status"], "PASS")
+    def test_multiturn_history_and_clear_compact_fork_resume(self) -> None:
+        seen_counts = []
+
+        def fake_post(url: str, payload: Dict[str, Any], headers: Optional[Dict[str, str]] = None) -> Dict[str, Any]:
+            seen_counts.append(len(payload["messages"]))
+            return {"choices": [{"message": {"content": f"ack #{len(seen_counts)}"}}]}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            router = OmniRouter(env={"OPENAI_API_KEY": "test-only-placeholder"}, http_post=fake_post)
+            shell, buf = self._make_shell(Path(tmp), router=router)
+            shell.execute_line("chat first")
+            shell.execute_line("chat second")
+            shell.execute_line("chat third")
+            self.assertEqual(seen_counts, [2, 4, 6])
+
+            # /btw must not pollute history
+            shell.execute_line("/btw side note")
+            self.assertEqual(len(shell.messages), 6)
+
+            # /fork and /clear and /resume
+            shell.execute_line("/fork branch_a")
+            shell.execute_line("/clear")
+            self.assertEqual(len(shell.messages), 0)
+
+            shell.execute_line("/resume branch_a")
+            self.assertEqual(len(shell.messages), 6)
+
+            # /compact shrinks >4 messages
+            shell.execute_line("/compact")
+            self.assertEqual(len(shell.messages), 5)
+
+    def test_new_slash_commands_and_browser_trust_gate(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "sample.md").write_text("OPO optical spec content.", encoding="utf-8")
+            shell, buf = self._make_shell(root)
+            shell.json_mode = True
+
+            # /browser blocked until trusted
+            shell.execute_line("/browser enable")
+            res = json.loads(buf.getvalue())
+            self.assertFalse(res["ok"])
+
+            # /permissions trust unlocks /browser
+            buf.truncate(0)
+            buf.seek(0)
+            shell.execute_line("/permissions trust")
+            buf.truncate(0)
+            buf.seek(0)
+            shell.execute_line("/browser enable")
+            res2 = json.loads(buf.getvalue())
+            self.assertTrue(res2["enabled"])
+
+            # /hooks, /plugin, /boost, /swarm, /keybindings
+            for cmd in ("/hooks list", "/plugin list", "/boost on", "/swarm health", "/keybindings", "/context"):
+                buf.truncate(0)
+                buf.seek(0)
+                shell.execute_line(cmd)
+                data = json.loads(buf.getvalue())
+                self.assertTrue(data["ok"], f"{cmd} failed: {data}")
+
+    def test_status_and_benchmarks_json(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            shell, buf = self._make_shell(Path(tmp))
+            shell.json_mode = True
+            shell.execute_line("status")
+            data = json.loads(buf.getvalue())
+            self.assertTrue(data["ok"])
+            self.assertIn("omni_router", data["modules"])
+
+            buf.truncate(0)
+            buf.seek(0)
+            shell.execute_line("benchmarks")
+            bdata = json.loads(buf.getvalue())
+            self.assertTrue(bdata["ok"])
+            self.assertEqual(bdata["packets_dropped"], 0)
+            self.assertLess(bdata["switchover_p99_ms"], 50.0)
+
+
+
+    def test_v04_interface_stubs_and_effort_max(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes.md").write_text("Multimodal stub test.", encoding="utf-8")
+            shell, buf = self._make_shell(root)
+            shell.json_mode = True
+            for cmd in (
+                "/effort max",
+                "/persistence persistent",
+                "/teamwork benchmark sweep",
+                "/skynet status",
+                "/skynet dry-run click ok",
+                "/skynet log",
+                "/live start",
+                "/live stop",
+                "/attach notes.md",
+                "/plugin list",
+            ):
+                buf.truncate(0)
+                buf.seek(0)
+                shell.execute_line(cmd)
+                data = json.loads(buf.getvalue())
+                self.assertTrue(data["ok"], f"{cmd} failed: {data}")
+            # Untrusted plugin install must be blocked
+            buf.truncate(0)
+            buf.seek(0)
+            shell.execute_line("/plugin install custom-demo")
+            self.assertFalse(json.loads(buf.getvalue())["ok"])
 
 
 if __name__ == "__main__":
-    unittest.main(verbosity=2)
+    unittest.main()

@@ -1,10 +1,12 @@
-FROM python:3.11-slim
+FROM python:3.12-slim
 
-WORKDIR /opt/opo-stack
-COPY pyproject.toml redcomm_xgplus_failover.py opo_cli.py test_redcomm_xgplus_failover.py test_opo_cli.py README.md ./
+WORKDIR /app
+COPY . /app
 
-RUN pip install --no-cache-dir --no-build-isolation -e . && \
-    python3 -m unittest discover -v -p "test_*.py"
+ENV PYTHONUNBUFFERED=1 \
+    NO_COLOR=1
 
-ENTRYPOINT ["opo"]
+RUN python3 -m unittest discover -v -p "test_*.py"
+
+ENTRYPOINT ["python3", "opo_cli.py"]
 CMD ["status"]

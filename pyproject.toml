@@ -1,18 +1,40 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "opo-redcomm-stack"
-version = "0.1.0"
-description = "OPO v4.0 & RedComm XG+ Real-World Software Stack (Zero-Bloat Cross-Platform Core)"
+name = "opo-cli"
+version = "1.1.0"
+description = "OPO v4.0 & RedComm XG+ Cross-Platform CLI v1.1.0: Production-Hardened Full Agentic Stack (Omni Router, Native Functions, Benchmarks, Swarm, Live SSE HUD, MCP Client, Dev Loop, Git Ops, T1420 BFT Quorum, Optical KV-Cache, Hybrid QKD & Skynet)"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]
 opo = "opo_cli:main"
-redcomm-failover = "redcomm_xgplus_failover:main"
 
 [tool.setuptools]
-py-modules = ["opo_cli", "redcomm_xgplus_failover"]
+py-modules = [
+  "opo_cli",
+  "omni_router",
+  "hud_server",
+  "mcp_client",
+  "dev_loop",
+  "git_ops",
+  "bft_quorum",
+  "optical_kvcache",
+  "thinking_panel",
+  "browser_dom_engine",
+  "skynet_engine",
+  "qkd_hybrid",
+  "ui_events",
+  "functions_engine",
+  "benchmarks_runner",
+  "swarm_engine",
+  "tools_engine",
+  "rag_index",
+  "hooks_engine",
+  "skills_loader",
+  "rsi_runner",
+  "redcomm_xgplus_failover",
+]
