@@ -56,7 +56,7 @@ from rsi_runner import RsiSandboxRunner
 from skills_loader import McpRegistry, discover_skills, generate_skill_proposal
 from tools_engine import ToolsEngine
 
-VERSION = "1.3.2"
+VERSION = "1.3.3"
 MAX_FILE_MENTION_BYTES = 16_384
 
 KEYBINDINGS = [

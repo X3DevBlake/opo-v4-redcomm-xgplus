@@ -17,6 +17,6 @@
 - Added 9 Nov 2026 frontier & Termux `MODEL_PRESETS` in `omni_router.py`.
 - Upgraded `mcp_client.py` with MCP `2026-07-28` `server/discover` + stateless `_meta` + legacy fallback.
 
-### v1.3.2 — Antigravity CLI 1.5.32 Visual Parity & Interactive `/` Picker
+### v1.3.3 — Antigravity CLI 1.5.32 Visual Parity & Interactive `/` Picker
 - Added `slash_picker.py` + `test_v13_antigravity_parity.py`.
 - Upgraded `ui_events.py`, `opo_cli.py`, and `install_termux.sh` to match Termux Antigravity CLI 1.5.32 aesthetic and sub-views (`/agents`, `/artifact`, `/usage`/`/quota`).

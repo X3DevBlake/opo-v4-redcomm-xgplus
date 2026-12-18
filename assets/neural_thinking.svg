@@ -56,6 +56,18 @@
       0%, 100% { transform: scale(0.94); opacity: 0.35; }
       50% { transform: scale(1.08); opacity: 0.85; }
     }
+    .state-reasoning { --accent: #e056fd; --ring: #8c5eff; --speed: 2.2s; }
+    .thinking-ufo {
+      opacity: 0.28; transform-origin: 120px 30px;
+      animation: ufoSway 2.0s ease-in-out infinite;
+    }
+    .state-thinking .thinking-ufo,
+    .state-planning .thinking-ufo,
+    .state-reasoning .thinking-ufo { opacity: 1; }
+    @keyframes ufoSway {
+      0%, 100% { transform: translateX(-12px) rotate(-5deg); }
+      50% { transform: translateX(12px) rotate(5deg); }
+    }
   </style>
 
   <rect width="240" height="240" rx="28" fill="#0b1220"/>
@@ -89,6 +101,15 @@
     <animate attributeName="r" values="14;18;14" dur="2.4s" repeatCount="indefinite"/>
   </circle>
   <circle cx="120" cy="114" r="6" fill="#0b1220"/>
+
+  <!-- Swaying mini alien ship thinking indicator -->
+  <g class="thinking-ufo" aria-label="Swaying alien saucer thinking icon">
+    <ellipse cx="120" cy="24" rx="10" ry="5.5" fill="#67e8f9" filter="url(#softGlow)"/>
+    <ellipse cx="120" cy="29" rx="22" ry="5.5" fill="#e056fd" stroke="#ff6b6b" stroke-width="1"/>
+    <circle cx="108" cy="29" r="1.8" fill="#ff6b6b"/>
+    <circle cx="120" cy="31" r="1.8" fill="#f8fafc"/>
+    <circle cx="132" cy="29" r="1.8" fill="#8c5eff"/>
+  </g>
 
   <text id="svg-state-label" class="state-label" x="120" y="218">IDLE</text>
 </svg>

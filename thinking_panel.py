@@ -177,7 +177,7 @@ class ThinkingPanel:
         return "\n".join(lines)
 
 
-    def render_live_trace(self, width: int = 52, use_color: bool = True, max_actions: int = 6) -> str:
+    def render_live_trace(self, width: int = 52, use_color: bool = True, max_actions: int = 6, frame: int = 0) -> str:
         """Render Antigravity-style collapsible thought summary and colored tool-call dots."""
         from ui_events import NeuralExpressionUI
 
@@ -186,7 +186,7 @@ class ThinkingPanel:
         tot_ms = sum(float(a.get("duration_ms", 0.0)) for a in self.actions)
         sec = max(1.0, tot_ms / 1000.0) if tot_ms else 1.0
         toks = max(120, len(self.detail) * 4 + len(self.actions) * 65)
-        lines.append(ui.render_thought_summary(sec, toks, self.detail or self.stage, columns=width))
+        lines.append(ui.render_thought_summary(sec, toks, self.detail or self.stage, columns=width, frame=frame))
         recent = self.actions[-max(1, int(max_actions)) :]
         kind_map = {"read": "Read", "file_read": "Read", "edit": "Edit", "write": "Edit", "bash": "Bash", "cmd": "Bash", "exec": "Bash"}
         for idx, a in enumerate(recent):

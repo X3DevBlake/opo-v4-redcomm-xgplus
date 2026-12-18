@@ -1,5 +1,5 @@
 """
-Neural Expression UI, Neon OPO Code Art, UFO Beam & Antigravity Live Trace (v1.3.2)
+Neural Expression UI, Sweeping Compact UFO & Swaying Alien Thinking Icon (v1.3.3)
 
 Pure-Python stdlib-first truecolor ANSI + Unicode half-block renderer:
 - Vibrant 24-bit gradient half-block OPO emblem (▀/▄/█) — zero heavy deps, NO_COLOR-safe
@@ -38,8 +38,10 @@ _RED = "\033[91m"
 _CORAL = "\033[38;2;255;107;107m"
 _NEON_MAGENTA = "\033[38;2;224;86;253m"
 _NEON_VIOLET = "\033[38;2;140;94;255m"
-UFO_FRAME_COUNT = 8
+UFO_FRAME_COUNT = 16
+UFO_SAUCER_WIDTH = 11
 UFO_TAGLINE = "Beam locked: opo online!"
+THINKING_UFO_FRAMES = ("  <=o=> ", " <=o=>  ", "<=o=>   ", " <=o=>  ")
 _BLUE = "\033[38;2;115;165;255m"
 _SLATE = "\033[38;2;140;150;170m"
 
@@ -135,8 +137,36 @@ def _stamp_cow(
             canvas[py][px] = col
 
 
+def ufo_saucer_x(frame: int = 0, width: int = 48) -> int:
+    """Return horizontal center X of the compact saucer sweeping left-to-right across frames."""
+    f = frame % UFO_FRAME_COUNT
+    x_min = 6
+    x_max = max(x_min + 1, width - 7)
+    return x_min + int(round(f * (x_max - x_min) / max(1, UFO_FRAME_COUNT - 1)))
+
+
+def ufo_cow_states(frame: int = 0, width: int = 48) -> List[Dict[str, Any]]:
+    """Return positions & abduction state for 3 pasture cows as the saucer sweeps left-to-right."""
+    cx = ufo_saucer_x(frame, width)
+    cows_x = [5, 19, 33]
+    states: List[Dict[str, Any]] = []
+    for idx, ox in enumerate(cows_x):
+        cow_cx = ox + 4
+        dx = cx - cow_cx
+        if dx < -6:
+            states.append({"id": idx, "x": ox, "y": 12, "status": "ground"})
+        elif dx <= 6:
+            # Progress 0.0 -> 1.0 as saucer sweeps over this cow; lift smoothly from y=12 up to y=6
+            prog = (dx + 6) / 12.0
+            lift_y = max(6, int(round(12 - 6 * prog)))
+            states.append({"id": idx, "x": ox, "y": lift_y, "status": "lifting"})
+        else:
+            states.append({"id": idx, "x": ox, "y": 4, "status": "abducted"})
+    return states
+
+
 def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
-    """Build a 48x20 RGB pixel canvas: night sky, stars, domed UFO, wide beam, spotted cows."""
+    """Build a 48x20 RGB pixel canvas: sleek 11px UFO sweeping left-to-right abducting cows."""
     w, h = 48, 20
     f = frame % UFO_FRAME_COUNT
     sky_top = (7, 8, 22)
@@ -155,8 +185,8 @@ def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
 
     # Twinkling stars across night sky
     stars = [
-        (2, 1), (8, 2), (14, 1), (36, 1), (44, 2),
-        (4, 6), (11, 8), (40, 6), (45, 9), (3, 12), (43, 13), (9, 14),
+        (2, 1), (8, 2), (14, 1), (22, 2), (31, 1), (38, 2), (45, 1),
+        (4, 6), (12, 8), (27, 6), (40, 7), (45, 9), (3, 11), (44, 12),
     ]
     for idx, (sx, sy) in enumerate(stars):
         bright = ((f + idx) % 4) in (0, 1)
@@ -168,14 +198,14 @@ def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
         canvas[18][x] = (26, 98, 76)
         canvas[19][x] = (14, 54, 44)
 
-    # Wide angled glowing trajectory/tractor beam
-    cx = 24 + (-1 if f in (2, 3) else (1 if f in (6, 7) else 0))
-    pulse = 1.0 if (f % 2 == 0) else 0.80
-    for y in range(6, 17):
-        span = 3 + int((y - 6) * 1.05)
+    # Compact sweeping UFO position & angled glowing tractor beam
+    cx = ufo_saucer_x(f, w)
+    pulse = 1.0 if (f % 2 == 0) else 0.82
+    for y in range(5, 17):
+        span = 2 + int((y - 5) * 0.62)
         for x in range(max(0, cx - span), min(w, cx + span + 1)):
             dist = abs(x - cx) / max(1, span)
-            t = (y - 6) / 10.0
+            t = (y - 5) / 11.0
             br, bg, bb = _grad_color(t * 0.92, dist)
             edge_boost = 0.22 if abs(x - cx) >= span - 1 else 0.0
             chevron = 0.14 if ((y + f) % 3 == 0 and abs(x - cx) < span - 1) else 0.0
@@ -187,21 +217,20 @@ def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
                 max(0, min(255, int(sb * (1 - mix) + bb * mix))),
             )
 
-    # Floating spotted pixel cow rising cleanly up the tractor beam
-    lift_y = 12 - (f % 6)
-    cow_x = cx - 4 + (1 if (f % 2 == 1) else 0)
-    _stamp_cow(canvas, cow_x, lift_y, facing=1, floating=True)
+    # Sequential cow abduction as the beam passes overhead
+    for cow in ufo_cow_states(f, w):
+        if cow["status"] == "abducted":
+            continue
+        _stamp_cow(
+            canvas,
+            int(cow["x"]),
+            int(cow["y"]),
+            facing=1 if (cow["id"] % 2 == 0) else -1,
+            floating=(cow["status"] == "lifting"),
+        )
 
-    # Grounded spotted cow watching from right pasture edge
-    _stamp_cow(canvas, 37, 12, facing=-1, floating=False)
-    # Tiny second grounded calf on left pasture edge
-    if f < 4:
-        _stamp_cow(canvas, 2, 12, facing=1, floating=False)
-    else:
-        _stamp_cow(canvas, 4, 12, facing=1, floating=False)
-
-    # Crisp domed UFO saucer with beveled hull & cycling neon rim lights
-    ufo_y = 2 if f not in (3, 4, 5) else 1
+    # Sleek compact 11px domed UFO saucer (dx in -5..+5) with cycling neon rim lights
+    ufo_y = 1 + (1 if (f % 4 in (1, 2)) else 0)
     dome_hi = (176, 248, 255)
     dome_mid = (96, 222, 255)
     hull_hi = (212, 226, 244)
@@ -213,24 +242,21 @@ def _build_ufo_canvas(frame: int = 0) -> List[List[tuple[int, int, int]]]:
         (140, 94, 255),
         (92, 245, 232),
     ]
-    for dx in range(-3, 4):
+    for dx in range(-2, 3):
         if 0 <= cx + dx < w:
             canvas[ufo_y][cx + dx] = dome_hi if abs(dx) <= 1 else dome_mid
     for dx in range(-4, 5):
         if 0 <= cx + dx < w:
-            canvas[ufo_y + 1][cx + dx] = dome_mid if abs(dx) <= 3 else hull_hi
-    for dx in range(-8, 9):
+            canvas[ufo_y + 1][cx + dx] = hull_hi if abs(dx) <= 2 else hull_mid
+    for dx in range(-5, 6):
         if 0 <= cx + dx < w:
-            canvas[ufo_y + 2][cx + dx] = hull_hi if abs(dx) <= 4 else hull_mid
-    for dx in range(-10, 11):
+            canvas[ufo_y + 2][cx + dx] = hull_mid if abs(dx) <= 3 else hull_dk
+    for dx in range(-3, 4):
         if 0 <= cx + dx < w:
-            canvas[ufo_y + 3][cx + dx] = hull_mid if abs(dx) <= 6 else hull_dk
-    for dx in range(-8, 9):
+            canvas[ufo_y + 3][cx + dx] = hull_dk
+    for idx, dx in enumerate((-4, -2, 0, 2, 4)):
         if 0 <= cx + dx < w:
-            canvas[ufo_y + 4][cx + dx] = hull_dk
-    for idx, dx in enumerate((-7, -4, -1, 2, 5, 7)):
-        if 0 <= cx + dx < w:
-            canvas[ufo_y + 3][cx + dx] = rim_palette[(idx + f) % len(rim_palette)]
+            canvas[ufo_y + 2][cx + dx] = rim_palette[(idx + f) % len(rim_palette)]
 
     return canvas
 
@@ -716,19 +742,29 @@ class NeuralExpressionUI:
         return self._c(_SLATE, _truncate(full, width))
 
     # ── Antigravity Live Execution Trace UI (v1.3.2) ────────────────
+    def render_swaying_ufo_icon(self, frame: int = 0) -> str:
+        """Render swaying mini alien saucer thinking icon with neon coral/magenta/violet tint."""
+        glyph = THINKING_UFO_FRAMES[frame % len(THINKING_UFO_FRAMES)]
+        if not self.use_color or self.no_color:
+            return glyph
+        palette = (_CORAL, _NEON_MAGENTA, _NEON_VIOLET, _NEON_MAGENTA)
+        return self._c(f"{_BOLD}{palette[frame % len(palette)]}", glyph)
+
     def render_thought_summary(
         self,
         seconds: float,
         tokens: str | int,
         summary: str = "",
         columns: Optional[int] = None,
+        frame: int = 0,
     ) -> str:
-        """Collapsible thought summary line matching Antigravity CLI screenshots."""
+        """Collapsible thought summary line with swaying alien ship thinking icon."""
         width = columns if columns is not None else resolve_term_columns(self.env)
         sec_str = f"{int(seconds)}s" if float(seconds).is_integer() else f"{float(seconds):.1f}s"
         tok_str = str(tokens)
-        head = _truncate(f"▸ Thought for {sec_str}, {tok_str} tokens", width)
-        lines = [self._c(_SLATE, head)]
+        icon = self.render_swaying_ufo_icon(frame=frame)
+        text = _truncate(f"▸ Thought for {sec_str}, {tok_str} tokens", max(16, width - len(THINKING_UFO_FRAMES[0]) - 1))
+        lines = [f"{icon} {self._c(_SLATE, text)}"]
         if summary.strip():
             body = _truncate("  " + summary.strip(), width)
             lines.append(self._c(_DIM, body))
@@ -777,11 +813,14 @@ class NeuralExpressionUI:
         model: str = "",
         effort: str = "",
         columns: Optional[int] = None,
+        frame: int = 0,
     ) -> str:
-        """Inline activity spinner line + esc/model footer above composer."""
+        """Inline swaying alien ship activity line + esc/model footer above composer."""
         width = columns if columns is not None else resolve_term_columns(self.env)
+        ufo_icon = self.render_swaying_ufo_icon(frame=frame)
         spin_glyph = self._c(_CYAN, "✳")
-        status_line = f"{spin_glyph} {self._c(_SLATE, _truncate(label, max(12, width - 2)))}"
+        avail = max(12, width - len(THINKING_UFO_FRAMES[0]) - 3)
+        status_line = f"{ufo_icon} {spin_glyph} {self._c(_SLATE, _truncate(label, avail))}"
         rule = self._c(_MAGENTA, "─" * width)
         left = "esc to cancel"
         right = f"{model} · {effort}" if (model and effort) else (model or effort)
