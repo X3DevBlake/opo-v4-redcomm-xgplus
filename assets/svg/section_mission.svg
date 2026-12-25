@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Mission and Vision Section">
-  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#818CF8"/><stop offset="100%" stop-color="#2DD4BF"/></linearGradient></defs>
-  <rect width="1200" height="64" rx="12" fill="#071326" stroke="#1E3A5F"/>
-  <path d="M36,16 C38,26 42,30 52,32 C42,34 38,38 36,48 C34,38 30,34 20,32 C30,30 34,26 36,16 Z" fill="url(#g)"/>
-  <text x="68" y="39" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">MISSION, VISION &amp; EXECUTIVE SUMMARY</text>
-  <rect x="68" y="50" width="240" height="3" rx="1.5" fill="url(#g)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 80" width="960" height="80" role="img" aria-label="MISSION, VISION &amp; SUMMARY">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050D1E"/>
+      <stop offset="50%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#071326"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="80" rx="14" fill="url(#bg)" stroke="url(#g)" stroke-opacity="0.48" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="3" rx="2" fill="url(#g)"/>
+  <path d="M36,18 C39,30 43,34 55,37 C43,40 39,44 36,56 C33,44 29,40 17,37 C29,34 33,30 36,18 Z" fill="url(#g)"/>
+  <text x="72" y="38" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.8" fill="#F8FAFC">MISSION, VISION &amp; SUMMARY</text>
+  <text x="72" y="61" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#93C5FD">Open pre-EVT hardware, photonic-quantum R&amp;D &amp; 3D digital twins</text>
 </svg>

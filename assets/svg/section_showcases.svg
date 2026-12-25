@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="1080p Product Video Showcases and 3D Twins">
-  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#C084FC"/><stop offset="100%" stop-color="#2DD4BF"/></linearGradient></defs>
-  <rect width="1200" height="64" rx="12" fill="#071326" stroke="#1E3A5F"/>
-  <polygon points="28,20 48,32 28,44" fill="url(#g)"/>
-  <text x="68" y="39" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">VIDEO SHOWCASE REELS, 3D .GLB TWINS &amp; LIVE PORTAL</text>
-  <rect x="68" y="50" width="310" height="3" rx="1.5" fill="url(#g)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 80" width="960" height="80" role="img" aria-label="VIDEO REELS, 3D TWINS &amp; PORTALS">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050D1E"/>
+      <stop offset="50%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#071326"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="80" rx="14" fill="url(#bg)" stroke="url(#g)" stroke-opacity="0.48" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="3" rx="2" fill="url(#g)"/>
+  <polygon points="27,22 51,40 27,58" fill="url(#g)"/>
+  <text x="72" y="38" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.8" fill="#F8FAFC">VIDEO REELS, 3D TWINS &amp; PORTALS</text>
+  <text x="72" y="61" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#93C5FD">40 bundled 1080p MP4s  •  29 interactive .glb models  •  Live 3D viewer</text>
 </svg>

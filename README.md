@@ -13,6 +13,7 @@
 **[103-Folder CAD Index](docs/NEW_OPO_CAD_CATALOG.md)** ·
 **[Video Reels (40 MP4s)](docs/VIDEO_SHOWCASES.md)** ·
 **[K–PhD Textbooks (217)](docs/TEXTBOOKS_CATALOG.md)** ·
+**[MIT License](LICENSE)** ·
 **[Contribute](CONTRIBUTING.md)**
 
 <p>
@@ -28,10 +29,12 @@
 
 <img src="assets/svg/section_mission.svg" alt="Mission, Vision & Executive Summary" width="100%" />
 
-### Mission Statement
+<img src="assets/svg/sub_mission.svg" alt="Mission Statement" width="100%" />
+
 > **To engineer an open, verifiable, multi-domain hardware-and-research blueprint ecosystem**—spanning photonic-quantum communications, cyber-physical robotics, aerospace/marine mobility, bionic prosthetics, and K–PhD STEM education—where every concept product moves transparently from **photorealistic industrial concept → Prussian-navy (`#0B2545`) engineering blueprint → exploded assembly → interactive 3D `.glb` digital twin → reproducible simulation.**
 
-### Executive Summary
+<img src="assets/svg/sub_summary.svg" alt="Executive Summary" width="100%" />
+
 **OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and interactive engineering showcase created by **Blake Prather (`@X3DevBlake`)**. Rather than scattering designs across closed slides, this repository unifies **14,969 indexed research assets** across four master Google Drive roots into a single explorable hub:
 
 - **Industrial CAD & Blueprints (`New opo cad`):** `103` product folders (`2,427` files), including **`1,352` Prussian-navy (`#0B2545`) engineering blueprints and exploded assembly plates** across bionic hands, robotics, cinema cameras, tri-fold field slates, dual-OLED workstations, AR/VR optics, marine vessels, drones, and EV aero concepts.
@@ -54,7 +57,7 @@ flowchart LR
 
 > **Click any plate to inspect full resolution.** All flagship plates below come straight from [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR). Browse the full 12-family triplet gallery in **[`docs/CAD_BLUEPRINT_SHOWCASE.md`](docs/CAD_BLUEPRINT_SHOWCASE.md)** and all 103 folders in **[`docs/NEW_OPO_CAD_CATALOG.md`](docs/NEW_OPO_CAD_CATALOG.md)**.
 
-### Flagship Concept ↔ `#0B2545` Blueprint ↔ Exploded Assembly Matrix
+<img src="assets/svg/sub_flagship.svg" alt="Flagship Concept, Blueprint & Exploded Matrix" width="100%" />
 
 | Product Family | Concept Render | `#0B2545` Blueprint | Exploded Assembly |
 | :--- | :---: | :---: | :---: |
@@ -96,7 +99,7 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/section_research.svg" alt="OPO Research Domains & Empirical Engineering SVG Charts" width="100%" />
 
-### The 7 OPO Research Domains
+<img src="assets/svg/sub_domains.svg" alt="The 7 OPO Research Domains" width="100%" />
 
 | # | Domain | Key Artifacts & Focus |
 | :-: | :--- | :--- |
@@ -108,7 +111,7 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 | **06** | **Synthetic Biology & Epigenomics** | BioSim Wave 13 non-clinical R&D concepts & Monte Carlo shear/diffusion sweeps |
 | **07** | **Sovereign Verification & CNSA 2.0 Alignment** | ML-KEM-1024 / ML-DSA-87 design alignment notes (SLH-DSA disabled in Approved Mode; design alignment only) |
 
-### Engineering SVG Charts *(Pulled Directly from Master Engineering Binder)*
+<img src="assets/svg/sub_charts.svg" alt="Master-Binder Engineering SVG Charts" width="100%" />
 
 | Multi-Domain Mass Fraction | Battery Range Roadmap |
 | :---: | :---: |
@@ -134,25 +137,27 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/section_roadmap.svg" alt="Achievements, Roadmap, Active R&D & Goals" width="100%" />
 
-### Achievements & Milestones
+<img src="assets/svg/sub_achievements.svg" alt="Achievements & Milestones" width="100%" />
+
 - **`14,969` Unique Indexed Drive Assets** across 4 master roots (`New opo cad`, `OPO product showcase`, `OPO v4.0 Master Binder`, `Opo cad`).
 - **`103` `New opo cad` Product Folders (`2,427` Files)** with **`1,352` `#0B2545` engineering blueprint & exploded assembly plates** spanning consumer, robotics, marine, optical, and mobility lines.
 - **`40` Bundled 1080p Video Showcase MP4s** (`96` total on Drive across `38` device families) + **`29` interactive 3D `.glb` models** + **`22` Omni Campus sheets**.
 - **`217` K–PhD STEM Textbook Index** cataloged in [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) with Drive links.
 - **Zero-Dependency Simulation Stack (`v1.4.0`)** covering RedComm XG+ failover, hybrid QKD, BFT quorum, optical KV-cache, and open-dataset provenance auditing.
-- **Contributor-Onboarding Pack Integrated** from Drive (`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue/PR templates, license drafts, and offline CI workflow).
+- **Open-Source Governance & MIT License** live at root [`LICENSE`](LICENSE) with Contributor Pack (`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue/PR templates, and offline CI).
 
-### Interactive Roadmap & Active R&D
+<img src="assets/svg/sub_roadmap.svg" alt="Interactive Roadmap & Active R&D" width="100%" />
 
 | Phase | Status | Focus |
 | :--- | :---: | :--- |
 | **Phase I — Concept & Blueprint Archive** | ✅ Done | `103` `New opo cad` folders, `1,352` `#0B2545` blueprints/exploded plates, `OPO-EV-01` matched suite |
 | **Phase II — 3D Twins, Videos & Web Portal** | ✅ Done | `29` `.glb` models, `40` 1080p MP4s, live Cloud Run OPO showcase portal |
-| **Phase III — Open-Science Governance & CI** | ✅ Done | Contributor Pack, Issue/PR templates, automated Python 3.10–3.12 offline CI |
-| **Phase IV — What We're Working On Now** | 🚧 Active | Expanding full 12-pair `#0B2545` blueprint suites across remaining families, `DEF-HW-076` BOM/AVL cleanup, higher-res 3D `.glb` exploded assemblies, and finalizing Apache-2.0+CC-BY-4.0 vs MIT license |
+| **Phase III — Open-Science Governance & MIT License** | ✅ Done | Root `LICENSE` (MIT), Contributor Pack, Issue/PR templates, offline CI |
+| **Phase IV — What We're Working On Now** | 🚧 Active | Expanding full 12-pair `#0B2545` blueprint suites across remaining families, `DEF-HW-076` BOM/AVL cleanup, and higher-res 3D `.glb` exploded assemblies |
 | **Phase V — EVT Hardware & Open Benchmarks** | 🎯 Goal | First physical prototype bench runs (QDD actuator, `OPO-HUB-08` 6-layer KV-FAB PCB), external peer-reviewed optical/BFT reproductions, and public GitHub Releases for large STEP/GLB packs |
 
-### Primary Goals
+<img src="assets/svg/sub_goals.svg" alt="Primary Goals" width="100%" />
+
 1. **Reproducible Open Hardware Showcase:** Give engineers, students, and reviewers instant side-by-side access to Concept → Blueprint → Exploded Assembly → 3D `.glb` → BOM specs.
 2. **Transparent Pre-EVT Verification:** Keep every simulation clearly separated from certified hardware testing—zero fabricated compliance claims.
 3. **Interactive Learning Ecosystem:** Connect every hardware family directly to its companion K–PhD STEM textbook curriculum and CAD lab exercises.
@@ -179,26 +184,36 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/section_community.svg" alt="Contribute, Governance & Pre-EVT Disclaimers" width="100%" />
 
-### Contributor Pack & Open-Source Governance
+<img src="assets/svg/sub_contrib.svg" alt="Contributor Pack & MIT License" width="100%" />
+
+- **[`LICENSE`](LICENSE)** — **MIT License** (selected by owner)
 - **[`CONTRIBUTING.md`](CONTRIBUTING.md)** — setup, tests, PR rules, heavy-media policy, and security hygiene
 - **[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)** — Contributor Covenant v2.1
 - **Issue & PR Templates:** [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md) · [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md) · [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md)
-- **License Decision Drafts (`docs/contributor_pack/`):** [Checklist](docs/contributor_pack/00_README_AND_REPO_SETTINGS_CHECKLIST.md) · [Option A: Apache-2.0 + CC BY 4.0 *(recommended)*](docs/contributor_pack/LICENSE_OPTION_A_APACHE_2_0_PLUS_CC_BY_4_0.md) · [Option B: MIT](docs/contributor_pack/LICENSE_OPTION_B_MIT.md) *(drafts pending owner selection before creating root `LICENSE`)*
 
-### Pre-EVT / Pre-Compliance Disclaimers
+<img src="assets/svg/sub_disclaimers.svg" alt="Pre-EVT / Pre-Compliance Disclaimers" width="100%" />
+
 > **Important:** All OPO v4.0, RedComm XG+, CNSA 2.0 (`ML-KEM-1024`, `ML-DSA-87`; `SLH-DSA` disabled in Approved Mode), FIPS, ISO 26262, FMVSS, and BioSim Wave 13 materials in this repository denote **pre-EVT / pre-compliance R&D concepts and internal design alignment only**. They are **NOT** official FIPS 140-3, CMVP, NIAP, FDA, IEC 60601, or regulatory type-approval certifications. Restricted Google Drive links remain governed by their Drive sharing settings.
 
 <details>
-<summary><strong>Developer Reference: OPO Zero-Dependency Python CLI (`v1.4.0`) & Offline Tests</strong></summary>
+<summary><strong>Developer Reference: CLI (`v1.4.0`), Cross-OS Installers & Companion Portal</strong></summary>
 <br />
 
-Full legacy CLI documentation is archived cleanly in **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
+Full CLI documentation is archived in **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 
 ```sh
+# Android Termux / macOS / Linux
+curl -fsSL https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/installers/install.sh | sh
+
+# Offline test suite
 python3 -m unittest discover -v -p "test_*.py"
-sh -n install_termux.sh install_linux_mac.sh run_live_nim_bench.sh
 ```
 
-The companion interactive chat portal (`web/omni-agent/`) also remains available in-repo for developers exploring local RAG and loopback tooling.
+```powershell
+# Windows PowerShell
+irm https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/installers/install.ps1 | iex
+```
+
+The companion interactive portal (`web/omni-agent/`) and cross-platform Flutter app (`apps/omni_app/`) are also included in this repository.
 
 </details>
