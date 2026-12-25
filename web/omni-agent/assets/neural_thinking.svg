@@ -1,115 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="OPO Omni Neural Thinking Vector" class="opo-neural state-idle" data-state="idle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Omni Living Neural-Expression Core">
   <defs>
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="var(--accent, #38bdf8)" stop-opacity="0.95"/>
-      <stop offset="55%" stop-color="var(--accent, #38bdf8)" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="var(--accent, #38bdf8)" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="38%" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="72%" stop-color="#C084FC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#040B18" stop-opacity="0"/>
     </radialGradient>
-    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="gemAura" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="synGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <style>
-    .opo-neural { --accent: #38bdf8; --ring: #0ea5e9; --speed: 6s; }
-    .state-idle { --accent: #64748b; --ring: #475569; --speed: 9s; }
-    .state-thinking { --accent: #38bdf8; --ring: #0ea5e9; --speed: 2.8s; }
-    .state-planning { --accent: #a78bfa; --ring: #7c3aed; --speed: 3.4s; }
-    .state-reading { --accent: #22d3ee; --ring: #0891b2; --speed: 3.0s; }
-    .state-coding { --accent: #34d399; --ring: #059669; --speed: 2.4s; }
-    .state-calling_tool { --accent: #fbbf24; --ring: #d97706; --speed: 2.0s; }
-    .state-swarming { --accent: #f472b6; --ring: #db2777; --speed: 1.6s; }
-    .state-verifying { --accent: #60a5fa; --ring: #2563eb; --speed: 2.2s; }
-    .state-acting { --accent: #fb923c; --ring: #ea580c; --speed: 1.8s; }
-    .state-done { --accent: #4ade80; --ring: #16a34a; --speed: 8s; }
 
-    .orbit-outer {
-      fill: none; stroke: var(--ring); stroke-width: 1.6; stroke-dasharray: 12 8;
-      transform-origin: 120px 120px;
-      animation: spin var(--speed) linear infinite;
-    }
-    .orbit-inner {
-      fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 28 14;
-      transform-origin: 120px 120px;
-      animation: spinRev calc(var(--speed) * 0.75) linear infinite;
-    }
-    .pulse-ring {
-      fill: none; stroke: var(--accent); stroke-width: 1.4; opacity: 0.45;
-      transform-origin: 120px 120px;
-      animation: pulse var(--speed) ease-in-out infinite;
-    }
-    .synapse {
-      stroke: var(--accent); stroke-width: 1.3; opacity: 0.6;
-    }
-    .node { fill: var(--accent); filter: url(#softGlow); }
-    .core-aura { fill: url(#coreGlow); transform-origin: 120px 120px; animation: pulse var(--speed) ease-in-out infinite; }
-    .state-label {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; fill: #e2e8f0; letter-spacing: 0.08em; text-anchor: middle;
-    }
-    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes pulse {
-      0%, 100% { transform: scale(0.94); opacity: 0.35; }
-      50% { transform: scale(1.08); opacity: 0.85; }
-    }
-    .state-reasoning { --accent: #e056fd; --ring: #8c5eff; --speed: 2.2s; }
-    .thinking-ufo {
-      opacity: 0.28; transform-origin: 120px 30px;
-      animation: ufoSway 2.0s ease-in-out infinite;
-    }
-    .state-thinking .thinking-ufo,
-    .state-planning .thinking-ufo,
-    .state-reasoning .thinking-ufo { opacity: 1; }
-    @keyframes ufoSway {
-      0%, 100% { transform: translateX(-12px) rotate(-5deg); }
-      50% { transform: translateX(12px) rotate(5deg); }
-    }
-  </style>
-
-  <rect width="240" height="240" rx="28" fill="#0b1220"/>
-  <circle class="core-aura" cx="120" cy="114" r="68"/>
-  <circle class="pulse-ring" cx="120" cy="114" r="78">
-    <animate attributeName="r" values="72;84;72" dur="3.6s" repeatCount="indefinite"/>
+  <!-- Breathing deep halo -->
+  <circle cx="60" cy="60" r="56" fill="url(#coreGlow)">
+    <animate attributeName="r" values="46;57;46" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" repeatCount="indefinite"/>
   </circle>
-  <circle class="orbit-outer" cx="120" cy="114" r="66"/>
-  <circle class="orbit-inner" cx="120" cy="114" r="46"/>
 
-  <!-- Neural synapse spokes -->
-  <g class="synapses">
-    <line class="synapse" x1="120" y1="114" x2="120" y2="48"/>
-    <line class="synapse" x1="120" y1="114" x2="177" y2="81"/>
-    <line class="synapse" x1="120" y1="114" x2="177" y2="147"/>
-    <line class="synapse" x1="120" y1="114" x2="120" y2="180"/>
-    <line class="synapse" x1="120" y1="114" x2="63" y2="147"/>
-    <line class="synapse" x1="120" y1="114" x2="63" y2="81"/>
+  <!-- Outer rotating orbital synapse rings -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="60" cy="60" rx="46" ry="20" stroke="url(#synGrad)" stroke-width="1.3" stroke-opacity="0.7" stroke-dasharray="14 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="60" cy="60" rx="44" ry="18" stroke="#9B72CB" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="8 10">
+      <animateTransform attributeName="transform" type="rotate" from="60 60 60" to="-300 60 60" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="60" cy="60" rx="38" ry="38" stroke="url(#gemAura)" stroke-width="1.4" stroke-opacity="0.5" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="360 60 60" to="0 60 60" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
   </g>
 
-  <!-- Perimeter neural nodes -->
-  <circle class="node" cx="120" cy="48" r="5"/>
-  <circle class="node" cx="177" cy="81" r="5"/>
-  <circle class="node" cx="177" cy="147" r="5"/>
-  <circle class="node" cx="120" cy="180" r="5"/>
-  <circle class="node" cx="63" cy="147" r="5"/>
-  <circle class="node" cx="63" cy="81" r="5"/>
-
-  <!-- Central reasoning core -->
-  <circle class="node" cx="120" cy="114" r="16">
-    <animate attributeName="r" values="14;18;14" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="120" cy="114" r="6" fill="#0b1220"/>
-
-  <!-- Swaying mini alien ship thinking indicator -->
-  <g class="thinking-ufo" aria-label="Swaying alien saucer thinking icon">
-    <ellipse cx="120" cy="24" rx="10" ry="5.5" fill="#FFFFFF" filter="url(#softGlow)"/>
-    <ellipse cx="120" cy="29" rx="22" ry="5.5" fill="#00BCD4" stroke="#0097A7" stroke-width="1"/>
-    <circle cx="108" cy="29" r="1.9" fill="#FF9800"/>
-    <circle cx="120" cy="30" r="1.9" fill="#FFC107"/>
-    <circle cx="132" cy="29" r="1.9" fill="#FF9800"/>
+  <!-- Dendritic living pulse arcs -->
+  <g fill="none" stroke="url(#synGrad)" stroke-width="1.1" stroke-opacity="0.55">
+    <path d="M60 60 Q 34 30 22 44"><animate attributeName="stroke-opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite"/></path>
+    <path d="M60 60 Q 86 28 98 46"><animate attributeName="stroke-opacity" values="0.8;0.2;0.8" dur="2.8s" repeatCount="indefinite"/></path>
+    <path d="M60 60 Q 30 88 46 98"><animate attributeName="stroke-opacity" values="0.3;0.95;0.3" dur="3.1s" repeatCount="indefinite"/></path>
+    <path d="M60 60 Q 90 86 78 98"><animate attributeName="stroke-opacity" values="0.9;0.25;0.9" dur="2.6s" repeatCount="indefinite"/></path>
   </g>
 
-  <text id="svg-state-label" class="state-label" x="120" y="218">IDLE</text>
+  <!-- Orbiting neural nodes -->
+  <circle cx="22" cy="44" r="3" fill="#38BDF8" filter="url(#softGlow)"><animate attributeName="r" values="2;3.8;2" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="98" cy="46" r="2.8" fill="#C084FC" filter="url(#softGlow)"><animate attributeName="r" values="3.5;2;3.5" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="46" cy="98" r="2.6" fill="#2DD4BF" filter="url(#softGlow)"><animate attributeName="r" values="2;3.5;2" dur="3.1s" repeatCount="indefinite"/></circle>
+  <circle cx="78" cy="98" r="2.8" fill="#D96570" filter="url(#softGlow)"><animate attributeName="r" values="3.4;2;3.4" dur="2.6s" repeatCount="indefinite"/></circle>
+
+  <!-- Breathing Gemini 4-point neural star nucleus -->
+  <g transform="translate(60,60)" filter="url(#softGlow)">
+    <path d="M0 -24 C2.5 -7 7 -2.5 24 0 C7 2.5 2.5 7 0 24 C-2.5 7 -7 2.5 -24 0 C-7 -2.5 -2.5 -7 0 -24 Z" fill="url(#gemAura)">
+      <animateTransform attributeName="transform" type="scale" values="0.92;1.1;0.92" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -11 C1 -3 3 -1 11 0 C3 1 1 3 0 11 C-1 3 -3 1 -11 0 C-3 -1 -1 -3 0 -11 Z" fill="#FFFFFF" fill-opacity="0.95">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
 </svg>

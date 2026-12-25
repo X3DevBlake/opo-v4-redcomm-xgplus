@@ -1,0 +1,11 @@
+{
+  "id": "opo-hello-connector",
+  "name": "OPO Hello World Plugin",
+  "version": "1.0.0",
+  "description": "Minimal verified Omni plugin manifest demonstrating safe permission scoping and connector discovery.",
+  "author": "OPO v4.0",
+  "license": "Apache-2.0",
+  "permissions": ["read_files"],
+  "entrypoint": "README.md",
+  "capabilities": ["status_card", "health_ping"]
+}

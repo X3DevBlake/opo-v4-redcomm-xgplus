@@ -1,0 +1,9 @@
+{
+  "schema": "omni-dataset-v1",
+  "license": "Apache-2.0",
+  "train_count": 132,
+  "val_count": 23,
+  "dpo_pairs_count": 3,
+  "source_corpus": "web/omni-agent/knowledge_corpus.json",
+  "notes": "Grounded seed dataset for QLoRA/SFT + DPO post-training on open-weight base models."
+}
