@@ -99,24 +99,7 @@
     <div class="main-stage">
       <canvas id="neural-field-canvas" class="neural-field-canvas" aria-hidden="true"></canvas>
 
-      <!-- Live Spinning 3D Planet Venus (Real NASA Magellan + Mariner 10 Textures) -->
-      <aside id="venus-stage-widget" class="venus-float-widget" aria-label="Interactive 3D Planet Venus — NASA Magellan and Mariner 10 data">
-        <div class="venus-orb-shell" title="Drag to spin Venus (retrograde -243.02 Earth days)">
-          <canvas id="venus-3d-canvas" width="180" height="180"></canvas>
-        </div>
-        <div class="venus-telemetry">
-          <div class="venus-title-row">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="url(#gem-grad)" aria-hidden="true"><path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/></svg>
-            <strong>Venus 3D</strong>
-            <span class="venus-badge">NASA</span>
-          </div>
-          <div class="venus-facts">12,104 km &middot; &minus;243.02d retro &middot; 467 &deg;C &middot; 93 bar</div>
-          <div id="cosmic-waypoint-label" class="cosmic-waypoint">SMACS 0723 Deep Field &middot; JWST NIRCam</div>
-          <div class="venus-credit">Drag globe &middot; NASA/JPL/STScI/ESA</div>
-        </div>
-      </aside>
-
-      <!-- Top Header -->
+      <!-- Top Header (Minimal, Zero-Overlap on Mobile) -->
       <header class="topbar">
         <div class="topbar-left">
           <button id="mobile-menu-btn" class="icon-btn" type="button" aria-label="Open menu">
@@ -125,21 +108,28 @@
             </svg>
           </button>
 
+          <!-- Bare Floating 3D Venus Orb (NASA/USGS Magellan, Retrograde Spin) -->
+          <button id="venus-orb-btn" class="venus-orb-btn" type="button" popovertarget="venus-popover" aria-label="Venus 3D NASA info and globe" title="Venus 3D (tap for interactive globe & NASA facts)">
+            <canvas id="venus-3d-nav" width="88" height="88"></canvas>
+          </button>
+
           <button id="model-picker-btn" class="model-trigger" type="button" popovertarget="model-popover" aria-label="Select model">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path fill="url(#gem-grad)" d="M11 2c.55 4.9 4.4 8.75 9.3 9.3-4.9.55-8.75 4.4-9.3 9.3-.55-4.9-4.4-8.75-9.3-9.3 4.9-.55 8.75-4.4 9.3-9.3z"/>
               <path fill="#2DD4BF" d="M19.5 2.5c.2 1.4 1.3 2.5 2.7 2.7-1.4.2-2.5 1.3-2.7 2.7-.2-1.4-1.3-2.5-2.7-2.7 1.4-.2 2.5-1.3 2.7-2.7z"/>
             </svg>
             <span class="brand-word">Omni</span>
             <span id="active-model-label" class="brand-model">Binder RAG</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M6 9l6 6 6-6"/>
             </svg>
           </button>
         </div>
 
         <div class="topbar-right">
-          <button id="cosmic-motion-btn" class="hud-mini-btn space-motion-btn" type="button" title="Pause space travel and Venus rotation">Pause Space</button>
+          <button id="cosmic-motion-btn" class="icon-btn space-motion-btn" type="button" aria-label="Pause space animation" title="Pause space travel & Venus spin">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+          </button>
           <button id="hud-toggle-btn" class="neuro-pill" type="button" aria-label="Toggle Neuro-Expression HUD">
             <span class="neuro-dot" aria-hidden="true"></span>
             <span id="neuro-state-text">Idle</span>
@@ -147,6 +137,23 @@
           <button class="avatar-btn" type="button" command="show-modal" commandfor="settings-modal" aria-label="Account and settings">BP</button>
         </div>
       </header>
+
+      <!-- Interactive 3D Venus Popover (Click the bare Venus orb near nav) -->
+      <div id="venus-popover" popover class="venus-popover" aria-label="Interactive 3D Planet Venus — NASA and USGS data">
+        <div class="venus-pop-globe">
+          <canvas id="venus-3d-canvas" width="168" height="168" title="Drag to orbit Venus"></canvas>
+        </div>
+        <div class="venus-pop-meta">
+          <div class="venus-title-row">
+            <strong>Venus 3D</strong>
+            <span class="venus-badge">NASA/USGS</span>
+          </div>
+          <div class="venus-facts">12,104 km &middot; &minus;243.02d retro &middot; 224.7d orbit</div>
+          <div class="venus-facts">467 &deg;C &middot; 93 bar &middot; 0.72 AU &middot; 177.4&deg; tilt</div>
+          <div id="cosmic-waypoint-label" class="cosmic-waypoint">Carina Cosmic Cliffs &middot; JWST NIRCam</div>
+          <div class="venus-credit">Drag globe &middot; Magellan / Cassini / Blue Marble / Viking</div>
+        </div>
+      </div>
 
       <!-- Skynet Safety Banner -->
       <div id="skynet-banner" class="skynet-banner" role="status" aria-live="polite">
