@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="1200" height="26" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#0B2545" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#38BDF8"/>
+      <stop offset="38%" stop-color="#4285F4"/>
+      <stop offset="56%" stop-color="#9B72CB"/>
+      <stop offset="74%" stop-color="#D96570"/>
+      <stop offset="88%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0B2545" stop-opacity="0"/>
+      <animate attributeName="x1" values="0%;-60%;0%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;40%;100%" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="dg" x="-5%" y="-120%" width="110%" height="340%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+  </defs>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="url(#divGrad)" stroke-width="3.5" filter="url(#dg)" opacity="0.65">
+    <animate attributeName="opacity" values="0.3;0.85;0.3" dur="3.6s" repeatCount="indefinite"/>
+  </line>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="url(#divGrad)" stroke-width="1.4"/>
+  <path d="M 380,13 Q 490,3 600,13 T 820,13" fill="none" stroke="url(#divGrad)" stroke-width="1.1" stroke-opacity="0.5"/>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="#E0F2FE" stroke-width="2" stroke-dasharray="60 1100" stroke-linecap="round" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" from="1160" to="0" dur="4.2s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="380" cy="13" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle cx="820" cy="13" r="3" fill="#2DD4BF"><animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/></circle>
+  <path d="M600,4.0 C601.3,10.1 602.9,11.7 609.0,13 C602.9,14.3 601.3,15.9 600,22.0 C598.7,15.9 597.1,14.3 591.0,13 C597.1,11.7 598.7,10.1 600,4.0 Z" fill="url(#divGrad)" opacity="0.92"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="0s" repeatCount="indefinite"/></path>
+</svg>

@@ -25,7 +25,7 @@
 
 </div>
 
----
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_mission.svg" alt="Mission, Vision & Executive Summary" width="100%" />
 
@@ -51,7 +51,7 @@ flowchart LR
     E --> F["Simulations & Docs<br/>7 Research Domains"]
 ```
 
----
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_cad.svg" alt="New OPO CAD — Concepts, #0B2545 Blueprints & Exploded Assemblies" width="100%" />
 
@@ -95,7 +95,7 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 </details>
 
----
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_research.svg" alt="OPO Research Domains & Empirical Engineering SVG Charts" width="100%" />
 
@@ -133,7 +133,7 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 </details>
 
----
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_roadmap.svg" alt="Achievements, Roadmap, Active R&D & Goals" width="100%" />
 
@@ -163,7 +163,7 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 3. **Interactive Learning Ecosystem:** Connect every hardware family directly to its companion K–PhD STEM textbook curriculum and CAD lab exercises.
 4. **Sustainable Repository Hygiene:** Bundle crisp visual assets directly in Git while linking 400+ MB textbook PDFs and raw CAD binaries via Drive/Releases.
 
----
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_showcases.svg" alt="Video Showcase Reels, 3D Twins & Live Portal" width="100%" />
 
@@ -180,7 +180,7 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
   - [`OPO_GitHub_Contributor_Pack_2026-12-25`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` governance & license drafts)
   - [`Opo cad` *(earlier root)*](https://drive.google.com/drive/folders/1kXEuSl5azoznswPt-IeTtFkXkr368X_2) (`339` folders, `4,915` files)
 
----
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_community.svg" alt="Contribute, Governance & Pre-EVT Disclaimers" width="100%" />
 

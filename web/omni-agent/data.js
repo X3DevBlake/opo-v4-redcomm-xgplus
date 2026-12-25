@@ -23,21 +23,22 @@ window.OMNI_DATA = {
   ],
 
   gems: [
+    { id: "build", name: "Website Builder", desc: "Build responsive single-file HTML5/CSS/JS sites", prompt: "/build a sleek robotics lab landing page" },
+    { id: "image", name: "Image Studio", desc: "Nano Banana 2.1 live or local wireframe PNG", prompt: "/image photonic quantum core glowing in Prussian navy" },
+    { id: "video", name: "Video Studio", desc: "Gemini Omni 1.2 Flash MP4 or local WebM clip", prompt: "/video orbital spacecraft approaching Venus" },
+    { id: "design", name: "Design System Kit", desc: "Generate CSS tokens & SVG wireframe kit", prompt: "/design minimal neural dashboard" },
+    { id: "web", name: "Google Search", desc: "Live Gemini Search grounding or Drive search", prompt: "/web latest NIST CNSA 2.0 timeline" },
+    { id: "rsi", name: "Memory & RSI Audit", desc: "Self-audit tools, skills, safety & rules", prompt: "/rsi" },
     { id: "auto", name: "Autonomous Planner", desc: "Multi-step Skynet-gated /auto tool loop", prompt: "/auto inspect dom and check system status" },
     { id: "dom", name: "Browser & DOM Control", desc: "Inspect live DOM, click/type & open URLs", prompt: "/dom summary" },
-    { id: "device", name: "Device & Shell Bridge", desc: "ADB/Termux/Desktop actions via opo_local_bridge.py", prompt: "/device probe" },
-    { id: "parity", name: "Frontier Parity Matrix", desc: "PARITY v0.62 + RSI v0.65 benchmarks & gaps", prompt: "/parity" },
-    { id: "tools", name: "19 Functions & Tools", desc: "Inspect all 19 live executable Omni tools", prompt: "/tools" },
-    { id: "skills", name: "Skills & Learning", desc: "5 built-in OPO skills + /learn memory", prompt: "/skills" },
-    { id: "tutor", name: "Academy Tutor & Quiz", desc: "Teach or quiz from the 217 K–PhD textbooks", prompt: "/quiz" },
     { id: "studio3d", name: "3D CAD Explorer", desc: "Render interactive 3D .glb & mating specs", prompt: "Show me OPO-HUB-08 DVT v2 in interactive 3D and summarize its mating interfaces." }
   ],
 
   starters: [
-    { icon: "bolt", text: "/auto inspect dom and check system status" },
-    { icon: "spark", text: "/parity — frontier capabilities & RSI v0.65 evals" },
-    { icon: "shield", text: "/device probe" },
-    { icon: "cube", text: "/tools" }
+    { icon: "spark", text: "/build a sleek robotics lab landing page" },
+    { icon: "bolt", text: "/image photonic quantum core in deep space" },
+    { icon: "cube", text: "/design minimal neon dashboard tokens" },
+    { icon: "shield", text: "/rsi — audit tools, skills & safety" }
   ],
 
   skynetTier1Blocked: [
