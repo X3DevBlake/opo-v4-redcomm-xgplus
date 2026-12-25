@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Open R&amp;D Community and Contributor Guide">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2DD4BF"/><stop offset="50%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#A78BFA"/></linearGradient></defs>
+  <rect width="1200" height="64" rx="12" fill="#071326" stroke="#1E3A5F"/>
+  <path d="M36,18 L48,25 L48,39 L36,46 L24,39 L24,25 Z" fill="none" stroke="url(#g)" stroke-width="2.4"/>
+  <circle cx="36" cy="32" r="4" fill="#38BDF8"/>
+  <text x="68" y="39" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">CONTRIBUTE, GOVERNANCE &amp; PRE-EVT DISCLAIMERS</text>
+  <rect x="68" y="50" width="280" height="3" rx="1.5" fill="url(#g)"/>
+</svg>

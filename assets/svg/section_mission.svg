@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Mission and Vision Section">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#818CF8"/><stop offset="100%" stop-color="#2DD4BF"/></linearGradient></defs>
+  <rect width="1200" height="64" rx="12" fill="#071326" stroke="#1E3A5F"/>
+  <path d="M36,16 C38,26 42,30 52,32 C42,34 38,38 36,48 C34,38 30,34 20,32 C30,30 34,26 36,16 Z" fill="url(#g)"/>
+  <text x="68" y="39" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">MISSION, VISION &amp; EXECUTIVE SUMMARY</text>
+  <rect x="68" y="50" width="240" height="3" rx="1.5" fill="url(#g)"/>
+</svg>
