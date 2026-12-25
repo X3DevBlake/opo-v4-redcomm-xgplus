@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html"><img src="assets/svg/omni_agent_spotlight.svg" alt="Launch Omni Agent Studio — Flagship Live AI Website" width="100%" /></a>
+
+<br />
+
 <img src="assets/svg/opo_hero_banner.svg" alt="OPO v4.0 & RedComm XG+ Research and Engineering Blueprints" width="100%" />
 
 <br />
@@ -8,7 +12,8 @@
 
 <br />
 
-**[Live 3D & CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
+**[★ Launch Omni Agent Studio (Flagship)](https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html)** ·
+**[OPO 3D & CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
 **[CAD Blueprint Showcase](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
 **[103-Folder CAD Index](docs/NEW_OPO_CAD_CATALOG.md)** ·
 **[Video Reels (40 MP4s)](docs/VIDEO_SHOWCASES.md)** ·
@@ -17,7 +22,7 @@
 **[Contribute](CONTRIBUTING.md)**
 
 <p>
-  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Pre-EVT R&amp;D</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Omni Agent Studio (#1)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Concept → #0B2545 Blueprint → Exploded Assembly</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7 Research Domains</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>

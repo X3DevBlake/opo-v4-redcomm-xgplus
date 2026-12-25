@@ -290,7 +290,11 @@
   }
 
   function extractTitle(prompt, fallback) {
-    const clean = String(prompt || "").replace(/^(?:build|create|make|design|generate)\s+(?:me\s+)?(?:a|an|the)?\s*(?:website|site|web\s*app|landing\s*page|page|image|poster|video|clip|design|system)?\s*(?:for|of|about|called|named)?\s*/i, "").trim();
+    const clean = String(prompt || "")
+      .replace(/^(?:please\s+)?(?:(?:i\s+(?:want|need)(?:\s+you)?\s+to|can\s+you|could\s+you|would\s+you|help\s+me)\s+)?/i, "")
+      .replace(/^(?:build|create|make|design|generate|code|write|draw|render|animate)\s+(?:me\s+)?(?:a|an|the)?\s*(?:new\s+|cool\s+|interactive\s+|modern\s+|responsive\s+)?(?:website|site|web\s*app|webpage|web\s*page|landing\s*page|html\s*page|page|image|picture|photo|poster|art|video|clip|animation|design\s*system|color\s*palette|ui\s*kit|design|system)?\s*(?:for|of|about|called|named|in\s+the|in|showing|with)?\s*/i, "")
+      .replace(/^(?:the\s+)/i, "")
+      .trim();
     const short = clean.split(/[,.!?\n]/)[0].trim();
     if (!short) return fallback;
     return short.length > 48 ? short.slice(0, 46).trim() + "…" : short.charAt(0).toUpperCase() + short.slice(1);
@@ -602,20 +606,237 @@
     return { ok: true, live, modelNote, artifact: art, html };
   }
 
+  function buildAntPerspectiveSite(prompt, title) {
+    return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Life of an Ant — Through My Antennae</title>
+  <style>
+    :root { --bg:#120C07; --soil:#1E140D; --chamber:#2B1D12; --amber:#F59E0B; --glow:#FBBF24; --moss:#4ADE80; --sand:#FDE68A; --ink:#FEF3C7; --muted:#C9A87C; --border:rgba(245,158,11,.28); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(ellipse at 50% 0%,#3A2411 0%,#120C07 52%,#090603 100%); color:var(--ink); line-height:1.55; min-height:100vh; }
+    header { max-width:980px; margin:0 auto; padding:18px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; border-bottom:1px solid var(--border); }
+    .brand { display:flex; align-items:center; gap:9px; font-weight:800; letter-spacing:-.01em; color:var(--sand); }
+    .pill { font-size:.7rem; font-family:ui-monospace,Menlo,monospace; padding:4px 10px; border-radius:999px; background:rgba(245,158,11,.14); border:1px solid var(--border); color:var(--glow); }
+    main { max-width:980px; margin:0 auto; padding:22px 20px 44px; display:flex; flex-direction:column; gap:24px; }
+    .hero { display:grid; gap:18px; grid-template-columns:1.25fr .85fr; align-items:center; }
+    @media (max-width:720px) { .hero { grid-template-columns:1fr; } }
+    h1 { margin:8px 0 10px; font-size:clamp(1.85rem,4.6vw,3.1rem); line-height:1.08; color:#FFFBEB; }
+    .grad { color:var(--amber); }
+    .lead { margin:0; color:var(--muted); font-size:1rem; max-width:52ch; }
+    .pov-tabs { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    .pov-btn { padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:var(--soil); color:var(--sand); font-weight:600; font-size:.82rem; cursor:pointer; transition:.15s; }
+    .pov-btn.active { background:var(--amber); color:#1A1006; border-color:var(--glow); box-shadow:0 0 18px rgba(245,158,11,.4); }
+    .journal { background:var(--soil); border:1px solid var(--border); border-radius:20px; padding:18px; box-shadow:0 16px 40px rgba(0,0,0,.45); }
+    .journal h2 { margin:0 0 6px; font-size:1.1rem; color:var(--glow); }
+    .metrics { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:12px; }
+    .metric { background:var(--chamber); border-radius:12px; padding:10px; }
+    .metric strong { display:block; font-size:1.2rem; color:#FFFBEB; }
+    .metric span { font-size:.7rem; color:var(--muted); }
+    .section-card { background:var(--soil); border:1px solid var(--border); border-radius:22px; padding:20px; }
+    .section-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px; }
+    .section-head h2 { margin:0; font-size:1.18rem; color:var(--sand); }
+    .canvas-wrap { position:relative; border-radius:16px; overflow:hidden; border:1px solid var(--border); background:#170E08; touch-action:none; }
+    canvas { display:block; width:100%; height:250px; cursor:crosshair; }
+    .hud-note { font-size:.78rem; color:var(--muted); margin-top:8px; }
+    svg.nest { width:100%; height:auto; display:block; border-radius:14px; background:linear-gradient(180deg,#1F3320 0%,#28452A 18%,#3A2514 19%,#24160B 56%,#120B05 100%); border:1px solid var(--border); }
+    .chamber { cursor:pointer; transition:.2s; }
+    .chamber:hover { filter:brightness(1.28); }
+    .scale-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; }
+    .scale-card { background:var(--chamber); border-radius:14px; padding:12px; border:1px solid rgba(255,255,255,.06); }
+    .scale-card strong { color:var(--moss); display:block; font-size:.98rem; }
+    footer { text-align:center; color:var(--muted); font-size:.76rem; padding:12px 0 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🐜 <span>FORMICA POV</span></div>
+    <span class="pill">4 MM VIEWPOINT • COLONY #7</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="pill">FIRST-PERSON MICRO-WORLD</span>
+        <h1>A Day in the Life of an <span class="grad">Ant</span></h1>
+        <p class="lead" id="pov-quote">My world has no skyline—only scent highways, towering grass blades, vibrating footsteps like thunder, and forty thousand sisters moving as one brain.</p>
+        <div class="pov-tabs" role="tablist" aria-label="Choose ant role">
+          <button class="pov-btn active" type="button" data-role="forager">Forager</button>
+          <button class="pov-btn" type="button" data-role="nurse">Nurse</button>
+          <button class="pov-btn" type="button" data-role="architect">Tunnel Architect</button>
+          <button class="pov-btn" type="button" data-role="guard">Queen Guard</button>
+        </div>
+      </div>
+      <div class="journal">
+        <h2 id="role-title">05:40 — Surface Forager</h2>
+        <p id="role-desc" style="margin:0;font-size:.88rem;color:var(--sand);opacity:.9">I exit the pebble mound tasting yesterday’s lemon-mint trail. Sunlight hits my compound eyes as a polarized compass guiding me toward a fallen fig 9 meters away—over two thousand of my body lengths.</p>
+        <div class="metrics">
+          <div class="metric"><strong id="m-depth">0 cm</strong><span>Depth from Surface</span></div>
+          <div class="metric"><strong id="m-load">20× wt</strong><span>Carry Capacity</span></div>
+          <div class="metric"><strong id="m-sense">Antennae</strong><span>Primary Compass</span></div>
+          <div class="metric"><strong id="m-temp">26 °C</strong><span>Microclimate</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-head">
+        <h2>Interactive Pheromone Trail Simulator</h2>
+        <button class="pov-btn" type="button" id="drop-btn">Drop Sugar Crumb</button>
+      </div>
+      <div class="canvas-wrap"><canvas id="sim" width="900" height="250"></canvas></div>
+      <div class="hud-note">Tap or click anywhere in the dirt to drop food crumbs. Watch workers discover them, paint glowing green pheromone trails, and haul sugar back to the nest on the left. <strong id="food-count" style="color:var(--moss)">Delivered: 0</strong></div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-head">
+        <h2>Click a Chamber in Our Underground Colony</h2>
+        <span class="pill" id="chamber-tag">Tap a room</span>
+      </div>
+      <svg class="nest" viewBox="0 0 800 280" role="img" aria-label="Interactive ant nest cutaway">
+        <path d="M 0,52 Q 110,48 165,30 Q 200,14 235,30 Q 290,50 800,52" fill="none" stroke="#86EFAC" stroke-width="2" opacity=".55"/>
+        <path d="M 200,26 L 200,98 L 120,145 L 250,152 L 360,115 M 250,152 L 420,210 L 580,192 M 250,152 L 155,228 M 360,115 L 545,112 L 660,136" fill="none" stroke="#5A3921" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse class="chamber" data-ch="entry" cx="200" cy="40" rx="28" ry="12" fill="#92400E" stroke="#FBBF24" stroke-width="2"/>
+        <ellipse class="chamber" data-ch="nursery" cx="120" cy="148" rx="48" ry="26" fill="#78350F" stroke="#FDE68A" stroke-width="2"/>
+        <ellipse class="chamber" data-ch="silo" cx="545" cy="112" rx="54" ry="25" fill="#713F12" stroke="#4ADE80" stroke-width="2"/>
+        <ellipse class="chamber" data-ch="fungus" cx="655" cy="140" rx="44" ry="24" fill="#3F6212" stroke="#86EFAC" stroke-width="2"/>
+        <ellipse class="chamber" data-ch="queen" cx="425" cy="212" rx="68" ry="30" fill="#7C2D12" stroke="#F59E0B" stroke-width="2.5"/>
+        <ellipse class="chamber" data-ch="refuse" cx="155" cy="230" rx="42" ry="20" fill="#44403C" stroke="#A8A29E" stroke-width="2"/>
+        <text x="200" y="20" text-anchor="middle" fill="#FEF3C7" font-size="11" font-weight="700">MOUND</text>
+        <text x="120" y="152" text-anchor="middle" fill="#FEF3C7" font-size="12" font-weight="700">Nursery</text>
+        <text x="545" y="116" text-anchor="middle" fill="#FEF3C7" font-size="12" font-weight="700">Seed Silo</text>
+        <text x="655" y="144" text-anchor="middle" fill="#ECFDF5" font-size="11" font-weight="700">Vent Vault</text>
+        <text x="425" y="216" text-anchor="middle" fill="#FEF3C7" font-size="13" font-weight="800">Queen’s Vault</text>
+        <text x="155" y="234" text-anchor="middle" fill="#E7E5E4" font-size="11" font-weight="700">Waste Pit</text>
+      </svg>
+      <p id="chamber-desc" class="hud-note" style="font-size:.88rem;color:var(--sand);margin-top:10px;">Tap any chamber above to step inside and smell how we keep the city breathing.</p>
+    </section>
+
+    <section class="scale-row" aria-label="Scale comparisons">
+      <div class="scale-card"><strong>1 Human Step = 180 Lengths</strong><span style="font-size:.78rem;color:var(--muted)">A sidewalk crack feels like a canyon worth bridging.</span></div>
+      <div class="scale-card"><strong>No Lungs — Pure Spiracles</strong><span style="font-size:.78rem;color:var(--muted)">Air diffuses through tiny side pores as I haul seeds.</span></div>
+      <div class="scale-card"><strong>Raindrop = Falling Boulder</strong><span style="font-size:.78rem;color:var(--muted)">Surface tension can trap me unless sisters pull me free.</span></div>
+      <div class="scale-card"><strong>250,000 Neurons</strong><span style="font-size:.78rem;color:var(--muted)">Tiny individually, unstoppable when linked by scent.</span></div>
+    </section>
+  </main>
+  <footer>Built from your prompt in Omni Studio &middot; “${esc(String(prompt).slice(0, 72))}”</footer>
+  <script>
+    const roles = {
+      forager: { t: "05:40 — Surface Forager", q: "My world has no skyline—only scent highways, towering grass blades, vibrating footsteps like thunder, and forty thousand sisters moving as one brain.", d: "I exit the pebble mound tasting yesterday’s lemon-mint trail. Sunlight hits my compound eyes as a polarized compass guiding me toward a fallen fig 9 meters away—over two thousand of my body lengths.", depth: "0 cm", load: "20× wt", sense: "Antennae", temp: "26 °C" },
+      nurse: { t: "09:15 — Brood Nursery Worker", q: "Every soft white larva hums with chemical pleas: feed me, warm me, move me up three centimeters where the sun warms the clay.", d: "I carry eggs in gentle mandibles between shallow warm chambers and cooler deep clay as noon arrives, keeping development inside a narrow 2 °C comfort band.", depth: "-22 cm", load: "1 egg", sense: "CHCs", temp: "24 °C" },
+      architect: { t: "13:30 — Tunnel Architect", q: "Each grain of wet sand is a cinderblock. Together we curve arches that shrug off torrential rain and channel cool surface breezes downward.", d: "By tasting moisture and CO₂ buildup, I widen ventilation shafts without ever holding a blueprint—stigmergy turns simple digging rules into an underground skyscraper.", depth: "-68 cm", load: "3 grains", sense: "Humidity", temp: "19 °C" },
+      guard: { t: "18:05 — Queen’s Royal Guard", q: "Deep beneath the roots it is pitch dark and wonderfully silent. The only sound is a gentle rhythm of footsteps delivering nectar to the heart of everything.", d: "My antennae verify every passing sister’s colony perfume in milliseconds. Strangers get blocked; fed nestmates pass straight into the royal chamber.", depth: "-115 cm", load: "Mandibles", sense: "Scent ID", temp: "18 °C" }
+    };
+    document.querySelectorAll('[data-role]').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('[data-role]').forEach((x) => x.classList.toggle('active', x === b));
+        const r = roles[b.dataset.role];
+        document.getElementById('role-title').textContent = r.t;
+        document.getElementById('pov-quote').textContent = r.q;
+        document.getElementById('role-desc').textContent = r.d;
+        document.getElementById('m-depth').textContent = r.depth;
+        document.getElementById('m-load').textContent = r.load;
+        document.getElementById('m-sense').textContent = r.sense;
+        document.getElementById('m-temp').textContent = r.temp;
+      });
+    });
+    const chambers = {
+      entry: ["Entry Mound", "Sun-baked pebbles catch solar warmth and deflect rainwater. Guards smell every returning ant here."],
+      nursery: ["Brood Nursery", "Brightly clean and humid. Nurses relocate eggs and pupae hourly to chase the perfect temperature."],
+      silo: ["Seed Silo", "Dry elevated pockets where grains stay safe from rot—our winter pantry packed wall to wall."],
+      fungus: ["Ventilation Vault", "Upper-pressure loops draw fresh oxygen down so deep chambers never suffocate in CO₂."],
+      queen: ["Queen’s Vault", "The deepest fortified room in the colony. Fed, groomed, and protected around the clock—she can live over a decade."],
+      refuse: ["Waste Pit", "Kept strictly far from nurseries and food stores to halt mold and disease before they spread."]
+    };
+    document.querySelectorAll('[data-ch]').forEach((el) => {
+      el.addEventListener('click', () => {
+        const [name, txt] = chambers[el.dataset.ch];
+        document.getElementById('chamber-tag').textContent = name;
+        document.getElementById('chamber-desc').textContent = name + ": " + txt;
+      });
+    });
+    // Live Pheromone Trail Colony Simulation
+    const cv = document.getElementById('sim'), ctx = cv.getContext('2d');
+    const nest = { x: 86, y: 125 };
+    const crumbs = [{ x: 640, y: 92, amt: 28 }, { x: 740, y: 185, amt: 24 }];
+    const trails = [];
+    let delivered = 0;
+    const ants = Array.from({ length: 42 }, () => ({
+      x: nest.x, y: nest.y, a: Math.random() * Math.PI * 2, carry: false
+    }));
+    cv.addEventListener('pointerdown', (e) => {
+      const r = cv.getBoundingClientRect();
+      crumbs.push({ x: ((e.clientX - r.left) / r.width) * cv.width, y: ((e.clientY - r.top) / r.height) * cv.height, amt: 26 });
+    });
+    document.getElementById('drop-btn').addEventListener('click', () => {
+      crumbs.push({ x: 300 + Math.random() * 540, y: 38 + Math.random() * 175, amt: 24 });
+    });
+    function step() {
+      ctx.fillStyle = 'rgba(23,14,8,0.28)'; ctx.fillRect(0, 0, cv.width, cv.height);
+      // Decay & draw pheromone dots
+      for (let i = trails.length - 1; i >= 0; i--) {
+        const tr = trails[i]; tr.life -= 0.008;
+        if (tr.life <= 0) { trails.splice(i, 1); continue; }
+        ctx.fillStyle = 'rgba(74,222,128,' + (tr.life * 0.45).toFixed(2) + ')';
+        ctx.fillRect(tr.x, tr.y, 3, 3);
+      }
+      // Nest mound
+      ctx.beginPath(); ctx.arc(nest.x, nest.y, 26, 0, Math.PI * 2); ctx.fillStyle = '#78350F'; ctx.fill();
+      ctx.strokeStyle = '#FBBF24'; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = '#FEF3C7'; ctx.font = '700 10px monospace'; ctx.textAlign = 'center'; ctx.fillText('NEST', nest.x, nest.y + 4);
+      // Food crumbs
+      for (let i = crumbs.length - 1; i >= 0; i--) {
+        const c = crumbs[i];
+        if (c.amt <= 0) { crumbs.splice(i, 1); continue; }
+        ctx.beginPath(); ctx.arc(c.x, c.y, 5 + c.amt * 0.35, 0, Math.PI * 2); ctx.fillStyle = '#FDE68A'; ctx.fill();
+      }
+      // Move ants
+      for (const ant of ants) {
+        if (ant.carry) {
+          const dx = nest.x - ant.x, dy = nest.y - ant.y;
+          ant.a = Math.atan2(dy, dx) + (Math.random() - 0.5) * 0.35;
+          if (Math.random() < 0.42) trails.push({ x: ant.x, y: ant.y, life: 1 });
+          if (Math.hypot(dx, dy) < 22) { ant.carry = false; ant.a += Math.PI; delivered++; document.getElementById('food-count').textContent = 'Delivered: ' + delivered; }
+        } else {
+          let best = null, bd = 120;
+          for (const c of crumbs) { const d = Math.hypot(c.x - ant.x, c.y - ant.y); if (d < bd) { bd = d; best = c; } }
+          if (best) ant.a = Math.atan2(best.y - ant.y, best.x - ant.x) + (Math.random() - 0.5) * 0.25;
+          else ant.a += (Math.random() - 0.5) * 0.55;
+          if (best && bd < 14) { best.amt--; ant.carry = true; }
+        }
+        ant.x += Math.cos(ant.a) * 2.2; ant.y += Math.sin(ant.a) * 2.2;
+        if (ant.x < 10 || ant.x > cv.width - 10) ant.a = Math.PI - ant.a;
+        if (ant.y < 10 || ant.y > cv.height - 10) ant.a = -ant.a;
+        ant.x = Math.max(8, Math.min(cv.width - 8, ant.x)); ant.y = Math.max(8, Math.min(cv.height - 8, ant.y));
+        ctx.fillStyle = ant.carry ? '#4ADE80' : '#F59E0B';
+        ctx.beginPath(); ctx.arc(ant.x, ant.y, ant.carry ? 3.2 : 2.3, 0, Math.PI * 2); ctx.fill();
+      }
+      requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  </script>
+</body>
+</html>`;
+  }
+
   function buildResponsiveSiteTemplate(prompt, title) {
-    const pal = pickPalette(prompt);
     const p = prompt.toLowerCase();
+    if (/\b(?:ant|ants|anthill|ant\s*colony|formica)\b/.test(p)) {
+      return buildAntPerspectiveSite(prompt, title);
+    }
+    const pal = pickPalette(prompt);
     const isCafe = /coffee|cafe|bakery|restaurant|food/.test(p);
     const isPortfolio = /portfolio|resume|designer|dev|photographer/.test(p);
     const isHardware = /robot|hardware|cad|opo|drone|ev|bionic|quantum|tech|saas|ai/.test(p);
-    const badge = isCafe ? "CRAFT & MENU" : isPortfolio ? "PORTFOLIO & WORK" : isHardware ? "NEXT-GEN PLATFORM" : "LAUNCH READY";
+    const badge = isCafe ? "CRAFT & MENU" : isPortfolio ? "PORTFOLIO & WORK" : isHardware ? "NEXT-GEN PLATFORM" : "CUSTOM EXPERIENCE";
     const cards = isCafe
       ? [["Signature Pour", "Small-batch single-origin roasted daily with velvety microfoam."], ["Seasonal Menu", "Rotating pastries, cold brew tonics, and handcrafted syrups."], ["Warm Lounge", "Acoustic seating, fast Wi-Fi, and late-evening ambient lighting."]]
       : isPortfolio
         ? [["Selected Case Studies", "Interactive product builds, systems architecture, and live demos."], ["Design Systems", "Accessible token libraries engineered for mobile and desktop."], ["Open Source & Writing", "Technical essays, benchmarks, and reproducible tooling."]]
         : isHardware
           ? [["Core Architecture", "Modular concept-to-production engineering with clean interfaces."], ["Real-Time Telemetry", "Responsive live diagnostics, power budgets, and interactive controls."], ["Open Verification", "Transparent testing milestones with zero fluff or hidden limits."]]
-          : [["Fast Mobile-First UX", "Fluid responsive grid built for phone, tablet, and widescreen."], ["Interactive Controls", "Filterable views, instant search, and zero-dependency scripts."], ["Accessible Design", "Strong contrast, keyboard focus states, and clean typography."]];
+          : [["Chapter I — Perspective", `Step directly into the world of ${title} with vivid atmosphere and responsive layout.`], ["Chapter II — Exploration", "Interactive sections, subtle micro-motion, and clean readability on phone or desktop."], ["Chapter III — Deep Dive", "Connect a Gemini/Groq/OpenRouter key in Settings to let Omni author bespoke JS experiences for any prompt."]];
 
     return `<!doctype html>
 <html lang="en">
@@ -876,8 +1097,59 @@
     previewEl.querySelector("[data-dl-art-p]")?.addEventListener("click", () => downloadArtifact(art.id));
   }
 
+  /* Natural-language + slash-command Studio intent router */
+  function detectStudioIntent(raw) {
+    const text = String(raw || "").trim();
+    if (!text) return null;
+    const low = text.toLowerCase();
+
+    // Exact slash commands always take priority
+    if (/^\/artifacts?\b/i.test(low)) return { cmd: "artifacts", prompt: "" };
+    if (/^\/(?:image|img)\b/i.test(low)) return { cmd: "image", prompt: text.replace(/^\/(?:image|img)\s*/i, "").trim() };
+    if (/^\/(?:video|vid)\b/i.test(low)) return { cmd: "video", prompt: text.replace(/^\/(?:video|vid)\s*/i, "").trim() };
+    if (/^\/(?:build|site|webpage|website)\b/i.test(low)) return { cmd: "build", prompt: text.replace(/^\/(?:build|site|webpage|website)\s*/i, "").trim() };
+    if (/^\/design\b/i.test(low)) return { cmd: "design", prompt: text.replace(/^\/design\s*/i, "").trim() };
+    if (/^\/(?:web|google)\b/i.test(low)) return { cmd: "web", prompt: text.replace(/^\/(?:web|google)\s*/i, "").trim() };
+    if (/^\/install-skill\b/i.test(low)) return { cmd: "install-skill", prompt: text.replace(/^\/install-skill\s*/i, "").trim() };
+    if (/^\/install-tool\b/i.test(low)) return { cmd: "install-tool", prompt: text.replace(/^\/install-tool\s*/i, "").trim() };
+    if (/^\/custom-tools\b/i.test(low)) return { cmd: "custom-tools", prompt: "" };
+    if (/^\/rsi\b/i.test(low)) return { cmd: "rsi", prompt: "" };
+
+    // Avoid hijacking pure questions about OPO docs/history
+    if (/^(?:what|when|where|who|why)\s+(?:does|is|was|are|did)\s+(?:the\s+)?(?:opo|binder|redcomm|cnsa|drive)\b/i.test(low)) return null;
+
+    // Natural-language Artifacts
+    if (/\b(?:open|show|view|list)\s+(?:my\s+|the\s+|saved\s+)?artifacts?\b/i.test(low)) return { cmd: "artifacts", prompt: "" };
+    // Natural-language RSI / Self-Audit
+    if (/\b(?:run\s+(?:an?\s+)?rsi|self[- ]audit|audit\s+yourself)\b/i.test(low)) return { cmd: "rsi", prompt: "" };
+    // Natural-language Install Skill catalog
+    if (/\b(?:install\s+(?:a\s+|new\s+)?skills?|show\s+(?:the\s+)?skill\s+catalog|browse\s+skills)\b/i.test(low)) return { cmd: "install-skill", prompt: "catalog" };
+    // Natural-language Website Builder
+    if (/\b(?:build|create|make|code|generate|design|spin\s+up|craft)\b.{0,28}\b(?:website|web\s*site|webpage|web\s*page|web\s*app|landing\s*page|html\s*(?:page|site)|portfolio\s*site|site)\b/i.test(low)) {
+      return { cmd: "build", prompt: text };
+    }
+    // Natural-language Design System / Palette
+    if (/\b(?:design\s+system|color\s+palette|ui\s+kit|design\s+tokens?|tokens\.css)\b/i.test(low) && /\b(?:create|make|build|generate|design|give|show)\b/i.test(low)) {
+      return { cmd: "design", prompt: text };
+    }
+    // Natural-language Video Creator
+    if (/\b(?:create|make|generate|render|produce)\b.{0,24}\b(?:video|clip|animation|movie|reel)\b/i.test(low)) {
+      return { cmd: "video", prompt: text };
+    }
+    // Natural-language Image Creator
+    if (/\b(?:create|make|generate|draw|paint|render)\b.{0,24}\b(?:image|picture|photo|poster|artwork|illustration|logo|concept\s+art)\b/i.test(low)) {
+      return { cmd: "image", prompt: text };
+    }
+    // Natural-language Google / Web Search
+    const webM = text.match(/^(?:search\s+(?:google|the\s+web|online)\s+(?:for\s+)?|google\s+(?:search\s+)?(?:for\s+)?|look\s+up\s+online\s+)(.+)/i);
+    if (webM) return { cmd: "web", prompt: webM[1].trim() };
+
+    return null;
+  }
+
   window.OMNI_STUDIO = {
     SKILL_CATALOG,
+    detectStudioIntent,
     listArtifacts,
     getArtifact,
     saveArtifact,
