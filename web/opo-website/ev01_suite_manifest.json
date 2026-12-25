@@ -1,0 +1,146 @@
+{
+  "product": "OPO-EV-01_Gen1_AeroSedan",
+  "completedPairs": 11,
+  "totalTargetPlates": 25,
+  "completedPlates": 22,
+  "queuedPlates": [
+    {
+      "id": "C12",
+      "title": "CMF Material Swatch Matrix",
+      "reason": "gemini-nano-banana-3 quota reached (~4h59m reset)"
+    },
+    {
+      "id": "EXPL01",
+      "title": "Full Structural Exploded Breakdown",
+      "reason": "gemini-nano-banana-3 quota reached (~4h59m reset)"
+    },
+    {
+      "id": "BP12",
+      "title": "CMF Layering & Substrate CAD Sheet",
+      "reason": "Paired to C12 (awaiting C12)"
+    }
+  ],
+  "pairs": [
+    {
+      "num": 1,
+      "conceptId": "C01",
+      "bpId": "BP01",
+      "title": "Hero 3/4 Exterior View",
+      "subtitle": "WHEELBASE REF: ~2,950 mm | Cd TARGET: <= 0.21",
+      "concept": "assets/ev01/OPO-EV-01_C01_hero_3_4_exterior_view.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP01_hero_3_4_exterior_view.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 2,
+      "conceptId": "C02",
+      "bpId": "BP02",
+      "title": "Side Aero Profile Elevation",
+      "subtitle": "OVERALL PROFILE | FLUSH AERO STANCE",
+      "concept": "assets/ev01/OPO-EV-01_C02_side_aero_profile_elevation.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP02_side_aero_profile_elevation.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 3,
+      "conceptId": "C03",
+      "bpId": "BP03",
+      "title": "Rear Diffuser & Light Bar",
+      "subtitle": "REAR 3/4 AERO WAKE MANAGEMENT",
+      "concept": "assets/ev01/OPO-EV-01_C03_rear_diffuser_and_light_bar.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP03_rear_diffuser_and_light_bar.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 4,
+      "conceptId": "C04",
+      "bpId": "BP04",
+      "title": "Panoramic Cabin & Cockpit",
+      "subtitle": "5-PASSENGER ERGONOMIC ENVELOPE",
+      "concept": "assets/ev01/OPO-EV-01_C04_panoramic_cabin_and_cockpit.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP04_panoramic_cabin_and_cockpit.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 5,
+      "conceptId": "C05",
+      "bpId": "BP05",
+      "title": "Center UI & Control Yoke",
+      "subtitle": "HMI & DRIVER LINE-OF-SIGHT DETAIL",
+      "concept": "assets/ev01/OPO-EV-01_C05_center_ui_and_control_yoke.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP05_center_ui_and_control_yoke.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 6,
+      "conceptId": "C06",
+      "bpId": "BP06",
+      "title": "Front Trunk & Sub-Cargo",
+      "subtitle": "FORWARD CRUMPLE & CARGO BAY",
+      "concept": "assets/ev01/OPO-EV-01_C06_front_trunk_and_sub-cargo.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP06_front_trunk_and_sub-cargo.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 7,
+      "conceptId": "C07",
+      "bpId": "BP07",
+      "title": "800V Battery & Thermal Cutaway",
+      "subtitle": "STRUCTURAL PACK | 800V DC SiC",
+      "concept": "assets/ev01/OPO-EV-01_C07_800v_battery_and_thermal_cutaway.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP07_800v_battery_and_thermal_cutaway.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 8,
+      "conceptId": "C08",
+      "bpId": "BP08",
+      "title": "Drive Unit Mechanical Cutaway",
+      "subtitle": "E-AXLE CUTAWAY | INVERTER + GEARBOX",
+      "concept": "assets/ev01/OPO-EV-01_C08_drive_unit_mechanical_cutaway.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP08_drive_unit_mechanical_cutaway.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 9,
+      "conceptId": "C09",
+      "bpId": "BP09",
+      "title": "Sensor & LiDAR Dome Macro",
+      "subtitle": "ROOF-EDGE PERCEPTION MODULE",
+      "concept": "assets/ev01/OPO-EV-01_C09_sensor_and_lidar_dome_macro.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP09_sensor_and_lidar_dome_macro.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 10,
+      "conceptId": "C10",
+      "bpId": "BP10",
+      "title": "Suspension & Aero Wheel Macro",
+      "subtitle": "CORNER MODULE CUTAWAY",
+      "concept": "assets/ev01/OPO-EV-01_C10_suspension_and_aero_wheel_macro.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP10_suspension_and_aero_wheel_macro.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    },
+    {
+      "num": 11,
+      "conceptId": "C11",
+      "bpId": "BP11",
+      "title": "Charge Port & Kill-Switches",
+      "subtitle": "V2X/HV INLET & PRIVACY HARD-CUT",
+      "concept": "assets/ev01/OPO-EV-01_C11_charge_port_and_kill-switches.jpg",
+      "blueprint": "assets/ev01/OPO-EV-01_BP11_charge_port_and_kill-switches.jpg",
+      "status": "READY",
+      "method": "Studio render (C) + 1:1 edge-traced #0B2545 Prussian-navy CAD sheet (BP)"
+    }
+  ]
+}

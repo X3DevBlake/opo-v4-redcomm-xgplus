@@ -1,0 +1,91 @@
+{
+  "wave": "RSI v0.65",
+  "prior_wave": "RSI v0.64",
+  "date_utc": "2026-12-24",
+  "evaluation_mode": "offline_smoke",
+  "official_live_status": "NOT_RUN",
+  "software_baseline": "OPO SW v1.98.0 (690/690 offline tests PASS)",
+  "hardware_baseline": "OPO HW v0.8.88 (133 BOM lines, DEF-HW-076)",
+  "honesty_framing": "Base reasoning weights come from routed frontier/open-weight models; parity is driven by Omni's harness, native function calling, /effort max + /boost, swarm verification, and edit-test-debug loops (NOT training base weights from scratch).",
+  "candidate_results": [
+    {
+      "skill_name": "split-distributor-stock-audit",
+      "intended_action": "PROMOTE",
+      "actual_status": "PROMOTED",
+      "frontmatter_key_count": 5,
+      "allowlist_valid": true,
+      "markdown_valid": true,
+      "markdown_errors": [],
+      "body_tokens_est": 77,
+      "budget_cap_tokens": 5000,
+      "within_budget": true,
+      "exam_checks_passed": 4,
+      "exam_checks_total": 4,
+      "license": "Apache-2.0"
+    },
+    {
+      "skill_name": "catalog-50k-unified-sync",
+      "intended_action": "PROMOTE",
+      "actual_status": "PROMOTED",
+      "frontmatter_key_count": 5,
+      "allowlist_valid": true,
+      "markdown_valid": true,
+      "markdown_errors": [],
+      "body_tokens_est": 84,
+      "budget_cap_tokens": 5000,
+      "within_budget": true,
+      "exam_checks_passed": 4,
+      "exam_checks_total": 4,
+      "license": "Apache-2.0"
+    },
+    {
+      "skill_name": "bad-missing-desc-skill",
+      "intended_action": "QUARANTINE",
+      "actual_status": "QUARANTINED",
+      "frontmatter_key_count": 5,
+      "allowlist_valid": true,
+      "markdown_valid": false,
+      "markdown_errors": [
+        "description is required and must be a non-empty string"
+      ],
+      "body_tokens_est": 16,
+      "budget_cap_tokens": 5000,
+      "within_budget": true,
+      "exam_checks_passed": 3,
+      "exam_checks_total": 4,
+      "license": "Apache-2.0"
+    }
+  ],
+  "top5_suite_scores": [
+    {
+      "suite": "BFCL (tool-schema smoke)",
+      "v064": 1.0,
+      "v065": 1.0,
+      "official_live": "NOT_RUN"
+    },
+    {
+      "suite": "Terminal-Bench (smoke)",
+      "v064": 1.0,
+      "v065": 1.0,
+      "official_live": "NOT_RUN"
+    },
+    {
+      "suite": "SWE-bench Verified (smoke)",
+      "v064": 1.0,
+      "v065": 1.0,
+      "official_live": "NOT_RUN"
+    },
+    {
+      "suite": "Split-Stock & 50K Sync",
+      "v064": 0.67,
+      "v065": 1.0,
+      "official_live": "NOT_RUN"
+    },
+    {
+      "suite": "MMLU-Pro / LiveCode (smoke)",
+      "v064": 1.0,
+      "v065": 1.0,
+      "official_live": "NOT_RUN"
+    }
+  ]
+}

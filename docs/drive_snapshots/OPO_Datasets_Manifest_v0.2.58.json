@@ -1,0 +1,51 @@
+{
+  "manifest_version": "0.2.58",
+  "previous_version": "0.2.57",
+  "verified_date": "2026-12-24",
+  "total_verified_entries": 165,
+  "strict_permissive_only": true,
+  "new_entries": [
+    {
+      "id": "DS-162",
+      "repo": "open-quantum-safe/liboqs",
+      "license": "MIT",
+      "license_url": "https://github.com/open-quantum-safe/liboqs/blob/main/LICENSE.txt",
+      "source_url": "https://github.com/open-quantum-safe/liboqs",
+      "domain": "post_quantum_crypto_rag",
+      "recommended_use": "RAG technical corpus & qkd_hybrid.py reference (CNSA 2.0 alignment only; NOT FIPS 140-3/CMVP/NIAP cert)",
+      "omni_router_compat": "offline_rag",
+      "notes": "Contains select third-party modules with distinct permissive licenses documented in subfolders."
+    },
+    {
+      "id": "DS-163",
+      "repo": "huggingface/peft",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/huggingface/peft/blob/main/src/peft/__init__.py",
+      "source_url": "https://github.com/huggingface/peft",
+      "domain": "open_weight_lora_recipes",
+      "recommended_use": "Open-weight LoRA/QLoRA fine-tuning recipe (NOT training proprietary base weights from scratch)",
+      "omni_router_compat": "ollama_export"
+    },
+    {
+      "id": "DS-164",
+      "repo": "ShishirPatil/gorilla",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/ShishirPatil/gorilla/blob/main/LICENSE",
+      "source_url": "https://github.com/ShishirPatil/gorilla",
+      "domain": "bfcl_function_calling_evals",
+      "recommended_use": "BFCL eval harness & tool-call schema corpus for functions_engine.py & benchmarks_runner.py",
+      "omni_router_compat": "benchmarks_runner"
+    },
+    {
+      "id": "DS-165",
+      "repo": "unslothai/unsloth",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/unslothai/unsloth/blob/main/LICENSE",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "domain": "open_weight_distillation_lora",
+      "recommended_use": "Open-weight LoRA/distillation recipes (core Apache-2.0 package only; optional non-core modules excluded)",
+      "omni_router_compat": "ollama_export"
+    }
+  ],
+  "verifier": "6/6 PASS"
+}

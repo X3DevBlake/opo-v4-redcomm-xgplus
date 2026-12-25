@@ -1,3 +1,49 @@
+# OPO v4.0 & RedComm XG+ — Master Portal, Drive Catalog, Video Showcases & Omni v4 Agent
+
+> **Synced Dec 25, 2026** across all **4 Google Drive roots (`14,969` unique files)**, featuring the live **Cloud Run** web portals, **40 bundled 1080p product showcase MP4s**, **368 `New opo cad` plates**, **830 `Opo cad` thumbnails**, **29 interactive 3D `.glb` models**, **22 `OPO-EV-01` Concept ↔ `#0B2545` CAD plates**, **217 K–PhD McGraw-style textbook catalog**, and **Omni v4 Agent** (19 live tools + downloadable loopback bridge `opo_local_bridge.py`).
+
+## Live Hosted Portals (Google Cloud Run)
+
+- **OPO v4.0 Website:** https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html
+- **Omni v4 Agent:** https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html
+- **Local Device Bridge (`127.0.0.1`):** https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/opo_local_bridge.py
+
+## Google Drive Source Folders
+
+| Drive Root | Link | Folders | Files | GitHub Catalog |
+| --- | --- | ---: | ---: | --- |
+| **New opo cad** | [Open in Drive](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) | `110` | `2,427` | [`docs/NEW_OPO_CAD_CATALOG.md`](docs/NEW_OPO_CAD_CATALOG.md) · [`docs/EV01_MATCHED_SUITE.md`](docs/EV01_MATCHED_SUITE.md) |
+| **OPO product showcase** | [Open in Drive](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) | `0` | `97` | [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) (**40 MP4s bundled here!**) |
+| **OPO v4.0 & RedComm XG+ Master Binder** | [Open in Drive](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) | `428` | `7,530` | [`docs/DRIVE_FOLDERS_MASTER.md`](docs/DRIVE_FOLDERS_MASTER.md) · [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) · [`docs/drive_snapshots/`](docs/drive_snapshots/) |
+| **Opo cad** *(earlier root)* | [Open in Drive](https://drive.google.com/drive/folders/1kXEuSl5azoznswPt-IeTtFkXkr368X_2) | `339` | `4,915` | [`docs/FULL_DRIVE_INDEX.md`](docs/FULL_DRIVE_INDEX.md) · [`web/opo-website/assets/cad_thumbs/`](web/opo-website/assets/cad_thumbs/) |
+
+## Screenshots
+
+| OPO v4.0 Hero + Local Interactive 3D `.glb` | Omni v4 Agent (19 Tools + Memory) |
+| --- | --- |
+| ![OPO Website Hero with interactive 3D GLB](media/screenshots/opo_hero_3d_glb.png) | ![Omni v4 Agent Desktop UI](media/screenshots/omni_agent_desktop_memory.png) |
+
+| Omni v4 — Frontier Parity & RSI v0.65 | `OPO-DT-01` 3D VFX Avatar Ad |
+| --- | --- |
+| ![Omni Parity Matrix](media/screenshots/omni_agent_parity_matrix.png) | ![OPO-DT-01 VFX Hero Frame](media/screenshots/opo_dt01_vfx_hero.png) |
+
+## Repository Layout
+
+- **`web/opo-website/`** — Full OPO v4.0 portal (`40` local 1080p MP4s, `368` `New opo cad` plates, `830` `Opo cad` thumbs, `29` `.glb` 3D models, `22` `EV-01` plates, `22` Campus sheets, `9` device blueprints, vendored `model-viewer.min.js`, searchable `full_drive_index.json`). *(The 217 textbook PDFs stay hosted on Google Drive to keep git lean — every PDF links straight to Drive via `textbooks_manifest.json` and `docs/TEXTBOOKS_CATALOG.md`.)*
+- **`web/omni-agent/`** — Mobile-first Gemini-inspired **Omni v4 Agent** with breathing neon aura, `knowledge_corpus.json` (`148` TF-IDF chunks, `12` Drive Python engines, `5` built-in skills), **19 live executable tools** (incl. `open_browser`, `dom_inspect`, `dom_action`, `device_control`, `run_command`), multi-provider `omni_router` (Gemini, Groq, OpenRouter, OpenAI, NVIDIA NIM, Anthropic, Ollama), `/auto` autonomous planner, `/parity`, `/calc`, `/teach`, `/quiz`, persistent memory & `/learn`, and downloadable **`opo_local_bridge.py`** (`127.0.0.1:8787`, Bearer token, `--trust` / `--allow-exec`, dry-run default).
+- **`docs/`** — Master catalogs & Dec 25 Drive snapshots ([`DRIVE_FOLDERS_MASTER.md`](docs/DRIVE_FOLDERS_MASTER.md), [`NEW_OPO_CAD_CATALOG.md`](docs/NEW_OPO_CAD_CATALOG.md), [`VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md), [`TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md), [`EV01_MATCHED_SUITE.md`](docs/EV01_MATCHED_SUITE.md), [`FULL_DRIVE_INDEX.md`](docs/FULL_DRIVE_INDEX.md), [`SCREENSHOTS.md`](docs/SCREENSHOTS.md)).
+- **`media/screenshots/`** — Verified browser & showcase captures.
+- **`scripts/`** — [`sync_opo_drive.py`](scripts/sync_opo_drive.py) (automated Drive sync), [`deploy_server.js`](scripts/deploy_server.js) (zero-dep Cloud Run server with 257 Drive redirects).
+
+## Quick Disclaimers & Honesty Notes
+
+- **CNSA 2.0 / FIPS / ISO 26262 / FMVSS:** References denote **internal design alignment only** — **NOT** official FIPS 140-3, CMVP, NIAP, or regulatory type-approval certification.
+- **BioSim Wave 13:** **Non-clinical R&D concept only** — **NOT** medical advice, clinical approval, or FDA/IEC 60601 certification.
+- **Frontier Parity (`OPO_RSI_EVAL_SUITE_v0.65.json`):** Base LLM reasoning weights come from routed frontier/open-weight models; parity comes from Omni's harness, tool calling, RAG, browser/DOM, MCP skills, and local loopback bridge (**not** training proprietary base weights in the browser).
+- **Lean 4 / z3 / cvc5** are absent on the cloud VM; **217 textbook PDFs (`410 MB`)** remain linked directly to Google Drive.
+
+---
+
 # OPO v4.0 & RedComm XG+ Software Stack (`v1.4.0`)
 
 Zero-dependency, pure-Python stdlib-first CLI (`opo`) across **Windows, Linux, macOS, and Termux (Android ARM64)**.

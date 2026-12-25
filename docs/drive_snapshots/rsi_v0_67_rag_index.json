@@ -1,0 +1,15 @@
+{
+  "rag_version": "0.67",
+  "entries": [
+    {
+      "id": "RAG-HW-0891",
+      "topic": "PCF85063AT/AY replaces obsolete PCF85063AT/AAZ; DS3231SN#T&R TCXO; TPS62913RPUR low-noise buck",
+      "source_baseline": "OPO_HW_v0.8.91"
+    },
+    {
+      "id": "RAG-DS-0258",
+      "topic": "DS-162 liboqs (MIT), DS-163 peft (Apache-2.0), DS-164 gorilla (Apache-2.0), DS-165 unsloth (Apache-2.0 core)",
+      "source_baseline": "OPO_Datasets_v0.2.58"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "opo-omni-portal",
+  "version": "1.0.0",
+  "description": "OPO v4.0 & Omni Agent static hosting server with Drive redirects for large PDFs/1080p MP4s",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
