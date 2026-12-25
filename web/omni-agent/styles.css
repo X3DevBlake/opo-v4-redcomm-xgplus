@@ -873,14 +873,6 @@ a { color: var(--accent); }
 }
 .live-btn:hover { transform: scale(1.04); }
 
-.disclaimer {
-  font-size: 0.72rem;
-  color: var(--ink-muted);
-  text-align: center;
-  max-width: 720px;
-  padding: 0 8px;
-}
-
 /* Right HUD Drawer (Clean, Uncluttered Neuro-Expression + Plan + Swarm + Skynet) */
 .hud-panel {
   position: fixed;
@@ -1295,6 +1287,7 @@ dialog.live-modal::backdrop { background: rgba(0, 0, 0, 0.72); backdrop-filter: 
 .space-motion-btn {
   width: 32px;
   height: 32px;
+  min-width: 32px;
   border-radius: 50%;
   padding: 0;
   display: grid;
@@ -1399,10 +1392,6 @@ dialog.live-modal::backdrop { background: rgba(0, 0, 0, 0.72); backdrop-filter: 
   background: light-dark(rgba(255,255,255,0.65), rgba(255,255,255,0.04));
   border-color: light-dark(rgba(0,0,0,0.06), rgba(255,255,255,0.08));
 }
-.disclaimer {
-  font-size: 0.68rem;
-  opacity: 0.72;
-}
 
 /* Prevent wide markdown tables from overflowing mobile screens */
 .chat-scroll table {
@@ -1412,15 +1401,219 @@ dialog.live-modal::backdrop { background: rgba(0, 0, 0, 0.72); backdrop-filter: 
   -webkit-overflow-scrolling: touch;
 }
 
+/* Artifacts Button + Count Badge */
+.artifacts-btn {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border: 1px solid light-dark(rgba(0,0,0,0.12), rgba(255,255,255,0.14));
+  background: light-dark(rgba(255,255,255,0.6), rgba(255,255,255,0.06));
+  color: var(--ink-secondary);
+}
+.artifacts-btn:hover { color: var(--ink); border-color: rgba(155, 114, 203, 0.55); }
+.art-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #4285F4, #9B72CB);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+
+/* Inline Studio Generative Cards */
+.studio-card {
+  margin-top: 10px;
+  border-radius: 18px;
+  border: 1px solid rgba(66, 133, 244, 0.34);
+  background: light-dark(rgba(248, 250, 253, 0.94), rgba(8, 15, 30, 0.88));
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+  max-width: 720px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+.studio-card-media {
+  position: relative;
+  background: #060D1E;
+}
+.studio-card-media iframe {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  display: block;
+  background: #FFFFFF;
+}
+.studio-card-media img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  display: block;
+  background: #040B1A;
+}
+.studio-card-media video {
+  width: 100%;
+  max-height: 360px;
+  display: block;
+  background: #000000;
+}
+.studio-card-foot {
+  padding: 10px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+}
+.studio-badge {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.16);
+  color: #7DD3FC;
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  margin-left: 6px;
+}
+.studio-badge.live {
+  background: rgba(52, 168, 83, 0.18);
+  color: #81C995;
+  border-color: rgba(52, 168, 83, 0.42);
+}
+.studio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Artifacts Library Modal */
+dialog.artifacts-modal {
+  width: min(980px, 95vw);
+  max-width: 95vw;
+  height: min(82vh, 720px);
+  padding: 18px;
+}
+.artifacts-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 14px;
+}
+.artifacts-list {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 4px;
+}
+.art-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-card);
+}
+.art-row.active {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+.art-select {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 6px 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.art-select strong { font-size: 0.82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.art-select small { font-family: var(--font-mono); font-size: 0.65rem; color: var(--ink-muted); }
+.artifacts-preview-pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  gap: 10px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-card);
+  padding: 12px;
+  overflow: hidden;
+}
+.art-preview-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.art-iframe {
+  flex: 1;
+  width: 100%;
+  min-height: 280px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #FFFFFF;
+}
+.art-img, .art-vid {
+  max-width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #040B1A;
+  margin: auto;
+}
+.art-code {
+  flex: 1;
+  margin: 0;
+  overflow: auto;
+  background: #0A101E;
+  color: #E2E8F0;
+  padding: 12px;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+.art-empty {
+  padding: 18px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
 @media (max-width: 720px) {
+  .topbar { padding: 0 8px; gap: 4px; }
+  .topbar-left { gap: 4px; }
+  .topbar-right { gap: 5px; flex-shrink: 0; }
+  #mobile-menu-btn { width: 34px; height: 34px; min-width: 34px; }
   .brand-model { display: none; }
+  .brand-word { font-size: 1rem; }
+  .model-trigger { padding: 4px 6px; gap: 5px; }
   .venus-orb-btn, .venus-orb-btn canvas { width: 34px; height: 34px; }
-  .neuro-pill { padding: 4px 9px; font-size: 0.72rem; }
-  .topbar-right { gap: 6px; }
+  .neuro-pill { padding: 0 9px; min-height: 32px; font-size: 0.72rem; }
+  .avatar-btn { width: 32px; height: 32px; min-width: 32px; flex-shrink: 0; }
+  .artifacts-grid { grid-template-columns: 1fr; grid-template-rows: 170px minmax(0, 1fr); }
+  .studio-card-media iframe { height: 240px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .live-orb { animation-duration: 18s; }
 }
+
 
 

@@ -10,6 +10,7 @@
 
   const DATA = window.OMNI_DATA;
   const ENG = window.OMNI_ENGINES;
+  const STUDIO = window.OMNI_STUDIO;
   const STORE_KEY = "omni_agent_state_v3";
   const LEGACY_KEY = "omni_agent_state_v2";
   const EFFORTS = ["low", "medium", "high", "max"];
@@ -591,6 +592,9 @@
     });
   }
   registerAllTools();
+  try {
+    (STUDIO?.loadCustomTools?.() || []).forEach((td) => STUDIO.registerCustomToolOnEngine(fnEngine, td));
+  } catch {}
 
   /* Helpers for multi-provider router */
   function getActiveModelObj() {
@@ -918,12 +922,18 @@
     });
 
     const gemList = $("#gem-list");
+    const customGemRows = state.customSkills.map((s) =>
+      `<button class="nav-item" type="button" data-gem-prompt="${esc(`/skills`)}">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:#2DD4BF;" aria-hidden="true"><path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/></svg>
+        <span class="truncate">${esc(s.name)}</span>
+      </button>`
+    ).join("");
     gemList.innerHTML = DATA.gems.map((g) =>
       `<button class="nav-item" type="button" data-gem-prompt="${esc(g.prompt)}">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent);" aria-hidden="true"><path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/></svg>
         <span class="truncate">${esc(g.name)}</span>
       </button>`
-    ).join("");
+    ).join("") + customGemRows;
     gemList.querySelectorAll("[data-gem-prompt]").forEach((btn) => {
       btn.addEventListener("click", () => { closeMobileSidebar(); sendPrompt(btn.dataset.gemPrompt); });
     });
@@ -990,9 +1000,90 @@
         </div>
       </div>`;
     }
+    if (w.type === "artifact_site") {
+      const art = STUDIO.getArtifact(w.artId);
+      if (!art) return `<div class="studio-card"><div class="studio-card-foot"><span>Artifact expired or deleted (${esc(w.title)}).</span></div></div>`;
+      return `<div class="studio-card">
+        <div class="studio-card-media">
+          <iframe sandbox="allow-scripts" srcdoc="${esc(art.content)}" title="${esc(art.title)}"></iframe>
+        </div>
+        <div class="studio-card-foot">
+          <div><strong>${esc(art.title)}</strong><span class="studio-badge${art.liveGenerated ? " live" : ""}">${art.liveGenerated ? "LIVE LLM" : "LOCAL"}</span></div>
+          <div class="studio-actions">
+            <button class="hud-mini-btn" type="button" data-art-open="${esc(art.id)}">Fullscreen</button>
+            <button class="hud-mini-btn" type="button" data-art-dl="${esc(art.id)}">Download .html</button>
+            <button class="hud-mini-btn" type="button" data-art-lib="1">Artifacts</button>
+          </div>
+        </div>
+      </div>`;
+    }
+    if (w.type === "generated_image") {
+      const art = STUDIO.getArtifact(w.artId);
+      const url = STUDIO.getArtifactMediaUrl(art);
+      if (!art || !url) return "";
+      return `<div class="studio-card">
+        <div class="studio-card-media"><img src="${esc(url)}" alt="${esc(art.title)}" /></div>
+        <div class="studio-card-foot">
+          <div><strong>${esc(art.title)}</strong><span class="studio-badge${art.liveGenerated ? " live" : ""}">${art.liveGenerated ? "NANO BANANA 2.1" : "LOCAL WIREFRAME"}</span></div>
+          <div class="studio-actions">
+            <button class="hud-mini-btn" type="button" data-art-open="${esc(art.id)}">Open</button>
+            <button class="hud-mini-btn" type="button" data-art-dl="${esc(art.id)}">Download</button>
+            <button class="hud-mini-btn" type="button" data-art-lib="1">Artifacts</button>
+          </div>
+        </div>
+      </div>`;
+    }
+    if (w.type === "generated_video") {
+      const art = STUDIO.getArtifact(w.artId);
+      const url = STUDIO.getArtifactMediaUrl(art);
+      if (!art) return "";
+      const media = url
+        ? `<video src="${esc(url)}" controls playsinline></video>`
+        : `<iframe sandbox="allow-scripts" srcdoc="${esc(art.content)}" title="${esc(art.title)}"></iframe>`;
+      return `<div class="studio-card">
+        <div class="studio-card-media">${media}</div>
+        <div class="studio-card-foot">
+          <div><strong>${esc(art.title)}</strong><span class="studio-badge${art.liveGenerated ? " live" : ""}">${art.liveGenerated ? "OMNI 1.2 FLASH" : "LOCAL STORYBOARD"}</span></div>
+          <div class="studio-actions">
+            <button class="hud-mini-btn" type="button" data-art-dl="${esc(art.id)}">Download</button>
+            <button class="hud-mini-btn" type="button" data-art-lib="1">Artifacts</button>
+          </div>
+        </div>
+      </div>`;
+    }
+    if (w.type === "design_system") {
+      const svgArt = STUDIO.getArtifact(w.svgId);
+      const url = STUDIO.getArtifactMediaUrl(svgArt);
+      return `<div class="studio-card">
+        ${url ? `<div class="studio-card-media"><img src="${esc(url)}" alt="${esc(w.title)}" /></div>` : ""}
+        <div class="studio-card-foot">
+          <div><strong>${esc(w.title)}</strong><span class="studio-badge">DESIGN KIT</span></div>
+          <div class="studio-actions">
+            <button class="hud-mini-btn" type="button" data-art-dl="${esc(w.cssId)}">tokens.css</button>
+            ${svgArt ? `<button class="hud-mini-btn" type="button" data-art-dl="${esc(w.svgId)}">Kit SVG</button>` : ""}
+            <button class="hud-mini-btn" type="button" data-art-lib="1">Artifacts</button>
+          </div>
+        </div>
+      </div>`;
+    }
+    if (w.type === "skill_catalog") {
+      const installed = new Set(state.customSkills.map((s) => s.name));
+      return `<div class="studio-card" style="padding:12px 14px;display:flex;flex-direction:column;gap:8px;">
+        ${STUDIO.SKILL_CATALOG.map((sk) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--border-subtle);">
+          <div style="min-width:0;font-size:0.8rem;"><strong><code>${esc(sk.name)}</code></strong><div style="color:var(--ink-muted);font-size:0.74rem;">${esc(sk.description)}</div></div>
+          <button class="hud-mini-btn" type="button" data-install-preset="${esc(sk.name)}"${installed.has(sk.name) ? " disabled" : ""}>${installed.has(sk.name) ? "Installed" : "Install"}</button>
+        </div>`).join("")}
+      </div>`;
+    }
+    if (w.type === "rsi_report" && Array.isArray(w.suggestions) && w.suggestions.length) {
+      return `<div class="studio-card" style="padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+        <span style="font-size:0.76rem;color:var(--ink-muted);width:100%;">Proposed self-improvements (click to apply):</span>
+        ${w.suggestions.map((sg) => `<button class="hud-mini-btn" type="button" data-save-rsi="${esc(sg.name)}||${esc(sg.desc)}">+ ${esc(sg.name)}</button>`).join("")}
+      </div>`;
+    }
     if (w.type === "connect_cta") {
       return `<div class="gen-card" style="padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
-        <div style="font-size:0.8rem;color:var(--ink-secondary);"><strong style="color:var(--ink);">Unlock full open-ended chat</strong><br>Connect a free Gemini, Groq, or OpenRouter key (stored locally in your browser).</div>
+        <div style="font-size:0.8rem;color:var(--ink-secondary);"><strong style="color:var(--ink);">Unlock live Gemini Studio &amp; open chat</strong><br>Add a key in Settings for Nano Banana 2.1 images, Omni 1.2 Flash video, Google Search grounding &amp; full LLM chat.</div>
         <button class="hud-mini-btn" type="button" data-open-settings="gemini" style="padding:7px 14px;font-weight:600;background:var(--accent);color:#fff;border:none;border-radius:999px;cursor:pointer;">Connect Live AI</button>
       </div>`;
     }
@@ -1010,7 +1101,7 @@
             <object class="neuro-hero-svg" type="image/svg+xml" data="assets/neural_thinking.svg" aria-label="Omni Neuro-Expression Core"></object>
           </div>
           <h1>Hello, Blake</h1>
-          <p class="welcome-sub">Talk naturally, run 14 live tools, search 136 Drive RAG chunks &amp; 14,969 files, learn/save memories, or connect a free Gemini/Groq/OpenRouter key for full LLM chat.</p>
+          <p class="welcome-sub">Build websites, create images &amp; video, design kits, search Google, save Artifacts, install skills, or run OPO engineering tools.</p>
           <div class="starter-grid">
             ${DATA.starters.map((s) =>
               `<button class="starter-chip" type="button" data-starter="${esc(s.text)}">
@@ -1083,9 +1174,258 @@
     container.querySelectorAll("[data-open-settings]").forEach((btn) => {
       btn.addEventListener("click", () => openSettingsFor(btn.dataset.openSettings));
     });
+    container.querySelectorAll("[data-art-open]").forEach((btn) => {
+      btn.addEventListener("click", () => STUDIO.openArtifactInTab(btn.dataset.artOpen));
+    });
+    container.querySelectorAll("[data-art-dl]").forEach((btn) => {
+      btn.addEventListener("click", () => STUDIO.downloadArtifact(btn.dataset.artDl));
+    });
+    container.querySelectorAll("[data-art-lib]").forEach((btn) => {
+      btn.addEventListener("click", () => STUDIO.openArtifactsModal());
+    });
+    container.querySelectorAll("[data-install-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sk = STUDIO.SKILL_CATALOG.find((x) => x.name === btn.dataset.installPreset);
+        if (!sk || state.customSkills.some((c) => c.name === sk.name)) return;
+        state.customSkills.push({ name: sk.name, description: sk.description, body: sk.body });
+        renderHudMemory(); renderSidebar(); saveState();
+        btn.textContent = "Installed"; btn.disabled = true;
+      });
+    });
+    container.querySelectorAll("[data-save-rsi]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const [name, desc] = btn.dataset.saveRsi.split("||");
+        if (name === "omni-live-router") { openSettingsFor("gemini"); return; }
+        const preset = STUDIO.SKILL_CATALOG.find((x) => x.name === name);
+        if (preset && !state.customSkills.some((c) => c.name === preset.name)) {
+          state.customSkills.push({ name: preset.name, description: preset.description, body: preset.body });
+        } else if (!state.memories.some((m) => m.text.includes(name))) {
+          state.memories.push({ text: `[RSI] ${name}: ${desc}`, ts: Date.now() });
+        }
+        renderHudMemory(); renderSidebar(); saveState();
+        btn.textContent = "Applied ✓"; btn.disabled = true;
+      });
+    });
 
     const scroll = $("#chat-scroll");
     scroll.scrollTop = scroll.scrollHeight;
+  }
+
+  const STUDIO_CMD_RE = /^(?:\/(?:image|img|video|vid|build|site|webpage|website|design|web|google|artifact|artifacts|install-skill|install-tool|custom-tools|rsi)\b)/i;
+
+  function isStudioCommand(raw) {
+    return STUDIO_CMD_RE.test(String(raw || "").trim());
+  }
+
+  async function runStudioCommand(rawPrompt, onStatus) {
+    await corpusReady;
+    const text = String(rawPrompt || "").trim();
+    const low = text.toLowerCase();
+    const gemKey = getProviderKey("gemini");
+    const activeObj = getActiveModelObj();
+    const liveBackend = activeObj.backend !== "offline" && (activeObj.backend === "ollama" || !!getProviderKey(activeObj.backend)) ? activeObj.backend : "offline";
+    const thoughts = [`Omni Studio (${STUDIO.listArtifacts().length} saved artifacts, geminiKey=${gemKey ? "set" : "none"})`];
+
+    // /artifacts
+    if (/^\/artifacts?\b/i.test(low)) {
+      STUDIO.openArtifactsModal();
+      const arts = STUDIO.listArtifacts();
+      return {
+        stage: "reading", focus: `Artifacts Library (${arts.length})`,
+        thoughts, plan: ["Load omni_artifacts_v1", "Open Artifacts preview modal"],
+        text: arts.length
+          ? `Opened your **Saved Artifacts Library** (**${arts.length}** item${arts.length === 1 ? "" : "s"}).\n\n` + arts.slice(0, 8).map((a) => `- **${a.title}** (\`${a.kind}\`, ${a.liveGenerated ? "LIVE" : "LOCAL"})`).join("\n")
+          : "Your **Artifacts Library** is empty. Try `/build a robotics landing page`, `/image photonic core`, `/video orbital launch`, or `/design neon SaaS kit`."
+      };
+    }
+
+    // /image <prompt>
+    if (/^\/(?:image|img)\b/i.test(low)) {
+      const prompt = text.replace(/^\/(?:image|img)\s*/i, "").trim() || "Futuristic Prussian-navy photonic quantum computer core with breathing cyan neon";
+      onStatus?.(gemKey ? "Generating image via Nano Banana 2.1…" : "Rendering local concept wireframe PNG…");
+      const r = await STUDIO.generateImage(prompt, gemKey);
+      return {
+        stage: "acting", focus: r.live ? "Nano Banana 2.1 image created" : "Local wireframe PNG saved",
+        thoughts: [...thoughts, r.live ? `Model: ${r.model}` : `Fallback: ${r.fallbackReason}`],
+        plan: [r.live ? "Call Gemini Nano Banana 2.1" : "Render 1024×600 Canvas wireframe", "Save PNG to Artifacts"],
+        text: r.live
+          ? `Created image via **${r.model}** and saved to **Artifacts** (**${r.artifact.title}**).`
+          : `Created a local **1024×600 PNG concept wireframe** and saved it to **Artifacts** (**${r.artifact.title}**).\n\n*Reason live generation didn't run: ${r.fallbackReason}. Add a Gemini key in **Settings & API** to generate photorealistic images with **Nano Banana 2.1**.*`,
+        widget: { type: "generated_image", artId: r.artifact.id, title: r.artifact.title }
+      };
+    }
+
+    // /video <prompt>
+    if (/^\/(?:video|vid)\b/i.test(low)) {
+      const prompt = text.replace(/^\/(?:video|vid)\s*/i, "").trim() || "Spacecraft gliding past ringed Saturn toward Venus";
+      const r = await STUDIO.generateVideo(prompt, gemKey, onStatus);
+      return {
+        stage: "acting", focus: r.live ? "Omni 1.2 Flash MP4 created" : "Local storyboard clip saved",
+        thoughts: [...thoughts, r.live ? `Model: ${r.model}` : `Fallback: ${r.fallbackReason}`],
+        plan: [r.live ? "Call Gemini Omni 1.2 Flash" : "Render animated Canvas/WebM clip", "Save clip to Artifacts"],
+        text: r.live
+          ? `Generated video via **${r.model}** and saved to **Artifacts** (**${r.artifact.title}**).`
+          : `Rendered a **local animated storyboard clip** (${r.mime}) and saved it to **Artifacts** (**${r.artifact.title}**).\n\n*Reason live MP4 didn't run: ${r.fallbackReason}. Add a Gemini key in **Settings & API** for **Gemini Omni 1.2 Flash** video + audio.*`,
+        widget: { type: "generated_video", artId: r.artifact.id, title: r.artifact.title }
+      };
+    }
+
+    // /build <prompt> | /site <prompt>
+    if (/^\/(?:build|site|webpage|website)\b/i.test(low)) {
+      const prompt = text.replace(/^\/(?:build|site|webpage|website)\s*/i, "").trim() || "Sleek modern robotics lab landing page with interactive specs";
+      onStatus?.(liveBackend !== "offline" ? `Building website with ${liveBackend}…` : "Building responsive HTML5/CSS/JS site…");
+      const callTextLLM = async (sysAndBrief) => {
+        const hist = [{ role: "user", text: sysAndBrief }];
+        const res = liveBackend === "gemini"
+          ? await callLiveGemini(hist)
+          : liveBackend === "anthropic"
+            ? await callAnthropic(hist)
+            : await callOpenAICompat(liveBackend, hist);
+        return res.text || "";
+      };
+      const r = await STUDIO.buildWebsite(prompt, liveBackend, callTextLLM);
+      return {
+        stage: "acting", focus: `Built site: ${r.artifact.title}`,
+        thoughts: [...thoughts, `Generator: ${r.modelNote}`],
+        plan: ["Design responsive layout", "Compile single-file HTML5/CSS/JS", "Save to Artifacts & mount sandboxed preview"],
+        text: `Built **${r.artifact.title}** (*${r.modelNote}*) and saved it to your **Artifacts Library**.\n\nUse **Fullscreen** or **Download .html** below to open or deploy it anywhere.`,
+        widget: { type: "artifact_site", artId: r.artifact.id, title: r.artifact.title }
+      };
+    }
+
+    // /design <prompt>
+    if (/^\/design\b/i.test(low)) {
+      const prompt = text.replace(/^\/design\s*/i, "").trim() || "Minimal neural dashboard with neon accents";
+      const r = STUDIO.generateDesignSystem(prompt);
+      return {
+        stage: "acting", focus: `Design Kit: ${r.pal.name}`,
+        thoughts: [...thoughts, `Saved tokens.css + SVG kit (${r.pal.name})`],
+        plan: ["Pick color ramp & type scale", "Emit tokens.css", "Render SVG design kit wireframe"],
+        text: `Generated the **${r.pal.name}** Design System (**2 Artifacts saved**): \`${r.artCss.filename}\` & \`${r.artSvg.filename}\`.\n\n\`\`\`css\n${r.tokensCss}\n\`\`\``,
+        widget: { type: "design_system", title: r.pal.name, cssId: r.artCss.id, svgId: r.artSvg.id }
+      };
+    }
+
+    // /web <query> | /google <query>
+    if (/^\/(?:web|google)\b/i.test(low)) {
+      const q = text.replace(/^\/(?:web|google)\s*/i, "").trim();
+      if (!q) return { stage: "reading", focus: "Google Search usage", thoughts, plan: ["Show syntax"], text: "Usage: `/web <query>` — e.g. `/web latest NIST CNSA 2.0 guidance`." };
+      onStatus?.(gemKey ? "Searching Google via Gemini 4 Hydrogen…" : "Searching local Drive RAG + preparing Google link…");
+      const r = await STUDIO.googleSearchGround(q, gemKey);
+      if (r.live) {
+        const cites = r.citations.length ? "\n\n### Sources\n" + r.citations.map((c) => `- [${c.title}](${c.url})`).join("\n") : "";
+        return {
+          stage: "reading", focus: `Google Search: ${q.slice(0, 24)}`,
+          thoughts: [...thoughts, `Grounded via ${r.model} (${r.citations.length} citations)`],
+          plan: ["Run google_search tool", "Synthesize grounded answer", "Attach source citations"],
+          text: `${r.answer}${cites}`
+        };
+      }
+      const ragR = await fnEngine.dispatchOne({ name: "search_rag", arguments: { query: q, top_k: 3 } });
+      const hits = ragR.result?.hits || [];
+      const localBlock = hits.length
+        ? "\n\n### Local Drive RAG Matches\n" + hits.map((h) => `- **${h.title}**: ${h.snippet.slice(0, 160)}`).join("\n")
+        : "";
+      return {
+        stage: "reading", focus: "Offline search + live link",
+        thoughts: [...thoughts, `Fallback: ${r.error}`],
+        plan: ["Check Gemini key", "Query local RAG", "Return 1-click Google Search link"],
+        text: `### Search: \`${q}\`\n\nLive in-chat **Google Search grounding** requires a Gemini key in **Settings & API** (*${r.error}*).\n\n- **Open live results:** [Search Google for "${q}"](${r.searchUrl})${localBlock}`,
+        widget: { type: "connect_cta" }
+      };
+    }
+
+    // /install-skill [catalog | name | desc | body]
+    if (/^\/install-skill\b/i.test(low)) {
+      const arg = text.replace(/^\/install-skill\s*/i, "").trim();
+      if (!arg || /^catalog$/i.test(arg)) {
+        return {
+          stage: "planning", focus: "Skill Catalog",
+          thoughts, plan: ["Display 1-click installable SKILL.md presets"],
+          text: "### Install Skills (1-Click Catalog)\n\nClick **Install** on any skill below, or create your own with:\n`/install-skill my-skill | short description | instructions`",
+          widget: { type: "skill_catalog" }
+        };
+      }
+      const parts = arg.split("|").map((x) => x.trim());
+      const name = (parts[0] || "custom-skill").toLowerCase().replace(/[^a-z0-9-_]+/g, "-");
+      const description = parts[1] || arg.slice(0, 90);
+      const body = parts.slice(2).join(" — ") || description;
+      if (!state.customSkills.some((s) => s.name === name)) {
+        state.customSkills.push({ name, description, body });
+      }
+      renderHudMemory(); renderSidebar(); saveState();
+      return {
+        stage: "done", focus: `Installed skill: ${name}`,
+        thoughts: [...thoughts, `Saved SKILL.md: ${name}`],
+        plan: ["Validate name & frontmatter", "Persist to localStorage", "Refresh sidebar & HUD"],
+        text: `Installed skill **\`${name}\`** into your sidebar **Gems & Skills** and LLM system prompt.\n\n\`\`\`markdown\n---\nname: ${name}\ndescription: ${description}\n---\n${body}\n\`\`\``
+      };
+    }
+
+    // /install-tool <name> | <url|template> | <description> | <value>
+    if (/^\/install-tool\b/i.test(low)) {
+      const arg = text.replace(/^\/install-tool\s*/i, "").trim();
+      const parts = arg.split("|").map((x) => x.trim());
+      if (parts.length < 4) {
+        return {
+          stage: "planning", focus: "Custom Tool Installer",
+          thoughts, plan: ["Show declarative tool syntax (no eval)"],
+          text: "### Install Safe Custom Tool *(No `eval()`)*\n\nSyntax: `/install-tool <name> | <url|template> | <description> | <value with {{input}}>`\n\nExample:\n`/install-tool gh_search | url | Search GitHub repos | https://github.com/search?q={{input}}`"
+        };
+      }
+      const [rawName, rawKind, description, value] = parts;
+      const kind = rawKind.toLowerCase() === "url" ? "url" : "template";
+      const toolDef = { name: rawName, kind, description, value };
+      const regName = STUDIO.registerCustomToolOnEngine(fnEngine, toolDef);
+      const existing = STUDIO.loadCustomTools().filter((x) => x.name !== rawName);
+      existing.push(toolDef);
+      STUDIO.saveCustomTools(existing);
+      const tlEl = $("#iso-manifold");
+      if (tlEl) tlEl.textContent = `${fnEngine.listSpecs().length} tools`;
+      return {
+        stage: "done", focus: `Installed tool: ${regName}`,
+        thoughts: [...thoughts, `Registered safe ${kind} tool ${regName}`],
+        plan: ["Validate declarative schema", "Register on FunctionsEngine", "Persist to localStorage"],
+        text: `Installed safe declarative tool **\`${regName}\`** (*${kind}*). Total tools now: **${fnEngine.listSpecs().length}**.`
+      };
+    }
+
+    if (/^\/custom-tools\b/i.test(low)) {
+      const list = STUDIO.loadCustomTools();
+      return {
+        stage: "reading", focus: `Custom tools (${list.length})`,
+        thoughts, plan: ["List persisted declarative tools"],
+        text: list.length
+          ? "### Installed Custom Tools\n\n" + list.map((t) => `- **\`${t.name}\`** (*${t.kind}*): ${t.description}`).join("\n")
+          : "No custom tools installed yet. Try `/install-tool gh_search | url | Search GitHub | https://github.com/search?q={{input}}`."
+      };
+    }
+
+    // /rsi
+    if (/^\/rsi\b/i.test(low)) {
+      const audit = STUDIO.runRsiAudit({
+        toolCount: fnEngine.listSpecs().length,
+        ragChunks: rag.chunks.length,
+        builtinSkills: rag.skills.length,
+        customSkills: state.customSkills,
+        memories: state.memories,
+        tier1Count: DATA.skynetTier1Blocked.length,
+        slhRule: DATA.pqcRules["slh-dsa"],
+        hasLiveKey: liveBackend !== "offline",
+        activeBackend: liveBackend,
+        bridgeConnected: state.bridgeConnected
+      });
+      const rows = audit.checks.map((c) => `| ${c.ok ? "✅" : "⚠️"} | **${c.name}** | ${c.detail} |`).join("\n");
+      return {
+        stage: "verifying", focus: `RSI Audit: ${audit.score}/${audit.total} (${audit.pct}%)`,
+        thoughts: [...thoughts, `Deterministic audit scored ${audit.score}/${audit.total}`],
+        plan: ["Evaluate tool/skill/safety health", "Check CNSA 2.0 & live readiness", "Propose improvements"],
+        text: `## Memory & RSI Self-Audit (**${audit.score}/${audit.total}** · ${audit.pct}%)\n\n| Status | Check | Detail |\n| :-: | :--- | :--- |\n${rows}\n\n*Anchored to \`OPO_RSI_EVAL_SUITE_v0.65.json\` rules. Changes require your click to persist.*`,
+        widget: { type: "rsi_report", suggestions: audit.suggestions }
+      };
+    }
+
+    return null;
   }
 
   /* Smart Zero-Key Local Omni Engine — Conversational + Real Tools + TF-IDF RAG + Memory + Learning */
@@ -1114,6 +1454,12 @@
       };
     }
 
+    // 0. Omni Studio commands (/build, /image, /video, /design, /web, /artifacts, /install-skill, /install-tool, /rsi)
+    if (isStudioCommand(text)) {
+      const sRes = await runStudioCommand(text);
+      if (sRes) return sRes;
+    }
+
     // 1. Active quiz answer check
     if (state.activeQuiz && /^(answer|show answer|reveal|idk|don'?t know|pass|\?)$/i.test(t)) {
       const qz = state.activeQuiz;
@@ -1130,7 +1476,7 @@
       const memNote = state.memories.length ? ` I still remember ${state.memories.length} note${state.memories.length === 1 ? "" : "s"} you taught me.` : "";
       const active = getActiveModelObj();
       const liveHint = active.backend === "offline"
-        ? " I'm on **Local Engine** right now — we can run **19 real tools**, search your **14,969 Drive files**, solve math, run RedComm/QKD/BFT sims, study your **217 textbooks**, or connect a free **Gemini / Groq / OpenRouter** key in Settings for open-ended conversation."
+        ? ` We can run **${fnEngine.listSpecs().length} executable tools**, build **HTML5 websites (\`/build\`)**, create **images (\`/image\`) & video (\`/video\`)**, generate **design kits (\`/design\`)**, save **Artifacts**, install skills, search **${rag.chunks.length} Drive RAG chunks**, or connect a Gemini key in Settings for live media + Google Search grounding.`
         : "";
       return {
         stage: "done", focus: "Conversational reply",
@@ -1145,10 +1491,10 @@
       const specs = fnEngine.listSpecs();
       const rows = specs.map((s) => `| \`${s.name}\` | ${s.description.slice(0, 78)}${s.description.length > 78 ? "…" : ""} |`).join("\n");
       return {
-        stage: "verifying", focus: "Listing 14 executable tools",
+        stage: "verifying", focus: `Listing ${specs.length} executable tools`,
         thoughts: [...thoughts, "Called FunctionsEngine.listSpecs()"],
         plan: ["Inspect registered functions", "Summarize capabilities"],
-        text: `I'm **Omni** — built from your Drive's \`omni_router_v1.2.0.py\`, \`functions_engine.py\`, \`tools_engine_v0.7.0.py\`, \`rag_index.py\`, \`skills_loader.py\`, and \`swarm_engine.py\`.\n\n### 19 Live Executable Functions\n\n| Function | What it does |\n| --- | --- |\n${rows}\n\n### Try chatting naturally or using slash tools\n- **Math:** \`/calc (252 / 148) * 60\` or \`sqrt(144) * 3.14\`\n- **Learning & Memory:** *"Remember that my favorite UAV margin is 20%"* · \`/learn my-skill | short desc | body\` · \`/skills\`\n- **Drive Search:** \`/search mcp skills\` (TF-IDF docs) · \`/find phn-07\` (all 14,969 Drive files)\n- **Tutoring:** \`/teach post-quantum cryptography\` · \`/quiz\`\n- **Sims:** \`/failover\`, \`/qkd\`, \`/bft 2\`, \`/kvcache 100\`, \`/pqc check ML-DSA-87\`\n- **Full open-ended AI chat:** Tap **Connect Live AI** below (free key from Google AI Studio, Groq, or OpenRouter) and the model calls these exact 14 tools automatically!`,
+        text: `I'm **Omni** — Gemini-style Studio + OPO v4.0 agent harness.\n\n### Studio Commands (Gemini-Class Workflows)\n- **Websites:** \`/build <prompt>\` — responsive single-file HTML5/CSS/JS site with live preview & download\n- **Images:** \`/image <prompt>\` — live Nano Banana 2.1 (with Gemini key) or local 1024×600 PNG wireframe\n- **Video:** \`/video <prompt>\` — live Gemini Omni 1.2 Flash MP4 (with key) or local WebM storyboard clip\n- **Design:** \`/design <prompt>\` — palette, \`tokens.css\`, and SVG wireframe kit\n- **Search:** \`/web <query>\` — live Gemini Google Search grounding (with key) or Drive RAG + Search link\n- **Artifacts:** \`/artifacts\` — persistent saved gallery with preview & download\n- **Skills & Tools:** \`/install-skill catalog\`, \`/install-tool name | url|template | desc | value\`, \`/custom-tools\`\n- **Memory & RSI:** *"Remember that ..."*, \`/learn\`, \`/memory\`, \`/rsi\`\n\n### ${specs.length} Registered Executable Functions\n\n| Function | What it does |\n| --- | --- |\n${rows}`,
         widget: { type: "connect_cta" }
       };
     }
@@ -1459,7 +1805,7 @@
       const books = tbRes.result?.sample || [];
       const hitBlock = hits.length
         ? hits.map((h) => `- **${h.title}** (*${h.category}*): ${h.snippet}`).join("\n")
-        : `- No direct chunk matched *"${topic}"* in the local 136-chunk OPO corpus.`;
+        : `- No direct chunk matched *"${topic}"* in the local ${rag.chunks.length}-chunk OPO corpus.`;
       const bookBlock = books.length
         ? `\n\n### Related Academy Textbooks\n` + books.map((b) => `- [${b.title}](${b.driveUrl}) (${b.level} · ${b.edition})`).join("\n")
         : "";
@@ -1597,8 +1943,8 @@
       return {
         stage: "reading", focus: `Retrieved ${hits.length} Drive RAG chunks`,
         thoughts: [...thoughts, `Top TF-IDF match: "${hits[0].title}" (score ${hits[0].score})`],
-        plan: ["Tokenize & rank 136 chunks", "Surface grounded excerpts", "Offer follow-up"],
-        text: `Here's what I found in your OPO Drive knowledge base for **"${effectiveQuery}"**:\n\n${body}\n\n*Tip: Try \`/find ${effectiveQuery.split(/\s+/)[0]}\` for raw Drive files, \`/teach ${effectiveQuery}\` for textbooks, or connect a free Live AI key for natural back-and-forth conversation!*`,
+        plan: [`Tokenize & rank ${rag.chunks.length} chunks`, "Surface grounded excerpts", "Offer follow-up"],
+        text: `Here's what I found in your OPO Drive knowledge base for **"${effectiveQuery}"**:\n\n${body}\n\n*Tip: Try \`/find ${effectiveQuery.split(/\s+/)[0]}\` for raw Drive files, \`/web ${effectiveQuery}\` for Google Search, or connect a Gemini key for natural chat!*`,
         widget: null
       };
     }
@@ -1609,7 +1955,7 @@
       stage: "thinking", focus: "Open-ended chat needs Live LLM",
       thoughts: [...thoughts, "Query outside deterministic tools & low TF-IDF corpus match"],
       plan: ["Search local RAG corpus", "Check executable tools", "Offer Live AI connection"],
-      text: `I'm currently in **zero-key Local Engine** mode, so I can run **19 real tools** (math, RAG search over your Drive specs/files, failover/QKD/BFT sims, textbooks, 3D `.glb` viewer, quizzes, and persistent \`remember\`/\`/learn\` memory), **but I don't have a live neural language model attached yet** to have a free-form conversation about *"${text.slice(0, 90)}"*.\n\nTap **Connect Live AI** below to plug in a **free** key from **Google AI Studio (Gemini)**, **Groq**, or **OpenRouter** (stored only in your browser), and I'll chat naturally about *anything* while automatically calling all 19 OPO tools!`,
+      text: `I'm currently in **zero-key Local Studio** mode, so I can build **HTML5 websites (\`/build\`)**, generate **local concept PNGs (\`/image\`) & WebM clips (\`/video\`)**, craft **design kits (\`/design\`)**, save **Artifacts**, install skills, run **${fnEngine.listSpecs().length} executable tools**, and run **\`/rsi\`** audits — **but I need a live LLM key** for free-form conversation about *"${text.slice(0, 90)}"*.\n\nTap **Connect Live AI** below to unlock **Nano Banana 2.1 images**, **Omni 1.2 Flash video**, **Google Search grounding**, and full LLM chat.`,
       widget: { type: "connect_cta" }
     };
   }
@@ -1773,7 +2119,16 @@
     );
 
     const isLiveReady = backend !== "offline" && (backend === "ollama" || !!getProviderKey(backend));
-    if (isLiveReady) {
+    if (isStudioCommand(text)) {
+      const onStatus = (s) => { focusLabel = s; assistantMsg.focus = s; setNeuroState("acting", s); renderChat(); };
+      const res = await runStudioCommand(text, onStatus);
+      finalText = res.text;
+      thoughts = res.thoughts;
+      planTitles = res.plan;
+      targetStage = res.stage;
+      focusLabel = res.focus;
+      widget = res.widget || pendingWidget;
+    } else if (isLiveReady) {
       focusLabel = `Calling ${getProviderModel(backend)}`;
       planTitles = ["Build multi-turn history", `Invoke ${getProviderModel(backend)}`, "Execute requested tools", "Render reply"];
       setNeuroState("thinking", focusLabel);
@@ -2040,10 +2395,14 @@
     state.threads = []; state.actionsLogged = 0; createNewThread(true); settingsModal.close();
   });
 
-  // Quick Tools Popover
+  // Quick Tools Popover & Artifacts Button
   document.querySelectorAll("#tools-popover [data-quick]").forEach((btn) => {
     btn.addEventListener("click", () => { $("#tools-popover").hidePopover?.(); sendPrompt(btn.dataset.quick); });
   });
+  document.querySelectorAll("#tools-popover [data-open-artifacts]").forEach((btn) => {
+    btn.addEventListener("click", () => { $("#tools-popover").hidePopover?.(); STUDIO.openArtifactsModal(); });
+  });
+  $("#artifacts-btn")?.addEventListener("click", () => STUDIO.openArtifactsModal());
 
   // Voice STT / TTS & Omni Live
   function speakText(text) {
@@ -2087,6 +2446,7 @@
   renderHudMemory();
   syncModeUI();
   renderChat();
+  STUDIO?.updateArtifactsBadge?.();
   setNeuroState("idle", "Ready to chat");
   $("#hud-thread-count").textContent = `Threads saved: ${state.threads.length}`;
   $("#hud-actions-count").textContent = `Actions logged: ${state.actionsLogged}`;

@@ -1,63 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="OPO v4.0 Live Engineering Stats">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="OPO v4.0 Live Engineering Stats">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B2545"/>
-      <stop offset="100%" stop-color="#06142A"/>
+      <stop offset="100%" stop-color="#040C1E"/>
     </linearGradient>
-    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#2DD4BF"/>
-    </linearGradient>
+    <filter id="neonHalo" x="-20%" y="-25%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="3.4"/>
+    </filter>
+    <linearGradient id="cg0" x1="0%" y1="0%" x2="100%" y2="100%" spreadMethod="repeat"><stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#4285F4"/><stop offset="100%" stop-color="#38BDF8"/><animate attributeName="x1" values="0%;-100%;0%" dur="5.2s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="5.2s" repeatCount="indefinite"/></linearGradient><linearGradient id="cg1" x1="0%" y1="0%" x2="100%" y2="100%" spreadMethod="repeat"><stop offset="0%" stop-color="#4285F4"/><stop offset="50%" stop-color="#9B72CB"/><stop offset="100%" stop-color="#4285F4"/><animate attributeName="x1" values="0%;-100%;0%" dur="5.6s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="5.6s" repeatCount="indefinite"/></linearGradient><linearGradient id="cg2" x1="0%" y1="0%" x2="100%" y2="100%" spreadMethod="repeat"><stop offset="0%" stop-color="#6B7CFF"/><stop offset="50%" stop-color="#9B72CB"/><stop offset="100%" stop-color="#6B7CFF"/><animate attributeName="x1" values="0%;-100%;0%" dur="6.0s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="6.0s" repeatCount="indefinite"/></linearGradient><linearGradient id="cg3" x1="0%" y1="0%" x2="100%" y2="100%" spreadMethod="repeat"><stop offset="0%" stop-color="#9B72CB"/><stop offset="50%" stop-color="#D96570"/><stop offset="100%" stop-color="#9B72CB"/><animate attributeName="x1" values="0%;-100%;0%" dur="6.4s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="6.4s" repeatCount="indefinite"/></linearGradient><linearGradient id="cg4" x1="0%" y1="0%" x2="100%" y2="100%" spreadMethod="repeat"><stop offset="0%" stop-color="#D96570"/><stop offset="50%" stop-color="#2DD4BF"/><stop offset="100%" stop-color="#D96570"/><animate attributeName="x1" values="0%;-100%;0%" dur="6.8s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="6.8s" repeatCount="indefinite"/></linearGradient><linearGradient id="cg5" x1="0%" y1="0%" x2="100%" y2="100%" spreadMethod="repeat"><stop offset="0%" stop-color="#2DD4BF"/><stop offset="50%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#2DD4BF"/><animate attributeName="x1" values="0%;-100%;0%" dur="7.2s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="7.2s" repeatCount="indefinite"/></linearGradient>
   </defs>
   <g font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
-    <!-- Card 1 -->
-    <g transform="translate(0,6)">
-      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.35"/>
-      <rect x="0" y="0" width="190" height="3" rx="2" fill="#38BDF8"/>
-      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">DRIVE FILES</text>
-      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">14,969</text>
-      <text x="20" y="104" font-size="11.5" fill="#94A3B8">4 master Drive roots</text>
+    <g transform="translate(0,8)">
+      <rect x="0" y="0" width="190" height="122" rx="16" fill="none" stroke="url(#cg0)" stroke-width="4" filter="url(#neonHalo)" opacity="0.48">
+        <animate attributeName="opacity" values="0.2;0.68;0.2" dur="3.20s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="190" height="122" rx="16" fill="url(#cardBg)" stroke="url(#cg0)" stroke-width="1.6"/>
+      <path d="M 118,24 C 138,24 148,44 168,38 C 176,36 180,26 188,20" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.1"/>
+      <circle cx="166" cy="38" r="2.8" fill="#4285F4">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.20s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="14" y="0" width="162" height="3.2" rx="1.6" fill="url(#cg0)"/>
+      <text x="18" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">DRIVE FILES</text>
+      <text x="18" y="83" font-size="35" font-weight="800" fill="#F8FAFC">14,969</text>
+      <text x="18" y="106" font-size="11.3" fill="#CBD5E1" opacity="0.88">4 master Drive roots</text>
     </g>
-    <!-- Card 2 -->
-    <g transform="translate(202,6)">
-      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#60A5FA" stroke-opacity="0.35"/>
-      <rect x="0" y="0" width="190" height="3" rx="2" fill="#60A5FA"/>
-      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#93C5FD">NEW CAD ASSETS</text>
-      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">2,427</text>
-      <text x="20" y="104" font-size="11.5" fill="#94A3B8">103 product folders</text>
+    <g transform="translate(202,8)">
+      <rect x="0" y="0" width="190" height="122" rx="16" fill="none" stroke="url(#cg1)" stroke-width="4" filter="url(#neonHalo)" opacity="0.48">
+        <animate attributeName="opacity" values="0.2;0.68;0.2" dur="3.55s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="190" height="122" rx="16" fill="url(#cardBg)" stroke="url(#cg1)" stroke-width="1.6"/>
+      <path d="M 118,24 C 138,24 148,44 168,38 C 176,36 180,26 188,20" fill="none" stroke="#4285F4" stroke-opacity="0.28" stroke-width="1.1"/>
+      <circle cx="166" cy="38" r="2.8" fill="#9B72CB">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.45s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="14" y="0" width="162" height="3.2" rx="1.6" fill="url(#cg1)"/>
+      <text x="18" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#93C5FD">NEW CAD ASSETS</text>
+      <text x="18" y="83" font-size="35" font-weight="800" fill="#F8FAFC">2,427</text>
+      <text x="18" y="106" font-size="11.3" fill="#CBD5E1" opacity="0.88">103 product folders</text>
     </g>
-    <!-- Card 3 -->
-    <g transform="translate(404,6)">
-      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#818CF8" stroke-opacity="0.35"/>
-      <rect x="0" y="0" width="190" height="3" rx="2" fill="#818CF8"/>
-      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#C7D2FE">BLUEPRINTS</text>
-      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">1,352</text>
-      <text x="20" y="104" font-size="11.5" fill="#94A3B8">#0B2545 &amp; exploded plates</text>
+    <g transform="translate(404,8)">
+      <rect x="0" y="0" width="190" height="122" rx="16" fill="none" stroke="url(#cg2)" stroke-width="4" filter="url(#neonHalo)" opacity="0.48">
+        <animate attributeName="opacity" values="0.2;0.68;0.2" dur="3.90s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="190" height="122" rx="16" fill="url(#cardBg)" stroke="url(#cg2)" stroke-width="1.6"/>
+      <path d="M 118,24 C 138,24 148,44 168,38 C 176,36 180,26 188,20" fill="none" stroke="#6B7CFF" stroke-opacity="0.28" stroke-width="1.1"/>
+      <circle cx="166" cy="38" r="2.8" fill="#9B72CB">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.70s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="14" y="0" width="162" height="3.2" rx="1.6" fill="url(#cg2)"/>
+      <text x="18" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#C7D2FE">BLUEPRINTS</text>
+      <text x="18" y="83" font-size="35" font-weight="800" fill="#F8FAFC">1,352</text>
+      <text x="18" y="106" font-size="11.3" fill="#CBD5E1" opacity="0.88">#0B2545 &amp; exploded plates</text>
     </g>
-    <!-- Card 4 -->
-    <g transform="translate(606,6)">
-      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#A78BFA" stroke-opacity="0.35"/>
-      <rect x="0" y="0" width="190" height="3" rx="2" fill="#A78BFA"/>
-      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#DDD6FE">VIDEO REELS</text>
-      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">40</text>
-      <text x="20" y="104" font-size="11.5" fill="#94A3B8">1080p MP4s in repo (96 Drive)</text>
+    <g transform="translate(606,8)">
+      <rect x="0" y="0" width="190" height="122" rx="16" fill="none" stroke="url(#cg3)" stroke-width="4" filter="url(#neonHalo)" opacity="0.48">
+        <animate attributeName="opacity" values="0.2;0.68;0.2" dur="4.25s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="190" height="122" rx="16" fill="url(#cardBg)" stroke="url(#cg3)" stroke-width="1.6"/>
+      <path d="M 118,24 C 138,24 148,44 168,38 C 176,36 180,26 188,20" fill="none" stroke="#9B72CB" stroke-opacity="0.28" stroke-width="1.1"/>
+      <circle cx="166" cy="38" r="2.8" fill="#D96570">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.95s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="14" y="0" width="162" height="3.2" rx="1.6" fill="url(#cg3)"/>
+      <text x="18" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#E9D5FF">VIDEO REELS</text>
+      <text x="18" y="83" font-size="35" font-weight="800" fill="#F8FAFC">40</text>
+      <text x="18" y="106" font-size="11.3" fill="#CBD5E1" opacity="0.88">1080p MP4s (96 Drive)</text>
     </g>
-    <!-- Card 5 -->
-    <g transform="translate(808,6)">
-      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#2DD4BF" stroke-opacity="0.35"/>
-      <rect x="0" y="0" width="190" height="3" rx="2" fill="#2DD4BF"/>
-      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#99F6E4">3D MODELS</text>
-      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">29</text>
-      <text x="20" y="104" font-size="11.5" fill="#94A3B8">Interactive .glb twins</text>
+    <g transform="translate(808,8)">
+      <rect x="0" y="0" width="190" height="122" rx="16" fill="none" stroke="url(#cg4)" stroke-width="4" filter="url(#neonHalo)" opacity="0.48">
+        <animate attributeName="opacity" values="0.2;0.68;0.2" dur="4.60s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="190" height="122" rx="16" fill="url(#cardBg)" stroke="url(#cg4)" stroke-width="1.6"/>
+      <path d="M 118,24 C 138,24 148,44 168,38 C 176,36 180,26 188,20" fill="none" stroke="#D96570" stroke-opacity="0.28" stroke-width="1.1"/>
+      <circle cx="166" cy="38" r="2.8" fill="#2DD4BF">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="3.20s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="14" y="0" width="162" height="3.2" rx="1.6" fill="url(#cg4)"/>
+      <text x="18" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FBCFE8">3D MODELS</text>
+      <text x="18" y="83" font-size="35" font-weight="800" fill="#F8FAFC">29</text>
+      <text x="18" y="106" font-size="11.3" fill="#CBD5E1" opacity="0.88">Interactive .glb twins</text>
     </g>
-    <!-- Card 6 -->
-    <g transform="translate(1010,6)">
-      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="url(#neon)" stroke-opacity="0.45"/>
-      <rect x="0" y="0" width="190" height="3" rx="2" fill="url(#neon)"/>
-      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#BAE6FD">TEXTBOOKS</text>
-      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">217</text>
-      <text x="20" y="104" font-size="11.5" fill="#94A3B8">K–PhD STEM curriculum</text>
+    <g transform="translate(1010,8)">
+      <rect x="0" y="0" width="190" height="122" rx="16" fill="none" stroke="url(#cg5)" stroke-width="4" filter="url(#neonHalo)" opacity="0.48">
+        <animate attributeName="opacity" values="0.2;0.68;0.2" dur="4.95s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="190" height="122" rx="16" fill="url(#cardBg)" stroke="url(#cg5)" stroke-width="1.6"/>
+      <path d="M 118,24 C 138,24 148,44 168,38 C 176,36 180,26 188,20" fill="none" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="1.1"/>
+      <circle cx="166" cy="38" r="2.8" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="3.45s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="14" y="0" width="162" height="3.2" rx="1.6" fill="url(#cg5)"/>
+      <text x="18" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#99F6E4">TEXTBOOKS</text>
+      <text x="18" y="83" font-size="35" font-weight="800" fill="#F8FAFC">217</text>
+      <text x="18" y="106" font-size="11.3" fill="#CBD5E1" opacity="0.88">K–PhD STEM curriculum</text>
     </g>
   </g>
 </svg>
