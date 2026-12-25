@@ -1,0 +1,261 @@
+[
+  {
+    "folder": "OPO-AUG-01",
+    "label": "Bionic Prosthetic Hand",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-AUG-01_concept.jpg",
+      "orig_name": "OPO-AUG-01_Concept_01_Hero_3Q.jpg",
+      "drive_id": "14TQmBp5Sz4bYj2DWzTrkLuHWwm43chy8",
+      "size_kb": 62.0
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-AUG-01_blueprint.jpg",
+      "orig_name": "OPO-AUG-01_Blueprint_01_Hero_3Q.jpg",
+      "drive_id": "1iVpArmjRLfKO0H_pMQ_DhjfBeeLKXgU1",
+      "size_kb": 176.5
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-AUG-01_exploded.jpg",
+      "orig_name": "OPO-AUG-01_Exploded_Assembly_13.jpg",
+      "drive_id": "1OlGLaRqPNsh7CrGBqu5xygvoQvhcmwEQ",
+      "size_kb": 89.5
+    }
+  },
+  {
+    "folder": "OPO-AUG-01_Gen2_Field",
+    "label": "Gen2 Field Bionic Hand",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-AUG-01_Gen2_Field_concept.jpg",
+      "orig_name": "OPO-AUG-01_Gen2_Field_01_Hero_3_4_Bionic_Hand.jpg",
+      "drive_id": "1AOeLlolxzFN0YH3VCbUyKiU7drOkmi5_",
+      "size_kb": 131.2
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-AUG-01_Gen2_Field_blueprint.jpg",
+      "orig_name": "OPO-AUG-01_Gen2_Field_BP01_Hero_3_4_Bionic_Hand.jpg",
+      "drive_id": "136XZenqn5m7KR7SofMYMb8GZVHY4lVgq",
+      "size_kb": 194.9
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-AUG-01_Gen2_Field_exploded.jpg",
+      "orig_name": "OPO-AUG-01_Gen2_Field_13_Exploded_Assembly_Plate.jpg",
+      "drive_id": "1bRocs09vinRWb1t3ZR139WVZ2laAweW0",
+      "size_kb": 101.4
+    }
+  },
+  {
+    "folder": "OPO-BIO-01",
+    "label": "Hermetic Bio-Node",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-BIO-01_concept.jpg",
+      "orig_name": "OPO-BIO-01_RevA_Concept_01_Hero_Capsule.jpg",
+      "drive_id": "1GAz0rDMohS_8vvFsSAViBsiT22fnN31d",
+      "size_kb": 61.2
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-BIO-01_blueprint.jpg",
+      "orig_name": "OPO-BIO-01_RevA_Blueprint_01_Hero_Capsule.jpg",
+      "drive_id": "1ssjM3X1zaGPurPoClr_jYY6RFgEpZP7H",
+      "size_kb": 157.9
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-BIO-01_exploded.jpg",
+      "orig_name": "OPO-BIO-01_RevA_Blueprint_Exploded_Assembly.jpg",
+      "drive_id": "1Io0j0G5SjPQ2Pliubo8uH80LRyj6aPQq",
+      "size_kb": 143.7
+    }
+  },
+  {
+    "folder": "OPO-CORE-01",
+    "label": "OPO Core Compute Hub",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-CORE-01_concept.jpg",
+      "orig_name": "OPO-CORE-01_Concept_01_Hero_Front_3Quarter.jpg",
+      "drive_id": "1rhWeseaKMZQ61FOfuxhzJKUyLcj4nFBP",
+      "size_kb": 61.7
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-CORE-01_blueprint.jpg",
+      "orig_name": "OPO-CORE-01_Blueprint_01_Hero_Front_3Quarter.jpg",
+      "drive_id": "1yCG8gxMn668wUCzYpWdedCoGDwO6SuhF",
+      "size_kb": 146.5
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-CORE-01_exploded.jpg",
+      "orig_name": "OPO-CORE-01_Exploded_Assembly_Illustrated.jpg",
+      "drive_id": "1SjBKijGWNmyu9jy8rJwrkvfHG_Fso1WW",
+      "size_kb": 64.3
+    }
+  },
+  {
+    "folder": "OPO-DT-01_Gen4_NeuralCube_Ti",
+    "label": "NeuralCube Ti Workstation",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_concept.jpg",
+      "orig_name": "OPO-DT-01_Gen4_C01_Hero_3Q.jpg",
+      "drive_id": "1_nH_UdQVGjRrdR5WeRIALSnHIcv6XhAG",
+      "size_kb": 70.3
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_blueprint.jpg",
+      "orig_name": "OPO-DT-01_Gen4_BP01_Hero_3Q.jpg",
+      "drive_id": "1nNx3TKoN1pXLgJNMbWsF1lX1OY_E1Jh6",
+      "size_kb": 191.9
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_exploded.jpg",
+      "orig_name": "OPO-DT-01_Gen4_EXP01_Exploded_Assembly.jpg",
+      "drive_id": "1KnsWV9odZbXf1FvRvskpVC8TNLqaskzn",
+      "size_kb": 67.3
+    }
+  },
+  {
+    "folder": "OPO-GLASS-05_Gen2_TitaniumPro",
+    "label": "TitaniumPro AR Glasses",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-GLASS-05_Gen2_TitaniumPro_concept.jpg",
+      "orig_name": "OPO-GLASS-05_Gen2_Concept_01_Hero_Pair.jpg",
+      "drive_id": "1u8g2YvQNkKq-BnmVFTNQRz87P70xP7u2",
+      "size_kb": 50.6
+    },
+    "blueprint": null,
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-GLASS-05_Gen2_TitaniumPro_exploded.jpg",
+      "orig_name": "OPO-GLASS-05_Gen2_TitaniumPro_BP-EXP_Exploded_Assembly.jpg",
+      "drive_id": "1UioblcE_vPlkTn-p2no3YKYh-ay3-YjX",
+      "size_kb": 172.3
+    }
+  },
+  {
+    "folder": "OPO-LAP-01_Gen5_DualOLED_Field",
+    "label": "Dual-OLED Field Laptop",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_concept.jpg",
+      "orig_name": "OPO-LAP-01_Gen5_DualOLED_Field_C01_Hero_3Q_Open.jpg",
+      "drive_id": "1FkyPG4WFFSkRLw9_G9-dounYuZDHqOfl",
+      "size_kb": 75.6
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_blueprint.jpg",
+      "orig_name": "OPO-LAP-01_Gen5_DualOLED_Field_BP01_Hero_3Q_Open.jpg",
+      "drive_id": "1dgDAbA7Y01DpHTpXa8sq9bP53aEbeksF",
+      "size_kb": 208.4
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_exploded.jpg",
+      "orig_name": "OPO-LAP-01_Gen5_DualOLED_Field_EXP01_Exploded_Assembly.jpg",
+      "drive_id": "1wltp8kgCh7-60RkP8qVqd2wu3qdx-SNl",
+      "size_kb": 77.4
+    }
+  },
+  {
+    "folder": "OPO-MAR-BOT-01",
+    "label": "Autonomous Marine Vessel",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-MAR-BOT-01_concept.jpg",
+      "orig_name": "OPO-MAR-BOT-01_Concept_01_Hero_3Q.jpg",
+      "drive_id": "1Jei7VfHfHtpCrydiiK5zO1hSORJFaQFr",
+      "size_kb": 61.2
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-MAR-BOT-01_blueprint.jpg",
+      "orig_name": "OPO-MAR-BOT-01_Blueprint_01_Hero_3Q.jpg",
+      "drive_id": "1Oc2sxsP3xhSMFnxw1Is7L0bjLdYAB4yb",
+      "size_kb": 141.8
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-MAR-BOT-01_exploded.jpg",
+      "orig_name": "OPO-MAR-BOT-01_Concept_13_Exploded_Assembly.jpg",
+      "drive_id": "1qfEATdVhwL0slXSBZet-AWe8TdYtcAPN",
+      "size_kb": 58.2
+    }
+  },
+  {
+    "folder": "OPO-MAR-DRN-02",
+    "label": "Recon Drone Platform",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg",
+      "orig_name": "OPO-MAR-DRN-02_Concept_01_Hero_3Q.jpg",
+      "drive_id": "1xsdh1SD_l9IRjW6qWyZelmRTA5glkJQW",
+      "size_kb": 72.6
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg",
+      "orig_name": "OPO-MAR-DRN-02_Blueprint_01_Hero_3Q.jpg",
+      "drive_id": "1hkWwVsuotab7VsLxJFNu6Uww4tglzHr5",
+      "size_kb": 158.8
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg",
+      "orig_name": "OPO-MAR-DRN-02_Plate_13_Exploded_Assembly.jpg",
+      "drive_id": "1x1h3s6R24J7OpHQsrZnyn8hVGx_377-M",
+      "size_kb": 71.7
+    }
+  },
+  {
+    "folder": "OPO-PHN-07_Gen11_TriFold_Command_Slate",
+    "label": "Tri-Fold Command Slate",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_concept.jpg",
+      "orig_name": "OPO-PHN-07_Gen11_TriFold_01_Hero_3Q.jpg",
+      "drive_id": "1SYuKukJjsxrxGsqg5V0C-V0MdPMhGbDI",
+      "size_kb": 94.8
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_blueprint.jpg",
+      "orig_name": "OPO-PHN-07_Gen11_TriFold_BP01_Hero_3Q_Orthographic.jpg",
+      "drive_id": "13b18ZMynKOED6TAQukMdIU5dybGz06Wk",
+      "size_kb": 137.2
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_exploded.jpg",
+      "orig_name": "OPO-PHN-07_Gen11_TriFold_13_Exploded_Isometric_Assembly.jpg",
+      "drive_id": "1IUNU3lY9uJRfk2z5VwDcZrOEi1K9HzfP",
+      "size_kb": 76.9
+    }
+  },
+  {
+    "folder": "OPO-ROB-01",
+    "label": "Cyber-Physical Humanoid",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-ROB-01_concept.jpg",
+      "orig_name": "OPO-ROB-01_RevA_Concept_01_Hero_3Q.jpg",
+      "drive_id": "1Fo3MP99udUbVzsOtYrEf4YlMvXk5Z_fQ",
+      "size_kb": 68.6
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-ROB-01_blueprint.jpg",
+      "orig_name": "OPO-ROB-01_RevA_Blueprint_01_Hero_3Q.jpg",
+      "drive_id": "1gT32fBVFPnKWePTAFj6Om4MBeqYCY8kt",
+      "size_kb": 180.3
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-ROB-01_exploded.jpg",
+      "orig_name": "OPO-ROB-01_RevA_Blueprint_Exploded_Assembly.jpg",
+      "drive_id": "1SALxCVXZrVEh6Wfxh2YrUpxlWd7TNvbB",
+      "size_kb": 182.4
+    }
+  },
+  {
+    "folder": "OPO-VR-01_Gen3_Pro",
+    "label": "Spatial VR Pro Headset",
+    "concept": {
+      "file": "media/blueprints_gallery/OPO-VR-01_Gen3_Pro_concept.jpg",
+      "orig_name": "OPO-VR-01_Gen3_Pro_01_Hero_3_4_Headset_View.jpg",
+      "drive_id": "1V9ZsFdAoOcR9gpgxSxJtVB0XyCC5G6RE",
+      "size_kb": 62.5
+    },
+    "blueprint": {
+      "file": "media/blueprints_gallery/OPO-VR-01_Gen3_Pro_blueprint.jpg",
+      "orig_name": "OPO-VR-01_Gen3_Pro_BP01_Hero_3_4_Chassis_Envelope.jpg",
+      "drive_id": "1FtBVgDh-AFRytFPm_k4l-Thvb9bCpA5E",
+      "size_kb": 153.1
+    },
+    "exploded": {
+      "file": "media/blueprints_gallery/OPO-VR-01_Gen3_Pro_exploded.jpg",
+      "orig_name": "OPO-VR-01_Gen3_Pro_13_Exploded_Assembly_Plate.jpg",
+      "drive_id": "15owa0VXnk7k7us-dA3j9JCyPEj26b01_",
+      "size_kb": 83.0
+    }
+  }
+]

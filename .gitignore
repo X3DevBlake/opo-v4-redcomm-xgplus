@@ -3,3 +3,7 @@ __pycache__/
 .env*
 .DS_Store
 node_modules/
+*.egg-info/
+.venv/
+dist/
+build/

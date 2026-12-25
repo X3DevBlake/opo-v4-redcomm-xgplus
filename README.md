@@ -1,109 +1,204 @@
-# OPO v4.0 & RedComm XG+ — Master Portal, Drive Catalog, Video Showcases & Omni v4 Agent
+<div align="center">
 
-> **Synced Dec 25, 2026** across all **4 Google Drive roots (`14,969` unique files)**, featuring the live **Cloud Run** web portals, **40 bundled 1080p product showcase MP4s**, **368 `New opo cad` plates**, **830 `Opo cad` thumbnails**, **29 interactive 3D `.glb` models**, **22 `OPO-EV-01` Concept ↔ `#0B2545` CAD plates**, **217 K–PhD McGraw-style textbook catalog**, and **Omni v4 Agent** (19 live tools + downloadable loopback bridge `opo_local_bridge.py`).
+<img src="assets/svg/opo_hero_banner.svg" alt="OPO v4.0 & RedComm XG+ Research and Engineering Blueprints" width="100%" />
 
-## Live Hosted Portals (Google Cloud Run)
+<br />
 
-- **OPO v4.0 Website:** https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html
-- **Omni v4 Agent:** https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html
-- **Local Device Bridge (`127.0.0.1`):** https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/opo_local_bridge.py
+<img src="assets/svg/stats_strip.svg" alt="OPO v4.0 Repository Stats" width="100%" />
 
-## Google Drive Source Folders
+<br />
 
-| Drive Root | Link | Folders | Files | GitHub Catalog |
-| --- | --- | ---: | ---: | --- |
-| **New opo cad** | [Open in Drive](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) | `110` | `2,427` | [`docs/NEW_OPO_CAD_CATALOG.md`](docs/NEW_OPO_CAD_CATALOG.md) · [`docs/EV01_MATCHED_SUITE.md`](docs/EV01_MATCHED_SUITE.md) |
-| **OPO product showcase** | [Open in Drive](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) | `0` | `97` | [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) (**40 MP4s bundled here!**) |
-| **OPO v4.0 & RedComm XG+ Master Binder** | [Open in Drive](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) | `428` | `7,530` | [`docs/DRIVE_FOLDERS_MASTER.md`](docs/DRIVE_FOLDERS_MASTER.md) · [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) · [`docs/drive_snapshots/`](docs/drive_snapshots/) |
-| **Opo cad** *(earlier root)* | [Open in Drive](https://drive.google.com/drive/folders/1kXEuSl5azoznswPt-IeTtFkXkr368X_2) | `339` | `4,915` | [`docs/FULL_DRIVE_INDEX.md`](docs/FULL_DRIVE_INDEX.md) · [`web/opo-website/assets/cad_thumbs/`](web/opo-website/assets/cad_thumbs/) |
+**[Live 3D & CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
+**[CAD Blueprint Showcase](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
+**[103-Folder CAD Index](docs/NEW_OPO_CAD_CATALOG.md)** ·
+**[Video Reels (40 MP4s)](docs/VIDEO_SHOWCASES.md)** ·
+**[K–PhD Textbooks (217)](docs/TEXTBOOKS_CATALOG.md)** ·
+**[Contribute](CONTRIBUTING.md)**
 
-## Screenshots
+<p>
+  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Pre-EVT R&amp;D</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Concept → #0B2545 Blueprint → Exploded Assembly</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7 Research Domains</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
+</p>
 
-| OPO v4.0 Hero + Local Interactive 3D `.glb` | Omni v4 Agent (19 Tools + Memory) |
-| --- | --- |
-| ![OPO Website Hero with interactive 3D GLB](media/screenshots/opo_hero_3d_glb.png) | ![Omni v4 Agent Desktop UI](media/screenshots/omni_agent_desktop_memory.png) |
-
-| Omni v4 — Frontier Parity & RSI v0.65 | `OPO-DT-01` 3D VFX Avatar Ad |
-| --- | --- |
-| ![Omni Parity Matrix](media/screenshots/omni_agent_parity_matrix.png) | ![OPO-DT-01 VFX Hero Frame](media/screenshots/opo_dt01_vfx_hero.png) |
-
-## Repository Layout
-
-- **`web/opo-website/`** — Full OPO v4.0 portal (`40` local 1080p MP4s, `368` `New opo cad` plates, `830` `Opo cad` thumbs, `29` `.glb` 3D models, `22` `EV-01` plates, `22` Campus sheets, `9` device blueprints, vendored `model-viewer.min.js`, searchable `full_drive_index.json`). *(The 217 textbook PDFs stay hosted on Google Drive to keep git lean — every PDF links straight to Drive via `textbooks_manifest.json` and `docs/TEXTBOOKS_CATALOG.md`.)*
-- **`web/omni-agent/`** — Mobile-first Gemini-inspired **Omni v4 Agent** with breathing neon aura, `knowledge_corpus.json` (`148` TF-IDF chunks, `12` Drive Python engines, `5` built-in skills), **19 live executable tools** (incl. `open_browser`, `dom_inspect`, `dom_action`, `device_control`, `run_command`), multi-provider `omni_router` (Gemini, Groq, OpenRouter, OpenAI, NVIDIA NIM, Anthropic, Ollama), `/auto` autonomous planner, `/parity`, `/calc`, `/teach`, `/quiz`, persistent memory & `/learn`, and downloadable **`opo_local_bridge.py`** (`127.0.0.1:8787`, Bearer token, `--trust` / `--allow-exec`, dry-run default).
-- **`docs/`** — Master catalogs & Dec 25 Drive snapshots ([`DRIVE_FOLDERS_MASTER.md`](docs/DRIVE_FOLDERS_MASTER.md), [`NEW_OPO_CAD_CATALOG.md`](docs/NEW_OPO_CAD_CATALOG.md), [`VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md), [`TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md), [`EV01_MATCHED_SUITE.md`](docs/EV01_MATCHED_SUITE.md), [`FULL_DRIVE_INDEX.md`](docs/FULL_DRIVE_INDEX.md), [`SCREENSHOTS.md`](docs/SCREENSHOTS.md)).
-- **`media/screenshots/`** — Verified browser & showcase captures.
-- **`scripts/`** — [`sync_opo_drive.py`](scripts/sync_opo_drive.py) (automated Drive sync), [`deploy_server.js`](scripts/deploy_server.js) (zero-dep Cloud Run server with 257 Drive redirects).
-
-## Quick Disclaimers & Honesty Notes
-
-- **CNSA 2.0 / FIPS / ISO 26262 / FMVSS:** References denote **internal design alignment only** — **NOT** official FIPS 140-3, CMVP, NIAP, or regulatory type-approval certification.
-- **BioSim Wave 13:** **Non-clinical R&D concept only** — **NOT** medical advice, clinical approval, or FDA/IEC 60601 certification.
-- **Frontier Parity (`OPO_RSI_EVAL_SUITE_v0.65.json`):** Base LLM reasoning weights come from routed frontier/open-weight models; parity comes from Omni's harness, tool calling, RAG, browser/DOM, MCP skills, and local loopback bridge (**not** training proprietary base weights in the browser).
-- **Lean 4 / z3 / cvc5** are absent on the cloud VM; **217 textbook PDFs (`410 MB`)** remain linked directly to Google Drive.
+</div>
 
 ---
 
-# OPO v4.0 & RedComm XG+ Software Stack (`v1.4.0`)
+<img src="assets/svg/section_mission.svg" alt="Mission, Vision & Executive Summary" width="100%" />
 
-Zero-dependency, pure-Python stdlib-first CLI (`opo`) across **Windows, Linux, macOS, and Termux (Android ARM64)**.
+### Mission Statement
+> **To engineer an open, verifiable, multi-domain hardware-and-research blueprint ecosystem**—spanning photonic-quantum communications, cyber-physical robotics, aerospace/marine mobility, bionic prosthetics, and K–PhD STEM education—where every concept product moves transparently from **photorealistic industrial concept → Prussian-navy (`#0B2545`) engineering blueprint → exploded assembly → interactive 3D `.glb` digital twin → reproducible simulation.**
 
-## Core Subsystems (`verified_offline`)
-- **Failover & Security:** `redcomm_xgplus_failover.py` (SCION+NTN+MPQUIC, `p50=10.12 ms`, `p99=13.0 ms`, `0` drops), `qkd_hybrid.py` (ML-KEM-1024 + QKD HKDF-SHA3-256), `bft_quorum.py` (T1420 `n >= 3f+1` fault injection), `optical_kvcache.py` (400G-FR4 + 1×2 MEMS `+1.55 dB` / `+0.55 dB` margins).
-- **Agentic Harness & UI:** `omni_router.py` (`nvidia-ultra` / `nvidia-fast` presets), `functions_engine.py`, `benchmarks_runner.py` (5 frontier suites), `swarm_engine.py`, `rsi_runner.py`, `thinking_panel.py` + `assets/neural_thinking.svg` + `hud_server.py` (live `127.0.0.1` SSE HUD), `ui_events.py`.
-- **Developer, Browser & Device Automation:** `dev_loop.py` (`/fix`, `/build` with rollback), `git_ops.py` (`/checkpoint`, `/rollback`, `/branch`, `/diff`, `/commit`), `mcp_client.py` (trust-gated JSON-RPC 2.0 stdio), `browser_dom_engine.py` (`/dom`, `/site new`, `/open`), `skynet_engine.py` (Skydive-parity `ScreenStream`, voice/text switching, overlay teach mode, 2-tier safety monitor, double-Esc kill switch).
+### Executive Summary
+**OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and interactive engineering showcase created by **Blake Prather (`@X3DevBlake`)**. Rather than scattering designs across closed slides, this repository unifies **14,969 indexed research assets** across four master Google Drive roots into a single explorable hub:
 
-## Quick Install & Live Workflows
+- **Industrial CAD & Blueprints (`New opo cad`):** `103` product folders (`2,427` files), including **`1,352` Prussian-navy (`#0B2545`) engineering blueprints and exploded assembly plates** across bionic hands, robotics, cinema cameras, tri-fold field slates, dual-OLED workstations, AR/VR optics, marine vessels, drones, and EV aero concepts.
+- **3D Digital Twins & 1080p Showcases:** `29` interactive `.glb` models bundled locally with `model-viewer.min.js`, plus **`40` bundled 1080p product showcase MP4 reels** (`96` total on Drive) and **22 Omni Campus architectural sheets**.
+- **Seven Scientific Research Domains:** Simulation engines, formal-spec drafts, doctoral monographs, SVG engineering charts, and a **217-title K–PhD McGraw-style STEM textbook index** grounded in deterministic Python benchmarks.
+- **Open Pre-EVT Discipline:** Strict provenance gates (`datasets_manifest.py`), zero-dependency Python simulation modules (`v1.4.0`), and transparent pre-compliance framing throughout.
 
-```sh
-# Termux (Android ARM64)
-sh ./install_termux.sh && opo chat
-
-# Live SSE Reasoning HUD
-/hud live
-
-# Scaffold a local website and preview it
-/site new my-portal
-
-# Live NVIDIA NIM benchmark comparison (reads $NVIDIA_API_KEY from env)
-export NVIDIA_API_KEY="your_key_here"
-sh ./run_live_nim_bench.sh
+```mermaid
+flowchart LR
+    A["Concept Render<br/>Industrial Design"] --> B["#0B2545 Blueprint<br/>Ortho & Cutaways"]
+    B --> C["Exploded Assembly<br/>BOM & Mating Specs"]
+    C --> D["3D Digital Twin<br/>Interactive .glb"]
+    D --> E["1080p Video Reel<br/>Showcase MP4"]
+    E --> F["Simulations & Docs<br/>7 Research Domains"]
 ```
 
-## Offline Verification
+---
+
+<img src="assets/svg/section_cad.svg" alt="New OPO CAD — Concepts, #0B2545 Blueprints & Exploded Assemblies" width="100%" />
+
+> **Click any plate to inspect full resolution.** All flagship plates below come straight from [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR). Browse the full 12-family triplet gallery in **[`docs/CAD_BLUEPRINT_SHOWCASE.md`](docs/CAD_BLUEPRINT_SHOWCASE.md)** and all 103 folders in **[`docs/NEW_OPO_CAD_CATALOG.md`](docs/NEW_OPO_CAD_CATALOG.md)**.
+
+### Flagship Concept ↔ `#0B2545` Blueprint ↔ Exploded Assembly Matrix
+
+| Product Family | Concept Render | `#0B2545` Blueprint | Exploded Assembly |
+| :--- | :---: | :---: | :---: |
+| **Bionic Prosthetic Hand**<br/>`OPO-AUG-01` | [![OPO-AUG-01 Concept](media/blueprints_gallery/OPO-AUG-01_concept.jpg)](media/blueprints_gallery/OPO-AUG-01_concept.jpg) | [![OPO-AUG-01 Blueprint](media/blueprints_gallery/OPO-AUG-01_blueprint.jpg)](media/blueprints_gallery/OPO-AUG-01_blueprint.jpg) | [![OPO-AUG-01 Exploded](media/blueprints_gallery/OPO-AUG-01_exploded.jpg)](media/blueprints_gallery/OPO-AUG-01_exploded.jpg) |
+| **Cyber-Physical Humanoid**<br/>`OPO-ROB-01` | [![OPO-ROB-01 Concept](media/blueprints_gallery/OPO-ROB-01_concept.jpg)](media/blueprints_gallery/OPO-ROB-01_concept.jpg) | [![OPO-ROB-01 Blueprint](media/blueprints_gallery/OPO-ROB-01_blueprint.jpg)](media/blueprints_gallery/OPO-ROB-01_blueprint.jpg) | [![OPO-ROB-01 Exploded](media/blueprints_gallery/OPO-ROB-01_exploded.jpg)](media/blueprints_gallery/OPO-ROB-01_exploded.jpg) |
+| **Autonomous Marine Vessel**<br/>`OPO-MAR-BOT-01` | [![OPO-MAR-BOT-01 Concept](media/blueprints_gallery/OPO-MAR-BOT-01_concept.jpg)](media/blueprints_gallery/OPO-MAR-BOT-01_concept.jpg) | [![OPO-MAR-BOT-01 Blueprint](media/blueprints_gallery/OPO-MAR-BOT-01_blueprint.jpg)](media/blueprints_gallery/OPO-MAR-BOT-01_blueprint.jpg) | [![OPO-MAR-BOT-01 Exploded](media/blueprints_gallery/OPO-MAR-BOT-01_exploded.jpg)](media/blueprints_gallery/OPO-MAR-BOT-01_exploded.jpg) |
+| **Recon Drone Platform**<br/>`OPO-MAR-DRN-02` | [![OPO-MAR-DRN-02 Concept](media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg) | [![OPO-MAR-DRN-02 Blueprint](media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg) | [![OPO-MAR-DRN-02 Exploded](media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg) |
+| **NeuralCube Ti Workstation**<br/>`OPO-DT-01_Gen4` | [![OPO-DT-01 Concept](media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_concept.jpg)](media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_concept.jpg) | [![OPO-DT-01 Blueprint](media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_blueprint.jpg)](media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_blueprint.jpg) | [![OPO-DT-01 Exploded](media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_exploded.jpg)](media/blueprints_gallery/OPO-DT-01_Gen4_NeuralCube_Ti_exploded.jpg) |
+| **Tri-Fold Command Slate**<br/>`OPO-PHN-07_Gen11` | [![OPO-PHN-07 Concept](media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_concept.jpg)](media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_concept.jpg) | [![OPO-PHN-07 Blueprint](media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_blueprint.jpg)](media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_blueprint.jpg) | [![OPO-PHN-07 Exploded](media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_exploded.jpg)](media/blueprints_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_exploded.jpg) |
+
+<details>
+<summary><strong>Click to expand 6 more CAD Triplets (Field Bionic Hand, Hermetic Bio-Node, Core Hub, AR Glasses, Dual-OLED Laptop, Spatial VR Pro)</strong></summary>
+<br />
+
+| Product Family | Concept Render | `#0B2545` Blueprint | Exploded Assembly |
+| :--- | :---: | :---: | :---: |
+| **Gen2 Field Bionic Hand**<br/>`OPO-AUG-01_Gen2` | [![Field Hand Concept](media/blueprints_gallery/OPO-AUG-01_Gen2_Field_concept.jpg)](media/blueprints_gallery/OPO-AUG-01_Gen2_Field_concept.jpg) | [![Field Hand Blueprint](media/blueprints_gallery/OPO-AUG-01_Gen2_Field_blueprint.jpg)](media/blueprints_gallery/OPO-AUG-01_Gen2_Field_blueprint.jpg) | [![Field Hand Exploded](media/blueprints_gallery/OPO-AUG-01_Gen2_Field_exploded.jpg)](media/blueprints_gallery/OPO-AUG-01_Gen2_Field_exploded.jpg) |
+| **Hermetic Bio-Node**<br/>`OPO-BIO-01` | [![Bio-Node Concept](media/blueprints_gallery/OPO-BIO-01_concept.jpg)](media/blueprints_gallery/OPO-BIO-01_concept.jpg) | [![Bio-Node Blueprint](media/blueprints_gallery/OPO-BIO-01_blueprint.jpg)](media/blueprints_gallery/OPO-BIO-01_blueprint.jpg) | [![Bio-Node Exploded](media/blueprints_gallery/OPO-BIO-01_exploded.jpg)](media/blueprints_gallery/OPO-BIO-01_exploded.jpg) |
+| **OPO Core Compute Hub**<br/>`OPO-CORE-01` | [![Core Hub Concept](media/blueprints_gallery/OPO-CORE-01_concept.jpg)](media/blueprints_gallery/OPO-CORE-01_concept.jpg) | [![Core Hub Blueprint](media/blueprints_gallery/OPO-CORE-01_blueprint.jpg)](media/blueprints_gallery/OPO-CORE-01_blueprint.jpg) | [![Core Hub Exploded](media/blueprints_gallery/OPO-CORE-01_exploded.jpg)](media/blueprints_gallery/OPO-CORE-01_exploded.jpg) |
+| **TitaniumPro AR Glasses**<br/>`OPO-GLASS-05_Gen2` | [![AR Glasses Concept](media/blueprints_gallery/OPO-GLASS-05_Gen2_TitaniumPro_concept.jpg)](media/blueprints_gallery/OPO-GLASS-05_Gen2_TitaniumPro_concept.jpg) | — | [![AR Glasses Exploded](media/blueprints_gallery/OPO-GLASS-05_Gen2_TitaniumPro_exploded.jpg)](media/blueprints_gallery/OPO-GLASS-05_Gen2_TitaniumPro_exploded.jpg) |
+| **Dual-OLED Field Laptop**<br/>`OPO-LAP-01_Gen5` | [![Laptop Concept](media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_concept.jpg)](media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_concept.jpg) | [![Laptop Blueprint](media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_blueprint.jpg)](media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_blueprint.jpg) | [![Laptop Exploded](media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_exploded.jpg)](media/blueprints_gallery/OPO-LAP-01_Gen5_DualOLED_Field_exploded.jpg) |
+| **Spatial VR Pro Headset**<br/>`OPO-VR-01_Gen3` | [![VR Pro Concept](media/blueprints_gallery/OPO-VR-01_Gen3_Pro_concept.jpg)](media/blueprints_gallery/OPO-VR-01_Gen3_Pro_concept.jpg) | [![VR Pro Blueprint](media/blueprints_gallery/OPO-VR-01_Gen3_Pro_blueprint.jpg)](media/blueprints_gallery/OPO-VR-01_Gen3_Pro_blueprint.jpg) | [![VR Pro Exploded](media/blueprints_gallery/OPO-VR-01_Gen3_Pro_exploded.jpg)](media/blueprints_gallery/OPO-VR-01_Gen3_Pro_exploded.jpg) |
+
+</details>
+
+<details>
+<summary><strong>Click to view <code>OPO-EV-01</code> Matched Concept ↔ Blueprint Suite (11 Pairs / 22 Plates)</strong></summary>
+<br />
+
+| Exterior Concept (`C01`) | `#0B2545` Blueprint (`BP01`) | 800V Battery Cutaway (`C07`) | Thermal Blueprint (`BP07`) |
+| :---: | :---: | :---: | :---: |
+| [![EV-01 C01](web/opo-website/assets/ev01/OPO-EV-01_C01_hero_3_4_exterior_view.jpg)](docs/EV01_MATCHED_SUITE.md) | [![EV-01 BP01](web/opo-website/assets/ev01/OPO-EV-01_BP01_hero_3_4_exterior_view.jpg)](docs/EV01_MATCHED_SUITE.md) | [![EV-01 C07](web/opo-website/assets/ev01/OPO-EV-01_C07_800v_battery_and_thermal_cutaway.jpg)](docs/EV01_MATCHED_SUITE.md) | [![EV-01 BP07](web/opo-website/assets/ev01/OPO-EV-01_BP07_800v_battery_and_thermal_cutaway.jpg)](docs/EV01_MATCHED_SUITE.md) |
+
+See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](docs/EV01_MATCHED_SUITE.md)**.
+
+</details>
+
+---
+
+<img src="assets/svg/section_research.svg" alt="OPO Research Domains & Empirical Engineering SVG Charts" width="100%" />
+
+### The 7 OPO Research Domains
+
+| # | Domain | Key Artifacts & Focus |
+| :-: | :--- | :--- |
+| **01** | **AI Supercomputing & Optical KV-Cache** | Photonic tensor CPO specs, optical KV-cache link budgeting (`optical_kvcache.py`) |
+| **02** | **Cyber-Physical Robotics & Kinematics** | QDD actuator thermal/stator plates, contact-implicit MPC monographs, `OPO-AUG-01` & `OPO-ROB-01` |
+| **03** | **Distributed Systems & CRDT Lattices** | CXL / EgWalker / ShoalBFT simulation notes, deterministic BFT quorum (`bft_quorum.py`) |
+| **04** | **SCION Routing & RedComm XG+ Mesh** | Optical/subsea/RF failover simulation targeting `< 50 ms` switchover (`redcomm_xgplus_failover.py`) |
+| **05** | **Quantum Photonics & Hybrid QKD** | Hybrid QKD rotation modeling (`qkd_hybrid.py`), `OPO-QKD-12` CAD twin, OCS switch architecture |
+| **06** | **Synthetic Biology & Epigenomics** | BioSim Wave 13 non-clinical R&D concepts & Monte Carlo shear/diffusion sweeps |
+| **07** | **Sovereign Verification & CNSA 2.0 Alignment** | ML-KEM-1024 / ML-DSA-87 design alignment notes (SLH-DSA disabled in Approved Mode; design alignment only) |
+
+### Engineering SVG Charts *(Pulled Directly from Master Engineering Binder)*
+
+| Multi-Domain Mass Fraction | Battery Range Roadmap |
+| :---: | :---: |
+| ![Multi-Domain Mass Fraction](media/research_charts/multidomain_mass_fraction.svg) | ![Battery Range Roadmap](media/research_charts/battery_range_roadmap.svg) |
+
+| eVTOL BTMS Thermal Window | Optical Circuit Switch Architecture |
+| :---: | :---: |
+| ![eVTOL BTMS Thermal Window](media/research_charts/evtol_btms_thermal_window.svg) | ![OCS Switch Architecture](media/research_charts/wave009_ocs_switch_architecture.svg) |
+
+<details>
+<summary><strong>Expand 3 more SVG Charts (BioSim Wave 13 Monte Carlo, HW v0.8.87 Lead Times, Swarm Wave 009 System Architecture)</strong></summary>
+<br />
+
+| BioSim Wave 13 MC Shear *(Non-Clinical R&D)* | HW v0.8.87 Lead-Time Distribution |
+| :---: | :---: |
+| ![BioSim Wave 13](media/research_charts/wave13_biosim_mc_shear.svg) | ![HW Lead Times](media/research_charts/hw_v0887_leadtime_bars.svg) |
+
+![Swarm06 Wave 009 System Architecture](media/research_charts/swarm06_wave009_system_architecture.svg)
+
+</details>
+
+---
+
+<img src="assets/svg/section_roadmap.svg" alt="Achievements, Roadmap, Active R&D & Goals" width="100%" />
+
+### Achievements & Milestones
+- **`14,969` Unique Indexed Drive Assets** across 4 master roots (`New opo cad`, `OPO product showcase`, `OPO v4.0 Master Binder`, `Opo cad`).
+- **`103` `New opo cad` Product Folders (`2,427` Files)** with **`1,352` `#0B2545` engineering blueprint & exploded assembly plates** spanning consumer, robotics, marine, optical, and mobility lines.
+- **`40` Bundled 1080p Video Showcase MP4s** (`96` total on Drive across `38` device families) + **`29` interactive 3D `.glb` models** + **`22` Omni Campus sheets**.
+- **`217` K–PhD STEM Textbook Index** cataloged in [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) with Drive links.
+- **Zero-Dependency Simulation Stack (`v1.4.0`)** covering RedComm XG+ failover, hybrid QKD, BFT quorum, optical KV-cache, and open-dataset provenance auditing.
+- **Contributor-Onboarding Pack Integrated** from Drive (`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue/PR templates, license drafts, and offline CI workflow).
+
+### Interactive Roadmap & Active R&D
+
+| Phase | Status | Focus |
+| :--- | :---: | :--- |
+| **Phase I — Concept & Blueprint Archive** | ✅ Done | `103` `New opo cad` folders, `1,352` `#0B2545` blueprints/exploded plates, `OPO-EV-01` matched suite |
+| **Phase II — 3D Twins, Videos & Web Portal** | ✅ Done | `29` `.glb` models, `40` 1080p MP4s, live Cloud Run OPO showcase portal |
+| **Phase III — Open-Science Governance & CI** | ✅ Done | Contributor Pack, Issue/PR templates, automated Python 3.10–3.12 offline CI |
+| **Phase IV — What We're Working On Now** | 🚧 Active | Expanding full 12-pair `#0B2545` blueprint suites across remaining families, `DEF-HW-076` BOM/AVL cleanup, higher-res 3D `.glb` exploded assemblies, and finalizing Apache-2.0+CC-BY-4.0 vs MIT license |
+| **Phase V — EVT Hardware & Open Benchmarks** | 🎯 Goal | First physical prototype bench runs (QDD actuator, `OPO-HUB-08` 6-layer KV-FAB PCB), external peer-reviewed optical/BFT reproductions, and public GitHub Releases for large STEP/GLB packs |
+
+### Primary Goals
+1. **Reproducible Open Hardware Showcase:** Give engineers, students, and reviewers instant side-by-side access to Concept → Blueprint → Exploded Assembly → 3D `.glb` → BOM specs.
+2. **Transparent Pre-EVT Verification:** Keep every simulation clearly separated from certified hardware testing—zero fabricated compliance claims.
+3. **Interactive Learning Ecosystem:** Connect every hardware family directly to its companion K–PhD STEM textbook curriculum and CAD lab exercises.
+4. **Sustainable Repository Hygiene:** Bundle crisp visual assets directly in Git while linking 400+ MB textbook PDFs and raw CAD binaries via Drive/Releases.
+
+---
+
+<img src="assets/svg/section_showcases.svg" alt="Video Showcase Reels, 3D Twins & Live Portal" width="100%" />
+
+| Interactive OPO v4.0 3D Portal (`OPO-HUB-08` `.glb`) | `OPO-DT-01` 3D VFX Avatar Ad Frame |
+| :---: | :---: |
+| [![OPO Hero 3D GLB](media/screenshots/opo_hero_3d_glb.png)](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) | [![OPO-DT-01 VFX Hero](media/screenshots/opo_dt01_vfx_hero.png)](web/opo-website/assets/showcase/OPO-DT-01_Test_3DVFX_Avatar_Ad.mp4) |
+
+- **Launch Live Interactive Portal (3D `.glb` Viewer + Galleries + Campus):** [opo-omni-portal / `opo-website`](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)
+- **Watch All 40 Bundled 1080p MP4 Reels:** [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) *(highlights: [OPO-AUG-01](web/opo-website/assets/showcase/OPO-AUG-01_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-ROB-01](web/opo-website/assets/showcase/OPO-ROB-01_Showcase_Silent_1080p.mp4) · [OPO-MAR-BOT-01](web/opo-website/assets/showcase/OPO-MAR-BOT-01_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-MAR-DRN-02](web/opo-website/assets/showcase/OPO-MAR-DRN-02_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-VR-01](web/opo-website/assets/showcase/OPO-VR-01_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-CORE-01](web/opo-website/assets/showcase/OPO-CORE-01_Showcase_v5_UniqueSong_1080p.mp4))*
+- **Master Google Drive Sources:**
+  - [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (`103` folders, `2,427` files)
+  - [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s + `1` PNG)
+  - [`OPO v4.0 & RedComm XG+ Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (`428` folders, `7,530` files)
+  - [`OPO_GitHub_Contributor_Pack_2026-12-25`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` governance & license drafts)
+  - [`Opo cad` *(earlier root)*](https://drive.google.com/drive/folders/1kXEuSl5azoznswPt-IeTtFkXkr368X_2) (`339` folders, `4,915` files)
+
+---
+
+<img src="assets/svg/section_community.svg" alt="Contribute, Governance & Pre-EVT Disclaimers" width="100%" />
+
+### Contributor Pack & Open-Source Governance
+- **[`CONTRIBUTING.md`](CONTRIBUTING.md)** — setup, tests, PR rules, heavy-media policy, and security hygiene
+- **[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)** — Contributor Covenant v2.1
+- **Issue & PR Templates:** [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md) · [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md) · [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md)
+- **License Decision Drafts (`docs/contributor_pack/`):** [Checklist](docs/contributor_pack/00_README_AND_REPO_SETTINGS_CHECKLIST.md) · [Option A: Apache-2.0 + CC BY 4.0 *(recommended)*](docs/contributor_pack/LICENSE_OPTION_A_APACHE_2_0_PLUS_CC_BY_4_0.md) · [Option B: MIT](docs/contributor_pack/LICENSE_OPTION_B_MIT.md) *(drafts pending owner selection before creating root `LICENSE`)*
+
+### Pre-EVT / Pre-Compliance Disclaimers
+> **Important:** All OPO v4.0, RedComm XG+, CNSA 2.0 (`ML-KEM-1024`, `ML-DSA-87`; `SLH-DSA` disabled in Approved Mode), FIPS, ISO 26262, FMVSS, and BioSim Wave 13 materials in this repository denote **pre-EVT / pre-compliance R&D concepts and internal design alignment only**. They are **NOT** official FIPS 140-3, CMVP, NIAP, FDA, IEC 60601, or regulatory type-approval certifications. Restricted Google Drive links remain governed by their Drive sharing settings.
+
+<details>
+<summary><strong>Developer Reference: OPO Zero-Dependency Python CLI (`v1.4.0`) & Offline Tests</strong></summary>
+<br />
+
+Full legacy CLI documentation is archived cleanly in **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 
 ```sh
-sh -n install_termux.sh
-sh -n install_linux_mac.sh
-sh -n run_live_nim_bench.sh
 python3 -m unittest discover -v -p "test_*.py"
+sh -n install_termux.sh install_linux_mac.sh run_live_nim_bench.sh
 ```
 
-Repository raw base URL: `https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/`
+The companion interactive chat portal (`web/omni-agent/`) also remains available in-repo for developers exploring local RAG and loopback tooling.
 
-## v1.1.0 — Live Skynet Device & Vision Bridges (`skynet_bridges.py`)
-
-- Pure-Python stdlib-first modular bridge drivers with honest `probe_bridges()` detection:
-  - **Android / Termux:** `adb` (`tap`, `swipe`, `text`, `keyevent`, `screencap`, `am start`), `termux-open`, `termux-open-url`, `termux-speech-to-text`, `termux-tts-speak`, `scrcpy` detection.
-  - **Linux Desktop:** `xdotool` (click, type, key, focus), `scrot` / `import` / `grim` screen capture, `xdg-open`.
-  - **macOS Desktop:** `osascript` (System Events click/keystroke/focus), `screencapture`, `open -a`.
-  - **Windows Desktop:** PowerShell launcher (`Start-Process`), `SendKeys`, and `System.Drawing` screen capture.
-- Strictly gated behind `/permissions trust` + explicit confirmation, with automatic dry-run fallback when native binaries are absent.
-
-## v1.2.0 — Antigravity-Style TUI Overhaul & P1 Frontier Parity
-
-- Rounded box-drawing welcome card, color-coded live/offline badges, cognitive pulse line, cleanly word-wrapped response panels, framed composer prompt, and non-truncating shortcut bar / responsive statusline tuned for 45–60 col Termux phones and 80–120+ col desktops (`NO_COLOR` + `classic` ASCII safe).
-- Added Nov 2026 frontier & Termux presets to `omni_router.py`: `claude-fable-5.2`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gemini-4-neon`, `gemini-4-carbon`, `nemotron-3.5-super`, `qwen3.8:27b`, `lfm3:1.7b`, `functiongemma:270m`.
-- Upgraded `mcp_client.py` to MCP `2026-07-28` `server/discover` probe + stateless `_meta` capability headers with automatic legacy `initialize` fallback.
-
-## v1.4.0 — Exact Antigravity CLI 1.5.32 Visual Parity & Live `/` Picker
-
-- Truecolor 24-bit half-block gradient **OPO** emblem (`▀`/`▄`/`█`), clean left-aligned header, amber left-bar Agent Mode notice card, full-width magenta hairline composer (`? for shortcuts` + right-aligned `<model> · <effort>`).
-- New `slash_picker.py`: stdlib raw-mode (`termios`/`tty`) scrollable `/` dropdown with live filtering, `↑ N more` / `↓ N more`, `Tab` autocomplete, `Esc` cancel, and `Shift+Tab` agent-mode cycling (`Auto` → `Plan` → `Ask` → `Skynet`).
-- Interactive sub-views: `/agents`, `/artifact`, and `/usage` (`/quota` — `L Models & Quota`), plus `/schedule`, `/grill-me`, and full Antigravity command alias parity.
-
-
-## New in v1.4.0 — OPO-CORE-01 Service Daemon/SDK & Open-Dataset Provenance Gate
-- **`datasets_manifest.py`**: Provenance-verified open dataset, benchmark, LoRA/distillation recipe, and public standards catalog (`MIT`, `Apache-2.0`, `CC-BY-4.0`, `CC0`, `BSD`, `Public Domain`), rejecting BSL/proprietary/unlicensed sources and tagging non-OSI standards (`IETF Trust`, `3GPP`) as `metadata_link_only`.
-- **`opo_core_service.py`**: Pure-Python `OpoCoreSDK` and localhost-only (`127.0.0.1`) HTTP/JSON telemetry daemon (`/health`, `/telemetry`, `/datasets`, `/benchmarks`) unifying RedComm failover, QKD hybrid, BFT quorum, Optical KV-Cache, and verified datasets.
-- **CLI & Tool Integration**: Added `opo datasets`, `opo core`, `/datasets [query|audit]`, `/core [health|telemetry]`, `rag_index.ingest_verified_datasets()`, and `search_datasets` / `core_telemetry` native function-calling tools.
+</details>

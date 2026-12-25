@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="OPO v4.0 Live Engineering Stats">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#06142A"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <g transform="translate(0,6)">
+      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <rect x="0" y="0" width="190" height="3" rx="2" fill="#38BDF8"/>
+      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">DRIVE FILES</text>
+      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">14,969</text>
+      <text x="20" y="104" font-size="11.5" fill="#94A3B8">4 master Drive roots</text>
+    </g>
+    <!-- Card 2 -->
+    <g transform="translate(202,6)">
+      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#60A5FA" stroke-opacity="0.35"/>
+      <rect x="0" y="0" width="190" height="3" rx="2" fill="#60A5FA"/>
+      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#93C5FD">NEW CAD ASSETS</text>
+      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">2,427</text>
+      <text x="20" y="104" font-size="11.5" fill="#94A3B8">103 product folders</text>
+    </g>
+    <!-- Card 3 -->
+    <g transform="translate(404,6)">
+      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#818CF8" stroke-opacity="0.35"/>
+      <rect x="0" y="0" width="190" height="3" rx="2" fill="#818CF8"/>
+      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#C7D2FE">BLUEPRINTS</text>
+      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">1,352</text>
+      <text x="20" y="104" font-size="11.5" fill="#94A3B8">#0B2545 &amp; exploded plates</text>
+    </g>
+    <!-- Card 4 -->
+    <g transform="translate(606,6)">
+      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#A78BFA" stroke-opacity="0.35"/>
+      <rect x="0" y="0" width="190" height="3" rx="2" fill="#A78BFA"/>
+      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#DDD6FE">VIDEO REELS</text>
+      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">40</text>
+      <text x="20" y="104" font-size="11.5" fill="#94A3B8">1080p MP4s in repo (96 Drive)</text>
+    </g>
+    <!-- Card 5 -->
+    <g transform="translate(808,6)">
+      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="#2DD4BF" stroke-opacity="0.35"/>
+      <rect x="0" y="0" width="190" height="3" rx="2" fill="#2DD4BF"/>
+      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#99F6E4">3D MODELS</text>
+      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">29</text>
+      <text x="20" y="104" font-size="11.5" fill="#94A3B8">Interactive .glb twins</text>
+    </g>
+    <!-- Card 6 -->
+    <g transform="translate(1010,6)">
+      <rect width="190" height="120" rx="16" fill="url(#cardBg)" stroke="url(#neon)" stroke-opacity="0.45"/>
+      <rect x="0" y="0" width="190" height="3" rx="2" fill="url(#neon)"/>
+      <text x="20" y="42" font-size="11" font-weight="700" letter-spacing="1.2" fill="#BAE6FD">TEXTBOOKS</text>
+      <text x="20" y="82" font-size="34" font-weight="800" fill="#F8FAFC">217</text>
+      <text x="20" y="104" font-size="11.5" fill="#94A3B8">K–PhD STEM curriculum</text>
+    </g>
+  </g>
+</svg>
