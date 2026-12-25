@@ -1,0 +1,3682 @@
+[
+  {
+    "id": "1iVpArmjRLfKO0H_pMQ_DhjfBeeLKXgU1",
+    "name": "OPO-AUG-01_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-AUG-01",
+    "device": "OPO-AUG-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1iVpArmjRLfKO0H_pMQ_DhjfBeeLKXgU1.jpg",
+    "url": "https://drive.google.com/file/d/1iVpArmjRLfKO0H_pMQ_DhjfBeeLKXgU1/view"
+  },
+  {
+    "id": "1OlGLaRqPNsh7CrGBqu5xygvoQvhcmwEQ",
+    "name": "OPO-AUG-01_Exploded_Assembly_13.jpg",
+    "folder": "OPO-AUG-01",
+    "device": "OPO-AUG-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1OlGLaRqPNsh7CrGBqu5xygvoQvhcmwEQ.jpg",
+    "url": "https://drive.google.com/file/d/1OlGLaRqPNsh7CrGBqu5xygvoQvhcmwEQ/view"
+  },
+  {
+    "id": "1lZB9ex9DYJiqqjsYxgM2Kn65rbuRxYMr",
+    "name": "OPO-AUG-01_Blueprint_02_Palmar_Ventral.jpg",
+    "folder": "OPO-AUG-01",
+    "device": "OPO-AUG-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1lZB9ex9DYJiqqjsYxgM2Kn65rbuRxYMr.jpg",
+    "url": "https://drive.google.com/file/d/1lZB9ex9DYJiqqjsYxgM2Kn65rbuRxYMr/view"
+  },
+  {
+    "id": "1AOeLlolxzFN0YH3VCbUyKiU7drOkmi5_",
+    "name": "OPO-AUG-01_Gen2_Field_01_Hero_3_4_Bionic_Hand.jpg",
+    "folder": "OPO-AUG-01_Gen2_Field",
+    "device": "OPO-AUG-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1AOeLlolxzFN0YH3VCbUyKiU7drOkmi5_.jpg",
+    "url": "https://drive.google.com/file/d/1AOeLlolxzFN0YH3VCbUyKiU7drOkmi5_/view"
+  },
+  {
+    "id": "1bRocs09vinRWb1t3ZR139WVZ2laAweW0",
+    "name": "OPO-AUG-01_Gen2_Field_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-AUG-01_Gen2_Field",
+    "device": "OPO-AUG-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1bRocs09vinRWb1t3ZR139WVZ2laAweW0.jpg",
+    "url": "https://drive.google.com/file/d/1bRocs09vinRWb1t3ZR139WVZ2laAweW0/view"
+  },
+  {
+    "id": "136XZenqn5m7KR7SofMYMb8GZVHY4lVgq",
+    "name": "OPO-AUG-01_Gen2_Field_BP01_Hero_3_4_Bionic_Hand.jpg",
+    "folder": "OPO-AUG-01_Gen2_Field",
+    "device": "OPO-AUG-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/136XZenqn5m7KR7SofMYMb8GZVHY4lVgq.jpg",
+    "url": "https://drive.google.com/file/d/136XZenqn5m7KR7SofMYMb8GZVHY4lVgq/view"
+  },
+  {
+    "id": "1gHHW48b40Fzh5zgtlIdYx482osdYh2Ey",
+    "name": "OPO-AUG-01_Gen2_Field_BP12_CMF_Material_Specification.jpg",
+    "folder": "OPO-AUG-01_Gen2_Field",
+    "device": "OPO-AUG-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1gHHW48b40Fzh5zgtlIdYx482osdYh2Ey.jpg",
+    "url": "https://drive.google.com/file/d/1gHHW48b40Fzh5zgtlIdYx482osdYh2Ey/view"
+  },
+  {
+    "id": "1IJv2fIPkwwhdhJFeic9MD8nc06d9zadB",
+    "name": "OPO-AUG-01_Gen3_Precision_01_Hero_3_4_Bionic_Hand.jpg",
+    "folder": "OPO-AUG-01_Gen3_Precision",
+    "device": "OPO-AUG-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1IJv2fIPkwwhdhJFeic9MD8nc06d9zadB.jpg",
+    "url": "https://drive.google.com/file/d/1IJv2fIPkwwhdhJFeic9MD8nc06d9zadB/view"
+  },
+  {
+    "id": "1sTqUXHlUlJd4wf7_Sr4pEd5hUmZLlrYK",
+    "name": "OPO-AUG-01_Gen3_Precision_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-AUG-01_Gen3_Precision",
+    "device": "OPO-AUG-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1sTqUXHlUlJd4wf7_Sr4pEd5hUmZLlrYK.jpg",
+    "url": "https://drive.google.com/file/d/1sTqUXHlUlJd4wf7_Sr4pEd5hUmZLlrYK/view"
+  },
+  {
+    "id": "1xnYLq6XnPW3hAkmrxuXXl7r3E8ydy8Rt",
+    "name": "OPO-AUG-01_Gen3_Precision_02_Phalanx_Harmonic_Drive.jpg",
+    "folder": "OPO-AUG-01_Gen3_Precision",
+    "device": "OPO-AUG-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1xnYLq6XnPW3hAkmrxuXXl7r3E8ydy8Rt.jpg",
+    "url": "https://drive.google.com/file/d/1xnYLq6XnPW3hAkmrxuXXl7r3E8ydy8Rt/view"
+  },
+  {
+    "id": "1ssjM3X1zaGPurPoClr_jYY6RFgEpZP7H",
+    "name": "OPO-BIO-01_RevA_Blueprint_01_Hero_Capsule.jpg",
+    "folder": "OPO-BIO-01",
+    "device": "OPO-BIO-01",
+    "role": "Hero",
+    "cat": "Bio & Science",
+    "thumb": "assets/new_cad_thumbs/1ssjM3X1zaGPurPoClr_jYY6RFgEpZP7H.jpg",
+    "url": "https://drive.google.com/file/d/1ssjM3X1zaGPurPoClr_jYY6RFgEpZP7H/view"
+  },
+  {
+    "id": "1Io0j0G5SjPQ2Pliubo8uH80LRyj6aPQq",
+    "name": "OPO-BIO-01_RevA_Blueprint_Exploded_Assembly.jpg",
+    "folder": "OPO-BIO-01",
+    "device": "OPO-BIO-01",
+    "role": "Exploded",
+    "cat": "Bio & Science",
+    "thumb": "assets/new_cad_thumbs/1Io0j0G5SjPQ2Pliubo8uH80LRyj6aPQq.jpg",
+    "url": "https://drive.google.com/file/d/1Io0j0G5SjPQ2Pliubo8uH80LRyj6aPQq/view"
+  },
+  {
+    "id": "12VqtXn4tPFjW2wr78zp-Ht4iZ5ONip_w",
+    "name": "OPO-BIO-01_RevA_Blueprint_02_Flex_Module.jpg",
+    "folder": "OPO-BIO-01",
+    "device": "OPO-BIO-01",
+    "role": "Macro",
+    "cat": "Bio & Science",
+    "thumb": "assets/new_cad_thumbs/12VqtXn4tPFjW2wr78zp-Ht4iZ5ONip_w.jpg",
+    "url": "https://drive.google.com/file/d/12VqtXn4tPFjW2wr78zp-Ht4iZ5ONip_w/view"
+  },
+  {
+    "id": "1fHXDrILKduITWQI4bEv-VOEI55lfNbt5",
+    "name": "OPO-BIO-01_Gen2_BP-01_Hero_Hermetic_MicroNode.jpg",
+    "folder": "OPO-BIO-01_Gen2_HermeticMicroNode",
+    "device": "OPO-BIO-01",
+    "role": "Hero",
+    "cat": "Bio & Science",
+    "thumb": "assets/new_cad_thumbs/1fHXDrILKduITWQI4bEv-VOEI55lfNbt5.jpg",
+    "url": "https://drive.google.com/file/d/1fHXDrILKduITWQI4bEv-VOEI55lfNbt5/view"
+  },
+  {
+    "id": "1Vpa_rfxx40_23lJPzoDYgT4pX1ZtPJ_O",
+    "name": "OPO-BIO-01_Gen2_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-BIO-01_Gen2_HermeticMicroNode",
+    "device": "OPO-BIO-01",
+    "role": "Exploded",
+    "cat": "Bio & Science",
+    "thumb": "assets/new_cad_thumbs/1Vpa_rfxx40_23lJPzoDYgT4pX1ZtPJ_O.jpg",
+    "url": "https://drive.google.com/file/d/1Vpa_rfxx40_23lJPzoDYgT4pX1ZtPJ_O/view"
+  },
+  {
+    "id": "1UpSVcUWsgDAz_i5uPijzf5r2ZZTGSWhh",
+    "name": "OPO-BIO-01_Gen2_BP-02_Cutaway_Coil.jpg",
+    "folder": "OPO-BIO-01_Gen2_HermeticMicroNode",
+    "device": "OPO-BIO-01",
+    "role": "Macro",
+    "cat": "Bio & Science",
+    "thumb": "assets/new_cad_thumbs/1UpSVcUWsgDAz_i5uPijzf5r2ZZTGSWhh.jpg",
+    "url": "https://drive.google.com/file/d/1UpSVcUWsgDAz_i5uPijzf5r2ZZTGSWhh/view"
+  },
+  {
+    "id": "1NgvGXqQr8eEXhtgLMh5GMfVRKVAyf4jq",
+    "name": "OPO-BUD-03_Blueprint_01_Hero_Open_Case.jpg",
+    "folder": "OPO-BUD-03",
+    "device": "OPO-BUD-03",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1NgvGXqQr8eEXhtgLMh5GMfVRKVAyf4jq.jpg",
+    "url": "https://drive.google.com/file/d/1NgvGXqQr8eEXhtgLMh5GMfVRKVAyf4jq/view"
+  },
+  {
+    "id": "1z94LvrDaN8s4Xymull2eMtGGu5j6P-Fq",
+    "name": "OPO-BUD-03_Exploded_13_Full_Assembly_Plate.jpg",
+    "folder": "OPO-BUD-03",
+    "device": "OPO-BUD-03",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1z94LvrDaN8s4Xymull2eMtGGu5j6P-Fq.jpg",
+    "url": "https://drive.google.com/file/d/1z94LvrDaN8s4Xymull2eMtGGu5j6P-Fq/view"
+  },
+  {
+    "id": "1in53_1CdBDq-o7fd8RhBFl8R28P3MyWi",
+    "name": "OPO-BUD-03_Blueprint_02_Closed_Case_Front.jpg",
+    "folder": "OPO-BUD-03",
+    "device": "OPO-BUD-03",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1in53_1CdBDq-o7fd8RhBFl8R28P3MyWi.jpg",
+    "url": "https://drive.google.com/file/d/1in53_1CdBDq-o7fd8RhBFl8R28P3MyWi/view"
+  },
+  {
+    "id": "1wQHLKwMu2IGV0ue8UGngNy3GRRFkH-JK",
+    "name": "OPO-BUD-03_Gen2_Pro_01_Hero_Open_Case_3Q.jpg",
+    "folder": "OPO-BUD-03_Gen2_Pro",
+    "device": "OPO-BUD-03",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1wQHLKwMu2IGV0ue8UGngNy3GRRFkH-JK.jpg",
+    "url": "https://drive.google.com/file/d/1wQHLKwMu2IGV0ue8UGngNy3GRRFkH-JK/view"
+  },
+  {
+    "id": "1Gg6C5VIfFDsByn93XPmkzbSMaV6Id89h",
+    "name": "OPO-BUD-03_Gen2_Pro_13_Exploded_Assembly.jpg",
+    "folder": "OPO-BUD-03_Gen2_Pro",
+    "device": "OPO-BUD-03",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Gg6C5VIfFDsByn93XPmkzbSMaV6Id89h.jpg",
+    "url": "https://drive.google.com/file/d/1Gg6C5VIfFDsByn93XPmkzbSMaV6Id89h/view"
+  },
+  {
+    "id": "1Cjsb7OG9gGcnjEeYAHz1Rlxr3B1rBLgm",
+    "name": "OPO-BUD-03_Gen2_Pro_BP01_Hero_Open_Case_3Q.jpg",
+    "folder": "OPO-BUD-03_Gen2_Pro",
+    "device": "OPO-BUD-03",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Cjsb7OG9gGcnjEeYAHz1Rlxr3B1rBLgm.jpg",
+    "url": "https://drive.google.com/file/d/1Cjsb7OG9gGcnjEeYAHz1Rlxr3B1rBLgm/view"
+  },
+  {
+    "id": "1wyGT03mfiLWu5oQB2PvZOK3T2W3WPv8P",
+    "name": "OPO-BUD-03_Gen2_Pro_BP12_Complete_Pro_Kit_FlatLay.jpg",
+    "folder": "OPO-BUD-03_Gen2_Pro",
+    "device": "OPO-BUD-03",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1wyGT03mfiLWu5oQB2PvZOK3T2W3WPv8P.jpg",
+    "url": "https://drive.google.com/file/d/1wyGT03mfiLWu5oQB2PvZOK3T2W3WPv8P/view"
+  },
+  {
+    "id": "18ZQFgUt8kuStiklWk6WZgc3R0YvlVMVv",
+    "name": "OPO-BUD-03_Gen3_Studio_IEM_BP01_Hero_3Q_Open.jpg",
+    "folder": "OPO-BUD-03_Gen3_Studio_IEM",
+    "device": "OPO-BUD-03",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/18ZQFgUt8kuStiklWk6WZgc3R0YvlVMVv.jpg",
+    "url": "https://drive.google.com/file/d/18ZQFgUt8kuStiklWk6WZgc3R0YvlVMVv/view"
+  },
+  {
+    "id": "1BpE7LzA7TZhpk8LqOc2o5CbXlkH6UtnD",
+    "name": "OPO-BUD-03_Gen3_Studio_IEM_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-BUD-03_Gen3_Studio_IEM",
+    "device": "OPO-BUD-03",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1BpE7LzA7TZhpk8LqOc2o5CbXlkH6UtnD.jpg",
+    "url": "https://drive.google.com/file/d/1BpE7LzA7TZhpk8LqOc2o5CbXlkH6UtnD/view"
+  },
+  {
+    "id": "1hq4khVUQT-S3Ta-P3_27BsJya_fI0yMc",
+    "name": "OPO-BUD-03_Gen3_Studio_IEM_BP12_CMF_Material_Palette.jpg",
+    "folder": "OPO-BUD-03_Gen3_Studio_IEM",
+    "device": "OPO-BUD-03",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1hq4khVUQT-S3Ta-P3_27BsJya_fI0yMc.jpg",
+    "url": "https://drive.google.com/file/d/1hq4khVUQT-S3Ta-P3_27BsJya_fI0yMc/view"
+  },
+  {
+    "id": "11pP4xlciTYSGSfIR4aaotWc1dhtSRs3R",
+    "name": "OPO-BUD-03_Gen3_Studio_IEM_BP02_Top_Orthographic.jpg",
+    "folder": "OPO-BUD-03_Gen3_Studio_IEM",
+    "device": "OPO-BUD-03",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/11pP4xlciTYSGSfIR4aaotWc1dhtSRs3R.jpg",
+    "url": "https://drive.google.com/file/d/11pP4xlciTYSGSfIR4aaotWc1dhtSRs3R/view"
+  },
+  {
+    "id": "1fToG4e3mF57yNr68Bg2ULYTa8pCnqtcR",
+    "name": "OPO-CAM-10_Blueprint_01_Hero_General_Assembly.jpg",
+    "folder": "OPO-CAM-10",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1fToG4e3mF57yNr68Bg2ULYTa8pCnqtcR.jpg",
+    "url": "https://drive.google.com/file/d/1fToG4e3mF57yNr68Bg2ULYTa8pCnqtcR/view"
+  },
+  {
+    "id": "1yL3lUbYTLWanR63sirgicZFYTMvoEE3u",
+    "name": "OPO-CAM-10_Plate_13_Illustrated_Exploded_Assembly.jpg",
+    "folder": "OPO-CAM-10",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1yL3lUbYTLWanR63sirgicZFYTMvoEE3u.jpg",
+    "url": "https://drive.google.com/file/d/1yL3lUbYTLWanR63sirgicZFYTMvoEE3u/view"
+  },
+  {
+    "id": "1okyREbnpArzQsrx-vaGbseirn-udj59j",
+    "name": "OPO-CAM-10_Blueprint_02_Rear_Elevation_IO_Battery_Bays.jpg",
+    "folder": "OPO-CAM-10",
+    "device": "OPO-CAM-10",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1okyREbnpArzQsrx-vaGbseirn-udj59j.jpg",
+    "url": "https://drive.google.com/file/d/1okyREbnpArzQsrx-vaGbseirn-udj59j/view"
+  },
+  {
+    "id": "1f_-lf-7p2Nj5jrg6q1_LLHxEoOkGh4HB",
+    "name": "OPO-CAM-10_Gen2_Cinema_BP01_Hero_Cinema_Cube.jpg",
+    "folder": "OPO-CAM-10_Gen2_Cinema",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1f_-lf-7p2Nj5jrg6q1_LLHxEoOkGh4HB.jpg",
+    "url": "https://drive.google.com/file/d/1f_-lf-7p2Nj5jrg6q1_LLHxEoOkGh4HB/view"
+  },
+  {
+    "id": "1WENH0taemdBR5eBN3gZCoEr4xH7hpP3G",
+    "name": "OPO-CAM-10_Gen2_Cinema_Plate_13_Illustrated_Exploded_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen2_Cinema",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1WENH0taemdBR5eBN3gZCoEr4xH7hpP3G.jpg",
+    "url": "https://drive.google.com/file/d/1WENH0taemdBR5eBN3gZCoEr4xH7hpP3G/view"
+  },
+  {
+    "id": "112kDjyMYDb5KWI_rqievlEoLNuq6tHL1",
+    "name": "OPO-CAM-10_Gen2_Cinema_BP12_IP68_Flight_Production_Case_Kit.jpg",
+    "folder": "OPO-CAM-10_Gen2_Cinema",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/112kDjyMYDb5KWI_rqievlEoLNuq6tHL1.jpg",
+    "url": "https://drive.google.com/file/d/112kDjyMYDb5KWI_rqievlEoLNuq6tHL1/view"
+  },
+  {
+    "id": "1dG1i2j-xU5R1pQu-3Y2zCp3UxEZEGnXK",
+    "name": "OPO-CAM-10_Gen2_Cinema_BP02_Rear_IO_Monitor_Battery_Dock.jpg",
+    "folder": "OPO-CAM-10_Gen2_Cinema",
+    "device": "OPO-CAM-10",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1dG1i2j-xU5R1pQu-3Y2zCp3UxEZEGnXK.jpg",
+    "url": "https://drive.google.com/file/d/1dG1i2j-xU5R1pQu-3Y2zCp3UxEZEGnXK/view"
+  },
+  {
+    "id": "1SdLviVVW3MkrUAoO1RUlDzaOVw9u-t2N",
+    "name": "OPO-CAM-10_Gen3_Compact_01_Hero_3Q_Rangefinder.jpg",
+    "folder": "OPO-CAM-10_Gen3_Compact",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1SdLviVVW3MkrUAoO1RUlDzaOVw9u-t2N.jpg",
+    "url": "https://drive.google.com/file/d/1SdLviVVW3MkrUAoO1RUlDzaOVw9u-t2N/view"
+  },
+  {
+    "id": "1c2KPJQZE6ZH9EKJNYUCQOUk0AxCSRtCI",
+    "name": "OPO-CAM-10_Gen3_Compact_13_Exploded_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen3_Compact",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1c2KPJQZE6ZH9EKJNYUCQOUk0AxCSRtCI.jpg",
+    "url": "https://drive.google.com/file/d/1c2KPJQZE6ZH9EKJNYUCQOUk0AxCSRtCI/view"
+  },
+  {
+    "id": "1CTByoN_KyJlq3NLgBV2zHCoUrn6J4KG6",
+    "name": "OPO-CAM-10_Gen3_Compact_BP01_Hero_3Q_Rangefinder.jpg",
+    "folder": "OPO-CAM-10_Gen3_Compact",
+    "device": "OPO-CAM-10",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1CTByoN_KyJlq3NLgBV2zHCoUrn6J4KG6.jpg",
+    "url": "https://drive.google.com/file/d/1CTByoN_KyJlq3NLgBV2zHCoUrn6J4KG6/view"
+  },
+  {
+    "id": "1i6ET0-EqjuxzGQbDwgIuvuh37gq7aDIG",
+    "name": "OPO-CAM-10_Gen3_Compact_BP12_IP68_Hard_Shell_Carry_Case_Kit.jpg",
+    "folder": "OPO-CAM-10_Gen3_Compact",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1i6ET0-EqjuxzGQbDwgIuvuh37gq7aDIG.jpg",
+    "url": "https://drive.google.com/file/d/1i6ET0-EqjuxzGQbDwgIuvuh37gq7aDIG/view"
+  },
+  {
+    "id": "19LW5Wzirwgh9zF_dTzIbhyFVwFGe--tz",
+    "name": "OPO-CAM-10_Gen4_Cinema_01_Hero_3Q.jpg",
+    "folder": "OPO-CAM-10_Gen4_Cinema_Modular",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/19LW5Wzirwgh9zF_dTzIbhyFVwFGe--tz.jpg",
+    "url": "https://drive.google.com/file/d/19LW5Wzirwgh9zF_dTzIbhyFVwFGe--tz/view"
+  },
+  {
+    "id": "1_aTxdTmz6R9t4iVsMxVfgHlFpoUMdYPQ",
+    "name": "OPO-CAM-10_Gen4_Cinema_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen4_Cinema_Modular",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1_aTxdTmz6R9t4iVsMxVfgHlFpoUMdYPQ.jpg",
+    "url": "https://drive.google.com/file/d/1_aTxdTmz6R9t4iVsMxVfgHlFpoUMdYPQ/view"
+  },
+  {
+    "id": "1Q7I2afh7f90_a78cKBczPsUG1TK7P0_C",
+    "name": "OPO-CAM-10_Gen4_Cinema_BP01_Orthographic_Overview.jpg",
+    "folder": "OPO-CAM-10_Gen4_Cinema_Modular",
+    "device": "OPO-CAM-10",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1Q7I2afh7f90_a78cKBczPsUG1TK7P0_C.jpg",
+    "url": "https://drive.google.com/file/d/1Q7I2afh7f90_a78cKBczPsUG1TK7P0_C/view"
+  },
+  {
+    "id": "19yogZEUaXSlNW5sVe3A4Ub7mckVVPA8w",
+    "name": "OPO-CAM-10_Gen4_Cinema_BP12_Exploded_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen4_Cinema_Modular",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/19yogZEUaXSlNW5sVe3A4Ub7mckVVPA8w.jpg",
+    "url": "https://drive.google.com/file/d/19yogZEUaXSlNW5sVe3A4Ub7mckVVPA8w/view"
+  },
+  {
+    "id": "1Rn0MaTNXYr9dib98ww4jLMiZGJ2ohaY3",
+    "name": "OPO-CAM-10_Gen5_BP01_Hero_3_4_Front_PrimeLens_Blueprint.jpg",
+    "folder": "OPO-CAM-10_Gen5_MediumFormat_Rangefinder",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1Rn0MaTNXYr9dib98ww4jLMiZGJ2ohaY3.jpg",
+    "url": "https://drive.google.com/file/d/1Rn0MaTNXYr9dib98ww4jLMiZGJ2ohaY3/view"
+  },
+  {
+    "id": "1vIt_foR1rANO7XYcYmHcMoUC3V7AiFHv",
+    "name": "OPO-CAM-10_Gen5_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen5_MediumFormat_Rangefinder",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1vIt_foR1rANO7XYcYmHcMoUC3V7AiFHv.jpg",
+    "url": "https://drive.google.com/file/d/1vIt_foR1rANO7XYcYmHcMoUC3V7AiFHv/view"
+  },
+  {
+    "id": "1-YOhhgoilYPwsivcGGw_4OxJHldgZZmy",
+    "name": "OPO-CAM-10_Gen5_BP12_CMF_Material_Palette_Blueprint.jpg",
+    "folder": "OPO-CAM-10_Gen5_MediumFormat_Rangefinder",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1-YOhhgoilYPwsivcGGw_4OxJHldgZZmy.jpg",
+    "url": "https://drive.google.com/file/d/1-YOhhgoilYPwsivcGGw_4OxJHldgZZmy/view"
+  },
+  {
+    "id": "1xk-NR_-QK2-fsxn26KJGpb8w1fPlprd9",
+    "name": "OPO-CAM-10_Gen5_BP02_Rear_3_4_TiltingOLED_EVF_Blueprint.jpg",
+    "folder": "OPO-CAM-10_Gen5_MediumFormat_Rangefinder",
+    "device": "OPO-CAM-10",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1xk-NR_-QK2-fsxn26KJGpb8w1fPlprd9.jpg",
+    "url": "https://drive.google.com/file/d/1xk-NR_-QK2-fsxn26KJGpb8w1fPlprd9/view"
+  },
+  {
+    "id": "1mrXO0XQ8Ax2GpmLd3Y3IvQKjOPZJs04o",
+    "name": "OPO-CAM-10_Gen6_PTZ_01_Hero_3Q.jpg",
+    "folder": "OPO-CAM-10_Gen6_Spectral_PTZ_Pod",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1mrXO0XQ8Ax2GpmLd3Y3IvQKjOPZJs04o.jpg",
+    "url": "https://drive.google.com/file/d/1mrXO0XQ8Ax2GpmLd3Y3IvQKjOPZJs04o/view"
+  },
+  {
+    "id": "1HcSqBHreCaQysBdzbi-FVu81V9ysCv68",
+    "name": "OPO-CAM-10_Gen6_PTZ_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen6_Spectral_PTZ_Pod",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1HcSqBHreCaQysBdzbi-FVu81V9ysCv68.jpg",
+    "url": "https://drive.google.com/file/d/1HcSqBHreCaQysBdzbi-FVu81V9ysCv68/view"
+  },
+  {
+    "id": "1pVvJaTX1Y9HN_ZYHHfiCtP1wGinogKsI",
+    "name": "OPO-CAM-10_Gen6_PTZ_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-CAM-10_Gen6_Spectral_PTZ_Pod",
+    "device": "OPO-CAM-10",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1pVvJaTX1Y9HN_ZYHHfiCtP1wGinogKsI.jpg",
+    "url": "https://drive.google.com/file/d/1pVvJaTX1Y9HN_ZYHHfiCtP1wGinogKsI/view"
+  },
+  {
+    "id": "1FKljCHqEDtji2aB23hDyYLN0utztw3jU",
+    "name": "OPO-CAM-10_Gen6_PTZ_BP12_Master_Exploded_BOM.jpg",
+    "folder": "OPO-CAM-10_Gen6_Spectral_PTZ_Pod",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1FKljCHqEDtji2aB23hDyYLN0utztw3jU.jpg",
+    "url": "https://drive.google.com/file/d/1FKljCHqEDtji2aB23hDyYLN0utztw3jU/view"
+  },
+  {
+    "id": "1wttLMIXCrNam886HDNHMvzeeqZNOmKii",
+    "name": "OPO-CAM-10_Gen7_AerialGimbal_01_Hero_3Q.jpg",
+    "folder": "OPO-CAM-10_Gen7_Aerial_Gimbal_Payload",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1wttLMIXCrNam886HDNHMvzeeqZNOmKii.jpg",
+    "url": "https://drive.google.com/file/d/1wttLMIXCrNam886HDNHMvzeeqZNOmKii/view"
+  },
+  {
+    "id": "1piIu7xdNMJXW4mQ8vCo9dl6C0_VhX7ZW",
+    "name": "OPO-CAM-10_Gen7_AerialGimbal_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen7_Aerial_Gimbal_Payload",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1piIu7xdNMJXW4mQ8vCo9dl6C0_VhX7ZW.jpg",
+    "url": "https://drive.google.com/file/d/1piIu7xdNMJXW4mQ8vCo9dl6C0_VhX7ZW/view"
+  },
+  {
+    "id": "1BMybN-8fgf-dmjhGwjC4H8VOyZgqaaVV",
+    "name": "OPO-CAM-10_Gen7_AerialGimbal_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-CAM-10_Gen7_Aerial_Gimbal_Payload",
+    "device": "OPO-CAM-10",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1BMybN-8fgf-dmjhGwjC4H8VOyZgqaaVV.jpg",
+    "url": "https://drive.google.com/file/d/1BMybN-8fgf-dmjhGwjC4H8VOyZgqaaVV/view"
+  },
+  {
+    "id": "1M-nE3jxyGisPSymulMCEsf_sQonUm918",
+    "name": "OPO-CAM-10_Gen7_AerialGimbal_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-CAM-10_Gen7_Aerial_Gimbal_Payload",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1M-nE3jxyGisPSymulMCEsf_sQonUm918.jpg",
+    "url": "https://drive.google.com/file/d/1M-nE3jxyGisPSymulMCEsf_sQonUm918/view"
+  },
+  {
+    "id": "1syOkph3HRuKTby9LaCwJAcjUElmWVQDH",
+    "name": "OPO-CAM-10_Gen8_Hadal_01_Hero_3Q.jpg",
+    "folder": "OPO-CAM-10_Gen8_Underwater_Hadal_Housing",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1syOkph3HRuKTby9LaCwJAcjUElmWVQDH.jpg",
+    "url": "https://drive.google.com/file/d/1syOkph3HRuKTby9LaCwJAcjUElmWVQDH/view"
+  },
+  {
+    "id": "1Gyr0VYLeWb9mLI64vrKEW_5piPFFbrdr",
+    "name": "OPO-CAM-10_Gen8_Hadal_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen8_Underwater_Hadal_Housing",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1Gyr0VYLeWb9mLI64vrKEW_5piPFFbrdr.jpg",
+    "url": "https://drive.google.com/file/d/1Gyr0VYLeWb9mLI64vrKEW_5piPFFbrdr/view"
+  },
+  {
+    "id": "1yHVjZ2S5fszJigR4liprjMxuf9AP7bXS",
+    "name": "OPO-CAM-10_Gen8_Hadal_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-CAM-10_Gen8_Underwater_Hadal_Housing",
+    "device": "OPO-CAM-10",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1yHVjZ2S5fszJigR4liprjMxuf9AP7bXS.jpg",
+    "url": "https://drive.google.com/file/d/1yHVjZ2S5fszJigR4liprjMxuf9AP7bXS/view"
+  },
+  {
+    "id": "12jlHRInNE2xatwx7avVicFAYZy3qJTyF",
+    "name": "OPO-CAM-10_Gen8_Hadal_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-CAM-10_Gen8_Underwater_Hadal_Housing",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/12jlHRInNE2xatwx7avVicFAYZy3qJTyF.jpg",
+    "url": "https://drive.google.com/file/d/12jlHRInNE2xatwx7avVicFAYZy3qJTyF/view"
+  },
+  {
+    "id": "1loACiZZlaX5SW1Wj1jCTWnD6IKA7PhQx",
+    "name": "OPO-CAM-10_Gen9_Recon_01_Hero_3Q.jpg",
+    "folder": "OPO-CAM-10_Gen9_Thermal_Night_Recon",
+    "device": "OPO-CAM-10",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1loACiZZlaX5SW1Wj1jCTWnD6IKA7PhQx.jpg",
+    "url": "https://drive.google.com/file/d/1loACiZZlaX5SW1Wj1jCTWnD6IKA7PhQx/view"
+  },
+  {
+    "id": "1qZVvkNlNQtpjlTt7Pv4ng9q9ehX0q39R",
+    "name": "OPO-CAM-10_Gen9_Recon_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-CAM-10_Gen9_Thermal_Night_Recon",
+    "device": "OPO-CAM-10",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1qZVvkNlNQtpjlTt7Pv4ng9q9ehX0q39R.jpg",
+    "url": "https://drive.google.com/file/d/1qZVvkNlNQtpjlTt7Pv4ng9q9ehX0q39R/view"
+  },
+  {
+    "id": "1jcYbCUQuqkM9UbgtZ6dW7QVGJsCYZy23",
+    "name": "OPO-CAM-10_Gen9_Recon_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-CAM-10_Gen9_Thermal_Night_Recon",
+    "device": "OPO-CAM-10",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1jcYbCUQuqkM9UbgtZ6dW7QVGJsCYZy23.jpg",
+    "url": "https://drive.google.com/file/d/1jcYbCUQuqkM9UbgtZ6dW7QVGJsCYZy23/view"
+  },
+  {
+    "id": "1txdUhm0jMTUhtf66T53QkMysnbXa_SGj",
+    "name": "OPO-CAM-10_Gen9_Recon_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-CAM-10_Gen9_Thermal_Night_Recon",
+    "device": "OPO-CAM-10",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1txdUhm0jMTUhtf66T53QkMysnbXa_SGj.jpg",
+    "url": "https://drive.google.com/file/d/1txdUhm0jMTUhtf66T53QkMysnbXa_SGj/view"
+  },
+  {
+    "id": "1yCG8gxMn668wUCzYpWdedCoGDwO6SuhF",
+    "name": "OPO-CORE-01_Blueprint_01_Hero_Front_3Quarter.jpg",
+    "folder": "OPO-CORE-01",
+    "device": "OPO-CORE-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1yCG8gxMn668wUCzYpWdedCoGDwO6SuhF.jpg",
+    "url": "https://drive.google.com/file/d/1yCG8gxMn668wUCzYpWdedCoGDwO6SuhF/view"
+  },
+  {
+    "id": "1SjBKijGWNmyu9jy8rJwrkvfHG_Fso1WW",
+    "name": "OPO-CORE-01_Exploded_Assembly_Illustrated.jpg",
+    "folder": "OPO-CORE-01",
+    "device": "OPO-CORE-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1SjBKijGWNmyu9jy8rJwrkvfHG_Fso1WW.jpg",
+    "url": "https://drive.google.com/file/d/1SjBKijGWNmyu9jy8rJwrkvfHG_Fso1WW/view"
+  },
+  {
+    "id": "1t4irkTSXaNdpYFYQm8z4e2Qp0SWVe8oz",
+    "name": "OPO-CORE-01_Blueprint_02_Rear_Optical_Backplane_3Quarter.jpg",
+    "folder": "OPO-CORE-01",
+    "device": "OPO-CORE-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1t4irkTSXaNdpYFYQm8z4e2Qp0SWVe8oz.jpg",
+    "url": "https://drive.google.com/file/d/1t4irkTSXaNdpYFYQm8z4e2Qp0SWVe8oz/view"
+  },
+  {
+    "id": "16qyCIY2mB_2ynBQfmaxO4BeVPQ-Jf493",
+    "name": "OPO-DRY-01_BP-01_Hero_HeatPump.jpg",
+    "folder": "OPO-DRY-01",
+    "device": "OPO-DRY-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/16qyCIY2mB_2ynBQfmaxO4BeVPQ-Jf493.jpg",
+    "url": "https://drive.google.com/file/d/16qyCIY2mB_2ynBQfmaxO4BeVPQ-Jf493/view"
+  },
+  {
+    "id": "1UFzo-XnUNBPfFdiPDSU_9BwCwFQnebTy",
+    "name": "OPO-DRY-01_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-DRY-01",
+    "device": "OPO-DRY-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1UFzo-XnUNBPfFdiPDSU_9BwCwFQnebTy.jpg",
+    "url": "https://drive.google.com/file/d/1UFzo-XnUNBPfFdiPDSU_9BwCwFQnebTy/view"
+  },
+  {
+    "id": "1D2kRzG3VRLD5yFE817FHC3A4wNV98_n0",
+    "name": "OPO-DRY-01_BP-02_Door_Drum_Cutaway.jpg",
+    "folder": "OPO-DRY-01",
+    "device": "OPO-DRY-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1D2kRzG3VRLD5yFE817FHC3A4wNV98_n0.jpg",
+    "url": "https://drive.google.com/file/d/1D2kRzG3VRLD5yFE817FHC3A4wNV98_n0/view"
+  },
+  {
+    "id": "1GSo2ORUbl4MqEbiVMC6GHXhTNmhJ3hy1",
+    "name": "OPO-DT-01_BP01_Hero_3_4_CNC_Unibody_Navy.jpg",
+    "folder": "OPO-DT-01",
+    "device": "OPO-DT-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1GSo2ORUbl4MqEbiVMC6GHXhTNmhJ3hy1.jpg",
+    "url": "https://drive.google.com/file/d/1GSo2ORUbl4MqEbiVMC6GHXhTNmhJ3hy1/view"
+  },
+  {
+    "id": "1DCa850JZLrGLOsYYnuBpjXtPLZduKqCN",
+    "name": "OPO-DT-01_13_Illustrated_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-DT-01",
+    "device": "OPO-DT-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1DCa850JZLrGLOsYYnuBpjXtPLZduKqCN.jpg",
+    "url": "https://drive.google.com/file/d/1DCa850JZLrGLOsYYnuBpjXtPLZduKqCN/view"
+  },
+  {
+    "id": "1rtIX1Xvoa6q6z3dD0X744CAD-MDZs8am",
+    "name": "OPO-DT-01_BP12_CMF_Material_Swatch_Plate_Navy.jpg",
+    "folder": "OPO-DT-01",
+    "device": "OPO-DT-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1rtIX1Xvoa6q6z3dD0X744CAD-MDZs8am.jpg",
+    "url": "https://drive.google.com/file/d/1rtIX1Xvoa6q6z3dD0X744CAD-MDZs8am/view"
+  },
+  {
+    "id": "1thtgJROFej5dDpIGXegL_Jye0wmcOX0z",
+    "name": "OPO-DT-01_BP02_Front_Intake_Louvers_KillSwitch_Navy.jpg",
+    "folder": "OPO-DT-01",
+    "device": "OPO-DT-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1thtgJROFej5dDpIGXegL_Jye0wmcOX0z.jpg",
+    "url": "https://drive.google.com/file/d/1thtgJROFej5dDpIGXegL_Jye0wmcOX0z/view"
+  },
+  {
+    "id": "1w09GLlwNzby87_l7aMGldqN3I-E_xUHB",
+    "name": "OPO-DT-01_Gen2_Compact_01_Hero_3_4_CNC_Unibody.jpg",
+    "folder": "OPO-DT-01_Gen2_Compact",
+    "device": "OPO-DT-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1w09GLlwNzby87_l7aMGldqN3I-E_xUHB.jpg",
+    "url": "https://drive.google.com/file/d/1w09GLlwNzby87_l7aMGldqN3I-E_xUHB/view"
+  },
+  {
+    "id": "17JR27vrTzsS9o25ljeKIrqQQp0lL3qjD",
+    "name": "OPO-DT-01_Gen2_Compact_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-DT-01_Gen2_Compact",
+    "device": "OPO-DT-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/17JR27vrTzsS9o25ljeKIrqQQp0lL3qjD.jpg",
+    "url": "https://drive.google.com/file/d/17JR27vrTzsS9o25ljeKIrqQQp0lL3qjD/view"
+  },
+  {
+    "id": "1-8uWo2cW5HNubnJsDG5Pg3y90MJCQkrW",
+    "name": "OPO-DT-01_Gen2_Compact_BP01_Hero_3_4_CNC_Unibody.jpg",
+    "folder": "OPO-DT-01_Gen2_Compact",
+    "device": "OPO-DT-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1-8uWo2cW5HNubnJsDG5Pg3y90MJCQkrW.jpg",
+    "url": "https://drive.google.com/file/d/1-8uWo2cW5HNubnJsDG5Pg3y90MJCQkrW/view"
+  },
+  {
+    "id": "1bagQY7KSigDNGL9iHV82eISRB9bBeMWt",
+    "name": "OPO-DT-01_Gen2_Compact_BP12_CMF_Material_Spec.jpg",
+    "folder": "OPO-DT-01_Gen2_Compact",
+    "device": "OPO-DT-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1bagQY7KSigDNGL9iHV82eISRB9bBeMWt.jpg",
+    "url": "https://drive.google.com/file/d/1bagQY7KSigDNGL9iHV82eISRB9bBeMWt/view"
+  },
+  {
+    "id": "1FWust4VJTOIHpeGVEQnQUNWIag2tOa0P",
+    "name": "OPO-DT-01_Gen3_Station_01_Hero_3_4_CNC_Unibody.jpg",
+    "folder": "OPO-DT-01_Gen3_Station",
+    "device": "OPO-DT-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1FWust4VJTOIHpeGVEQnQUNWIag2tOa0P.jpg",
+    "url": "https://drive.google.com/file/d/1FWust4VJTOIHpeGVEQnQUNWIag2tOa0P/view"
+  },
+  {
+    "id": "1iOl8NyO5Gfz_C2_nAHc9kAdUbrewy6tX",
+    "name": "OPO-DT-01_Gen3_Station_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-DT-01_Gen3_Station",
+    "device": "OPO-DT-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1iOl8NyO5Gfz_C2_nAHc9kAdUbrewy6tX.jpg",
+    "url": "https://drive.google.com/file/d/1iOl8NyO5Gfz_C2_nAHc9kAdUbrewy6tX/view"
+  },
+  {
+    "id": "1hk6vv66PNTkbtDgmgcxryNvok0PTTylv",
+    "name": "OPO-DT-01_Gen3_Station_BP01_Hero_3_4_CNC_Unibody.jpg",
+    "folder": "OPO-DT-01_Gen3_Station",
+    "device": "OPO-DT-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1hk6vv66PNTkbtDgmgcxryNvok0PTTylv.jpg",
+    "url": "https://drive.google.com/file/d/1hk6vv66PNTkbtDgmgcxryNvok0PTTylv/view"
+  },
+  {
+    "id": "1tkGryGhEfhfwkLJv-1hxnFJr_lokRn8g",
+    "name": "OPO-DT-01_Gen3_Station_02_Front_Intake_KillSwitch.jpg",
+    "folder": "OPO-DT-01_Gen3_Station",
+    "device": "OPO-DT-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1tkGryGhEfhfwkLJv-1hxnFJr_lokRn8g.jpg",
+    "url": "https://drive.google.com/file/d/1tkGryGhEfhfwkLJv-1hxnFJr_lokRn8g/view"
+  },
+  {
+    "id": "1nNx3TKoN1pXLgJNMbWsF1lX1OY_E1Jh6",
+    "name": "OPO-DT-01_Gen4_BP01_Hero_3Q.jpg",
+    "folder": "OPO-DT-01_Gen4_NeuralCube_Ti",
+    "device": "OPO-DT-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1nNx3TKoN1pXLgJNMbWsF1lX1OY_E1Jh6.jpg",
+    "url": "https://drive.google.com/file/d/1nNx3TKoN1pXLgJNMbWsF1lX1OY_E1Jh6/view"
+  },
+  {
+    "id": "1KnsWV9odZbXf1FvRvskpVC8TNLqaskzn",
+    "name": "OPO-DT-01_Gen4_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-DT-01_Gen4_NeuralCube_Ti",
+    "device": "OPO-DT-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1KnsWV9odZbXf1FvRvskpVC8TNLqaskzn.jpg",
+    "url": "https://drive.google.com/file/d/1KnsWV9odZbXf1FvRvskpVC8TNLqaskzn/view"
+  },
+  {
+    "id": "10MmSE3Te6-fHt0CD1VoWJIke62fY2PiC",
+    "name": "OPO-DT-01_Gen4_BP12_CMF_Palette.jpg",
+    "folder": "OPO-DT-01_Gen4_NeuralCube_Ti",
+    "device": "OPO-DT-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/10MmSE3Te6-fHt0CD1VoWJIke62fY2PiC.jpg",
+    "url": "https://drive.google.com/file/d/10MmSE3Te6-fHt0CD1VoWJIke62fY2PiC/view"
+  },
+  {
+    "id": "1ofSk0r96l-I772MMYFjRbd33zLR7I0ah",
+    "name": "OPO-DT-01_Gen4_BP02_Front_Elevation.jpg",
+    "folder": "OPO-DT-01_Gen4_NeuralCube_Ti",
+    "device": "OPO-DT-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1ofSk0r96l-I772MMYFjRbd33zLR7I0ah.jpg",
+    "url": "https://drive.google.com/file/d/1ofSk0r96l-I772MMYFjRbd33zLR7I0ah/view"
+  },
+  {
+    "id": "1i38SCUChLQq70hpnAYUdr4fkIj-XYHnb",
+    "name": "OPO-FRG-01_01_Hero_Three_Quarter.jpg",
+    "folder": "OPO-FRG-01",
+    "device": "OPO-FRG-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1i38SCUChLQq70hpnAYUdr4fkIj-XYHnb.jpg",
+    "url": "https://drive.google.com/file/d/1i38SCUChLQq70hpnAYUdr4fkIj-XYHnb/view"
+  },
+  {
+    "id": "1XQytVmhcJCeJ3xRHeQit1XdRfTgqkUwW",
+    "name": "OPO-FRG-01_13_Illustrated_Assembly_Plate.jpg",
+    "folder": "OPO-FRG-01",
+    "device": "OPO-FRG-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1XQytVmhcJCeJ3xRHeQit1XdRfTgqkUwW.jpg",
+    "url": "https://drive.google.com/file/d/1XQytVmhcJCeJ3xRHeQit1XdRfTgqkUwW/view"
+  },
+  {
+    "id": "1CHaXH0ljefHu5ahy-gv5R_gSQ3_7C3FK",
+    "name": "OPO-FRG-01_02_Front_Elevation.jpg",
+    "folder": "OPO-FRG-01",
+    "device": "OPO-FRG-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1CHaXH0ljefHu5ahy-gv5R_gSQ3_7C3FK.jpg",
+    "url": "https://drive.google.com/file/d/1CHaXH0ljefHu5ahy-gv5R_gSQ3_7C3FK/view"
+  },
+  {
+    "id": "1CrEasSejNoM_Px3n3ILtA9-DuMsqp-_J",
+    "name": "OPO-GLASS-05_BAND-05_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-GLASS-05",
+    "device": "OPO-GLASS-05",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1CrEasSejNoM_Px3n3ILtA9-DuMsqp-_J.jpg",
+    "url": "https://drive.google.com/file/d/1CrEasSejNoM_Px3n3ILtA9-DuMsqp-_J/view"
+  },
+  {
+    "id": "1s7T7nzjFU1G-2VKrCCQknY-nmMd8mewx",
+    "name": "OPO-GLASS-05_Blueprint_Exploded_Assembly.jpg",
+    "folder": "OPO-GLASS-05",
+    "device": "OPO-GLASS-05",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1s7T7nzjFU1G-2VKrCCQknY-nmMd8mewx.jpg",
+    "url": "https://drive.google.com/file/d/1s7T7nzjFU1G-2VKrCCQknY-nmMd8mewx/view"
+  },
+  {
+    "id": "14XO9_b6c8gLvm-P8WREJGnHc-p3N8XY3",
+    "name": "OPO-GLASS-05_Blueprint_02_Front_Elevation.jpg",
+    "folder": "OPO-GLASS-05",
+    "device": "OPO-GLASS-05",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/14XO9_b6c8gLvm-P8WREJGnHc-p3N8XY3.jpg",
+    "url": "https://drive.google.com/file/d/14XO9_b6c8gLvm-P8WREJGnHc-p3N8XY3/view"
+  },
+  {
+    "id": "1u8g2YvQNkKq-BnmVFTNQRz87P70xP7u2",
+    "name": "OPO-GLASS-05_Gen2_Concept_01_Hero_Pair.jpg",
+    "folder": "OPO-GLASS-05_Gen2_TitaniumPro",
+    "device": "OPO-GLASS-05",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1u8g2YvQNkKq-BnmVFTNQRz87P70xP7u2.jpg",
+    "url": "https://drive.google.com/file/d/1u8g2YvQNkKq-BnmVFTNQRz87P70xP7u2/view"
+  },
+  {
+    "id": "1UioblcE_vPlkTn-p2no3YKYh-ay3-YjX",
+    "name": "OPO-GLASS-05_Gen2_TitaniumPro_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-GLASS-05_Gen2_TitaniumPro",
+    "device": "OPO-GLASS-05",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1UioblcE_vPlkTn-p2no3YKYh-ay3-YjX.jpg",
+    "url": "https://drive.google.com/file/d/1UioblcE_vPlkTn-p2no3YKYh-ay3-YjX/view"
+  },
+  {
+    "id": "1K1HUD372jGVaXM-0ZzgiyOqx-a0VJO83",
+    "name": "OPO-GLASS-05_Gen2_TitaniumPro_BP-02_Front_Elevation.jpg",
+    "folder": "OPO-GLASS-05_Gen2_TitaniumPro",
+    "device": "OPO-GLASS-05",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1K1HUD372jGVaXM-0ZzgiyOqx-a0VJO83.jpg",
+    "url": "https://drive.google.com/file/d/1K1HUD372jGVaXM-0ZzgiyOqx-a0VJO83/view"
+  },
+  {
+    "id": "1uZ6VcJaC0r9uubwkSjngQRcm3_3sAGWw",
+    "name": "OPO-GLASS-05_Gen3_Concept_01_Hero_StealthLight_Pair.jpg",
+    "folder": "OPO-GLASS-05_Gen3_StealthLight",
+    "device": "OPO-GLASS-05",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1uZ6VcJaC0r9uubwkSjngQRcm3_3sAGWw.jpg",
+    "url": "https://drive.google.com/file/d/1uZ6VcJaC0r9uubwkSjngQRcm3_3sAGWw/view"
+  },
+  {
+    "id": "1ibWDC8_nU-thpNPcA5aJER6rnK0Ja5qU",
+    "name": "OPO-GLASS-05_Gen3_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-GLASS-05_Gen3_StealthLight",
+    "device": "OPO-GLASS-05",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ibWDC8_nU-thpNPcA5aJER6rnK0Ja5qU.jpg",
+    "url": "https://drive.google.com/file/d/1ibWDC8_nU-thpNPcA5aJER6rnK0Ja5qU/view"
+  },
+  {
+    "id": "1YBjr0umcX3VXcIiRZneM6-jw-wTlxpXL",
+    "name": "OPO-GLASS-05_Gen3_Concept_02_Waveguide_Display_Lens.jpg",
+    "folder": "OPO-GLASS-05_Gen3_StealthLight",
+    "device": "OPO-GLASS-05",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1YBjr0umcX3VXcIiRZneM6-jw-wTlxpXL.jpg",
+    "url": "https://drive.google.com/file/d/1YBjr0umcX3VXcIiRZneM6-jw-wTlxpXL/view"
+  },
+  {
+    "id": "1EOCxCNh_bcFfCvdlVfhYwdLy4nGyx5sm",
+    "name": "OPO-HDP-04_BP01_Hero_General_Assembly.jpg",
+    "folder": "OPO-HDP-04",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1EOCxCNh_bcFfCvdlVfhYwdLy4nGyx5sm.jpg",
+    "url": "https://drive.google.com/file/d/1EOCxCNh_bcFfCvdlVfhYwdLy4nGyx5sm/view"
+  },
+  {
+    "id": "1cSvxdwOPqhnnI5nOFTY_lpqycxZn2h9p",
+    "name": "OPO-HDP-04_BP12_Rugged_Travel_Vault_Kit.jpg",
+    "folder": "OPO-HDP-04",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1cSvxdwOPqhnnI5nOFTY_lpqycxZn2h9p.jpg",
+    "url": "https://drive.google.com/file/d/1cSvxdwOPqhnnI5nOFTY_lpqycxZn2h9p/view"
+  },
+  {
+    "id": "1I1e_EmpXgwLA6MfisGe2tfgY2ugOxBfa",
+    "name": "OPO-HDP-04_BP02_Side_Profile_Folded_Elevation.jpg",
+    "folder": "OPO-HDP-04",
+    "device": "OPO-HDP-04",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1I1e_EmpXgwLA6MfisGe2tfgY2ugOxBfa.jpg",
+    "url": "https://drive.google.com/file/d/1I1e_EmpXgwLA6MfisGe2tfgY2ugOxBfa/view"
+  },
+  {
+    "id": "1wOo86-5uQ0vrPvQjEnnyc1WlQPfclxfO",
+    "name": "OPO-HDP-04_Gen10_Tactical_01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen10_Tactical_Stealth_ANC",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1wOo86-5uQ0vrPvQjEnnyc1WlQPfclxfO.jpg",
+    "url": "https://drive.google.com/file/d/1wOo86-5uQ0vrPvQjEnnyc1WlQPfclxfO/view"
+  },
+  {
+    "id": "1sadpcUQRnrFUkMvLXtiK85Ma0B4Q5QAb",
+    "name": "OPO-HDP-04_Gen10_Tactical_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen10_Tactical_Stealth_ANC",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1sadpcUQRnrFUkMvLXtiK85Ma0B4Q5QAb.jpg",
+    "url": "https://drive.google.com/file/d/1sadpcUQRnrFUkMvLXtiK85Ma0B4Q5QAb/view"
+  },
+  {
+    "id": "1alkdLmj7QM4KEU-eqAz0_F3hp2W15OJl",
+    "name": "OPO-HDP-04_Gen10_Tactical_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-HDP-04_Gen10_Tactical_Stealth_ANC",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1alkdLmj7QM4KEU-eqAz0_F3hp2W15OJl.jpg",
+    "url": "https://drive.google.com/file/d/1alkdLmj7QM4KEU-eqAz0_F3hp2W15OJl/view"
+  },
+  {
+    "id": "1loYRmgVkQ_C1M0w6M7qk9El8c-2jSlvj",
+    "name": "OPO-HDP-04_Gen10_Tactical_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-HDP-04_Gen10_Tactical_Stealth_ANC",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1loYRmgVkQ_C1M0w6M7qk9El8c-2jSlvj.jpg",
+    "url": "https://drive.google.com/file/d/1loYRmgVkQ_C1M0w6M7qk9El8c-2jSlvj/view"
+  },
+  {
+    "id": "1OyUvZP457kMyrosZl9MxW6hvPBB0xOXK",
+    "name": "OPO-HDP-04_Gen2_Studio_BP01_Hero_General_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen2_Studio",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1OyUvZP457kMyrosZl9MxW6hvPBB0xOXK.jpg",
+    "url": "https://drive.google.com/file/d/1OyUvZP457kMyrosZl9MxW6hvPBB0xOXK/view"
+  },
+  {
+    "id": "1Ub_mNZPSZT6BDA4HYhX-6I-1Yo0NrJTc",
+    "name": "OPO-HDP-04_Gen2_Studio_Plate_13_Illustrated_Exploded_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen2_Studio",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Ub_mNZPSZT6BDA4HYhX-6I-1Yo0NrJTc.jpg",
+    "url": "https://drive.google.com/file/d/1Ub_mNZPSZT6BDA4HYhX-6I-1Yo0NrJTc/view"
+  },
+  {
+    "id": "1LOvrW20NEL0tnYo0KAj-7pfCC9kszhtE",
+    "name": "OPO-HDP-04_Gen2_Studio_BP12_IP67_Flight_Vault_Case_Kit.jpg",
+    "folder": "OPO-HDP-04_Gen2_Studio",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1LOvrW20NEL0tnYo0KAj-7pfCC9kszhtE.jpg",
+    "url": "https://drive.google.com/file/d/1LOvrW20NEL0tnYo0KAj-7pfCC9kszhtE/view"
+  },
+  {
+    "id": "1Bn0qD5hKmp4BAC2HaXjbxdoAYA5yRDj6",
+    "name": "OPO-HDP-04_Gen2_Studio_BP02_Convertible_Backplate_Profile.jpg",
+    "folder": "OPO-HDP-04_Gen2_Studio",
+    "device": "OPO-HDP-04",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Bn0qD5hKmp4BAC2HaXjbxdoAYA5yRDj6.jpg",
+    "url": "https://drive.google.com/file/d/1Bn0qD5hKmp4BAC2HaXjbxdoAYA5yRDj6/view"
+  },
+  {
+    "id": "1Oqf0BT0LTG2IUm7ac8ON9y43uij2gxfS",
+    "name": "OPO-HDP-04_Gen3_Field_01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen3_Field",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Oqf0BT0LTG2IUm7ac8ON9y43uij2gxfS.jpg",
+    "url": "https://drive.google.com/file/d/1Oqf0BT0LTG2IUm7ac8ON9y43uij2gxfS/view"
+  },
+  {
+    "id": "1W6RFp9XxM8wTQqyrkH4DXpLlsIcH5evS",
+    "name": "OPO-HDP-04_Gen3_Field_13_Exploded_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen3_Field",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1W6RFp9XxM8wTQqyrkH4DXpLlsIcH5evS.jpg",
+    "url": "https://drive.google.com/file/d/1W6RFp9XxM8wTQqyrkH4DXpLlsIcH5evS/view"
+  },
+  {
+    "id": "1ZYFdzwYTYYV_7u3L0YPcd58qP5GqaM8L",
+    "name": "OPO-HDP-04_Gen3_Field_BP01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen3_Field",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ZYFdzwYTYYV_7u3L0YPcd58qP5GqaM8L.jpg",
+    "url": "https://drive.google.com/file/d/1ZYFdzwYTYYV_7u3L0YPcd58qP5GqaM8L/view"
+  },
+  {
+    "id": "1qFo9tLaQgUwFFLIeWhGTnlBiIF9mHbAR",
+    "name": "OPO-HDP-04_Gen3_Field_BP12_IP67_Transit_Case_Kit.jpg",
+    "folder": "OPO-HDP-04_Gen3_Field",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1qFo9tLaQgUwFFLIeWhGTnlBiIF9mHbAR.jpg",
+    "url": "https://drive.google.com/file/d/1qFo9tLaQgUwFFLIeWhGTnlBiIF9mHbAR/view"
+  },
+  {
+    "id": "1-NHTI6Ywhp0zF8pFjLMZyq-8RRRAkYbs",
+    "name": "OPO-HDP-04_Gen4_Pro_Reference_01_Hero_3Q_Studio.jpg",
+    "folder": "OPO-HDP-04_Gen4_Pro_Reference",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1-NHTI6Ywhp0zF8pFjLMZyq-8RRRAkYbs.jpg",
+    "url": "https://drive.google.com/file/d/1-NHTI6Ywhp0zF8pFjLMZyq-8RRRAkYbs/view"
+  },
+  {
+    "id": "1KNow3DFy6CHsbIV8ErSmArnrCZmDRMlA",
+    "name": "OPO-HDP-04_Gen4_Pro_Reference_13_Exploded_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen4_Pro_Reference",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1KNow3DFy6CHsbIV8ErSmArnrCZmDRMlA.jpg",
+    "url": "https://drive.google.com/file/d/1KNow3DFy6CHsbIV8ErSmArnrCZmDRMlA/view"
+  },
+  {
+    "id": "1VHRrzWqLcuAr7c2k9NmpJyB4d1LbAYHV",
+    "name": "OPO-HDP-04_Gen4_Pro_Reference_BP01_Hero_3Q_Studio.jpg",
+    "folder": "OPO-HDP-04_Gen4_Pro_Reference",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1VHRrzWqLcuAr7c2k9NmpJyB4d1LbAYHV.jpg",
+    "url": "https://drive.google.com/file/d/1VHRrzWqLcuAr7c2k9NmpJyB4d1LbAYHV/view"
+  },
+  {
+    "id": "1k_H8lCDxmESxlmvgFZdkNa1uQoCDuP21",
+    "name": "OPO-HDP-04_Gen4_Pro_Reference_BP12_IP68_Hard_Shell_Vault_Kit.jpg",
+    "folder": "OPO-HDP-04_Gen4_Pro_Reference",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1k_H8lCDxmESxlmvgFZdkNa1uQoCDuP21.jpg",
+    "url": "https://drive.google.com/file/d/1k_H8lCDxmESxlmvgFZdkNa1uQoCDuP21/view"
+  },
+  {
+    "id": "1ZjF6h3qdDjlrj2qTP-gByDiGBjCDswdz",
+    "name": "OPO-HDP-04_Gen5_Broadcast_Tactical_01_Hero_3Q_Boom_Mic.jpg",
+    "folder": "OPO-HDP-04_Gen5_Broadcast_Tactical",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ZjF6h3qdDjlrj2qTP-gByDiGBjCDswdz.jpg",
+    "url": "https://drive.google.com/file/d/1ZjF6h3qdDjlrj2qTP-gByDiGBjCDswdz/view"
+  },
+  {
+    "id": "1_gAYyksg2PddCEziFJnAgw5RFmebTWcd",
+    "name": "OPO-HDP-04_Gen5_Broadcast_Tactical_13_Exploded_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen5_Broadcast_Tactical",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1_gAYyksg2PddCEziFJnAgw5RFmebTWcd.jpg",
+    "url": "https://drive.google.com/file/d/1_gAYyksg2PddCEziFJnAgw5RFmebTWcd/view"
+  },
+  {
+    "id": "1VX5y67rMJZARIUu32chWA1hSF50EWAlY",
+    "name": "OPO-HDP-04_Gen5_Broadcast_Tactical_BP01_Hero_3Q_Boom_Mic.jpg",
+    "folder": "OPO-HDP-04_Gen5_Broadcast_Tactical",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1VX5y67rMJZARIUu32chWA1hSF50EWAlY.jpg",
+    "url": "https://drive.google.com/file/d/1VX5y67rMJZARIUu32chWA1hSF50EWAlY/view"
+  },
+  {
+    "id": "1VJo8gfHIt9JMKS_6uKHJRartYdf2GFf3",
+    "name": "OPO-HDP-04_Gen5_Broadcast_Tactical_BP12_IP68_Transit_Case_Kit.jpg",
+    "folder": "OPO-HDP-04_Gen5_Broadcast_Tactical",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1VJo8gfHIt9JMKS_6uKHJRartYdf2GFf3.jpg",
+    "url": "https://drive.google.com/file/d/1VJo8gfHIt9JMKS_6uKHJRartYdf2GFf3/view"
+  },
+  {
+    "id": "1C0kBewFWJL3rUO-gVzDPnBLupEPSsQhB",
+    "name": "OPO-HDP-04_Gen6_BP01_Hero_3_4_Front_Blueprint.jpg",
+    "folder": "OPO-HDP-04_Gen6_Audiophile_Carbon",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1C0kBewFWJL3rUO-gVzDPnBLupEPSsQhB.jpg",
+    "url": "https://drive.google.com/file/d/1C0kBewFWJL3rUO-gVzDPnBLupEPSsQhB/view"
+  },
+  {
+    "id": "1B5nr3iOU2GEyLuCqbXmtPOO8baXLpImy",
+    "name": "OPO-HDP-04_Gen6_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen6_Audiophile_Carbon",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1B5nr3iOU2GEyLuCqbXmtPOO8baXLpImy.jpg",
+    "url": "https://drive.google.com/file/d/1B5nr3iOU2GEyLuCqbXmtPOO8baXLpImy/view"
+  },
+  {
+    "id": "1DAa4KxOxRWuH8w6ZVuzo10xbton4SCbc",
+    "name": "OPO-HDP-04_Gen6_BP12_CMF_Material_Palette_Blueprint.jpg",
+    "folder": "OPO-HDP-04_Gen6_Audiophile_Carbon",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1DAa4KxOxRWuH8w6ZVuzo10xbton4SCbc.jpg",
+    "url": "https://drive.google.com/file/d/1DAa4KxOxRWuH8w6ZVuzo10xbton4SCbc/view"
+  },
+  {
+    "id": "1SU3bPFQNDsBGp6JYCWYx10NK-ul7a-vA",
+    "name": "OPO-HDP-04_Gen6_BP02_Side_Profile_Orthographic_Blueprint.jpg",
+    "folder": "OPO-HDP-04_Gen6_Audiophile_Carbon",
+    "device": "OPO-HDP-04",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1SU3bPFQNDsBGp6JYCWYx10NK-ul7a-vA.jpg",
+    "url": "https://drive.google.com/file/d/1SU3bPFQNDsBGp6JYCWYx10NK-ul7a-vA/view"
+  },
+  {
+    "id": "1ewBM22kU5ZlOSNmSuCxQle7DabIQx3UY",
+    "name": "OPO-HDP-04_Gen6_OpenBack_01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen6_OpenBack_Master",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ewBM22kU5ZlOSNmSuCxQle7DabIQx3UY.jpg",
+    "url": "https://drive.google.com/file/d/1ewBM22kU5ZlOSNmSuCxQle7DabIQx3UY/view"
+  },
+  {
+    "id": "1KJAzFFOLkAbDAd2YzUd7jxn1lze4Qt7q",
+    "name": "OPO-HDP-04_Gen6_OpenBack_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen6_OpenBack_Master",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1KJAzFFOLkAbDAd2YzUd7jxn1lze4Qt7q.jpg",
+    "url": "https://drive.google.com/file/d/1KJAzFFOLkAbDAd2YzUd7jxn1lze4Qt7q/view"
+  },
+  {
+    "id": "1Dt_65EDVjIyZ3Zi2fF_cYOeFYc-hibT-",
+    "name": "OPO-HDP-04_Gen6_OpenBack_BP01_Orthographic_Overview.jpg",
+    "folder": "OPO-HDP-04_Gen6_OpenBack_Master",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Dt_65EDVjIyZ3Zi2fF_cYOeFYc-hibT-.jpg",
+    "url": "https://drive.google.com/file/d/1Dt_65EDVjIyZ3Zi2fF_cYOeFYc-hibT-/view"
+  },
+  {
+    "id": "1_oT9GWBIJcfSkN2jZVZbsd72JS1XA3e5",
+    "name": "OPO-HDP-04_Gen6_OpenBack_BP12_Exploded_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen6_OpenBack_Master",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1_oT9GWBIJcfSkN2jZVZbsd72JS1XA3e5.jpg",
+    "url": "https://drive.google.com/file/d/1_oT9GWBIJcfSkN2jZVZbsd72JS1XA3e5/view"
+  },
+  {
+    "id": "1BEVxW4SxCzGecQoehrFPliaPh0srBQPF",
+    "name": "OPO-HDP-04_Gen7_Travel_01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen7_Stealth_Travel_ANC",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1BEVxW4SxCzGecQoehrFPliaPh0srBQPF.jpg",
+    "url": "https://drive.google.com/file/d/1BEVxW4SxCzGecQoehrFPliaPh0srBQPF/view"
+  },
+  {
+    "id": "1ydPI7dvkCIH3zQX0sYk-Iwsz4_aAiL5J",
+    "name": "OPO-HDP-04_Gen7_Travel_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen7_Stealth_Travel_ANC",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ydPI7dvkCIH3zQX0sYk-Iwsz4_aAiL5J.jpg",
+    "url": "https://drive.google.com/file/d/1ydPI7dvkCIH3zQX0sYk-Iwsz4_aAiL5J/view"
+  },
+  {
+    "id": "12exWQd6Pi0O9fpWWAzmsGVYxpXt_0LD0",
+    "name": "OPO-HDP-04_Gen7_Travel_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-HDP-04_Gen7_Stealth_Travel_ANC",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/12exWQd6Pi0O9fpWWAzmsGVYxpXt_0LD0.jpg",
+    "url": "https://drive.google.com/file/d/12exWQd6Pi0O9fpWWAzmsGVYxpXt_0LD0/view"
+  },
+  {
+    "id": "1PkmtuVmX6CvWOhgcM_lD-6_EVhhUkJVG",
+    "name": "OPO-HDP-04_Gen7_Travel_BP12_Master_Exploded_BOM.jpg",
+    "folder": "OPO-HDP-04_Gen7_Stealth_Travel_ANC",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1PkmtuVmX6CvWOhgcM_lD-6_EVhhUkJVG.jpg",
+    "url": "https://drive.google.com/file/d/1PkmtuVmX6CvWOhgcM_lD-6_EVhhUkJVG/view"
+  },
+  {
+    "id": "1EsAngPXeN-XnC1aQsUva1isKMABAAdJy",
+    "name": "OPO-HDP-04_Gen8_Aviation_01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen8_Aviation_ANR_Headset",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1EsAngPXeN-XnC1aQsUva1isKMABAAdJy.jpg",
+    "url": "https://drive.google.com/file/d/1EsAngPXeN-XnC1aQsUva1isKMABAAdJy/view"
+  },
+  {
+    "id": "1ycFZr3_gGKVqvmWIxjfaRPhD9IFCcY1o",
+    "name": "OPO-HDP-04_Gen8_Aviation_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen8_Aviation_ANR_Headset",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ycFZr3_gGKVqvmWIxjfaRPhD9IFCcY1o.jpg",
+    "url": "https://drive.google.com/file/d/1ycFZr3_gGKVqvmWIxjfaRPhD9IFCcY1o/view"
+  },
+  {
+    "id": "1UYwmKiqaEuiLNr6Le43yEwBiZTtMKRf7",
+    "name": "OPO-HDP-04_Gen8_Aviation_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-HDP-04_Gen8_Aviation_ANR_Headset",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1UYwmKiqaEuiLNr6Le43yEwBiZTtMKRf7.jpg",
+    "url": "https://drive.google.com/file/d/1UYwmKiqaEuiLNr6Le43yEwBiZTtMKRf7/view"
+  },
+  {
+    "id": "155kboEHj1v_ffisDdJiO6pLLkDVJ9LXZ",
+    "name": "OPO-HDP-04_Gen8_Aviation_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-HDP-04_Gen8_Aviation_ANR_Headset",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/155kboEHj1v_ffisDdJiO6pLLkDVJ9LXZ.jpg",
+    "url": "https://drive.google.com/file/d/155kboEHj1v_ffisDdJiO6pLLkDVJ9LXZ/view"
+  },
+  {
+    "id": "1g-3hDc7GuKCN9pf4X7vehL4E_OK2Glma",
+    "name": "OPO-HDP-04_Gen9_Planar_01_Hero_3Q.jpg",
+    "folder": "OPO-HDP-04_Gen9_Broadcast_Reference_Planar",
+    "device": "OPO-HDP-04",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1g-3hDc7GuKCN9pf4X7vehL4E_OK2Glma.jpg",
+    "url": "https://drive.google.com/file/d/1g-3hDc7GuKCN9pf4X7vehL4E_OK2Glma/view"
+  },
+  {
+    "id": "1rCgKyB8PGI6ZhH42OhHzpabrCn2tTOjZ",
+    "name": "OPO-HDP-04_Gen9_Planar_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-HDP-04_Gen9_Broadcast_Reference_Planar",
+    "device": "OPO-HDP-04",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1rCgKyB8PGI6ZhH42OhHzpabrCn2tTOjZ.jpg",
+    "url": "https://drive.google.com/file/d/1rCgKyB8PGI6ZhH42OhHzpabrCn2tTOjZ/view"
+  },
+  {
+    "id": "1joD9xZSC5rY8o0PRzbhq7s6tSseEBVlx",
+    "name": "OPO-HDP-04_Gen9_Planar_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-HDP-04_Gen9_Broadcast_Reference_Planar",
+    "device": "OPO-HDP-04",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1joD9xZSC5rY8o0PRzbhq7s6tSseEBVlx.jpg",
+    "url": "https://drive.google.com/file/d/1joD9xZSC5rY8o0PRzbhq7s6tSseEBVlx/view"
+  },
+  {
+    "id": "1nzSwn6CyitzHYsPpyogULuJjLj5qf5Mw",
+    "name": "OPO-HDP-04_Gen9_Planar_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-HDP-04_Gen9_Broadcast_Reference_Planar",
+    "device": "OPO-HDP-04",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1nzSwn6CyitzHYsPpyogULuJjLj5qf5Mw.jpg",
+    "url": "https://drive.google.com/file/d/1nzSwn6CyitzHYsPpyogULuJjLj5qf5Mw/view"
+  },
+  {
+    "id": "1MsnW32iyFN-eJuzpOpByDtoxSZjlJgrV",
+    "name": "01_Hero_3Q.jpg",
+    "folder": "OPO-INF-BLD-05",
+    "device": "OPO-INF-BLD-05",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1MsnW32iyFN-eJuzpOpByDtoxSZjlJgrV.jpg",
+    "url": "https://drive.google.com/file/d/1MsnW32iyFN-eJuzpOpByDtoxSZjlJgrV/view"
+  },
+  {
+    "id": "1yUUT1eQRp4ED0tec2XHlSgCR0uTgR4hh",
+    "name": "13_Exploded_Assembly.jpg",
+    "folder": "OPO-INF-BLD-05",
+    "device": "OPO-INF-BLD-05",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1yUUT1eQRp4ED0tec2XHlSgCR0uTgR4hh.jpg",
+    "url": "https://drive.google.com/file/d/1yUUT1eQRp4ED0tec2XHlSgCR0uTgR4hh/view"
+  },
+  {
+    "id": "1ZW9r1kUoLMGfcoZF5qMDSLzOPNsuEuv9",
+    "name": "BP01_Hero_3Q_Blueprint.jpg",
+    "folder": "OPO-INF-BLD-05",
+    "device": "OPO-INF-BLD-05",
+    "role": "BP01",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1ZW9r1kUoLMGfcoZF5qMDSLzOPNsuEuv9.jpg",
+    "url": "https://drive.google.com/file/d/1ZW9r1kUoLMGfcoZF5qMDSLzOPNsuEuv9/view"
+  },
+  {
+    "id": "1WuzmshRx5TuWM8ePR-R-UN-3fHyuU-8U",
+    "name": "BP12_CMF_Material_Swatches_Blueprint.jpg",
+    "folder": "OPO-INF-BLD-05",
+    "device": "OPO-INF-BLD-05",
+    "role": "BP12",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1WuzmshRx5TuWM8ePR-R-UN-3fHyuU-8U.jpg",
+    "url": "https://drive.google.com/file/d/1WuzmshRx5TuWM8ePR-R-UN-3fHyuU-8U/view"
+  },
+  {
+    "id": "1GIM-ZZ1ESYuy62S2wuln9wGFfh1wG4sP",
+    "name": "OPO-INF-HRN-01_01_Hero_3Q.jpg",
+    "folder": "OPO-INF-HRN-01",
+    "device": "OPO-INF-HRN-01",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1GIM-ZZ1ESYuy62S2wuln9wGFfh1wG4sP.jpg",
+    "url": "https://drive.google.com/file/d/1GIM-ZZ1ESYuy62S2wuln9wGFfh1wG4sP/view"
+  },
+  {
+    "id": "11JJPooWeFx4Ukd69GcCi7C_CoeyekA6D",
+    "name": "OPO-INF-HRN-01_Plate_13_Exploded_Assembly.jpg",
+    "folder": "OPO-INF-HRN-01",
+    "device": "OPO-INF-HRN-01",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/11JJPooWeFx4Ukd69GcCi7C_CoeyekA6D.jpg",
+    "url": "https://drive.google.com/file/d/11JJPooWeFx4Ukd69GcCi7C_CoeyekA6D/view"
+  },
+  {
+    "id": "1CalVJvhNWeFFKd-w1DkZh64xSj-rKrTJ",
+    "name": "OPO-INF-HRN-01_02_Side_Profile.jpg",
+    "folder": "OPO-INF-HRN-01",
+    "device": "OPO-INF-HRN-01",
+    "role": "Macro",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1CalVJvhNWeFFKd-w1DkZh64xSj-rKrTJ.jpg",
+    "url": "https://drive.google.com/file/d/1CalVJvhNWeFFKd-w1DkZh64xSj-rKrTJ/view"
+  },
+  {
+    "id": "19onnVarRf5znn2ZpH0xuLEyBvqiMvtL1",
+    "name": "OPO-INF-HRN-01_Gen2_PhotonicHV_BP01_Hero_SCurve.jpg",
+    "folder": "OPO-INF-HRN-01_Gen2_PhotonicHV",
+    "device": "OPO-INF-HRN-01",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/19onnVarRf5znn2ZpH0xuLEyBvqiMvtL1.jpg",
+    "url": "https://drive.google.com/file/d/19onnVarRf5znn2ZpH0xuLEyBvqiMvtL1/view"
+  },
+  {
+    "id": "1bcdT5ZFGcK-9G_EHryt4Pb5oSzqfJVVx",
+    "name": "OPO-INF-HRN-01_Gen2_PhotonicHV_EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-INF-HRN-01_Gen2_PhotonicHV",
+    "device": "OPO-INF-HRN-01",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1bcdT5ZFGcK-9G_EHryt4Pb5oSzqfJVVx.jpg",
+    "url": "https://drive.google.com/file/d/1bcdT5ZFGcK-9G_EHryt4Pb5oSzqfJVVx/view"
+  },
+  {
+    "id": "1q4UZQzfE5FQ_UxrYMS0O-Ln9HBgdEBmb",
+    "name": "OPO-INF-HRN-01_Gen2_PhotonicHV_BP12_Cryo_Mist_Hero.jpg",
+    "folder": "OPO-INF-HRN-01_Gen2_PhotonicHV",
+    "device": "OPO-INF-HRN-01",
+    "role": "BP12",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1q4UZQzfE5FQ_UxrYMS0O-Ln9HBgdEBmb.jpg",
+    "url": "https://drive.google.com/file/d/1q4UZQzfE5FQ_UxrYMS0O-Ln9HBgdEBmb/view"
+  },
+  {
+    "id": "19weUD-OXzjvBQEWgHTabzNUXfpQMP9Md",
+    "name": "OPO-INF-HRN-01_Gen2_PhotonicHV_BP02_Straight_Elevation.jpg",
+    "folder": "OPO-INF-HRN-01_Gen2_PhotonicHV",
+    "device": "OPO-INF-HRN-01",
+    "role": "Macro",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/19weUD-OXzjvBQEWgHTabzNUXfpQMP9Md.jpg",
+    "url": "https://drive.google.com/file/d/19weUD-OXzjvBQEWgHTabzNUXfpQMP9Md/view"
+  },
+  {
+    "id": "1CpOchxptMoYZtmtUQK_qxxFJBAa6ybGz",
+    "name": "OPO-INF-MAT-02_01_Hero_3Q.jpg",
+    "folder": "OPO-INF-MAT-02",
+    "device": "OPO-INF-MAT-02",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1CpOchxptMoYZtmtUQK_qxxFJBAa6ybGz.jpg",
+    "url": "https://drive.google.com/file/d/1CpOchxptMoYZtmtUQK_qxxFJBAa6ybGz/view"
+  },
+  {
+    "id": "1O0EzpWlXoatDBm9pQjnq1CTZo7M04ipK",
+    "name": "OPO-INF-MAT-02_Plate_13_Exploded_Assembly.jpg",
+    "folder": "OPO-INF-MAT-02",
+    "device": "OPO-INF-MAT-02",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1O0EzpWlXoatDBm9pQjnq1CTZo7M04ipK.jpg",
+    "url": "https://drive.google.com/file/d/1O0EzpWlXoatDBm9pQjnq1CTZo7M04ipK/view"
+  },
+  {
+    "id": "1TqbI4XVIcuGfEuRmFOfZcrjg3vqI5XZc",
+    "name": "OPO-INF-MAT-02_02_CFRP_CNT_Laminate.jpg",
+    "folder": "OPO-INF-MAT-02",
+    "device": "OPO-INF-MAT-02",
+    "role": "Macro",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1TqbI4XVIcuGfEuRmFOfZcrjg3vqI5XZc.jpg",
+    "url": "https://drive.google.com/file/d/1TqbI4XVIcuGfEuRmFOfZcrjg3vqI5XZc/view"
+  },
+  {
+    "id": "19nMNTzaXpXVRmCTxYjYBVenp3kgwHs6f",
+    "name": "OPO-INF-OCN-04_01_Hero_3Q.jpg",
+    "folder": "OPO-INF-OCN-04",
+    "device": "OPO-INF-OCN-04",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/19nMNTzaXpXVRmCTxYjYBVenp3kgwHs6f.jpg",
+    "url": "https://drive.google.com/file/d/19nMNTzaXpXVRmCTxYjYBVenp3kgwHs6f/view"
+  },
+  {
+    "id": "1ttXFsmdEBY-1IFyCsRLLFtXy2YKejfa-",
+    "name": "OPO-INF-OCN-04_13_Exploded_Assembly.jpg",
+    "folder": "OPO-INF-OCN-04",
+    "device": "OPO-INF-OCN-04",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1ttXFsmdEBY-1IFyCsRLLFtXy2YKejfa-.jpg",
+    "url": "https://drive.google.com/file/d/1ttXFsmdEBY-1IFyCsRLLFtXy2YKejfa-/view"
+  },
+  {
+    "id": "1amoDTlCplnAFppqs25ZthmFD-rq2HDTz",
+    "name": "OPO-INF-OCN-04_BP01_Hero_3Q_Blueprint.jpg",
+    "folder": "OPO-INF-OCN-04",
+    "device": "OPO-INF-OCN-04",
+    "role": "BP01",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1amoDTlCplnAFppqs25ZthmFD-rq2HDTz.jpg",
+    "url": "https://drive.google.com/file/d/1amoDTlCplnAFppqs25ZthmFD-rq2HDTz/view"
+  },
+  {
+    "id": "1E8Lse7sC4rPy8hiWpjKWSXLsSywY_AVh",
+    "name": "OPO-INF-OCN-04_BP12_Deep_Seafloor_Field_Blueprint.jpg",
+    "folder": "OPO-INF-OCN-04",
+    "device": "OPO-INF-OCN-04",
+    "role": "BP12",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1E8Lse7sC4rPy8hiWpjKWSXLsSywY_AVh.jpg",
+    "url": "https://drive.google.com/file/d/1E8Lse7sC4rPy8hiWpjKWSXLsSywY_AVh/view"
+  },
+  {
+    "id": "1DtP66h2GZo-HG7bFsB2u_xb3BaI_4PRe",
+    "name": "OPO-INF-SAT-06_C01_DeployedBus_Hero.jpg",
+    "folder": "OPO-INF-SAT-06",
+    "device": "OPO-INF-SAT-06",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1DtP66h2GZo-HG7bFsB2u_xb3BaI_4PRe.jpg",
+    "url": "https://drive.google.com/file/d/1DtP66h2GZo-HG7bFsB2u_xb3BaI_4PRe/view"
+  },
+  {
+    "id": "1mwkzKfipVwvJ9fmWZjcwCg3hfn6DbrEV",
+    "name": "OPO-INF-SAT-06_EXP_ExplodedAssembly.jpg",
+    "folder": "OPO-INF-SAT-06",
+    "device": "OPO-INF-SAT-06",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1mwkzKfipVwvJ9fmWZjcwCg3hfn6DbrEV.jpg",
+    "url": "https://drive.google.com/file/d/1mwkzKfipVwvJ9fmWZjcwCg3hfn6DbrEV/view"
+  },
+  {
+    "id": "1jkwW-7Ew6Tfdbkv7vM5wyIzSAJpb5pce",
+    "name": "OPO-INF-SAT-06_BP01_DeployedBus_Blueprint.jpg",
+    "folder": "OPO-INF-SAT-06",
+    "device": "OPO-INF-SAT-06",
+    "role": "BP01",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1jkwW-7Ew6Tfdbkv7vM5wyIzSAJpb5pce.jpg",
+    "url": "https://drive.google.com/file/d/1jkwW-7Ew6Tfdbkv7vM5wyIzSAJpb5pce/view"
+  },
+  {
+    "id": "1gO98j4K4kR0qEmylaSWK2ibccjBJFREU",
+    "name": "OPO-INF-SAT-06_BP12_OrbitalHorizon_Hero_Blueprint.jpg",
+    "folder": "OPO-INF-SAT-06",
+    "device": "OPO-INF-SAT-06",
+    "role": "BP12",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1gO98j4K4kR0qEmylaSWK2ibccjBJFREU.jpg",
+    "url": "https://drive.google.com/file/d/1gO98j4K4kR0qEmylaSWK2ibccjBJFREU/view"
+  },
+  {
+    "id": "1CedPnHWG_AnqAmlZbngtIWBNmZecr6Fu",
+    "name": "OPO-INF-TWR-03_01_Hero_3Q.jpg",
+    "folder": "OPO-INF-TWR-03",
+    "device": "OPO-INF-TWR-03",
+    "role": "Hero",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1CedPnHWG_AnqAmlZbngtIWBNmZecr6Fu.jpg",
+    "url": "https://drive.google.com/file/d/1CedPnHWG_AnqAmlZbngtIWBNmZecr6Fu/view"
+  },
+  {
+    "id": "1ankzLWHDb5xs5G4GXvNcVLkdcME1uOfK",
+    "name": "OPO-INF-TWR-03_13_Exploded_Assembly.jpg",
+    "folder": "OPO-INF-TWR-03",
+    "device": "OPO-INF-TWR-03",
+    "role": "Exploded",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1ankzLWHDb5xs5G4GXvNcVLkdcME1uOfK.jpg",
+    "url": "https://drive.google.com/file/d/1ankzLWHDb5xs5G4GXvNcVLkdcME1uOfK/view"
+  },
+  {
+    "id": "1ArdzTbpHYclBcnPsgGQS5kVT_hBUCbAp",
+    "name": "OPO-INF-TWR-03_BP01_Hero_3Q.jpg",
+    "folder": "OPO-INF-TWR-03",
+    "device": "OPO-INF-TWR-03",
+    "role": "BP01",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1ArdzTbpHYclBcnPsgGQS5kVT_hBUCbAp.jpg",
+    "url": "https://drive.google.com/file/d/1ArdzTbpHYclBcnPsgGQS5kVT_hBUCbAp/view"
+  },
+  {
+    "id": "1gV4dzwkXbvuuzYnMWOeS7MKBjPSg8SkX",
+    "name": "OPO-INF-TWR-03_BP12_Field_Deployment_Ridge_Dusk.jpg",
+    "folder": "OPO-INF-TWR-03",
+    "device": "OPO-INF-TWR-03",
+    "role": "BP12",
+    "cat": "Infrastructure & Space",
+    "thumb": "assets/new_cad_thumbs/1gV4dzwkXbvuuzYnMWOeS7MKBjPSg8SkX.jpg",
+    "url": "https://drive.google.com/file/d/1gV4dzwkXbvuuzYnMWOeS7MKBjPSg8SkX/view"
+  },
+  {
+    "id": "16HRUliBlS6V0TGmPPh83NEZGbMHrZokR",
+    "name": "OPO-LAP-01_BP01_Hero_3_4_Open_Lid_Navy.jpg",
+    "folder": "OPO-LAP-01",
+    "device": "OPO-LAP-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/16HRUliBlS6V0TGmPPh83NEZGbMHrZokR.jpg",
+    "url": "https://drive.google.com/file/d/16HRUliBlS6V0TGmPPh83NEZGbMHrZokR/view"
+  },
+  {
+    "id": "1cSaDRpExTkIroR3msps0yO-8FqIb2lln",
+    "name": "OPO-LAP-01_13_Illustrated_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-LAP-01",
+    "device": "OPO-LAP-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1cSaDRpExTkIroR3msps0yO-8FqIb2lln.jpg",
+    "url": "https://drive.google.com/file/d/1cSaDRpExTkIroR3msps0yO-8FqIb2lln/view"
+  },
+  {
+    "id": "1CzaNUT2FT2M2lWGbVD26lbizrBPBysK3",
+    "name": "OPO-LAP-01_BP12_CMF_Material_Swatch_Plate_Navy.jpg",
+    "folder": "OPO-LAP-01",
+    "device": "OPO-LAP-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1CzaNUT2FT2M2lWGbVD26lbizrBPBysK3.jpg",
+    "url": "https://drive.google.com/file/d/1CzaNUT2FT2M2lWGbVD26lbizrBPBysK3/view"
+  },
+  {
+    "id": "1U2zcgEsFU1jQzuf2yaAaFfAZ9RXcCnIX",
+    "name": "OPO-LAP-01_BP02_Closed_Clamshell_Profile_Navy.jpg",
+    "folder": "OPO-LAP-01",
+    "device": "OPO-LAP-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1U2zcgEsFU1jQzuf2yaAaFfAZ9RXcCnIX.jpg",
+    "url": "https://drive.google.com/file/d/1U2zcgEsFU1jQzuf2yaAaFfAZ9RXcCnIX/view"
+  },
+  {
+    "id": "13blb6DUJaKd7hNV5EQw_ZNmawAlxg9JV",
+    "name": "OPO-LAP-01_Gen2_Pro_01_Hero_3_4_Open.jpg",
+    "folder": "OPO-LAP-01_Gen2_Pro",
+    "device": "OPO-LAP-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/13blb6DUJaKd7hNV5EQw_ZNmawAlxg9JV.jpg",
+    "url": "https://drive.google.com/file/d/13blb6DUJaKd7hNV5EQw_ZNmawAlxg9JV/view"
+  },
+  {
+    "id": "1o5kI_7NTgOuzP0xIovT49ehzdcxm6hol",
+    "name": "OPO-LAP-01_Gen2_Pro_13_Exploded_Assembly.jpg",
+    "folder": "OPO-LAP-01_Gen2_Pro",
+    "device": "OPO-LAP-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1o5kI_7NTgOuzP0xIovT49ehzdcxm6hol.jpg",
+    "url": "https://drive.google.com/file/d/1o5kI_7NTgOuzP0xIovT49ehzdcxm6hol/view"
+  },
+  {
+    "id": "1AC7bZoNqC6jiexrzW4-EBipi0u_iYTUI",
+    "name": "OPO-LAP-01_Gen2_Pro_BP01_Hero_3_4_Open_Assembly.jpg",
+    "folder": "OPO-LAP-01_Gen2_Pro",
+    "device": "OPO-LAP-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1AC7bZoNqC6jiexrzW4-EBipi0u_iYTUI.jpg",
+    "url": "https://drive.google.com/file/d/1AC7bZoNqC6jiexrzW4-EBipi0u_iYTUI/view"
+  },
+  {
+    "id": "1c_uTx6vU028s9YeGp6W8JaOBcj6QSvkm",
+    "name": "OPO-LAP-01_Gen2_Pro_BP12_CMF_Material_Finish_Spec.jpg",
+    "folder": "OPO-LAP-01_Gen2_Pro",
+    "device": "OPO-LAP-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1c_uTx6vU028s9YeGp6W8JaOBcj6QSvkm.jpg",
+    "url": "https://drive.google.com/file/d/1c_uTx6vU028s9YeGp6W8JaOBcj6QSvkm/view"
+  },
+  {
+    "id": "1cIh0gOk6rmO0pBcdUg61Hin1H_XspX-6",
+    "name": "OPO-LAP-01_Gen3_Studio_01_Hero_3_4_Open_Lid.jpg",
+    "folder": "OPO-LAP-01_Gen3_Studio",
+    "device": "OPO-LAP-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1cIh0gOk6rmO0pBcdUg61Hin1H_XspX-6.jpg",
+    "url": "https://drive.google.com/file/d/1cIh0gOk6rmO0pBcdUg61Hin1H_XspX-6/view"
+  },
+  {
+    "id": "1Nua8J_RTtkdUL--vEVmUZjozQejIE09q",
+    "name": "OPO-LAP-01_Gen3_Studio_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-LAP-01_Gen3_Studio",
+    "device": "OPO-LAP-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1Nua8J_RTtkdUL--vEVmUZjozQejIE09q.jpg",
+    "url": "https://drive.google.com/file/d/1Nua8J_RTtkdUL--vEVmUZjozQejIE09q/view"
+  },
+  {
+    "id": "1EdGfZ-gdpMddDSEsj39-clqmz-sJEzJF",
+    "name": "OPO-LAP-01_Gen3_Studio_BP01_Hero_3_4_Orthographic.jpg",
+    "folder": "OPO-LAP-01_Gen3_Studio",
+    "device": "OPO-LAP-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1EdGfZ-gdpMddDSEsj39-clqmz-sJEzJF.jpg",
+    "url": "https://drive.google.com/file/d/1EdGfZ-gdpMddDSEsj39-clqmz-sJEzJF/view"
+  },
+  {
+    "id": "1FYpxR6bULvSuOhzSphDjMfFyRxk4ls23",
+    "name": "OPO-LAP-01_Gen3_Studio_BP12_CMF_Material_Spec.jpg",
+    "folder": "OPO-LAP-01_Gen3_Studio",
+    "device": "OPO-LAP-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1FYpxR6bULvSuOhzSphDjMfFyRxk4ls23.jpg",
+    "url": "https://drive.google.com/file/d/1FYpxR6bULvSuOhzSphDjMfFyRxk4ls23/view"
+  },
+  {
+    "id": "1ySORUTWv8SkhHfKu1pSpRxxPG2R8tVcq",
+    "name": "OPO-LAP-01_Gen4_Ultra_01_Hero_3_4_Open_Lid.jpg",
+    "folder": "OPO-LAP-01_Gen4_Ultra",
+    "device": "OPO-LAP-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1ySORUTWv8SkhHfKu1pSpRxxPG2R8tVcq.jpg",
+    "url": "https://drive.google.com/file/d/1ySORUTWv8SkhHfKu1pSpRxxPG2R8tVcq/view"
+  },
+  {
+    "id": "1P4G4f8dozYfkr7ifF2T79xhr2Hx2lN5p",
+    "name": "OPO-LAP-01_Gen4_Ultra_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-LAP-01_Gen4_Ultra",
+    "device": "OPO-LAP-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1P4G4f8dozYfkr7ifF2T79xhr2Hx2lN5p.jpg",
+    "url": "https://drive.google.com/file/d/1P4G4f8dozYfkr7ifF2T79xhr2Hx2lN5p/view"
+  },
+  {
+    "id": "1N4GnLx5WZ78qwne-WaWMl6u6W_T00LUT",
+    "name": "OPO-LAP-01_Gen4_Ultra_02_Closed_Clamshell_Profile.jpg",
+    "folder": "OPO-LAP-01_Gen4_Ultra",
+    "device": "OPO-LAP-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1N4GnLx5WZ78qwne-WaWMl6u6W_T00LUT.jpg",
+    "url": "https://drive.google.com/file/d/1N4GnLx5WZ78qwne-WaWMl6u6W_T00LUT/view"
+  },
+  {
+    "id": "1dgDAbA7Y01DpHTpXa8sq9bP53aEbeksF",
+    "name": "OPO-LAP-01_Gen5_DualOLED_Field_BP01_Hero_3Q_Open.jpg",
+    "folder": "OPO-LAP-01_Gen5_DualOLED_Field",
+    "device": "OPO-LAP-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1dgDAbA7Y01DpHTpXa8sq9bP53aEbeksF.jpg",
+    "url": "https://drive.google.com/file/d/1dgDAbA7Y01DpHTpXa8sq9bP53aEbeksF/view"
+  },
+  {
+    "id": "1wltp8kgCh7-60RkP8qVqd2wu3qdx-SNl",
+    "name": "OPO-LAP-01_Gen5_DualOLED_Field_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-LAP-01_Gen5_DualOLED_Field",
+    "device": "OPO-LAP-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1wltp8kgCh7-60RkP8qVqd2wu3qdx-SNl.jpg",
+    "url": "https://drive.google.com/file/d/1wltp8kgCh7-60RkP8qVqd2wu3qdx-SNl/view"
+  },
+  {
+    "id": "1mGMEDTCS3JFGiA1OpJjNuudNzzDqBBHZ",
+    "name": "OPO-LAP-01_Gen5_DualOLED_Field_BP12_CMF_Material_Palette.jpg",
+    "folder": "OPO-LAP-01_Gen5_DualOLED_Field",
+    "device": "OPO-LAP-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1mGMEDTCS3JFGiA1OpJjNuudNzzDqBBHZ.jpg",
+    "url": "https://drive.google.com/file/d/1mGMEDTCS3JFGiA1OpJjNuudNzzDqBBHZ/view"
+  },
+  {
+    "id": "1U628WPuNvqR_JY_Cnv7XyP76bi8Jsaqb",
+    "name": "OPO-LAP-01_Gen5_DualOLED_Field_BP02_Closed_Top_Lid.jpg",
+    "folder": "OPO-LAP-01_Gen5_DualOLED_Field",
+    "device": "OPO-LAP-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1U628WPuNvqR_JY_Cnv7XyP76bi8Jsaqb.jpg",
+    "url": "https://drive.google.com/file/d/1U628WPuNvqR_JY_Cnv7XyP76bi8Jsaqb/view"
+  },
+  {
+    "id": "1X8E4ySptRlJLZXUjFwtfMesMwdRHxwIC",
+    "name": "OPO-MAR-AEX-05_01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-AEX-05",
+    "device": "OPO-MAR-AEX-05",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1X8E4ySptRlJLZXUjFwtfMesMwdRHxwIC.jpg",
+    "url": "https://drive.google.com/file/d/1X8E4ySptRlJLZXUjFwtfMesMwdRHxwIC/view"
+  },
+  {
+    "id": "1J-3Ey1LjHZK0vZ9Z3GwtRkyfkXS0reYo",
+    "name": "OPO-MAR-AEX-05_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-AEX-05",
+    "device": "OPO-MAR-AEX-05",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1J-3Ey1LjHZK0vZ9Z3GwtRkyfkXS0reYo.jpg",
+    "url": "https://drive.google.com/file/d/1J-3Ey1LjHZK0vZ9Z3GwtRkyfkXS0reYo/view"
+  },
+  {
+    "id": "1bkuIjxNTA8qX0bwwLPqs_LTM4pJy8Fn5",
+    "name": "OPO-MAR-AEX-05_BP01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-AEX-05",
+    "device": "OPO-MAR-AEX-05",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1bkuIjxNTA8qX0bwwLPqs_LTM4pJy8Fn5.jpg",
+    "url": "https://drive.google.com/file/d/1bkuIjxNTA8qX0bwwLPqs_LTM4pJy8Fn5/view"
+  },
+  {
+    "id": "16sfieUuSOTnq8RKlv7cedrI4XwqRb4eJ",
+    "name": "OPO-MAR-AEX-05_BP12_Wind_Tunnel_Laminar_Flow.jpg",
+    "folder": "OPO-MAR-AEX-05",
+    "device": "OPO-MAR-AEX-05",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/16sfieUuSOTnq8RKlv7cedrI4XwqRb4eJ.jpg",
+    "url": "https://drive.google.com/file/d/16sfieUuSOTnq8RKlv7cedrI4XwqRb4eJ/view"
+  },
+  {
+    "id": "1Oc2sxsP3xhSMFnxw1Is7L0bjLdYAB4yb",
+    "name": "OPO-MAR-BOT-01_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-BOT-01",
+    "device": "OPO-MAR-BOT-01",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1Oc2sxsP3xhSMFnxw1Is7L0bjLdYAB4yb.jpg",
+    "url": "https://drive.google.com/file/d/1Oc2sxsP3xhSMFnxw1Is7L0bjLdYAB4yb/view"
+  },
+  {
+    "id": "1qfEATdVhwL0slXSBZet-AWe8TdYtcAPN",
+    "name": "OPO-MAR-BOT-01_Concept_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-BOT-01",
+    "device": "OPO-MAR-BOT-01",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1qfEATdVhwL0slXSBZet-AWe8TdYtcAPN.jpg",
+    "url": "https://drive.google.com/file/d/1qfEATdVhwL0slXSBZet-AWe8TdYtcAPN/view"
+  },
+  {
+    "id": "13ZF667ORHwOGeoSf6cg3CStZgBo9iGIS",
+    "name": "OPO-MAR-BOT-01_Blueprint_02_Side_Profile.jpg",
+    "folder": "OPO-MAR-BOT-01",
+    "device": "OPO-MAR-BOT-01",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/13ZF667ORHwOGeoSf6cg3CStZgBo9iGIS.jpg",
+    "url": "https://drive.google.com/file/d/13ZF667ORHwOGeoSf6cg3CStZgBo9iGIS/view"
+  },
+  {
+    "id": "1Bahf08Pt3hcwaiQGpCZD_SMkXs_lls2F",
+    "name": "01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-BOT-01_Gen2_SportTourer",
+    "device": "OPO-MAR-BOT-01",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1Bahf08Pt3hcwaiQGpCZD_SMkXs_lls2F.jpg",
+    "url": "https://drive.google.com/file/d/1Bahf08Pt3hcwaiQGpCZD_SMkXs_lls2F/view"
+  },
+  {
+    "id": "1E9QfXNIt0ZMu3cTBca6rsj3bk56LUk2J",
+    "name": "13_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-BOT-01_Gen2_SportTourer",
+    "device": "OPO-MAR-BOT-01",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1E9QfXNIt0ZMu3cTBca6rsj3bk56LUk2J.jpg",
+    "url": "https://drive.google.com/file/d/1E9QfXNIt0ZMu3cTBca6rsj3bk56LUk2J/view"
+  },
+  {
+    "id": "1NrGtCuFxnXH-L49XL7y9cPh5NpHw1SCe",
+    "name": "BP01_Hero_3Q_Blueprint.jpg",
+    "folder": "OPO-MAR-BOT-01_Gen2_SportTourer",
+    "device": "OPO-MAR-BOT-01",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1NrGtCuFxnXH-L49XL7y9cPh5NpHw1SCe.jpg",
+    "url": "https://drive.google.com/file/d/1NrGtCuFxnXH-L49XL7y9cPh5NpHw1SCe/view"
+  },
+  {
+    "id": "1PJ0r1hKetDdOAT4t95Uhcoy5GaFRyukq",
+    "name": "BP12_CMF_Material_Swatches_Blueprint.jpg",
+    "folder": "OPO-MAR-BOT-01_Gen2_SportTourer",
+    "device": "OPO-MAR-BOT-01",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1PJ0r1hKetDdOAT4t95Uhcoy5GaFRyukq.jpg",
+    "url": "https://drive.google.com/file/d/1PJ0r1hKetDdOAT4t95Uhcoy5GaFRyukq/view"
+  },
+  {
+    "id": "1hkWwVsuotab7VsLxJFNu6Uww4tglzHr5",
+    "name": "OPO-MAR-DRN-02_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-DRN-02",
+    "device": "OPO-MAR-DRN-02",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1hkWwVsuotab7VsLxJFNu6Uww4tglzHr5.jpg",
+    "url": "https://drive.google.com/file/d/1hkWwVsuotab7VsLxJFNu6Uww4tglzHr5/view"
+  },
+  {
+    "id": "1x1h3s6R24J7OpHQsrZnyn8hVGx_377-M",
+    "name": "OPO-MAR-DRN-02_Plate_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-DRN-02",
+    "device": "OPO-MAR-DRN-02",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1x1h3s6R24J7OpHQsrZnyn8hVGx_377-M.jpg",
+    "url": "https://drive.google.com/file/d/1x1h3s6R24J7OpHQsrZnyn8hVGx_377-M/view"
+  },
+  {
+    "id": "1qwtkynaTDYRwAlIBYR67voQtGAbNQVDv",
+    "name": "OPO-MAR-DRN-02_Blueprint_02_Side_Profile.jpg",
+    "folder": "OPO-MAR-DRN-02",
+    "device": "OPO-MAR-DRN-02",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1qwtkynaTDYRwAlIBYR67voQtGAbNQVDv.jpg",
+    "url": "https://drive.google.com/file/d/1qwtkynaTDYRwAlIBYR67voQtGAbNQVDv/view"
+  },
+  {
+    "id": "1KdnGmiHKgBr9DCnWOQ_haXtQgjdiKp6J",
+    "name": "OPO-MAR-DRN-02_Gen2_ReconQuad_BP01_Hero_Front3Q.jpg",
+    "folder": "OPO-MAR-DRN-02_Gen2_ReconQuad",
+    "device": "OPO-MAR-DRN-02",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1KdnGmiHKgBr9DCnWOQ_haXtQgjdiKp6J.jpg",
+    "url": "https://drive.google.com/file/d/1KdnGmiHKgBr9DCnWOQ_haXtQgjdiKp6J/view"
+  },
+  {
+    "id": "1pBpNxCM0xpj2MFUMOknUGW7F2bfB7Mt0",
+    "name": "OPO-MAR-DRN-02_Gen2_ReconQuad_EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-DRN-02_Gen2_ReconQuad",
+    "device": "OPO-MAR-DRN-02",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1pBpNxCM0xpj2MFUMOknUGW7F2bfB7Mt0.jpg",
+    "url": "https://drive.google.com/file/d/1pBpNxCM0xpj2MFUMOknUGW7F2bfB7Mt0/view"
+  },
+  {
+    "id": "1AI1NvsQYmnYZdi63XfowgC4ssYgzy19U",
+    "name": "OPO-MAR-DRN-02_Gen2_ReconQuad_BP12_Basalt_Plinth_Hero.jpg",
+    "folder": "OPO-MAR-DRN-02_Gen2_ReconQuad",
+    "device": "OPO-MAR-DRN-02",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1AI1NvsQYmnYZdi63XfowgC4ssYgzy19U.jpg",
+    "url": "https://drive.google.com/file/d/1AI1NvsQYmnYZdi63XfowgC4ssYgzy19U/view"
+  },
+  {
+    "id": "1eo37N2GaNu9J4COCWcE3d_XSnwc2VYt7",
+    "name": "OPO-MAR-DRN-02_Gen2_ReconQuad_BP02_Folded_Transport.jpg",
+    "folder": "OPO-MAR-DRN-02_Gen2_ReconQuad",
+    "device": "OPO-MAR-DRN-02",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1eo37N2GaNu9J4COCWcE3d_XSnwc2VYt7.jpg",
+    "url": "https://drive.google.com/file/d/1eo37N2GaNu9J4COCWcE3d_XSnwc2VYt7/view"
+  },
+  {
+    "id": "1tLTnSrPg9X1o09jXqnrsOWWgOdfaNYfG",
+    "name": "OPO-MAR-JET-04_01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-JET-04",
+    "device": "OPO-MAR-JET-04",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1tLTnSrPg9X1o09jXqnrsOWWgOdfaNYfG.jpg",
+    "url": "https://drive.google.com/file/d/1tLTnSrPg9X1o09jXqnrsOWWgOdfaNYfG/view"
+  },
+  {
+    "id": "1XzDSbT144dIPD_Vm1XfchcfGv-Eh1sJ0",
+    "name": "OPO-MAR-JET-04_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-JET-04",
+    "device": "OPO-MAR-JET-04",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1XzDSbT144dIPD_Vm1XfchcfGv-Eh1sJ0.jpg",
+    "url": "https://drive.google.com/file/d/1XzDSbT144dIPD_Vm1XfchcfGv-Eh1sJ0/view"
+  },
+  {
+    "id": "1loBHKxKeiT7AMedOMcycyzkRu4b23jyl",
+    "name": "OPO-MAR-JET-04_BP01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-JET-04",
+    "device": "OPO-MAR-JET-04",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1loBHKxKeiT7AMedOMcycyzkRu4b23jyl.jpg",
+    "url": "https://drive.google.com/file/d/1loBHKxKeiT7AMedOMcycyzkRu4b23jyl/view"
+  },
+  {
+    "id": "1QZO8OpFrVXDf89EqsgJG9gIKcg4myIor",
+    "name": "OPO-MAR-JET-04_BP12_InFlight_Stratosphere_Hero.jpg",
+    "folder": "OPO-MAR-JET-04",
+    "device": "OPO-MAR-JET-04",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1QZO8OpFrVXDf89EqsgJG9gIKcg4myIor.jpg",
+    "url": "https://drive.google.com/file/d/1QZO8OpFrVXDf89EqsgJG9gIKcg4myIor/view"
+  },
+  {
+    "id": "1QgrwldkSlDgvik8mKPVvsdqJRUAwunGh",
+    "name": "OPO-MAR-PLN-03_01_Hero_3Q.jpg",
+    "folder": "OPO-MAR-PLN-03",
+    "device": "OPO-MAR-PLN-03",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1QgrwldkSlDgvik8mKPVvsdqJRUAwunGh.jpg",
+    "url": "https://drive.google.com/file/d/1QgrwldkSlDgvik8mKPVvsdqJRUAwunGh/view"
+  },
+  {
+    "id": "1qF4EhTwJGX_sxzpzJqeACA3yetcbpm4d",
+    "name": "OPO-MAR-PLN-03_Plate_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MAR-PLN-03",
+    "device": "OPO-MAR-PLN-03",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1qF4EhTwJGX_sxzpzJqeACA3yetcbpm4d.jpg",
+    "url": "https://drive.google.com/file/d/1qF4EhTwJGX_sxzpzJqeACA3yetcbpm4d/view"
+  },
+  {
+    "id": "1yK2NH9N_y4JQkFs8OrZxipxspxDzn4lZ",
+    "name": "OPO-MAR-PLN-03_02_Side_Profile.jpg",
+    "folder": "OPO-MAR-PLN-03",
+    "device": "OPO-MAR-PLN-03",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1yK2NH9N_y4JQkFs8OrZxipxspxDzn4lZ.jpg",
+    "url": "https://drive.google.com/file/d/1yK2NH9N_y4JQkFs8OrZxipxspxDzn4lZ/view"
+  },
+  {
+    "id": "1-MB-uUT8FtMUxkaoIgtF8yMpDuKIIfBU",
+    "name": "OPO-MOB-BIK-02_01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-BIK-02",
+    "device": "OPO-MOB-BIK-02",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1-MB-uUT8FtMUxkaoIgtF8yMpDuKIIfBU.jpg",
+    "url": "https://drive.google.com/file/d/1-MB-uUT8FtMUxkaoIgtF8yMpDuKIIfBU/view"
+  },
+  {
+    "id": "1tj_tFf9CtDycN4-FWaOOUVrbnEMbxs2h",
+    "name": "OPO-MOB-BIK-02_Plate_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-BIK-02",
+    "device": "OPO-MOB-BIK-02",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1tj_tFf9CtDycN4-FWaOOUVrbnEMbxs2h.jpg",
+    "url": "https://drive.google.com/file/d/1tj_tFf9CtDycN4-FWaOOUVrbnEMbxs2h/view"
+  },
+  {
+    "id": "1g_teNG8QZY83XnA2UR6SnCrTHd51dqKL",
+    "name": "OPO-MOB-BIK-02_02_Side_Profile.jpg",
+    "folder": "OPO-MOB-BIK-02",
+    "device": "OPO-MOB-BIK-02",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1g_teNG8QZY83XnA2UR6SnCrTHd51dqKL.jpg",
+    "url": "https://drive.google.com/file/d/1g_teNG8QZY83XnA2UR6SnCrTHd51dqKL/view"
+  },
+  {
+    "id": "1ykhMacWFKyxAeeTzeaJmrGJYWoAjs-js",
+    "name": "OPO-MOB-BIK-02_Gen2_AeroGravel_C01_Front3Quarter_Hero.jpg",
+    "folder": "OPO-MOB-BIK-02_Gen2_AeroGravel",
+    "device": "OPO-MOB-BIK-02",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1ykhMacWFKyxAeeTzeaJmrGJYWoAjs-js.jpg",
+    "url": "https://drive.google.com/file/d/1ykhMacWFKyxAeeTzeaJmrGJYWoAjs-js/view"
+  },
+  {
+    "id": "1n48iiaksWEciHNPEsKE0xPsO12oxyxvJ",
+    "name": "OPO-MOB-BIK-02_Gen2_AeroGravel_EXP_ExplodedAssembly.jpg",
+    "folder": "OPO-MOB-BIK-02_Gen2_AeroGravel",
+    "device": "OPO-MOB-BIK-02",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1n48iiaksWEciHNPEsKE0xPsO12oxyxvJ.jpg",
+    "url": "https://drive.google.com/file/d/1n48iiaksWEciHNPEsKE0xPsO12oxyxvJ/view"
+  },
+  {
+    "id": "12bk1cW-qvz7stx9NV2Olm1ad7CoRb0Pd",
+    "name": "OPO-MOB-BIK-02_Gen2_AeroGravel_BP01_Front3Quarter_Blueprint.jpg",
+    "folder": "OPO-MOB-BIK-02_Gen2_AeroGravel",
+    "device": "OPO-MOB-BIK-02",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/12bk1cW-qvz7stx9NV2Olm1ad7CoRb0Pd.jpg",
+    "url": "https://drive.google.com/file/d/12bk1cW-qvz7stx9NV2Olm1ad7CoRb0Pd/view"
+  },
+  {
+    "id": "1D31qINtzXhAxeQkY2h9HP_yzn9WAPGld",
+    "name": "OPO-MOB-BIK-02_Gen2_AeroGravel_BP12_LowAngle_BasaltHero_Blueprint.jpg",
+    "folder": "OPO-MOB-BIK-02_Gen2_AeroGravel",
+    "device": "OPO-MOB-BIK-02",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1D31qINtzXhAxeQkY2h9HP_yzn9WAPGld.jpg",
+    "url": "https://drive.google.com/file/d/1D31qINtzXhAxeQkY2h9HP_yzn9WAPGld/view"
+  },
+  {
+    "id": "1ZQk2aGF5xM5pCUhHma9nOOgqQYP4e9N9",
+    "name": "OPO-MOB-CAR-04_01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-CAR-04",
+    "device": "OPO-MOB-CAR-04",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1ZQk2aGF5xM5pCUhHma9nOOgqQYP4e9N9.jpg",
+    "url": "https://drive.google.com/file/d/1ZQk2aGF5xM5pCUhHma9nOOgqQYP4e9N9/view"
+  },
+  {
+    "id": "1216yVPZE1MHFwGeANxhN3xWZUCK9YJet",
+    "name": "OPO-MOB-CAR-04_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-CAR-04",
+    "device": "OPO-MOB-CAR-04",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1216yVPZE1MHFwGeANxhN3xWZUCK9YJet.jpg",
+    "url": "https://drive.google.com/file/d/1216yVPZE1MHFwGeANxhN3xWZUCK9YJet/view"
+  },
+  {
+    "id": "1OIvR0gxhBSChm1g1VWe8rTC0EzN4vsQv",
+    "name": "OPO-MOB-CAR-04_BP01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-CAR-04",
+    "device": "OPO-MOB-CAR-04",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1OIvR0gxhBSChm1g1VWe8rTC0EzN4vsQv.jpg",
+    "url": "https://drive.google.com/file/d/1OIvR0gxhBSChm1g1VWe8rTC0EzN4vsQv/view"
+  },
+  {
+    "id": "14ulSezyyRI7iANkMQfpqXkAwuk5vDsLT",
+    "name": "OPO-MOB-CAR-04_BP12_Coastal_Overlook_Dusk.jpg",
+    "folder": "OPO-MOB-CAR-04",
+    "device": "OPO-MOB-CAR-04",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/14ulSezyyRI7iANkMQfpqXkAwuk5vDsLT.jpg",
+    "url": "https://drive.google.com/file/d/14ulSezyyRI7iANkMQfpqXkAwuk5vDsLT/view"
+  },
+  {
+    "id": "1o6SD9Sbe9Fs2jJAiTWNJX8IhWw8yr0mM",
+    "name": "OPO-MOB-MNT-05_01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-MNT-05",
+    "device": "OPO-MOB-MNT-05",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1o6SD9Sbe9Fs2jJAiTWNJX8IhWw8yr0mM.jpg",
+    "url": "https://drive.google.com/file/d/1o6SD9Sbe9Fs2jJAiTWNJX8IhWw8yr0mM/view"
+  },
+  {
+    "id": "15W4wAC8ExFu45Yum0rCyhj04i-fKvdD_",
+    "name": "OPO-MOB-MNT-05_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-MNT-05",
+    "device": "OPO-MOB-MNT-05",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/15W4wAC8ExFu45Yum0rCyhj04i-fKvdD_.jpg",
+    "url": "https://drive.google.com/file/d/15W4wAC8ExFu45Yum0rCyhj04i-fKvdD_/view"
+  },
+  {
+    "id": "17VFkfbPLlx9B9y2TcOxiVQXRU9_NsHXk",
+    "name": "OPO-MOB-MNT-05_BP01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-MNT-05",
+    "device": "OPO-MOB-MNT-05",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/17VFkfbPLlx9B9y2TcOxiVQXRU9_NsHXk.jpg",
+    "url": "https://drive.google.com/file/d/17VFkfbPLlx9B9y2TcOxiVQXRU9_NsHXk/view"
+  },
+  {
+    "id": "1o5ZyYkhiaqg6QeaLx8QtcMvJJC1zEikq",
+    "name": "OPO-MOB-MNT-05_BP12_Alpine_Trail_Field.jpg",
+    "folder": "OPO-MOB-MNT-05",
+    "device": "OPO-MOB-MNT-05",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1o5ZyYkhiaqg6QeaLx8QtcMvJJC1zEikq.jpg",
+    "url": "https://drive.google.com/file/d/1o5ZyYkhiaqg6QeaLx8QtcMvJJC1zEikq/view"
+  },
+  {
+    "id": "1HqwYOLEhjkdJtyBKfrDgOaLUC0tT338n",
+    "name": "OPO-MOB-SCR-01_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-SCR-01",
+    "device": "OPO-MOB-SCR-01",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1HqwYOLEhjkdJtyBKfrDgOaLUC0tT338n.jpg",
+    "url": "https://drive.google.com/file/d/1HqwYOLEhjkdJtyBKfrDgOaLUC0tT338n/view"
+  },
+  {
+    "id": "1FKnnzKpgBL5hgAjl-UUmtNkdOEJoFHOP",
+    "name": "OPO-MOB-SCR-01_Plate_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-SCR-01",
+    "device": "OPO-MOB-SCR-01",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1FKnnzKpgBL5hgAjl-UUmtNkdOEJoFHOP.jpg",
+    "url": "https://drive.google.com/file/d/1FKnnzKpgBL5hgAjl-UUmtNkdOEJoFHOP/view"
+  },
+  {
+    "id": "1_qH_-PXM_VePyyD4SZgeAtoUMWlOwcVD",
+    "name": "OPO-MOB-SCR-01_Blueprint_02_Side_Profile.jpg",
+    "folder": "OPO-MOB-SCR-01",
+    "device": "OPO-MOB-SCR-01",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1_qH_-PXM_VePyyD4SZgeAtoUMWlOwcVD.jpg",
+    "url": "https://drive.google.com/file/d/1_qH_-PXM_VePyyD4SZgeAtoUMWlOwcVD/view"
+  },
+  {
+    "id": "15OQCAvOTVpflx1fXhpVtFRMrhlgzWYDB",
+    "name": "01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-SCR-01_Gen2_Commuter",
+    "device": "OPO-MOB-SCR-01",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/15OQCAvOTVpflx1fXhpVtFRMrhlgzWYDB.jpg",
+    "url": "https://drive.google.com/file/d/15OQCAvOTVpflx1fXhpVtFRMrhlgzWYDB/view"
+  },
+  {
+    "id": "1dSVmZ5xxNav86pb3CJFWvR6qsDwgHKpq",
+    "name": "13_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-SCR-01_Gen2_Commuter",
+    "device": "OPO-MOB-SCR-01",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1dSVmZ5xxNav86pb3CJFWvR6qsDwgHKpq.jpg",
+    "url": "https://drive.google.com/file/d/1dSVmZ5xxNav86pb3CJFWvR6qsDwgHKpq/view"
+  },
+  {
+    "id": "1MMgUHP5VfPpb0d8GJnXiL8YYb8IaUNLM",
+    "name": "BP01_Hero_3Q_Blueprint.jpg",
+    "folder": "OPO-MOB-SCR-01_Gen2_Commuter",
+    "device": "OPO-MOB-SCR-01",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1MMgUHP5VfPpb0d8GJnXiL8YYb8IaUNLM.jpg",
+    "url": "https://drive.google.com/file/d/1MMgUHP5VfPpb0d8GJnXiL8YYb8IaUNLM/view"
+  },
+  {
+    "id": "18IxP93UapOj-20Ygey1ntbu8-gOWdWEJ",
+    "name": "BP12_CMF_Material_Swatches_Blueprint.jpg",
+    "folder": "OPO-MOB-SCR-01_Gen2_Commuter",
+    "device": "OPO-MOB-SCR-01",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/18IxP93UapOj-20Ygey1ntbu8-gOWdWEJ.jpg",
+    "url": "https://drive.google.com/file/d/18IxP93UapOj-20Ygey1ntbu8-gOWdWEJ/view"
+  },
+  {
+    "id": "1e_xdyw3HSYFGtruyuyUPRAjYYFvgpc7M",
+    "name": "OPO-MOB-SKB-03_01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-SKB-03",
+    "device": "OPO-MOB-SKB-03",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1e_xdyw3HSYFGtruyuyUPRAjYYFvgpc7M.jpg",
+    "url": "https://drive.google.com/file/d/1e_xdyw3HSYFGtruyuyUPRAjYYFvgpc7M/view"
+  },
+  {
+    "id": "137oSNXm399ZrELP_w2eX9bCFMOIc3T2Q",
+    "name": "OPO-MOB-SKB-03_13_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-SKB-03",
+    "device": "OPO-MOB-SKB-03",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/137oSNXm399ZrELP_w2eX9bCFMOIc3T2Q.jpg",
+    "url": "https://drive.google.com/file/d/137oSNXm399ZrELP_w2eX9bCFMOIc3T2Q/view"
+  },
+  {
+    "id": "1ZQztqRQbCyUNKCO1qDYxsiKaggjiH43f",
+    "name": "OPO-MOB-SKB-03_BP01_Hero_3Q.jpg",
+    "folder": "OPO-MOB-SKB-03",
+    "device": "OPO-MOB-SKB-03",
+    "role": "BP01",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1ZQztqRQbCyUNKCO1qDYxsiKaggjiH43f.jpg",
+    "url": "https://drive.google.com/file/d/1ZQztqRQbCyUNKCO1qDYxsiKaggjiH43f/view"
+  },
+  {
+    "id": "1B5HaupoRiFByr48y1Qe6O9q2GneU0qkT",
+    "name": "OPO-MOB-SKB-03_BP12_Action_AllTerrain_Dusk.jpg",
+    "folder": "OPO-MOB-SKB-03",
+    "device": "OPO-MOB-SKB-03",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1B5HaupoRiFByr48y1Qe6O9q2GneU0qkT.jpg",
+    "url": "https://drive.google.com/file/d/1B5HaupoRiFByr48y1Qe6O9q2GneU0qkT/view"
+  },
+  {
+    "id": "1iidptfKkzhseRHc5bKE-kqsb4VQVP9X5",
+    "name": "OPO-MOB-SKB-03_Gen2_CarbonTour_BP01_Hero_Front3Q.jpg",
+    "folder": "OPO-MOB-SKB-03_Gen2_CarbonTour",
+    "device": "OPO-MOB-SKB-03",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1iidptfKkzhseRHc5bKE-kqsb4VQVP9X5.jpg",
+    "url": "https://drive.google.com/file/d/1iidptfKkzhseRHc5bKE-kqsb4VQVP9X5/view"
+  },
+  {
+    "id": "1P1MKZ2ccrIaxEQdYLEgTlSIM6etHdEH-",
+    "name": "OPO-MOB-SKB-03_Gen2_CarbonTour_EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-MOB-SKB-03_Gen2_CarbonTour",
+    "device": "OPO-MOB-SKB-03",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1P1MKZ2ccrIaxEQdYLEgTlSIM6etHdEH-.jpg",
+    "url": "https://drive.google.com/file/d/1P1MKZ2ccrIaxEQdYLEgTlSIM6etHdEH-/view"
+  },
+  {
+    "id": "1zDKIdWPqmPxmZKV3OUSSfZaudcAm_1py",
+    "name": "OPO-MOB-SKB-03_Gen2_CarbonTour_BP12_Basalt_Plinth_Hero.jpg",
+    "folder": "OPO-MOB-SKB-03_Gen2_CarbonTour",
+    "device": "OPO-MOB-SKB-03",
+    "role": "BP12",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1zDKIdWPqmPxmZKV3OUSSfZaudcAm_1py.jpg",
+    "url": "https://drive.google.com/file/d/1zDKIdWPqmPxmZKV3OUSSfZaudcAm_1py/view"
+  },
+  {
+    "id": "13CfRUfjxlsgrsX95azK35ZhboYC1RdNg",
+    "name": "OPO-MOB-SKB-03_Gen2_CarbonTour_BP02_Side_Profile.jpg",
+    "folder": "OPO-MOB-SKB-03_Gen2_CarbonTour",
+    "device": "OPO-MOB-SKB-03",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/13CfRUfjxlsgrsX95azK35ZhboYC1RdNg.jpg",
+    "url": "https://drive.google.com/file/d/13CfRUfjxlsgrsX95azK35ZhboYC1RdNg/view"
+  },
+  {
+    "id": "1RPGL8DyheDYOXhPA_7eHfQpdJC0NiHNN",
+    "name": "OPO-MOW-01_BP-01_Hero_AWD_Lawn_Mower.jpg",
+    "folder": "OPO-MOW-01",
+    "device": "OPO-MOW-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1RPGL8DyheDYOXhPA_7eHfQpdJC0NiHNN.jpg",
+    "url": "https://drive.google.com/file/d/1RPGL8DyheDYOXhPA_7eHfQpdJC0NiHNN/view"
+  },
+  {
+    "id": "1WQ9qdCURLoNRowGI0dw-RFK2AbKG_oX3",
+    "name": "OPO-MOW-01_BP-EXP_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-MOW-01",
+    "device": "OPO-MOW-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1WQ9qdCURLoNRowGI0dw-RFK2AbKG_oX3.jpg",
+    "url": "https://drive.google.com/file/d/1WQ9qdCURLoNRowGI0dw-RFK2AbKG_oX3/view"
+  },
+  {
+    "id": "1uiGGsdRGXrZLrpx7gbc8zY1VYbgFKF5Z",
+    "name": "OPO-MOW-01_BP-02_Dual_Blade_Cutting_Deck.jpg",
+    "folder": "OPO-MOW-01",
+    "device": "OPO-MOW-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1uiGGsdRGXrZLrpx7gbc8zY1VYbgFKF5Z.jpg",
+    "url": "https://drive.google.com/file/d/1uiGGsdRGXrZLrpx7gbc8zY1VYbgFKF5Z/view"
+  },
+  {
+    "id": "1-asE3EF_k8uaZKyVpc6RH__5TRh5SZXi",
+    "name": "OPO-OVN-01_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-OVN-01",
+    "device": "OPO-OVN-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1-asE3EF_k8uaZKyVpc6RH__5TRh5SZXi.jpg",
+    "url": "https://drive.google.com/file/d/1-asE3EF_k8uaZKyVpc6RH__5TRh5SZXi/view"
+  },
+  {
+    "id": "1irsH2UJYXkgSwU8MJsiMTg60xl37HH2S",
+    "name": "OPO-OVN-01_Blueprint_Exploded_Assembly.jpg",
+    "folder": "OPO-OVN-01",
+    "device": "OPO-OVN-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1irsH2UJYXkgSwU8MJsiMTg60xl37HH2S.jpg",
+    "url": "https://drive.google.com/file/d/1irsH2UJYXkgSwU8MJsiMTg60xl37HH2S/view"
+  },
+  {
+    "id": "1ODBQWWU-3Ic-6H5nnWqE15zU0ibJ6kOL",
+    "name": "OPO-OVN-01_Blueprint_02_Front_Elevation.jpg",
+    "folder": "OPO-OVN-01",
+    "device": "OPO-OVN-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1ODBQWWU-3Ic-6H5nnWqE15zU0ibJ6kOL.jpg",
+    "url": "https://drive.google.com/file/d/1ODBQWWU-3Ic-6H5nnWqE15zU0ibJ6kOL/view"
+  },
+  {
+    "id": "1rU0zPTwbV3PXdRa1qGwIgMjearKLHhJY",
+    "name": "OPO-PHN-07_BP01_Hero_General_Assembly.jpg",
+    "folder": "OPO-PHN-07",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1rU0zPTwbV3PXdRa1qGwIgMjearKLHhJY.jpg",
+    "url": "https://drive.google.com/file/d/1rU0zPTwbV3PXdRa1qGwIgMjearKLHhJY/view"
+  },
+  {
+    "id": "1oHN1GNpg0FtF4eY5-iqd9VnZzoKI7z-j",
+    "name": "OPO-PHN-07_BP12_Rugged_Travel_Vault_Dock_Kit.jpg",
+    "folder": "OPO-PHN-07",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1oHN1GNpg0FtF4eY5-iqd9VnZzoKI7z-j.jpg",
+    "url": "https://drive.google.com/file/d/1oHN1GNpg0FtF4eY5-iqd9VnZzoKI7z-j/view"
+  },
+  {
+    "id": "1BXcRBf91C9QzhZCpsgIJ7cdX3lcCc0l9",
+    "name": "OPO-PHN-07_BP02_Cover_Display_Rear_Elevation.jpg",
+    "folder": "OPO-PHN-07",
+    "device": "OPO-PHN-07",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1BXcRBf91C9QzhZCpsgIJ7cdX3lcCc0l9.jpg",
+    "url": "https://drive.google.com/file/d/1BXcRBf91C9QzhZCpsgIJ7cdX3lcCc0l9/view"
+  },
+  {
+    "id": "19whDRKRZ4arn71_JfLfz30MznrE2Fc7e",
+    "name": "OPO-PHN-07_Gen10_Arctic_01_Hero_3Q.jpg",
+    "folder": "OPO-PHN-07_Gen10_Arctic_Ti_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/19whDRKRZ4arn71_JfLfz30MznrE2Fc7e.jpg",
+    "url": "https://drive.google.com/file/d/19whDRKRZ4arn71_JfLfz30MznrE2Fc7e/view"
+  },
+  {
+    "id": "1HX7YT8wn7_NOrhaH5esRQhz5Z0sKZ3Qq",
+    "name": "OPO-PHN-07_Gen10_Arctic_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen10_Arctic_Ti_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1HX7YT8wn7_NOrhaH5esRQhz5Z0sKZ3Qq.jpg",
+    "url": "https://drive.google.com/file/d/1HX7YT8wn7_NOrhaH5esRQhz5Z0sKZ3Qq/view"
+  },
+  {
+    "id": "1d5JGfsle7HB0hL52ERWk3sFF3XoO0gqK",
+    "name": "OPO-PHN-07_Gen10_Arctic_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-PHN-07_Gen10_Arctic_Ti_Fold",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1d5JGfsle7HB0hL52ERWk3sFF3XoO0gqK.jpg",
+    "url": "https://drive.google.com/file/d/1d5JGfsle7HB0hL52ERWk3sFF3XoO0gqK/view"
+  },
+  {
+    "id": "1xou0wHXeeXk_ufigrLYug--RB8uKkmNK",
+    "name": "OPO-PHN-07_Gen10_Arctic_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-PHN-07_Gen10_Arctic_Ti_Fold",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1xou0wHXeeXk_ufigrLYug--RB8uKkmNK.jpg",
+    "url": "https://drive.google.com/file/d/1xou0wHXeeXk_ufigrLYug--RB8uKkmNK/view"
+  },
+  {
+    "id": "1SYuKukJjsxrxGsqg5V0C-V0MdPMhGbDI",
+    "name": "OPO-PHN-07_Gen11_TriFold_01_Hero_3Q.jpg",
+    "folder": "OPO-PHN-07_Gen11_TriFold_Command_Slate",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1SYuKukJjsxrxGsqg5V0C-V0MdPMhGbDI.jpg",
+    "url": "https://drive.google.com/file/d/1SYuKukJjsxrxGsqg5V0C-V0MdPMhGbDI/view"
+  },
+  {
+    "id": "1IUNU3lY9uJRfk2z5VwDcZrOEi1K9HzfP",
+    "name": "OPO-PHN-07_Gen11_TriFold_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen11_TriFold_Command_Slate",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1IUNU3lY9uJRfk2z5VwDcZrOEi1K9HzfP.jpg",
+    "url": "https://drive.google.com/file/d/1IUNU3lY9uJRfk2z5VwDcZrOEi1K9HzfP/view"
+  },
+  {
+    "id": "13b18ZMynKOED6TAQukMdIU5dybGz06Wk",
+    "name": "OPO-PHN-07_Gen11_TriFold_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-PHN-07_Gen11_TriFold_Command_Slate",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/13b18ZMynKOED6TAQukMdIU5dybGz06Wk.jpg",
+    "url": "https://drive.google.com/file/d/13b18ZMynKOED6TAQukMdIU5dybGz06Wk/view"
+  },
+  {
+    "id": "111veqCK_n-57Ls508o5Wqr91ULMWpc68",
+    "name": "OPO-PHN-07_Gen11_TriFold_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-PHN-07_Gen11_TriFold_Command_Slate",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/111veqCK_n-57Ls508o5Wqr91ULMWpc68.jpg",
+    "url": "https://drive.google.com/file/d/111veqCK_n-57Ls508o5Wqr91ULMWpc68/view"
+  },
+  {
+    "id": "1Cnb1u2WftEdUTteVnWIBaJL1uLMc2x6Y",
+    "name": "OPO-PHN-07_Gen2_Fold_Blueprint_01_Hero_Book_Fold.jpg",
+    "folder": "OPO-PHN-07_Gen2_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Cnb1u2WftEdUTteVnWIBaJL1uLMc2x6Y.jpg",
+    "url": "https://drive.google.com/file/d/1Cnb1u2WftEdUTteVnWIBaJL1uLMc2x6Y/view"
+  },
+  {
+    "id": "1JS4kIjH70iMWC2ohWxMX1cjTBAXLbFv_",
+    "name": "OPO-PHN-07_Gen2_Fold_Exploded_13_Full_Assembly_Plate.jpg",
+    "folder": "OPO-PHN-07_Gen2_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1JS4kIjH70iMWC2ohWxMX1cjTBAXLbFv_.jpg",
+    "url": "https://drive.google.com/file/d/1JS4kIjH70iMWC2ohWxMX1cjTBAXLbFv_/view"
+  },
+  {
+    "id": "11z5rXwEJn3yGEHt9ar1nBNvqH1tDn8NG",
+    "name": "OPO-PHN-07_Gen2_Fold_Blueprint_02_Folded_Cover_Front.jpg",
+    "folder": "OPO-PHN-07_Gen2_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/11z5rXwEJn3yGEHt9ar1nBNvqH1tDn8NG.jpg",
+    "url": "https://drive.google.com/file/d/11z5rXwEJn3yGEHt9ar1nBNvqH1tDn8NG/view"
+  },
+  {
+    "id": "1HZDeHX0oVHGsJfMnrviVc0xEpxutuZqh",
+    "name": "OPO-PHN-07_Gen2_Pro_01_Hero_3Q_Rear_Hinge.jpg",
+    "folder": "OPO-PHN-07_Gen2_Pro",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1HZDeHX0oVHGsJfMnrviVc0xEpxutuZqh.jpg",
+    "url": "https://drive.google.com/file/d/1HZDeHX0oVHGsJfMnrviVc0xEpxutuZqh/view"
+  },
+  {
+    "id": "18DqREZQw-j97zdyjKmlTepefEG5Fcuvd",
+    "name": "OPO-PHN-07_Gen2_Pro_13_Exploded_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen2_Pro",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/18DqREZQw-j97zdyjKmlTepefEG5Fcuvd.jpg",
+    "url": "https://drive.google.com/file/d/18DqREZQw-j97zdyjKmlTepefEG5Fcuvd/view"
+  },
+  {
+    "id": "1K3x45iAkePt1MSW2G9AFd-aaJADThHNE",
+    "name": "OPO-PHN-07_Gen2_Pro_BP01_Hero_3Q_Rear_Hinge.jpg",
+    "folder": "OPO-PHN-07_Gen2_Pro",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1K3x45iAkePt1MSW2G9AFd-aaJADThHNE.jpg",
+    "url": "https://drive.google.com/file/d/1K3x45iAkePt1MSW2G9AFd-aaJADThHNE/view"
+  },
+  {
+    "id": "1STOESED-g8HUyaKLisK3zVm5Ra-_-jsd",
+    "name": "OPO-PHN-07_Gen2_Pro_BP12_IP68_Field_Carry_Vault_Kit.jpg",
+    "folder": "OPO-PHN-07_Gen2_Pro",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1STOESED-g8HUyaKLisK3zVm5Ra-_-jsd.jpg",
+    "url": "https://drive.google.com/file/d/1STOESED-g8HUyaKLisK3zVm5Ra-_-jsd/view"
+  },
+  {
+    "id": "1rmDHNFbP6ejnuKHV4-gNpRwAm9j_8E9o",
+    "name": "OPO-PHN-07_Gen3_Field_01_Hero_3Q_Rear_Hinge.jpg",
+    "folder": "OPO-PHN-07_Gen3_Field",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1rmDHNFbP6ejnuKHV4-gNpRwAm9j_8E9o.jpg",
+    "url": "https://drive.google.com/file/d/1rmDHNFbP6ejnuKHV4-gNpRwAm9j_8E9o/view"
+  },
+  {
+    "id": "1_f0W7bgA4QR1mtCuL-_nwUsH_RLycrBk",
+    "name": "OPO-PHN-07_Gen3_Field_13_Exploded_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen3_Field",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1_f0W7bgA4QR1mtCuL-_nwUsH_RLycrBk.jpg",
+    "url": "https://drive.google.com/file/d/1_f0W7bgA4QR1mtCuL-_nwUsH_RLycrBk/view"
+  },
+  {
+    "id": "1mDgLmmTDEkxgARrrHPeP5fU94o5iCI7p",
+    "name": "OPO-PHN-07_Gen3_Field_BP01_Hero_3Q_Rear_Hinge.jpg",
+    "folder": "OPO-PHN-07_Gen3_Field",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1mDgLmmTDEkxgARrrHPeP5fU94o5iCI7p.jpg",
+    "url": "https://drive.google.com/file/d/1mDgLmmTDEkxgARrrHPeP5fU94o5iCI7p/view"
+  },
+  {
+    "id": "1xS6Rqo6TMGYa7r_9-YRbfWVRt0ua-8Jy",
+    "name": "OPO-PHN-07_Gen3_Field_BP12_IP68_Field_Vault_Kit.jpg",
+    "folder": "OPO-PHN-07_Gen3_Field",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1xS6Rqo6TMGYa7r_9-YRbfWVRt0ua-8Jy.jpg",
+    "url": "https://drive.google.com/file/d/1xS6Rqo6TMGYa7r_9-YRbfWVRt0ua-8Jy/view"
+  },
+  {
+    "id": "1ilKG4z_s0Bzh__SgLvdl0KgIj17vMvOi",
+    "name": "OPO-PHN-07_Gen4_Ultra_Slim_01_Hero_3Q_Unfolded.jpg",
+    "folder": "OPO-PHN-07_Gen4_Ultra_Slim",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ilKG4z_s0Bzh__SgLvdl0KgIj17vMvOi.jpg",
+    "url": "https://drive.google.com/file/d/1ilKG4z_s0Bzh__SgLvdl0KgIj17vMvOi/view"
+  },
+  {
+    "id": "1LlYW01Qa0fwvNX9XSiKWvjI-D2v66Lp5",
+    "name": "OPO-PHN-07_Gen4_Ultra_Slim_13_Exploded_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen4_Ultra_Slim",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1LlYW01Qa0fwvNX9XSiKWvjI-D2v66Lp5.jpg",
+    "url": "https://drive.google.com/file/d/1LlYW01Qa0fwvNX9XSiKWvjI-D2v66Lp5/view"
+  },
+  {
+    "id": "17PVFMER973kulNTgOkN6JB-yQNL3vTzS",
+    "name": "OPO-PHN-07_Gen4_Ultra_Slim_BP01_Hero_3Q_Unfolded.jpg",
+    "folder": "OPO-PHN-07_Gen4_Ultra_Slim",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/17PVFMER973kulNTgOkN6JB-yQNL3vTzS.jpg",
+    "url": "https://drive.google.com/file/d/17PVFMER973kulNTgOkN6JB-yQNL3vTzS/view"
+  },
+  {
+    "id": "1PE54Fx3a9tFtvM0DbIO-G64JhRn5275y",
+    "name": "OPO-PHN-07_Gen4_Ultra_Slim_BP12_Aramid_Case_Stylus_Kit.jpg",
+    "folder": "OPO-PHN-07_Gen4_Ultra_Slim",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1PE54Fx3a9tFtvM0DbIO-G64JhRn5275y.jpg",
+    "url": "https://drive.google.com/file/d/1PE54Fx3a9tFtvM0DbIO-G64JhRn5275y/view"
+  },
+  {
+    "id": "1sa6TYpf3n-2_hm_X_mtnOBZBvFIPV3J9",
+    "name": "OPO-PHN-07_Gen5_TriFold_01_Hero_3Q_Open.jpg",
+    "folder": "OPO-PHN-07_Gen5_TriFold_Workstation",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1sa6TYpf3n-2_hm_X_mtnOBZBvFIPV3J9.jpg",
+    "url": "https://drive.google.com/file/d/1sa6TYpf3n-2_hm_X_mtnOBZBvFIPV3J9/view"
+  },
+  {
+    "id": "14UxuigDgffvl_ola4DDCxU8PMpZAfz-b",
+    "name": "OPO-PHN-07_Gen5_TriFold_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen5_TriFold_Workstation",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/14UxuigDgffvl_ola4DDCxU8PMpZAfz-b.jpg",
+    "url": "https://drive.google.com/file/d/14UxuigDgffvl_ola4DDCxU8PMpZAfz-b/view"
+  },
+  {
+    "id": "1WfdtzneK26sXh6O-6s-Wyc_vidcsj1Ad",
+    "name": "OPO-PHN-07_Gen5_TriFold_BP01_Orthographic_Overview.jpg",
+    "folder": "OPO-PHN-07_Gen5_TriFold_Workstation",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1WfdtzneK26sXh6O-6s-Wyc_vidcsj1Ad.jpg",
+    "url": "https://drive.google.com/file/d/1WfdtzneK26sXh6O-6s-Wyc_vidcsj1Ad/view"
+  },
+  {
+    "id": "1w4lscoi9j4zJBD7b_zBwJ4PuGc5q_Yhe",
+    "name": "OPO-PHN-07_Gen5_TriFold_BP12_Exploded_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen5_TriFold_Workstation",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1w4lscoi9j4zJBD7b_zBwJ4PuGc5q_Yhe.jpg",
+    "url": "https://drive.google.com/file/d/1w4lscoi9j4zJBD7b_zBwJ4PuGc5q_Yhe/view"
+  },
+  {
+    "id": "1LHzSAWDOgVbr8HLaqknHRndW2LsbhJ17",
+    "name": "OPO-PHN-07_Gen6_Rugged_01_Hero_3Q_HalfOpen.jpg",
+    "folder": "OPO-PHN-07_Gen6_Rugged_Tactical",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1LHzSAWDOgVbr8HLaqknHRndW2LsbhJ17.jpg",
+    "url": "https://drive.google.com/file/d/1LHzSAWDOgVbr8HLaqknHRndW2LsbhJ17/view"
+  },
+  {
+    "id": "1NC6ucAb0-Tngw8XE83RnIWfMPbef9hwt",
+    "name": "OPO-PHN-07_Gen6_Rugged_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen6_Rugged_Tactical",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1NC6ucAb0-Tngw8XE83RnIWfMPbef9hwt.jpg",
+    "url": "https://drive.google.com/file/d/1NC6ucAb0-Tngw8XE83RnIWfMPbef9hwt/view"
+  },
+  {
+    "id": "1IIdew2q4nA9MtI-iZhkoFcI3atLdaW7M",
+    "name": "OPO-PHN-07_Gen6_Rugged_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-PHN-07_Gen6_Rugged_Tactical",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1IIdew2q4nA9MtI-iZhkoFcI3atLdaW7M.jpg",
+    "url": "https://drive.google.com/file/d/1IIdew2q4nA9MtI-iZhkoFcI3atLdaW7M/view"
+  },
+  {
+    "id": "1FobOCRYM9b7Lr2TRFJU2b2-L405BgabK",
+    "name": "OPO-PHN-07_Gen6_Rugged_BP12_Master_Exploded_BOM.jpg",
+    "folder": "OPO-PHN-07_Gen6_Rugged_Tactical",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1FobOCRYM9b7Lr2TRFJU2b2-L405BgabK.jpg",
+    "url": "https://drive.google.com/file/d/1FobOCRYM9b7Lr2TRFJU2b2-L405BgabK/view"
+  },
+  {
+    "id": "1iSd1XQ6Lld7PKsETLql7nO-qvA5vaPL4",
+    "name": "OPO-PHN-07_Gen7_Ceramic_01_Hero_3Q_HalfOpen.jpg",
+    "folder": "OPO-PHN-07_Gen7_Executive_Ceramic_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1iSd1XQ6Lld7PKsETLql7nO-qvA5vaPL4.jpg",
+    "url": "https://drive.google.com/file/d/1iSd1XQ6Lld7PKsETLql7nO-qvA5vaPL4/view"
+  },
+  {
+    "id": "12Ul2fBZuZSMj5FfS2cnwkg2-DpH0i82q",
+    "name": "OPO-PHN-07_Gen7_Ceramic_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen7_Executive_Ceramic_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/12Ul2fBZuZSMj5FfS2cnwkg2-DpH0i82q.jpg",
+    "url": "https://drive.google.com/file/d/12Ul2fBZuZSMj5FfS2cnwkg2-DpH0i82q/view"
+  },
+  {
+    "id": "10nvBxXzPcmIllGDZvG6XJo-I5cHA-pxv",
+    "name": "OPO-PHN-07_Gen7_Ceramic_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-PHN-07_Gen7_Executive_Ceramic_Fold",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/10nvBxXzPcmIllGDZvG6XJo-I5cHA-pxv.jpg",
+    "url": "https://drive.google.com/file/d/10nvBxXzPcmIllGDZvG6XJo-I5cHA-pxv/view"
+  },
+  {
+    "id": "1PZj9L7b8xKrjH7vwg1vGjZRHl4yCjJiD",
+    "name": "OPO-PHN-07_Gen7_Ceramic_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-PHN-07_Gen7_Executive_Ceramic_Fold",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1PZj9L7b8xKrjH7vwg1vGjZRHl4yCjJiD.jpg",
+    "url": "https://drive.google.com/file/d/1PZj9L7b8xKrjH7vwg1vGjZRHl4yCjJiD/view"
+  },
+  {
+    "id": "1LBfIHRLRPig9jwQoKLhiD_c8YHy0JXYt",
+    "name": "OPO-PHN-07_Gen8_FlexTi_Ultra_BP01_Unfolded_Hero_3Q.jpg",
+    "folder": "OPO-PHN-07_Gen8_FlexTi_Ultra",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1LBfIHRLRPig9jwQoKLhiD_c8YHy0JXYt.jpg",
+    "url": "https://drive.google.com/file/d/1LBfIHRLRPig9jwQoKLhiD_c8YHy0JXYt/view"
+  },
+  {
+    "id": "1ZI6Cy5lZgT84apo9tf_y04oW4UP-5obV",
+    "name": "OPO-PHN-07_Gen8_FlexTi_Ultra_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen8_FlexTi_Ultra",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1ZI6Cy5lZgT84apo9tf_y04oW4UP-5obV.jpg",
+    "url": "https://drive.google.com/file/d/1ZI6Cy5lZgT84apo9tf_y04oW4UP-5obV/view"
+  },
+  {
+    "id": "1eHeE9aGfZNNxoW1VPKkTSIMdvERUujpo",
+    "name": "OPO-PHN-07_Gen8_FlexTi_Ultra_BP12_CMF_Material_Palette.jpg",
+    "folder": "OPO-PHN-07_Gen8_FlexTi_Ultra",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1eHeE9aGfZNNxoW1VPKkTSIMdvERUujpo.jpg",
+    "url": "https://drive.google.com/file/d/1eHeE9aGfZNNxoW1VPKkTSIMdvERUujpo/view"
+  },
+  {
+    "id": "1-6mRBb68ZdQIKqHADZyu9plG64i0Z3l7",
+    "name": "OPO-PHN-07_Gen8_FlexTi_Ultra_BP02_Folded_Cover_Spine.jpg",
+    "folder": "OPO-PHN-07_Gen8_FlexTi_Ultra",
+    "device": "OPO-PHN-07",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1-6mRBb68ZdQIKqHADZyu9plG64i0Z3l7.jpg",
+    "url": "https://drive.google.com/file/d/1-6mRBb68ZdQIKqHADZyu9plG64i0Z3l7/view"
+  },
+  {
+    "id": "1IyH3OXVuaqFnCDj4lIVbY6BUWwtFkQD4",
+    "name": "OPO-PHN-07_Gen9_Carbon_01_Hero_3Q.jpg",
+    "folder": "OPO-PHN-07_Gen9_Midnight_Carbon_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1IyH3OXVuaqFnCDj4lIVbY6BUWwtFkQD4.jpg",
+    "url": "https://drive.google.com/file/d/1IyH3OXVuaqFnCDj4lIVbY6BUWwtFkQD4/view"
+  },
+  {
+    "id": "1JcisOQWkrxvE1hedcrDVNo3zVfHJISZU",
+    "name": "OPO-PHN-07_Gen9_Carbon_13_Exploded_Isometric_Assembly.jpg",
+    "folder": "OPO-PHN-07_Gen9_Midnight_Carbon_Fold",
+    "device": "OPO-PHN-07",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1JcisOQWkrxvE1hedcrDVNo3zVfHJISZU.jpg",
+    "url": "https://drive.google.com/file/d/1JcisOQWkrxvE1hedcrDVNo3zVfHJISZU/view"
+  },
+  {
+    "id": "1Xc63Fkxu35k0I1Xlo04DivFOW14m4q_N",
+    "name": "OPO-PHN-07_Gen9_Carbon_BP01_Hero_3Q_Orthographic.jpg",
+    "folder": "OPO-PHN-07_Gen9_Midnight_Carbon_Fold",
+    "device": "OPO-PHN-07",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Xc63Fkxu35k0I1Xlo04DivFOW14m4q_N.jpg",
+    "url": "https://drive.google.com/file/d/1Xc63Fkxu35k0I1Xlo04DivFOW14m4q_N/view"
+  },
+  {
+    "id": "1K4uM9gU-SZzrrukJq4PLQetmpc_Zv2RD",
+    "name": "OPO-PHN-07_Gen9_Carbon_BP12_Master_Exploded_Assembly_BOM.jpg",
+    "folder": "OPO-PHN-07_Gen9_Midnight_Carbon_Fold",
+    "device": "OPO-PHN-07",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1K4uM9gU-SZzrrukJq4PLQetmpc_Zv2RD.jpg",
+    "url": "https://drive.google.com/file/d/1K4uM9gU-SZzrrukJq4PLQetmpc_Zv2RD/view"
+  },
+  {
+    "id": "1Js1do2lx-YyjpbY7zaDtfSvl4TxxHvG6",
+    "name": "OPO-POS-01_RevA_BP-01_Hero_Dual_Display.jpg",
+    "folder": "OPO-POS-01",
+    "device": "OPO-POS-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1Js1do2lx-YyjpbY7zaDtfSvl4TxxHvG6.jpg",
+    "url": "https://drive.google.com/file/d/1Js1do2lx-YyjpbY7zaDtfSvl4TxxHvG6/view"
+  },
+  {
+    "id": "1LKFTaV3K3-6LbZrLb772ju6d3TfjHkD1",
+    "name": "OPO-POS-01_RevA_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-POS-01",
+    "device": "OPO-POS-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1LKFTaV3K3-6LbZrLb772ju6d3TfjHkD1.jpg",
+    "url": "https://drive.google.com/file/d/1LKFTaV3K3-6LbZrLb772ju6d3TfjHkD1/view"
+  },
+  {
+    "id": "1AdDApaH3tKGaF3HIuooA8zIhfirx2Mak",
+    "name": "OPO-POS-01_RevA_BP-02_Customer_NFC_Display.jpg",
+    "folder": "OPO-POS-01",
+    "device": "OPO-POS-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1AdDApaH3tKGaF3HIuooA8zIhfirx2Mak.jpg",
+    "url": "https://drive.google.com/file/d/1AdDApaH3tKGaF3HIuooA8zIhfirx2Mak/view"
+  },
+  {
+    "id": "1gT32fBVFPnKWePTAFj6Om4MBeqYCY8kt",
+    "name": "OPO-ROB-01_RevA_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-ROB-01",
+    "device": "OPO-ROB-01",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1gT32fBVFPnKWePTAFj6Om4MBeqYCY8kt.jpg",
+    "url": "https://drive.google.com/file/d/1gT32fBVFPnKWePTAFj6Om4MBeqYCY8kt/view"
+  },
+  {
+    "id": "1SALxCVXZrVEh6Wfxh2YrUpxlWd7TNvbB",
+    "name": "OPO-ROB-01_RevA_Blueprint_Exploded_Assembly.jpg",
+    "folder": "OPO-ROB-01",
+    "device": "OPO-ROB-01",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1SALxCVXZrVEh6Wfxh2YrUpxlWd7TNvbB.jpg",
+    "url": "https://drive.google.com/file/d/1SALxCVXZrVEh6Wfxh2YrUpxlWd7TNvbB/view"
+  },
+  {
+    "id": "1MDI1A4BJ8-XXYX_r-uNeBublCFKW5Lhx",
+    "name": "OPO-ROB-01_RevA_Blueprint_02_Side_Profile.jpg",
+    "folder": "OPO-ROB-01",
+    "device": "OPO-ROB-01",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1MDI1A4BJ8-XXYX_r-uNeBublCFKW5Lhx.jpg",
+    "url": "https://drive.google.com/file/d/1MDI1A4BJ8-XXYX_r-uNeBublCFKW5Lhx/view"
+  },
+  {
+    "id": "1iMLVSl0GdwNeNBIxdYPev09CIJuCVKq1",
+    "name": "OPO-ROB-01_Gen2_Concept_01_Hero_Manipulator.jpg",
+    "folder": "OPO-ROB-01_Gen2_HeavyManipulator",
+    "device": "OPO-ROB-01",
+    "role": "Hero",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1iMLVSl0GdwNeNBIxdYPev09CIJuCVKq1.jpg",
+    "url": "https://drive.google.com/file/d/1iMLVSl0GdwNeNBIxdYPev09CIJuCVKq1/view"
+  },
+  {
+    "id": "1WNnD5AP4Ff71TOiiXqHL_pUNllQstLGq",
+    "name": "OPO-ROB-01_Gen2_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-ROB-01_Gen2_HeavyManipulator",
+    "device": "OPO-ROB-01",
+    "role": "Exploded",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1WNnD5AP4Ff71TOiiXqHL_pUNllQstLGq.jpg",
+    "url": "https://drive.google.com/file/d/1WNnD5AP4Ff71TOiiXqHL_pUNllQstLGq/view"
+  },
+  {
+    "id": "1nzHJ_xMhKwCZSujOBzA2bZZHDoPhRD6z",
+    "name": "OPO-ROB-01_Gen2_Concept_02_6Axis_Wrist_Torque_Flange.jpg",
+    "folder": "OPO-ROB-01_Gen2_HeavyManipulator",
+    "device": "OPO-ROB-01",
+    "role": "Macro",
+    "cat": "Robotics, Mobility & Aero",
+    "thumb": "assets/new_cad_thumbs/1nzHJ_xMhKwCZSujOBzA2bZZHDoPhRD6z.jpg",
+    "url": "https://drive.google.com/file/d/1nzHJ_xMhKwCZSujOBzA2bZZHDoPhRD6z/view"
+  },
+  {
+    "id": "1cYJk9qYsjuYVnTdLAGAWPtJQXYJ-l1nJ",
+    "name": "OPO-SPK-01_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-SPK-01",
+    "device": "OPO-SPK-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1cYJk9qYsjuYVnTdLAGAWPtJQXYJ-l1nJ.jpg",
+    "url": "https://drive.google.com/file/d/1cYJk9qYsjuYVnTdLAGAWPtJQXYJ-l1nJ/view"
+  },
+  {
+    "id": "1hqMcMOR51iELhq4j1qLUUpFtqTJI789m",
+    "name": "OPO-SPK-01_Blueprint_Exploded_Assembly.jpg",
+    "folder": "OPO-SPK-01",
+    "device": "OPO-SPK-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1hqMcMOR51iELhq4j1qLUUpFtqTJI789m.jpg",
+    "url": "https://drive.google.com/file/d/1hqMcMOR51iELhq4j1qLUUpFtqTJI789m/view"
+  },
+  {
+    "id": "1inu85f71yhNGVnEuIhEmRmDXa0SM2IzB",
+    "name": "OPO-SPK-01_Blueprint_02_Front_Elevation.jpg",
+    "folder": "OPO-SPK-01",
+    "device": "OPO-SPK-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1inu85f71yhNGVnEuIhEmRmDXa0SM2IzB.jpg",
+    "url": "https://drive.google.com/file/d/1inu85f71yhNGVnEuIhEmRmDXa0SM2IzB/view"
+  },
+  {
+    "id": "1Wsv05jsKZvL4CIS0Xlc6SdPqM6mPAOk4",
+    "name": "OPO-SPK-01_Gen2_BP-01_Hero_SpatialArray.jpg",
+    "folder": "OPO-SPK-01_Gen2_SpatialArray",
+    "device": "OPO-SPK-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1Wsv05jsKZvL4CIS0Xlc6SdPqM6mPAOk4.jpg",
+    "url": "https://drive.google.com/file/d/1Wsv05jsKZvL4CIS0Xlc6SdPqM6mPAOk4/view"
+  },
+  {
+    "id": "17WB1vOqni32dlzBb9VqUuYt1BxZr__gt",
+    "name": "OPO-SPK-01_Gen2_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-SPK-01_Gen2_SpatialArray",
+    "device": "OPO-SPK-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/17WB1vOqni32dlzBb9VqUuYt1BxZr__gt.jpg",
+    "url": "https://drive.google.com/file/d/17WB1vOqni32dlzBb9VqUuYt1BxZr__gt/view"
+  },
+  {
+    "id": "1zwfJTqkhmsoP2tiD7OrwReZxaKs9wsXU",
+    "name": "OPO-SPK-01_Gen2_BP-02_Waveguide_Top_Crown.jpg",
+    "folder": "OPO-SPK-01_Gen2_SpatialArray",
+    "device": "OPO-SPK-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1zwfJTqkhmsoP2tiD7OrwReZxaKs9wsXU.jpg",
+    "url": "https://drive.google.com/file/d/1zwfJTqkhmsoP2tiD7OrwReZxaKs9wsXU/view"
+  },
+  {
+    "id": "1E_7U5-Xv2VfRNPG4gcS72cYwWFy3Nj20",
+    "name": "OPO-SURV-01_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-SURV-01",
+    "device": "OPO-SURV-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1E_7U5-Xv2VfRNPG4gcS72cYwWFy3Nj20.jpg",
+    "url": "https://drive.google.com/file/d/1E_7U5-Xv2VfRNPG4gcS72cYwWFy3Nj20/view"
+  },
+  {
+    "id": "146HfCXoNR0qA0ktNkqPcRmv201QaxZoA",
+    "name": "OPO-SURV-01_Blueprint_Exploded_Assembly.jpg",
+    "folder": "OPO-SURV-01",
+    "device": "OPO-SURV-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/146HfCXoNR0qA0ktNkqPcRmv201QaxZoA.jpg",
+    "url": "https://drive.google.com/file/d/146HfCXoNR0qA0ktNkqPcRmv201QaxZoA/view"
+  },
+  {
+    "id": "1LklgI91hiykEW6MhavstkLB72vRY-WZ1",
+    "name": "OPO-SURV-01_Blueprint_02_Front_Elevation.jpg",
+    "folder": "OPO-SURV-01",
+    "device": "OPO-SURV-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1LklgI91hiykEW6MhavstkLB72vRY-WZ1.jpg",
+    "url": "https://drive.google.com/file/d/1LklgI91hiykEW6MhavstkLB72vRY-WZ1/view"
+  },
+  {
+    "id": "1MkeuYUlOOXrzyBNFNNPSwxHaGyEchqak",
+    "name": "OPO-SURV-01_Gen2_BP-01_Hero_Thermal_Dome.jpg",
+    "folder": "OPO-SURV-01_Gen2_ThermalDome",
+    "device": "OPO-SURV-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1MkeuYUlOOXrzyBNFNNPSwxHaGyEchqak.jpg",
+    "url": "https://drive.google.com/file/d/1MkeuYUlOOXrzyBNFNNPSwxHaGyEchqak/view"
+  },
+  {
+    "id": "1yY2QOmM0R_vfGKfS_GStA4MGZlBCuCci",
+    "name": "OPO-SURV-01_Gen2_BP-EXP_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-SURV-01_Gen2_ThermalDome",
+    "device": "OPO-SURV-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1yY2QOmM0R_vfGKfS_GStA4MGZlBCuCci.jpg",
+    "url": "https://drive.google.com/file/d/1yY2QOmM0R_vfGKfS_GStA4MGZlBCuCci/view"
+  },
+  {
+    "id": "1mIUZyEVQnmfSJEV_d9w-spk7wgHa5Vbh",
+    "name": "OPO-SURV-01_Gen2_BP-02_Dual_Optical_Turret.jpg",
+    "folder": "OPO-SURV-01_Gen2_ThermalDome",
+    "device": "OPO-SURV-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1mIUZyEVQnmfSJEV_d9w-spk7wgHa5Vbh.jpg",
+    "url": "https://drive.google.com/file/d/1mIUZyEVQnmfSJEV_d9w-spk7wgHa5Vbh/view"
+  },
+  {
+    "id": "120dWfY1TkW6WSxo-aiQxtGH_vjitVdep",
+    "name": "OPO-TOOL-01_BP-01_Hero_Hammer_Drill.jpg",
+    "folder": "OPO-TOOL-01",
+    "device": "OPO-TOOL-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/120dWfY1TkW6WSxo-aiQxtGH_vjitVdep.jpg",
+    "url": "https://drive.google.com/file/d/120dWfY1TkW6WSxo-aiQxtGH_vjitVdep/view"
+  },
+  {
+    "id": "1w-aiJ2-XP2-jHpp_d6bLJ5ynwqw-Ys_5",
+    "name": "OPO-TOOL-01_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-TOOL-01",
+    "device": "OPO-TOOL-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1w-aiJ2-XP2-jHpp_d6bLJ5ynwqw-Ys_5.jpg",
+    "url": "https://drive.google.com/file/d/1w-aiJ2-XP2-jHpp_d6bLJ5ynwqw-Ys_5/view"
+  },
+  {
+    "id": "1q8OgFM_vfCHjlk3D9BO16r-hWQ3LYBYm",
+    "name": "OPO-TOOL-01_BP-02_Titanium_Chuck_LiDAR.jpg",
+    "folder": "OPO-TOOL-01",
+    "device": "OPO-TOOL-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1q8OgFM_vfCHjlk3D9BO16r-hWQ3LYBYm.jpg",
+    "url": "https://drive.google.com/file/d/1q8OgFM_vfCHjlk3D9BO16r-hWQ3LYBYm/view"
+  },
+  {
+    "id": "1cNR38jT_2iBkbOvhATLErepxRytlCd_a",
+    "name": "OPO-TV-01_BP01_Hero_Front_Gallery_Wall_Navy.jpg",
+    "folder": "OPO-TV-01",
+    "device": "OPO-TV-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1cNR38jT_2iBkbOvhATLErepxRytlCd_a.jpg",
+    "url": "https://drive.google.com/file/d/1cNR38jT_2iBkbOvhATLErepxRytlCd_a/view"
+  },
+  {
+    "id": "1HFkOYqWucUaqTIs6s3-ci5Rw791Hf4q4",
+    "name": "OPO-TV-01_13_Illustrated_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-TV-01",
+    "device": "OPO-TV-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1HFkOYqWucUaqTIs6s3-ci5Rw791Hf4q4.jpg",
+    "url": "https://drive.google.com/file/d/1HFkOYqWucUaqTIs6s3-ci5Rw791Hf4q4/view"
+  },
+  {
+    "id": "13Pbw9Sp7dHxdEwmS6_3rYYhDGXFJUyZV",
+    "name": "OPO-TV-01_BP12_CMF_Material_Swatch_Plate_Navy.jpg",
+    "folder": "OPO-TV-01",
+    "device": "OPO-TV-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/13Pbw9Sp7dHxdEwmS6_3rYYhDGXFJUyZV.jpg",
+    "url": "https://drive.google.com/file/d/13Pbw9Sp7dHxdEwmS6_3rYYhDGXFJUyZV/view"
+  },
+  {
+    "id": "1a40SNs8XNNsOEXSzaN2fxb2jGGAh68oo",
+    "name": "OPO-TV-01_BP02_Angled_3_4_Gallery_View_Navy.jpg",
+    "folder": "OPO-TV-01",
+    "device": "OPO-TV-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1a40SNs8XNNsOEXSzaN2fxb2jGGAh68oo.jpg",
+    "url": "https://drive.google.com/file/d/1a40SNs8XNNsOEXSzaN2fxb2jGGAh68oo/view"
+  },
+  {
+    "id": "16yyc24_rE7rbpYTl_BjuEj0nKuAdcGR-",
+    "name": "OPO-TV-01_Gen2_Studio_01_Hero_Front_Gallery_Wall.jpg",
+    "folder": "OPO-TV-01_Gen2_Studio",
+    "device": "OPO-TV-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/16yyc24_rE7rbpYTl_BjuEj0nKuAdcGR-.jpg",
+    "url": "https://drive.google.com/file/d/16yyc24_rE7rbpYTl_BjuEj0nKuAdcGR-/view"
+  },
+  {
+    "id": "1NI93ZYkznNpgFBAn0x0NYUyyW9VPJQ0Z",
+    "name": "OPO-TV-01_Gen2_Studio_09_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-TV-01_Gen2_Studio",
+    "device": "OPO-TV-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1NI93ZYkznNpgFBAn0x0NYUyyW9VPJQ0Z.jpg",
+    "url": "https://drive.google.com/file/d/1NI93ZYkznNpgFBAn0x0NYUyyW9VPJQ0Z/view"
+  },
+  {
+    "id": "14FpAGppH2EiYifpX4y3NoAqTWLLAftUf",
+    "name": "OPO-TV-01_Gen2_Studio_BP01_Front_Gallery_Hero.jpg",
+    "folder": "OPO-TV-01_Gen2_Studio",
+    "device": "OPO-TV-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/14FpAGppH2EiYifpX4y3NoAqTWLLAftUf.jpg",
+    "url": "https://drive.google.com/file/d/14FpAGppH2EiYifpX4y3NoAqTWLLAftUf/view"
+  },
+  {
+    "id": "1Ek_oNok8bS-8RK_ZrAbdLbC2Rkab8bge",
+    "name": "OPO-TV-01_Gen2_Studio_02_Side_Profile_Bezel_Macro.jpg",
+    "folder": "OPO-TV-01_Gen2_Studio",
+    "device": "OPO-TV-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1Ek_oNok8bS-8RK_ZrAbdLbC2Rkab8bge.jpg",
+    "url": "https://drive.google.com/file/d/1Ek_oNok8bS-8RK_ZrAbdLbC2Rkab8bge/view"
+  },
+  {
+    "id": "1H-E87Qo-sVG7bLNnEorvfCXDlsK7f-5e",
+    "name": "OPO-TV-01_Gen3_Cinema_01_Hero_Front_Gallery_Wall.jpg",
+    "folder": "OPO-TV-01_Gen3_Cinema",
+    "device": "OPO-TV-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1H-E87Qo-sVG7bLNnEorvfCXDlsK7f-5e.jpg",
+    "url": "https://drive.google.com/file/d/1H-E87Qo-sVG7bLNnEorvfCXDlsK7f-5e/view"
+  },
+  {
+    "id": "1NDa76YdT84aNddyOZMBXG9PI3UkH-c6j",
+    "name": "OPO-TV-01_Gen3_Cinema_09_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-TV-01_Gen3_Cinema",
+    "device": "OPO-TV-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1NDa76YdT84aNddyOZMBXG9PI3UkH-c6j.jpg",
+    "url": "https://drive.google.com/file/d/1NDa76YdT84aNddyOZMBXG9PI3UkH-c6j/view"
+  },
+  {
+    "id": "1dRZNn8KRSJKhk4iXl99Btf8UXDmcQO2b",
+    "name": "OPO-TV-01_Gen3_Cinema_02_Side_Profile_Bezel_Macro.jpg",
+    "folder": "OPO-TV-01_Gen3_Cinema",
+    "device": "OPO-TV-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1dRZNn8KRSJKhk4iXl99Btf8UXDmcQO2b.jpg",
+    "url": "https://drive.google.com/file/d/1dRZNn8KRSJKhk4iXl99Btf8UXDmcQO2b/view"
+  },
+  {
+    "id": "1AAmP2sy-uA47RX2tU5WTN-ieQugUWTNb",
+    "name": "OPO-TV-01_Gen4_MicroRGB_Reference_BP01_Hero_3Q_Stand.jpg",
+    "folder": "OPO-TV-01_Gen4_MicroRGB_Reference",
+    "device": "OPO-TV-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1AAmP2sy-uA47RX2tU5WTN-ieQugUWTNb.jpg",
+    "url": "https://drive.google.com/file/d/1AAmP2sy-uA47RX2tU5WTN-ieQugUWTNb/view"
+  },
+  {
+    "id": "1sh9SWpQpmER1OujxZpRspL-6BpBNtG7z",
+    "name": "OPO-TV-01_Gen4_MicroRGB_Reference_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-TV-01_Gen4_MicroRGB_Reference",
+    "device": "OPO-TV-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1sh9SWpQpmER1OujxZpRspL-6BpBNtG7z.jpg",
+    "url": "https://drive.google.com/file/d/1sh9SWpQpmER1OujxZpRspL-6BpBNtG7z/view"
+  },
+  {
+    "id": "1iHE5CMxwAw5StR77M8OiqPCaFRwc-FE1",
+    "name": "OPO-TV-01_Gen4_MicroRGB_Reference_BP12_CMF_Material_Palette.jpg",
+    "folder": "OPO-TV-01_Gen4_MicroRGB_Reference",
+    "device": "OPO-TV-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1iHE5CMxwAw5StR77M8OiqPCaFRwc-FE1.jpg",
+    "url": "https://drive.google.com/file/d/1iHE5CMxwAw5StR77M8OiqPCaFRwc-FE1/view"
+  },
+  {
+    "id": "1eknwwOPsERqkpqwBQyhIQhUDpLblMi18",
+    "name": "OPO-TV-01_Gen4_MicroRGB_Reference_BP02_Front_Flush_Wall.jpg",
+    "folder": "OPO-TV-01_Gen4_MicroRGB_Reference",
+    "device": "OPO-TV-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1eknwwOPsERqkpqwBQyhIQhUDpLblMi18.jpg",
+    "url": "https://drive.google.com/file/d/1eknwwOPsERqkpqwBQyhIQhUDpLblMi18/view"
+  },
+  {
+    "id": "1q0qwQVOr7ODqmBvfj-KNmROZWyRhXkc6",
+    "name": "OPO-VAC-01_BP-01_Hero_Vacuum_Dock.jpg",
+    "folder": "OPO-VAC-01",
+    "device": "OPO-VAC-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1q0qwQVOr7ODqmBvfj-KNmROZWyRhXkc6.jpg",
+    "url": "https://drive.google.com/file/d/1q0qwQVOr7ODqmBvfj-KNmROZWyRhXkc6/view"
+  },
+  {
+    "id": "19de1R9m21efml6-43cauj0iNxwqTDANg",
+    "name": "OPO-VAC-01_BP-EXP_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-VAC-01",
+    "device": "OPO-VAC-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/19de1R9m21efml6-43cauj0iNxwqTDANg.jpg",
+    "url": "https://drive.google.com/file/d/19de1R9m21efml6-43cauj0iNxwqTDANg/view"
+  },
+  {
+    "id": "1RgcSHeJET6eDqbjU37cQ-ea_IGQmlyIV",
+    "name": "OPO-VAC-01_BP-02_Underside_Brush_Deck.jpg",
+    "folder": "OPO-VAC-01",
+    "device": "OPO-VAC-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1RgcSHeJET6eDqbjU37cQ-ea_IGQmlyIV.jpg",
+    "url": "https://drive.google.com/file/d/1RgcSHeJET6eDqbjU37cQ-ea_IGQmlyIV/view"
+  },
+  {
+    "id": "1Vf4yYTaHVokiKqdZpL_q1ZcglWF4FJtN",
+    "name": "OPO-VR-01_BP01_Hero_3_4_Chassis_Envelope.jpg",
+    "folder": "OPO-VR-01",
+    "device": "OPO-VR-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1Vf4yYTaHVokiKqdZpL_q1ZcglWF4FJtN.jpg",
+    "url": "https://drive.google.com/file/d/1Vf4yYTaHVokiKqdZpL_q1ZcglWF4FJtN/view"
+  },
+  {
+    "id": "1YSXdsXcGLMk5rwXYEFyBPn-62lFTRN20",
+    "name": "OPO-VR-01_BP12_CMF_Material_Finish_Spec_Sheet.jpg",
+    "folder": "OPO-VR-01",
+    "device": "OPO-VR-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1YSXdsXcGLMk5rwXYEFyBPn-62lFTRN20.jpg",
+    "url": "https://drive.google.com/file/d/1YSXdsXcGLMk5rwXYEFyBPn-62lFTRN20/view"
+  },
+  {
+    "id": "1WtC2Iz-6IGT0MiNc7e0mwKYzK4YmnhsS",
+    "name": "OPO-VR-01_BP02_Front_Laminated_Visor_Sensors.jpg",
+    "folder": "OPO-VR-01",
+    "device": "OPO-VR-01",
+    "role": "Macro",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1WtC2Iz-6IGT0MiNc7e0mwKYzK4YmnhsS.jpg",
+    "url": "https://drive.google.com/file/d/1WtC2Iz-6IGT0MiNc7e0mwKYzK4YmnhsS/view"
+  },
+  {
+    "id": "1SGvdzVB4kYaT8xVdqX2gn8jY5Kmz4sSb",
+    "name": "OPO-VR-01_Gen2_Air_01_Hero_3_4_Headset_View.jpg",
+    "folder": "OPO-VR-01_Gen2_Air",
+    "device": "OPO-VR-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1SGvdzVB4kYaT8xVdqX2gn8jY5Kmz4sSb.jpg",
+    "url": "https://drive.google.com/file/d/1SGvdzVB4kYaT8xVdqX2gn8jY5Kmz4sSb/view"
+  },
+  {
+    "id": "1O7qA0p-8X1hyxi16ZHKezttxjyL-xQ-m",
+    "name": "OPO-VR-01_Gen2_Air_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-VR-01_Gen2_Air",
+    "device": "OPO-VR-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1O7qA0p-8X1hyxi16ZHKezttxjyL-xQ-m.jpg",
+    "url": "https://drive.google.com/file/d/1O7qA0p-8X1hyxi16ZHKezttxjyL-xQ-m/view"
+  },
+  {
+    "id": "12n6-vZL9xXg1WRDK011Eu_BEaeyiU4uT",
+    "name": "OPO-VR-01_Gen2_Air_BP01_Hero_3_4_Orthographic.jpg",
+    "folder": "OPO-VR-01_Gen2_Air",
+    "device": "OPO-VR-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/12n6-vZL9xXg1WRDK011Eu_BEaeyiU4uT.jpg",
+    "url": "https://drive.google.com/file/d/12n6-vZL9xXg1WRDK011Eu_BEaeyiU4uT/view"
+  },
+  {
+    "id": "1WJkdW2IzfL03zAFkN1kCeBo0aoBhIYfD",
+    "name": "OPO-VR-01_Gen2_Air_BP12_CMF_Material_Spec.jpg",
+    "folder": "OPO-VR-01_Gen2_Air",
+    "device": "OPO-VR-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1WJkdW2IzfL03zAFkN1kCeBo0aoBhIYfD.jpg",
+    "url": "https://drive.google.com/file/d/1WJkdW2IzfL03zAFkN1kCeBo0aoBhIYfD/view"
+  },
+  {
+    "id": "1V9ZsFdAoOcR9gpgxSxJtVB0XyCC5G6RE",
+    "name": "OPO-VR-01_Gen3_Pro_01_Hero_3_4_Headset_View.jpg",
+    "folder": "OPO-VR-01_Gen3_Pro",
+    "device": "OPO-VR-01",
+    "role": "Hero",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1V9ZsFdAoOcR9gpgxSxJtVB0XyCC5G6RE.jpg",
+    "url": "https://drive.google.com/file/d/1V9ZsFdAoOcR9gpgxSxJtVB0XyCC5G6RE/view"
+  },
+  {
+    "id": "15owa0VXnk7k7us-dA3j9JCyPEj26b01_",
+    "name": "OPO-VR-01_Gen3_Pro_13_Exploded_Assembly_Plate.jpg",
+    "folder": "OPO-VR-01_Gen3_Pro",
+    "device": "OPO-VR-01",
+    "role": "Exploded",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/15owa0VXnk7k7us-dA3j9JCyPEj26b01_.jpg",
+    "url": "https://drive.google.com/file/d/15owa0VXnk7k7us-dA3j9JCyPEj26b01_/view"
+  },
+  {
+    "id": "1FtBVgDh-AFRytFPm_k4l-Thvb9bCpA5E",
+    "name": "OPO-VR-01_Gen3_Pro_BP01_Hero_3_4_Chassis_Envelope.jpg",
+    "folder": "OPO-VR-01_Gen3_Pro",
+    "device": "OPO-VR-01",
+    "role": "BP01",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/1FtBVgDh-AFRytFPm_k4l-Thvb9bCpA5E.jpg",
+    "url": "https://drive.google.com/file/d/1FtBVgDh-AFRytFPm_k4l-Thvb9bCpA5E/view"
+  },
+  {
+    "id": "17qetyiRHAqgu2TqJjtJdECb5mt1LhwIe",
+    "name": "OPO-VR-01_Gen3_Pro_BP12_CMF_Material_Spec_Sheet.jpg",
+    "folder": "OPO-VR-01_Gen3_Pro",
+    "device": "OPO-VR-01",
+    "role": "BP12",
+    "cat": "Compute, Optics & Spatial",
+    "thumb": "assets/new_cad_thumbs/17qetyiRHAqgu2TqJjtJdECb5mt1LhwIe.jpg",
+    "url": "https://drive.google.com/file/d/17qetyiRHAqgu2TqJjtJdECb5mt1LhwIe/view"
+  },
+  {
+    "id": "1Tbstr1CW5G0dy59RgalX_jDk1GqY725_",
+    "name": "OPO-WCH-02_Blueprint_01_Hero_3Q.jpg",
+    "folder": "OPO-WCH-02",
+    "device": "OPO-WCH-02",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1Tbstr1CW5G0dy59RgalX_jDk1GqY725_.jpg",
+    "url": "https://drive.google.com/file/d/1Tbstr1CW5G0dy59RgalX_jDk1GqY725_/view"
+  },
+  {
+    "id": "1M70_AJnSNOS3N1tErum3dIGwf_fey49Z",
+    "name": "OPO-WCH-02_Concept_13_Exploded_Assembly.jpg",
+    "folder": "OPO-WCH-02",
+    "device": "OPO-WCH-02",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1M70_AJnSNOS3N1tErum3dIGwf_fey49Z.jpg",
+    "url": "https://drive.google.com/file/d/1M70_AJnSNOS3N1tErum3dIGwf_fey49Z/view"
+  },
+  {
+    "id": "1J100p79Tx62FU20y8sJiOy8CTll1VTHY",
+    "name": "OPO-WCH-02_Blueprint_02_Side_Profile.jpg",
+    "folder": "OPO-WCH-02",
+    "device": "OPO-WCH-02",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1J100p79Tx62FU20y8sJiOy8CTll1VTHY.jpg",
+    "url": "https://drive.google.com/file/d/1J100p79Tx62FU20y8sJiOy8CTll1VTHY/view"
+  },
+  {
+    "id": "1wrlZSzfuf2brqOH8SbHahKOiYUnbaQC9",
+    "name": "OPO-WCH-02_Gen2_Field_01_Hero_3Q.jpg",
+    "folder": "OPO-WCH-02_Gen2_Field",
+    "device": "OPO-WCH-02",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1wrlZSzfuf2brqOH8SbHahKOiYUnbaQC9.jpg",
+    "url": "https://drive.google.com/file/d/1wrlZSzfuf2brqOH8SbHahKOiYUnbaQC9/view"
+  },
+  {
+    "id": "1gMVJvdXlmNWdtGEjelkx9XqgA9czvn6p",
+    "name": "OPO-WCH-02_Gen2_Field_13_Exploded_Assembly.jpg",
+    "folder": "OPO-WCH-02_Gen2_Field",
+    "device": "OPO-WCH-02",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1gMVJvdXlmNWdtGEjelkx9XqgA9czvn6p.jpg",
+    "url": "https://drive.google.com/file/d/1gMVJvdXlmNWdtGEjelkx9XqgA9czvn6p/view"
+  },
+  {
+    "id": "1eIWe3DSrea1_gQAqJThbkpzq_zk02z7H",
+    "name": "OPO-WCH-02_Gen2_Field_BP01_Hero_3Q.jpg",
+    "folder": "OPO-WCH-02_Gen2_Field",
+    "device": "OPO-WCH-02",
+    "role": "BP01",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1eIWe3DSrea1_gQAqJThbkpzq_zk02z7H.jpg",
+    "url": "https://drive.google.com/file/d/1eIWe3DSrea1_gQAqJThbkpzq_zk02z7H/view"
+  },
+  {
+    "id": "1n7szjrzjnLml6YOvv5H6TNbSHrv5WUuU",
+    "name": "OPO-WCH-02_Gen2_Field_BP12_Expedition_Kit_FlatLay.jpg",
+    "folder": "OPO-WCH-02_Gen2_Field",
+    "device": "OPO-WCH-02",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1n7szjrzjnLml6YOvv5H6TNbSHrv5WUuU.jpg",
+    "url": "https://drive.google.com/file/d/1n7szjrzjnLml6YOvv5H6TNbSHrv5WUuU/view"
+  },
+  {
+    "id": "1W3YJ6rmhpWJ58bR8I76Xpd2Wo05dHjQz",
+    "name": "OPO-WCH-02_Gen3_Dive_Chrono_BP01_Hero_3Q_Front.jpg",
+    "folder": "OPO-WCH-02_Gen3_Dive_Chrono",
+    "device": "OPO-WCH-02",
+    "role": "Hero",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1W3YJ6rmhpWJ58bR8I76Xpd2Wo05dHjQz.jpg",
+    "url": "https://drive.google.com/file/d/1W3YJ6rmhpWJ58bR8I76Xpd2Wo05dHjQz/view"
+  },
+  {
+    "id": "1v5ZIvd-4QnJezCJMgpmpZ68CTYU21G5E",
+    "name": "OPO-WCH-02_Gen3_Dive_Chrono_EXP01_Exploded_Assembly.jpg",
+    "folder": "OPO-WCH-02_Gen3_Dive_Chrono",
+    "device": "OPO-WCH-02",
+    "role": "Exploded",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/1v5ZIvd-4QnJezCJMgpmpZ68CTYU21G5E.jpg",
+    "url": "https://drive.google.com/file/d/1v5ZIvd-4QnJezCJMgpmpZ68CTYU21G5E/view"
+  },
+  {
+    "id": "12gZHUan9NmQtDiHs5Wzc3UKxABpABT5y",
+    "name": "OPO-WCH-02_Gen3_Dive_Chrono_BP12_CMF_Material_Palette.jpg",
+    "folder": "OPO-WCH-02_Gen3_Dive_Chrono",
+    "device": "OPO-WCH-02",
+    "role": "BP12",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/12gZHUan9NmQtDiHs5Wzc3UKxABpABT5y.jpg",
+    "url": "https://drive.google.com/file/d/12gZHUan9NmQtDiHs5Wzc3UKxABpABT5y/view"
+  },
+  {
+    "id": "11VBUcNebOTkDlaQAk9cnOPDp3vp_-xC0",
+    "name": "OPO-WCH-02_Gen3_Dive_Chrono_BP02_Top_Orthographic.jpg",
+    "folder": "OPO-WCH-02_Gen3_Dive_Chrono",
+    "device": "OPO-WCH-02",
+    "role": "Macro",
+    "cat": "Wearables & Mobile",
+    "thumb": "assets/new_cad_thumbs/11VBUcNebOTkDlaQAk9cnOPDp3vp_-xC0.jpg",
+    "url": "https://drive.google.com/file/d/11VBUcNebOTkDlaQAk9cnOPDp3vp_-xC0/view"
+  },
+  {
+    "id": "1COwezrPJLX7YlufTh0kO1Co-AwM0gIfg",
+    "name": "OPO-WSH-01_BP-01_Hero_Front_Load_Washer.jpg",
+    "folder": "OPO-WSH-01",
+    "device": "OPO-WSH-01",
+    "role": "Hero",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1COwezrPJLX7YlufTh0kO1Co-AwM0gIfg.jpg",
+    "url": "https://drive.google.com/file/d/1COwezrPJLX7YlufTh0kO1Co-AwM0gIfg/view"
+  },
+  {
+    "id": "1xJjeZK-qYL9CUTeKK_RYO_YX6q5aC1Gc",
+    "name": "OPO-WSH-01_BP-EXP_Exploded_Assembly.jpg",
+    "folder": "OPO-WSH-01",
+    "device": "OPO-WSH-01",
+    "role": "Exploded",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1xJjeZK-qYL9CUTeKK_RYO_YX6q5aC1Gc.jpg",
+    "url": "https://drive.google.com/file/d/1xJjeZK-qYL9CUTeKK_RYO_YX6q5aC1Gc/view"
+  },
+  {
+    "id": "1GyLAICRcg3-MwVlcQpyIR8lItgZDCz8Q",
+    "name": "OPO-WSH-01_BP-02_Sapphire_Door_Bezel.jpg",
+    "folder": "OPO-WSH-01",
+    "device": "OPO-WSH-01",
+    "role": "Macro",
+    "cat": "Appliances & Field",
+    "thumb": "assets/new_cad_thumbs/1GyLAICRcg3-MwVlcQpyIR8lItgZDCz8Q.jpg",
+    "url": "https://drive.google.com/file/d/1GyLAICRcg3-MwVlcQpyIR8lItgZDCz8Q/view"
+  },
+  {
+    "id": "1tsHZRXqdpwg66-4BZLL94kg6ckS8Ri-M",
+    "name": "BP01_front_elevation.png",
+    "folder": "SEC-30929_v01",
+    "device": "SEC-30929_v01",
+    "role": "BP01",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1tsHZRXqdpwg66-4BZLL94kg6ckS8Ri-M.jpg",
+    "url": "https://drive.google.com/file/d/1tsHZRXqdpwg66-4BZLL94kg6ckS8Ri-M/view"
+  },
+  {
+    "id": "1CsDqeiBEA5alWQmCBTDNXj8EEP-n3rR8",
+    "name": "BP12_complete_kit.png",
+    "folder": "SEC-30929_v01",
+    "device": "SEC-30929_v01",
+    "role": "BP12",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1CsDqeiBEA5alWQmCBTDNXj8EEP-n3rR8.jpg",
+    "url": "https://drive.google.com/file/d/1CsDqeiBEA5alWQmCBTDNXj8EEP-n3rR8/view"
+  },
+  {
+    "id": "1TFiqYIsYNvCCftz1Nb2F3f3Lzvr9wHZs",
+    "name": "BP02_rear_elevation.png",
+    "folder": "SEC-30929_v01",
+    "device": "SEC-30929_v01",
+    "role": "Macro",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1TFiqYIsYNvCCftz1Nb2F3f3Lzvr9wHZs.jpg",
+    "url": "https://drive.google.com/file/d/1TFiqYIsYNvCCftz1Nb2F3f3Lzvr9wHZs/view"
+  },
+  {
+    "id": "12eKxEqPBwqenKUKKwPwXnISk3bIXwA6f",
+    "name": "BP01_front_elevation.png",
+    "folder": "SEC-30929_v01_sdxl_base",
+    "device": "SEC-30929_v01_sdxl_base",
+    "role": "BP01",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/12eKxEqPBwqenKUKKwPwXnISk3bIXwA6f.jpg",
+    "url": "https://drive.google.com/file/d/12eKxEqPBwqenKUKKwPwXnISk3bIXwA6f/view"
+  },
+  {
+    "id": "1EHhfGAhUGYlHD_oDB-IeVr2XuTLULc95",
+    "name": "BP12_complete_kit.png",
+    "folder": "SEC-30929_v01_sdxl_base",
+    "device": "SEC-30929_v01_sdxl_base",
+    "role": "BP12",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1EHhfGAhUGYlHD_oDB-IeVr2XuTLULc95.jpg",
+    "url": "https://drive.google.com/file/d/1EHhfGAhUGYlHD_oDB-IeVr2XuTLULc95/view"
+  },
+  {
+    "id": "1hXwD47bQ72c5X9KDmkA2_SQCUVogF7qI",
+    "name": "BP02_rear_elevation.png",
+    "folder": "SEC-30929_v01_sdxl_base",
+    "device": "SEC-30929_v01_sdxl_base",
+    "role": "Macro",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1hXwD47bQ72c5X9KDmkA2_SQCUVogF7qI.jpg",
+    "url": "https://drive.google.com/file/d/1hXwD47bQ72c5X9KDmkA2_SQCUVogF7qI/view"
+  },
+  {
+    "id": "1sDZYhJJwdHKpIogPqJxwkfU01zPFJNPL",
+    "name": "BP01_Hero_3Q.png",
+    "folder": "SEC-30929_v01_sdxl_v4",
+    "device": "SEC-30929_v01_sdxl_v4",
+    "role": "Hero",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1sDZYhJJwdHKpIogPqJxwkfU01zPFJNPL.jpg",
+    "url": "https://drive.google.com/file/d/1sDZYhJJwdHKpIogPqJxwkfU01zPFJNPL/view"
+  },
+  {
+    "id": "1iRdPuKT1bdl72zF78GJy3pm4SMqv1Knm",
+    "name": "13_Exploded_Assembly.png",
+    "folder": "SEC-30929_v01_sdxl_v4",
+    "device": "SEC-30929_v01_sdxl_v4",
+    "role": "Exploded",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1iRdPuKT1bdl72zF78GJy3pm4SMqv1Knm.jpg",
+    "url": "https://drive.google.com/file/d/1iRdPuKT1bdl72zF78GJy3pm4SMqv1Knm/view"
+  },
+  {
+    "id": "1WZekEDRntdE-XggKVGdwK4RLd40cl4BE",
+    "name": "BP12_Field_Environment_InUse.png",
+    "folder": "SEC-30929_v01_sdxl_v4",
+    "device": "SEC-30929_v01_sdxl_v4",
+    "role": "BP12",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1WZekEDRntdE-XggKVGdwK4RLd40cl4BE.jpg",
+    "url": "https://drive.google.com/file/d/1WZekEDRntdE-XggKVGdwK4RLd40cl4BE/view"
+  },
+  {
+    "id": "1vu21Gdy2HJYV3w3c0hZ8pJdV7v5o_KD5",
+    "name": "BP02_Front_Elevation.png",
+    "folder": "SEC-30929_v01_sdxl_v4",
+    "device": "SEC-30929_v01_sdxl_v4",
+    "role": "Macro",
+    "cat": "Reference & Security",
+    "thumb": "assets/new_cad_thumbs/1vu21Gdy2HJYV3w3c0hZ8pJdV7v5o_KD5.jpg",
+    "url": "https://drive.google.com/file/d/1vu21Gdy2HJYV3w3c0hZ8pJdV7v5o_KD5/view"
+  }
+]

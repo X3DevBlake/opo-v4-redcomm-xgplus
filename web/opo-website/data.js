@@ -1,0 +1,380 @@
+/* OPO v4.0 & RedComm XG+ — Grounded Dataset from Drive Primary Binder, Opo cad & Omni Campus + K-12 */
+window.OPO_DATA = {
+  models3D: [
+    {
+      id: "hub08",
+      name: "OPO-HUB-08 DVT v2",
+      cat: "core",
+      badge: "17/17 OCCT PASS",
+      glb: "assets/glb/opo_hub08.glb",
+      exploded: "assets/glb/opo_hub08_exploded.glb",
+      plate: "assets/devices/hub08_exploded_callout.png",
+      specs: "Reference anchor for Shared Mating-Interface Registry v1 (14 interfaces). Al 6063-T5 finned chassis, 102×66 mm 4L PCB, SFP+ & USB-C PD.",
+      orbit: "45deg 65deg 105%"
+    },
+    {
+      id: "campus-master",
+      name: "Omni Campus Master (B1–B8)",
+      cat: "campus",
+      badge: "33.80 AC · FEDERATED",
+      glb: "assets/glb/campus_master_b1_b8.glb",
+      exploded: null,
+      plate: "assets/campus/sheet_a301_univ_3d.jpg",
+      specs: "Phase 1 (21.35 ac) + Phase 2 Reserve (12.45 ac): B1 24 MW Compute Hall, B2 Robotics Lab, B3 Academy, B4 QKD Tower, B5 Microgrid, B6 Chiller, B7 Gatehouse, B8 Fiber Spine.",
+      orbit: "35deg 62deg 115%"
+    },
+    {
+      id: "phn07",
+      name: "OPO-PHN-07 Flagship Phone",
+      cat: "core",
+      badge: "v3.0 Rev14 · 12L HDI",
+      glb: "assets/glb/opo_phn07.glb",
+      exploded: "assets/glb/opo_phn07_exploded.glb",
+      plate: "assets/devices/phn07_s01.png",
+      specs: "12-layer HDI SI/PI stackup, RF NTN kill-switch, acoustic unibody, vapor-chamber battery & camera module.",
+      orbit: "35deg 70deg 105%"
+    },
+    {
+      id: "hdp04",
+      name: "OPO-HDP-04 Flagship Headphones",
+      cat: "core",
+      badge: "v0.8.58 DVT · 131 Nets",
+      glb: "assets/glb/opo_hdp04.glb",
+      exploded: "assets/glb/opo_hdp04_exploded.glb",
+      plate: "assets/devices/hub08_3dto2d_4k.png",
+      specs: "OPO-OS v0.5.0 adaptive ANC / spatial focus audio hook. Balanced KiCad netlist v0.8.58; tracking DEF-HW-043 (ADAU1761BCPZ).",
+      orbit: "40deg 72deg 105%"
+    },
+    {
+      id: "wch02",
+      name: "OPO-WCH-02 Smartwatch",
+      cat: "core",
+      badge: "v1.0 Rev5 · BLE Mesh",
+      glb: "assets/glb/opo_wch02.glb",
+      exploded: "assets/glb/opo_wch02_exploded.glb",
+      plate: "assets/devices/glass05_semg_band.png",
+      specs: "nRF5340-QKAA-R, nPM1300-QEAA-R, BMI270 IMU, MAX86141 PPG, IP68 rigid-flex telemetry paired with MI-WEAR-01 pogo dock.",
+      orbit: "40deg 65deg 105%"
+    },
+    {
+      id: "bud03",
+      name: "OPO-BUD-03 / BUD-69 Earbuds",
+      cat: "core",
+      badge: "Batch 69 · Spatial ANC",
+      glb: "assets/glb/opo_bud03.glb",
+      exploded: "assets/glb/opo_bud03_exploded.glb",
+      plate: "assets/eco06_glv06_orthographic.png",
+      specs: "Spatial ANC hearables with Qi2 / HVDC charging cradle and OPO-OS v0.5.0 low-power BLE beacon sync.",
+      orbit: "45deg 65deg 105%"
+    },
+    {
+      id: "cam10",
+      name: "OPO-CAM-10 Spectral Camera",
+      cat: "core",
+      badge: "v1.3 Rev11 · Optical",
+      glb: "assets/glb/opo_cam10.glb",
+      exploded: "assets/glb/opo_cam10_exploded.glb",
+      plate: "assets/devices/glass05_orthographic.png",
+      specs: "Optical spectral camera pod defining MI-OPT-01 M12×0.5 / Ø14 mm barrel concentricity (<=0.05 mm).",
+      orbit: "45deg 68deg 105%"
+    },
+    {
+      id: "lap01",
+      name: "OPO-LAP-01 Workstation Laptop",
+      cat: "core",
+      badge: "v1.7 Rev8 · Pre-Fab",
+      glb: "assets/glb/opo_lap01.glb",
+      exploded: "assets/glb/opo_lap01_exploded.glb",
+      plate: "assets/devices/vr01_blueprint_4k.png",
+      specs: "Developer & Campus Track B workstation hardware kit with optical I/O and local Qwen/Ollama compute support.",
+      orbit: "35deg 68deg 105%"
+    },
+    {
+      id: "vr01",
+      name: "OPO-VR-01 Spatial Headset",
+      cat: "core",
+      badge: "v2.0 Rev7 · <10 ms",
+      glb: "assets/glb/opo_vr01.glb",
+      exploded: null,
+      plate: "assets/devices/vr01_blueprint_4k.png",
+      specs: "Sub-10 ms DMTP VR/teleoperation visor coupled with RedComm XG+ 2,000 us headroom.",
+      orbit: "40deg 72deg 105%"
+    },
+    {
+      id: "mar-bot01",
+      name: "OPO-MAR-BOT-01 Robotics Platform",
+      cat: "robotics",
+      badge: "Rev B · 25 Nm/kg QDD",
+      glb: "assets/glb/opo_mar_bot01.glb",
+      exploded: "assets/glb/opo_mar_bot01_exploded.glb",
+      plate: "assets/plate082_qdd_thermal.png",
+      specs: "Axial-flux QDD immersion-cooled robotic platform (3.7× thermal gain, 5.25× lower rotor inertia, ISO 10218-2:2025).",
+      orbit: "45deg 68deg 105%"
+    },
+    {
+      id: "mar-drn02",
+      name: "OPO-MAR-DRN-02 Autonomous Drone",
+      cat: "robotics",
+      badge: "Rev C · Granular CAD",
+      glb: "assets/glb/opo_mar_drn02.glb",
+      exploded: "assets/glb/opo_mar_drn02_exploded.glb",
+      plate: "assets/devices/mar_drn02_s01.png",
+      specs: "Tethered/autonomous aerial relay & inspection drone synced to High-Bay Pavilion C 64-camera MoCap arena.",
+      orbit: "45deg 65deg 105%"
+    },
+    {
+      id: "sub07",
+      name: "OPO-SUB-07 DeepBlue Subsea Pod",
+      cat: "robotics",
+      badge: "2,000 m · 20.11 MPa",
+      glb: "assets/glb/opo_sub07_exploded.glb",
+      exploded: null,
+      plate: "assets/plate083_qdd_stator_pcb.png",
+      specs: "50 MW subsea Ti-6Al-4V Grade 23 ELI / STA pressure hull with PFAS-free Shell S3 X GTL immersion cooling (PUE 1.037).",
+      orbit: "45deg 68deg 105%"
+    },
+    {
+      id: "qkd12",
+      name: "OPO-QKD-12 Quantum Key Module",
+      cat: "robotics",
+      badge: "216.35 kbps · 4.43 dB",
+      glb: "assets/glb/opo_qkd12.glb",
+      exploded: "assets/glb/opo_qkd12_exploded.glb",
+      plate: "assets/plate084_qdd_gan_foc.png",
+      specs: "Hybrid ML-KEM-1024 + QKD HKDF-SHA3-256 key pool (>=1,024 keys, ETSI QKD 014/020, 12 ms zeroize).",
+      orbit: "45deg 66deg 105%"
+    },
+    {
+      id: "kvfab",
+      name: "KV-FAB Optical Switch Engine",
+      cat: "robotics",
+      badge: "EVT-1 · 6-Layer PCB",
+      glb: "assets/glb/kv_fab.glb",
+      exploded: "assets/glb/kv_fab_exploded.glb",
+      plate: "assets/devices/domain02_tactile_cbf.jpg",
+      specs: "1×2 MEMS + 400G-FR4 optical KV-cache switch (3.473 W, +1.55 / +0.55 dB margins, 51.2 Tbps fabric).",
+      orbit: "40deg 65deg 105%"
+    },
+    {
+      id: "campus-b1b2",
+      name: "Campus B1–B2: HPC & Robotics Interior",
+      cat: "campus",
+      badge: "24 MW · D2C CRYO",
+      glb: "assets/glb/campus_b1_b2_mep_racks.glb",
+      exploded: null,
+      plate: "assets/campus/sheet_a303_robotics_arena_3d.jpg",
+      specs: "Sovereign Compute Data Hall (B1, PUE 1.07) & R&D Prototyping / Robotics ESD Lab (B2).",
+      orbit: "35deg 65deg 110%"
+    },
+    {
+      id: "campus-b3b4",
+      name: "Campus B3–B4: Academy & QKD Tower",
+      cat: "campus",
+      badge: "K–12 + UNIV · 44 m QKD",
+      glb: "assets/glb/campus_b3_b4_qkd_anechoic.glb",
+      exploded: null,
+      plate: "assets/campus/sheet_a201_k12_3d.jpg",
+      specs: "Academy & Colloquium Hall (B3, 5-ply CLT STC-55) paired with Optical/QKD Tower & Anechoic RF Enclave (B4).",
+      orbit: "35deg 65deg 110%"
+    },
+    {
+      id: "campus-b5b6",
+      name: "Campus B5–B6: HVDC Microgrid & Chiller",
+      cat: "campus",
+      badge: "100 MWh BESS · DN400",
+      glb: "assets/glb/campus_b5_b6_utility.glb",
+      exploded: null,
+      plate: "assets/campus/sheet_e401_mep_solar_3d.jpg",
+      specs: "Solar HVDC Microgrid & 100 MWh LFP BESS (NFPA 855, 4 hr ride-through) + Central Hydronic Chiller Plant (WUE < 0.05).",
+      orbit: "35deg 65deg 110%"
+    },
+    {
+      id: "campus-b7b8",
+      name: "Campus B7–B8: Security & Fiber Spine",
+      cat: "campus",
+      badge: "CMMC L2 · 12-DUCT FIBER",
+      glb: "assets/glb/campus_b7_b8_security.glb",
+      exploded: null,
+      plate: "assets/campus/revb_s101_reflection_bridge.jpg",
+      specs: "Security Gatehouse (NIST 800-171 / crash bollards) + Elevated Skybridges & 144-strand redundant fiber backbone.",
+      orbit: "35deg 65deg 110%"
+    }
+  ],
+
+  campusStops: [
+    {
+      id: "master-site",
+      zone: "Master Plan",
+      code: "MP101 / MP102",
+      title: "33.80-Acre Federated Campus Overview",
+      subtitle: "21.35 ac Phase 1 (B1–B8) + 12.45 ac Phase 2 Reserve (48 MW Roadmap)",
+      img: "assets/omni_campus_mp102_3d.jpg",
+      altImg: "assets/omni_campus_mp101_site.jpg",
+      glb: "assets/glb/campus_master_b1_b8.glb",
+      summary: "Master-planned dual-track campus uniting 1,200 K–12 students and 1,200 Omni University students/researchers with air-gapped Track A/B cyber isolation, 144-strand optical backbone, and 24→48 MW microgrid.",
+      metrics: ["33.80 Acres Total", "2,400 Students · 285 FTE", "$67.0M/yr Operating", "CS-301 Rev 2 (22 Solids)"]
+    },
+    {
+      id: "k12-overview",
+      zone: "Track A · K–12",
+      code: "A-201",
+      title: "K–12 Public School Academy Cutaway",
+      subtitle: "1,200 Students · 12:1 Ratio · 5-Ply CLT Acoustic Classrooms (STC-55)",
+      img: "assets/campus/sheet_a201_k12_3d.jpg",
+      altImg: "assets/campus/revb_el101_elevation.jpg",
+      glb: "assets/glb/campus_b3_b4_qkd_anechoic.glb",
+      summary: "Segregated K–12 public school academy wing with dedicated bus loop, parent drop-off plaza, reflection pond perimeter security bridge, and GA GSE / Cognia-aligned STEM integration.",
+      metrics: ["1,200 K–12 Seats", "12:1 Student-Teacher", "Track A Air-Gap Firewall", "148 ADA Braille Signs"]
+    },
+    {
+      id: "k5-wing",
+      zone: "Track A · K–12",
+      code: "A-202 / A-212",
+      title: "K–5 Elementary & IDEA/504 Sensory Hub",
+      subtitle: "Modular Classrooms, Pediatric Health & Inclusive Outdoor Play",
+      img: "assets/campus/revb_a202_k5_sensory.jpg",
+      altImg: "assets/campus/sheet_a202_k5_idea_3d.jpg",
+      glb: null,
+      summary: "Early elementary wing featuring modular daylight classrooms (A-211), dedicated IDEA/504 sensory regulation rooms (A-212), pediatric health suite (A-213), early STEM makerspace (A-214), and inclusive playground (L-211).",
+      metrics: ["Grades K–5", "IDEA / 504 Sensory Wing", "G1–G5 Math & Science Books", "Termux Offline Study Zips"]
+    },
+    {
+      id: "middle-school",
+      zone: "Track A · K–12",
+      code: "A-203 / A-221",
+      title: "Middle School (6–8) STEM & Robotics Courtyard",
+      subtitle: "Robotics Arena, Digital Media Lab & Collaborative Commons",
+      img: "assets/campus/revb_a203_middle_school.jpg",
+      altImg: null,
+      glb: null,
+      summary: "Courtyard-centered Grades 6–8 wing introducing hands-on robotics kinematics (A-221), wellness hub (A-222), digital broadcast studio (A-223), and collaborative maker commons (A-224).",
+      metrics: ["Grades 6–8", "OPO-WCH-02 & BUD-03 Kits", "Intro Python & CAD", "Courtyard Daylight"]
+    },
+    {
+      id: "high-school",
+      zone: "Track A · K–12",
+      code: "A-204 / A-231",
+      title: "High School (9–12) Honors & Dual-Enrollment",
+      subtitle: "University Credit Bridge, AP Calculus/Physics & Capstone Studios",
+      img: "assets/campus/revb_a204_high_school.jpg",
+      altImg: null,
+      glb: null,
+      summary: "Grades 9–12 honors wing bridging directly into Omni University Track B via Georgia Dual-Enrollment Credit Bridge, equipped with AP physics/photonics benches, senior capstone studios, and college advising.",
+      metrics: ["Grades 9–12", "Dual-Enrollment Bridge", "Honors Calc & Physics", "Senior Capstone Studio"]
+    },
+    {
+      id: "athletics-arts",
+      zone: "Track A · K–12",
+      code: "A-205 / C-241",
+      title: "Competition Gym, Proscenium Theater & 400m Track",
+      subtitle: "Shared Civic Athletics & Performing Arts Complex",
+      img: "assets/campus/revb_a205_gym_theater.jpg",
+      altImg: "assets/campus/revb_l101_quad_amphitheater.jpg",
+      glb: null,
+      summary: "Multi-purpose athletic and performing arts center housing competition gymnasium (A-241), proscenium theater (A-242), commercial culinary servery (A-243), and outdoor 400 m synthetic track & field (C-241).",
+      metrics: ["400 m Synthetic Track", "Proscenium Theater", "Competition Gym", "Academic Amphitheater"]
+    },
+    {
+      id: "omni-university",
+      zone: "Track B · University",
+      code: "A-301 / H05",
+      title: "Omni University Rotunda & Academic Core",
+      subtitle: "1,200 Students · 10:1 Ratio · AS / BS / MS / PhD (SACSCOC / ABET)",
+      img: "assets/campus/omni_univ_3d_render.jpg",
+      altImg: "assets/campus/sheet_a301_univ_3d.jpg",
+      glb: "assets/glb/campus_b3_b4_qkd_anechoic.glb",
+      summary: "Flagship collegiate rotunda, data theater, and lecture halls delivering accredited AS/BS Electrical & Optical Engineering and MS/PhD tracks fed directly by live OPO v4.0 CAMPUS_INGEST research.",
+      metrics: ["1,200 Univ Seats", "10:1 Faculty Ratio", "GNPEC / SACSCOC / ABET", "6 Live Hardware Kits"]
+    },
+    {
+      id: "photonics-cryo",
+      zone: "Track B · Labs",
+      code: "A-302 / B12",
+      title: "Pavilion A/B: Photonics Cleanroom & 4K Cryo Quantum Lab",
+      subtitle: "300mm BTO Wafer Bonding, Closed-Loop He3/He4 & CryoCMOS",
+      img: "assets/campus/sheet_a302_cryo_quantum_3d.jpg",
+      altImg: "assets/campus/revb_a304_cryo_quantum.jpg",
+      glb: "assets/glb/campus_b1_b2_mep_racks.glb",
+      summary: "VC-G acoustic-isolated cleanrooms and cryostat inertia slabs housing 4 K CryoCMOS readout racks, qLDPC FPGA decoders, MuMetal EMI shielding, and closed-loop Helium-3/4 recovery compressors.",
+      metrics: ["4 K CryoCMOS Racks", "VC-G Vibration Isolation", "BTO Photonics Cleanroom", "OPO-QKD-12 / QKD-84"]
+    },
+    {
+      id: "robotics-rf",
+      zone: "Track B · Labs",
+      code: "A-303 / B13 / D",
+      title: "Pavilion C/D: High-Bay Robotics Arena & 6G Anechoic RF",
+      subtitle: "64-Camera MoCap, 5-Ton Bridge Crane, cuRoboV2 HIL & Sub-THz Chamber",
+      img: "assets/campus/sheet_a303_robotics_arena_3d.jpg",
+      altImg: "assets/campus/revb_a305_robotics_rf.jpg",
+      glb: "assets/glb/opo_mar_bot01.glb",
+      summary: "Full-height robotics gait track and drone cage instrumented with 64-camera motion capture, force-plate pits, 480 V QDD actuator test benches, and Pavilion D copper Faraday anechoic RF / 6G sub-THz testbed.",
+      metrics: ["64-Cam MoCap Array", "5-Ton Bridge Crane", "6G TSN + RedComm Mesh", "Anechoic Sub-THz RF"]
+    },
+    {
+      id: "residential-union",
+      zone: "Track B · Campus Life",
+      code: "A-306 / A-412",
+      title: "Residential Colleges 01–04, Student Union & Boardroom",
+      subtitle: "CLT Suite Living, Civic Atrium & Executive Governance",
+      img: "assets/campus/revb_a306_residential_union.jpg",
+      altImg: "assets/campus/plate77_a412_boardroom.jpg",
+      glb: null,
+      summary: "Four residential colleges with geothermal DOAS HVAC and greywater recovery paired with the Student Union civic atrium, diagrid ballroom, and Executive Governance Boardroom.",
+      metrics: ["4 Residential Quads", "BIPV Solar Microgrid", "Executive Boardroom", "Lab Casework A-522"]
+    },
+    {
+      id: "mep-fiber",
+      zone: "Infrastructure",
+      code: "E401 / M401 / T401",
+      title: "24 MW HVDC Microgrid, 100 MWh BESS & 144-Strand Fiber Ring",
+      subtitle: "PUE 1.07 Chiller Plant, Geothermal Borefield & SCION Backbone",
+      img: "assets/campus/sheet_e401_mep_solar_3d.jpg",
+      altImg: "assets/campus/revb_t401_fiber_ring.jpg",
+      glb: "assets/glb/campus_b5_b6_utility.glb",
+      summary: "Campus utility backbone combining 100 MWh LFP battery energy storage (NFPA 855, 4 hr ride-through), DN400 direct-to-chip liquid cooling headers (WUE < 0.05), and a redundant 12-duct 144-strand dark fiber ring.",
+      metrics: ["24 MW → 48 MW", "100 MWh LFP BESS", "144-Strand Fiber Ring", "WUE < 0.05 / PUE 1.07"]
+    },
+    {
+      id: "security-bridge",
+      zone: "Infrastructure",
+      code: "S101 / B7",
+      title: "Reflection Pond, Secured Bridge & CMMC L2 Gatehouse",
+      subtitle: "Physical Airlock, Crash Bollards & Track A/B Segregated Access",
+      img: "assets/campus/revb_s101_reflection_bridge.jpg",
+      altImg: "assets/campus/plate117_a522_research_lab.jpg",
+      glb: "assets/glb/campus_b7_b8_security.glb",
+      summary: "Controlled perimeter gatehouse and architectural reflection pond bridge enforcing NIST 800-171 / CMMC L2 physical-access separation between public K–12 operations and restricted R&D pavilions.",
+      metrics: ["CMMC L2 / NIST 800-171", "CR80 Smart Badges", "WFP-01..04 Pylons", "Crash-Rated Perimeter"]
+    }
+  ],
+
+  curriculum: [
+    { track: "K–5", code: "G1–G5", title: "Elementary STEM & Reading Foundations", badge: "Track A · 12:1", desc: "Adding/subtracting measurements, place-value data arrays, everyday science, community safety, and offline Termux study bundles." },
+    { track: "6–8", code: "G6–G8", title: "Middle School Robotics & Digital Studio", badge: "Track A · STEM", desc: "Hands-on kinematics, CAD fundamentals, digital media production, and wearable telemetry labs using OPO-WCH-02 & OPO-BUD-03." },
+    { track: "9–12", code: "H04", title: "Honors Calculus, Physics & Dual Enrollment", badge: "Track A · Bridge", desc: "Georgia Dual-Enrollment Credit Bridge, senior capstone engineering handbook, and pre-fab hardware prototyping." },
+    { track: "AS / BS", code: "EE / OPT", title: "McGraw-Style Hardware Textbooks & Labs", badge: "6 Live Kits", desc: "OPO-PHN-07 12L HDI SI/PI, OPO-HUB-08 Power/Thermal, OPO-BUD-03 Qi2 HVDC, OPO-DOCK-06, and OPO-GLASS-05 Waveguides." },
+    { track: "MS / PhD", code: "CAMPUS_INGEST", title: "Optical Networking, PQC & Cryo-Photonics", badge: "3,920 Theorems", desc: "Live graduate modules ingested from Phase XXXIX: RFC 10024 + QKD combiners, RFC 10069 MPQUIC, and OISL PAT control safety." },
+    { track: "Governance", code: "ACC-01", title: "Accreditation, Safety & Operations", badge: "$67.0M/yr · 285 FTE", desc: "GA GSE, Cognia, GNPEC, SACSCOC, ABET, CMMC L2, and ADA 703 compliance with adult competency diagnostics." }
+  ],
+
+  cadPlates: [
+    { cat: "actuators", badge: "Batch 17 · P082", title: "QDD Thermal Cutaway", desc: "Immersion-cooled axial-flux stator thermal path (3.7× thermal resistance gain).", src: "assets/plate082_qdd_thermal.png", meta: "Rev B v2 · 4K PNG" },
+    { cat: "actuators", badge: "Batch 17 · P083", title: "QDD Stator Power PCB Core", desc: "Stator distribution ring and thermal via topology for high-torque joints.", src: "assets/plate083_qdd_stator_pcb.png", meta: "Rev B v2 · 4K PNG" },
+    { cat: "actuators", badge: "Batch 17 · P084", title: "QDD GaN FOC Drive & EMI", desc: "Gallium Nitride field-oriented motor drive and Faraday shielding housing.", src: "assets/plate084_qdd_gan_foc.png", meta: "Rev B v2 · 4K PNG" },
+    { cat: "actuators", badge: "Domain 02 · P13", title: "Tactile CBF Kinematics", desc: "Control barrier function safety envelopes for cyber-physical robotics.", src: "assets/devices/domain02_tactile_cbf.jpg", meta: "Phase XIII Rev B" },
+    { cat: "devices", badge: "OPO-HUB-08 · v2", title: "HUB-08 Exploded Callout Plate", desc: "17/17 OCCT boolean-verified pilot enclosure with Al 6063-T5 top fins.", src: "assets/devices/hub08_exploded_callout.png", meta: "DVT v2 · Pilot" },
+    { cat: "devices", badge: "OPO-HUB-08 · 3D→2D", title: "HUB-08 DualCAD 3D-to-2D", desc: "Dimensioned fabrication projection matching Shared Mating Registry v1.", src: "assets/devices/hub08_3dto2d_4k.png", meta: "DualCAD Rev B 4K" },
+    { cat: "devices", badge: "OPO-HUB-08 · Retail", title: "HUB-08 Packaging Dieline", desc: "Production retail packaging cut/fold dieline.", src: "assets/hub08_packaging_dieline.png", meta: "DVT v2 · 4K PNG" },
+    { cat: "devices", badge: "OPO-PHN-07 · S01", title: "Fold8 Ultra Assembly S01", desc: "12-layer HDI smartphone unibody & vapor-chamber thermal plate.", src: "assets/devices/phn07_s01.png", meta: "v3.0 Rev14" },
+    { cat: "devices", badge: "OPO-PHN-07 · S02", title: "Fold8 Ultra RF/HDI S02", desc: "RF NTN kill-switch & internal board stackup.", src: "assets/devices/phn07_s02.png", meta: "v3.0 Rev14" },
+    { cat: "devices", badge: "OPO-MAR-DRN-02", title: "MAR-DRN-02 Autonomous Drone", desc: "Rev C granular blueprint sheet S01.", src: "assets/devices/mar_drn02_s01.png", meta: "Rev C · 4K PNG" },
+    { cat: "wearables", badge: "OPO-GLASS-05", title: "Wayfarer HUD Orthographic", desc: "Optical waveguide smart glasses architectural assembly.", src: "assets/devices/glass05_orthographic.png", meta: "Rev5 · 4K PNG" },
+    { cat: "wearables", badge: "OPO-BAND-05", title: "sEMG Neural Wristband", desc: "Surface EMG gesture & BCI companion wristband assembly.", src: "assets/devices/glass05_semg_band.png", meta: "Rev5 · 4K PNG" },
+    { cat: "wearables", badge: "Eco B06 · GLV-06", title: "OPO-GLV-06 Orthographic", desc: "Haptic exoskeleton glove general arrangement views.", src: "assets/eco06_glv06_orthographic.png", meta: "Plate 01 · 4K PNG" },
+    { cat: "wearables", badge: "Eco B06 · GLV-06", title: "OPO-GLV-06 Tendon Actuators", desc: "Micro-tendon routing, tension spools & force-feedback kinematics.", src: "assets/eco06_glv06_tendon.png", meta: "Plate 03 · 4K PNG" },
+    { cat: "wearables", badge: "OPO-VR-01", title: "Spatial Headset Blueprint", desc: "v2.0 Rev7 dual-microOLED optical & acoustic spatial visor.", src: "assets/devices/vr01_blueprint_4k.png", meta: "v2.0 Rev7 · 4K" },
+    { cat: "campus", badge: "Campus · MP101", title: "2D Master Site Plan", desc: "33.8-acre site layout separating Track A K–12 and Track B University.", src: "assets/omni_campus_mp101_site.jpg", meta: "Rev B Master" },
+    { cat: "campus", badge: "Campus · MP102", title: "3D BIM Full Campus", desc: "Isometric full-campus massing across all B1–B8 buildings.", src: "assets/omni_campus_mp102_3d.jpg", meta: "Rev B 3D BIM" },
+    { cat: "campus", badge: "Campus · B13", title: "High-Bay Robotics Arena", desc: "64-camera MoCap, 5-ton crane, force plates & 6G anechoic chamber.", src: "assets/campus/sheet_a303_robotics_arena_3d.jpg", meta: "Sheet A303 · 3D" }
+  ]
+};

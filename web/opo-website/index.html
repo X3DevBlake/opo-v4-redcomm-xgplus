@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("opo-color-scheme") ?? "light dark";
+    } catch {}
+  </script>
+  <title>OPO — Omni-Present Omega v4.0, 3D Studio, Academy &amp; RedComm XG+</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B2545'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%232DD4BF' stroke-width='3'/%3E%3C/svg%3E">
+  <meta name="description" content="OPO v4.0 & RedComm XG+ engineering portal (Dec 25, 2026): 14,969 Drive files, 4,726 CAD/product images, 134 3D GLB models, 40 local 1080p Product Showcase videos (96 in Drive), 217 local McGraw-style textbooks, 5,520 theorems, OPO_SW v2.02.0, OPO_HW v0.8.92.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="module" src="assets/vendor/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="OPO home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4.5" stroke="#2DD4BF" stroke-width="2"/>
+            <path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">OPO</span>
+          <span class="brand-sub">v4.0 &middot; RedComm XG+</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#showcase">Showcases</a>
+        <a href="#new-cad">New CAD</a>
+        <a href="#studio-3d">3D Studio</a>
+        <a href="#academy">Academy</a>
+        <a href="#labs">Labs</a>
+        <a href="#cad">Archive</a>
+        <a href="#architecture">Waves</a>
+        <a href="#hardware">Hardware</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <a class="btn btn-omni btn-sm desktop-only" href="../omni-agent/index.html" id="open-omni-nav">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/>
+          </svg>
+          Open Omni Agent
+        </a>
+
+        <button class="icon-btn menu-btn" type="button" command="show-modal" commandfor="mobile-nav" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav" class="mobile-nav" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="mobile-nav-head">
+      <h1 id="mobile-nav-title" style="font-size:1.1rem;">OPO Navigation</h1>
+      <button class="icon-btn" type="button" command="close" commandfor="mobile-nav" aria-label="Close menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="#showcase">1080p Product Showcases</a>
+      <a href="#new-cad">New opo cad (110 Folders)</a>
+      <a href="#studio-3d">3D Model Studio</a>
+      <a href="#academy">Virtual Academy &amp; 217 Textbooks</a>
+      <a href="#labs">Robotics &amp; Physics Labs</a>
+      <a href="#cad">Master Drive Archive (14,969)</a>
+      <a href="#architecture">5-Plane &amp; Phase XLV Waves</a>
+      <a href="#hardware">HW v0.8.92 &amp; Mating Registry</a>
+      <a href="#software">SW v2.02.0 &amp; MCP Skills</a>
+      <a href="#standards">Standards &amp; CNSA 2.0</a>
+    </nav>
+    <a class="btn btn-primary" href="../omni-agent/index.html" style="margin-top:auto;">Launch Omni Agent</a>
+  </dialog>
+
+  <div class="notice-bar" role="region" aria-label="Compliance notice">
+    <div class="container notice-inner">
+      <span><strong>CNSA 2.0 Notice:</strong> <strong>7 incl. days</strong> to Jan 1, 2027 CNSSP 15 gate &middot; ML-KEM-1024 + ML-DSA-87 (10,355 B), SLH-DSA = 0 &mdash; design alignment only, <strong>NOT</strong> FIPS 140-3 / CMVP / NIAP certification.</span>
+      <span class="mono">Synced 2026-12-25 &middot; 4 Drive Roots &middot; 14,969 Files</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Omni-Present Omega &middot; Master Binder + New opo cad + Product Showcase</p>
+            <h1>Sovereign compute, 1080p product showcases &amp; Virtual Academy.</h1>
+            <p class="hero-lead">
+              OPO v4.0 &amp; RedComm XG+ synced through <strong>Dec 25, 2026</strong>: 40 local 1080p showcase videos across 38 devices, 110 next-gen CAD &amp; blueprint folders (Gen 1&ndash;11 + EV-01 spec), interactive 3D assemblies, 217 local McGraw-style textbooks, <strong>5,520 theorems</strong>, <code>OPO_SW v2.02.0</code>, and <code>OPO_HW v0.8.92</code>.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#showcase">Watch 1080p Showcases</a>
+              <a class="btn btn-secondary" href="#new-cad">Explore New CAD</a>
+              <a class="btn btn-omni" href="../omni-agent/index.html">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10z"/>
+                </svg>
+                Talk to Omni Agent
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span>Author: Blake Prather (@omniguyx3)</span>
+              <span>DOI: <a href="https://doi.org/10.5281/zenodo.25337300" target="_blank" rel="noopener">10.5281/zenodo.25337300</a></span>
+              <span>ORCID: <a href="https://orcid.org/0009-0006-3507-3172" target="_blank" rel="noopener">0009-0006-3507-3172</a></span>
+              <span>GitHub: <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus" target="_blank" rel="noopener">opo-v4-redcomm-xgplus</a></span>
+            </div>
+          </div>
+
+          <figure class="hero-plate" style="margin:0;">
+            <div class="plate-frame" style="cursor:grab; aspect-ratio:16/10;">
+              <model-viewer
+                src="assets/glb/opo_hub08.glb"
+                alt="Interactive 3D model of OPO-HUB-08 DVT v2"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                exposure="1.05"
+                camera-orbit="45deg 65deg 105%"
+                style="width:100%; height:100%; background:radial-gradient(circle at 50% 42%, #133B6B 0%, #08182E 75%);">
+              </model-viewer>
+              <span class="plate-zoom-hint">Drag to orbit 3D &middot; Scroll to zoom</span>
+            </div>
+            <figcaption class="plate-caption">
+              <div>
+                <strong>OPO-HUB-08 DVT v2 &mdash; Live 3D Assembly</strong>
+                <span>17/17 OCCT Pass &middot; Paired w/ OPO_HW v0.8.92 (145 BOM)</span>
+              </div>
+              <span class="badge badge-pass">3D .GLB</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="metrics-strip" aria-label="Dec 25 2026 engineering binder metrics">
+          <div class="metric-card">
+            <div class="metric-value">4,726</div>
+            <div class="metric-label">CAD &amp; Product Images</div>
+            <div class="metric-sub">+ 767 Vector SVGs</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">40 / 96</div>
+            <div class="metric-label">1080p Showcase MP4s</div>
+            <div class="metric-sub">38 Devices + Specials</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">217</div>
+            <div class="metric-label">McGraw Textbooks</div>
+            <div class="metric-sub">All PDFs Local K&ndash;PhD</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">5,520</div>
+            <div class="metric-label">Verified Theorems</div>
+            <div class="metric-sub">276 &times; 20 &middot; P45 D09</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">14,969</div>
+            <div class="metric-label">Total Drive Files</div>
+            <div class="metric-sub">3,683 Docs &middot; 1,707 PDFs</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">134</div>
+            <div class="metric-label">3D .GLB Models</div>
+            <div class="metric-sub">128 STEP &middot; 581 DXF</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 0a. Product Showcase 1080p Video Theatre -->
+    <section id="showcase" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">OPO product showcase &middot; 96 Videos in Drive</p>
+          <h2>1080p Product Showcase Theatre (38 Devices + Holiday Recap)</h2>
+          <p>One flagship 1080p MP4 synced locally for every device family in <code>OPO product showcase</code> (preferring <code>v5_UniqueSong</code> where available), plus the <code>OPO-DT-01</code> 3D VFX Avatar Ad and the <strong>2026 Holiday Accomplishments Recap</strong> from the Master Binder.</p>
+        </div>
+
+        <div class="table-controls">
+          <label for="sc-search" class="sr-only">Search showcase videos</label>
+          <input id="sc-search" class="search-input" type="search" placeholder="Search device showcase (e.g. PHN-07, HDP-04, MAR-DRN-02, INF-SAT-06, Christmas)...">
+          <span id="sc-count" class="mono" style="font-size:0.8rem; color:var(--ink-muted);">Loading 40 showcases&hellip;</span>
+        </div>
+
+        <div id="sc-filters" class="tab-list" role="tablist" aria-label="Filter product showcases">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-sc-filter="all">All (40)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-sc-filter="special">Specials &amp; VFX</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-sc-filter="mobile">Mobile &amp; Wearables</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-sc-filter="compute">Compute &amp; Spatial</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-sc-filter="robotics">Robotics &amp; Mobility</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-sc-filter="infra">Infrastructure &amp; Bio</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-sc-filter="appliances">Appliances &amp; Field</button>
+        </div>
+
+        <div id="showcase-grid" class="showcase-grid"></div>
+      </div>
+    </section>
+
+    <!-- 0b. New opo cad — 110 Folders (Gen 1–Gen 11 Photoreal + Paired Blueprints) -->
+    <section id="new-cad" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">New opo cad &middot; 110 Product &amp; Generation Folders</p>
+          <h2>Next-Gen Photoreal Renders &amp; Paired Prussian-Navy Blueprints</h2>
+          <p>Curated Hero 3Q, Exploded, and <code>#0B2545</code> Blueprint plates from all 109 populated folders in <code>New opo cad</code> (2,423 total images covering <code>PHN-07 Gen 11 TriFold</code>, <code>HDP-04 Gen 10</code>, <code>CAM-10 Gen 9</code>, <code>INF-SAT-06</code>, and <code>BIO-01</code>). All 2,423 full-res originals stay searchable in the Master Archive below.</p>
+        </div>
+
+        <div id="ev01-suite" class="feature-callout" style="flex-direction:column; align-items:stretch;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+            <div class="feature-callout-body">
+              <span class="badge badge-pass">Live Test Suite &middot; 22 / 25 Plates Ready (11 Concept + 11 Prussian-Navy CAD)</span>
+              <h3>OPO-EV-01_Gen1_AeroSedan &mdash; 1:1 Matched Concept &harr; #0B2545 CAD Suite</h3>
+              <p>Generated in the exact satin dark-titanium + crimson anodized hardware + dark cyclorama style of <code>New opo cad</code>, paired 1-to-1 with <code>#0B2545</code> Prussian-navy ASME-style engineering blueprint sheets (Sobel + DoG edge-traced from each studio render). Click any Concept or CAD plate to inspect full-size. Remaining 3 plates queued on image-gen quota reset: <code>C12</code> CMF Swatch Matrix, <code>EXPL01</code> Full Exploded Breakdown, and <code>BP12</code>.</p>
+            </div>
+            <a class="btn btn-secondary btn-sm" href="https://drive.google.com/file/d/1ZVW2Bs_KYhbfSp8tZQsAVyX4MV3C66srdLZpB6Ee0LY/view" target="_blank" rel="noopener">Open EV-01 Spec Doc &#8599;</a>
+          </div>
+          <div id="ev01-pair-grid" class="ev01-pair-grid"></div>
+        </div>
+
+        <div class="table-controls">
+          <label for="nc-search" class="sr-only">Search New opo cad</label>
+          <input id="nc-search" class="search-input" type="search" placeholder="Search generation or device (e.g. TriFold, Gen10, NeuralCube, Hadal, Drone, BP12, SEC-30929)...">
+          <span id="nc-count" class="mono" style="font-size:0.8rem; color:var(--ink-muted);">Loading New opo cad&hellip;</span>
+        </div>
+
+        <div id="nc-filters" class="tab-list" role="tablist" aria-label="Filter New opo cad">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-nc-filter="all">All Plates</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Wearables & Mobile">Wearables &amp; Mobile</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Compute, Optics & Spatial">Compute &amp; Spatial</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Robotics, Mobility & Aero">Robotics &amp; Mobility</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Infrastructure & Space">Infrastructure &amp; Space</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Bio & Science">Bio &amp; Science</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Appliances & Field">Appliances &amp; Field</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-nc-filter="Reference & Security">Reference &amp; Security</button>
+        </div>
+
+        <div id="nc-role-filters" class="edition-chip-row" aria-label="Filter plate role">
+          <button class="tab-btn" type="button" data-nc-role="all" aria-selected="true" style="min-height:32px; font-size:0.76rem; padding:0 10px;">All Roles</button>
+          <button class="tab-btn" type="button" data-nc-role="Hero" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">Hero 3Q</button>
+          <button class="tab-btn" type="button" data-nc-role="Exploded" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">Exploded</button>
+          <button class="tab-btn" type="button" data-nc-role="BP01" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">BP01 Ortho</button>
+          <button class="tab-btn" type="button" data-nc-role="BP12" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">BP12 BOM</button>
+        </div>
+
+        <div id="new-cad-grid" class="cad-grid"></div>
+        <div class="load-more-wrap">
+          <button id="nc-load-more" class="btn btn-secondary" type="button" hidden>Load 24 More Plates</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Interactive 3D .GLB Studio -->
+    <section id="studio-3d" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Opo cad &middot; Interactive 3D Studio</p>
+          <h2>Every OPO Device &amp; Campus Building in Real-Time 3D</h2>
+          <p>Orbit, zoom, toggle <strong>Assembled &harr; Exploded</strong> views, and inspect matched 2D DualCAD Rev B plates across 18 hardware and campus <code>.glb</code> families directly from your Drive.</p>
+        </div>
+
+        <div class="tab-list" role="tablist" aria-label="Filter 3D models">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-3d-filter="all">All Models (18)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-3d-filter="core">Core &amp; Wearables (8)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-3d-filter="robotics">Robotics, Subsea &amp; QKD (5)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-3d-filter="campus">Campus B1&ndash;B8 (5)</button>
+        </div>
+
+        <div class="studio-grid">
+          <div id="studio-list" class="studio-list" role="tablist" aria-label="Select 3D model"></div>
+
+          <div class="viewer-card">
+            <div class="viewer-stage">
+              <model-viewer id="main-3d-viewer"
+                src="assets/glb/opo_hub08.glb"
+                alt="OPO 3D Model"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                exposure="1.08"
+                camera-orbit="45deg 65deg 105%">
+              </model-viewer>
+            </div>
+
+            <div class="viewer-toolbar">
+              <div class="viewer-btn-group">
+                <button id="toggle-exploded-btn" class="btn btn-primary btn-sm" type="button">View Exploded 3D</button>
+                <button id="toggle-rotate-btn" class="btn btn-secondary btn-sm" type="button" aria-pressed="true">Auto-Rotate: ON</button>
+              </div>
+              <div class="viewer-btn-group">
+                <button class="btn btn-secondary btn-sm" type="button" data-orbit="0deg 75deg 105%">Front</button>
+                <button class="btn btn-secondary btn-sm" type="button" data-orbit="45deg 60deg 105%">Iso</button>
+                <button class="btn btn-secondary btn-sm" type="button" data-orbit="0deg 12deg 110%">Top</button>
+              </div>
+            </div>
+
+            <div class="viewer-info">
+              <div>
+                <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+                  <h3 id="studio-title" style="font-size:1.2rem;">OPO-HUB-08 DVT v2</h3>
+                  <span id="studio-badge" class="badge badge-pass">17/17 OCCT PASS</span>
+                </div>
+                <p id="studio-specs" style="margin:0; font-size:0.9rem; color:var(--ink-muted);"></p>
+              </div>
+              <button id="studio-plate-btn" class="matched-plate-thumb" type="button" aria-label="Inspect matched 2D CAD plate">
+                <img id="studio-plate-img" src="assets/devices/hub08_exploded_callout.png" alt="Matched 2D CAD Blueprint">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Omni Academy & Virtual Campus Walkthrough -->
+    <section id="academy" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Omni Campus + K&ndash;12 &middot; Virtual School Walkthrough</p>
+          <h2>Omni Academy &amp; University (33.80 Acres &middot; K&ndash;12 to PhD)</h2>
+          <p>Take an interactive 12-stop virtual viewing across the K&ndash;5 IDEA Sensory Wing, Middle School Robotics, High School Honors, Athletics, Omni University Rotunda, Cryo Quantum &amp; Robotics Pavilions, and Campus Infrastructure &mdash; powered by real <code>02_Unified_Campus_Rev_B_CAD</code> sheets and 3D <code>.glb</code> models.</p>
+        </div>
+
+        <div class="campus-stats">
+          <div class="metric-card">
+            <div class="metric-value">33.80 ac</div>
+            <div class="metric-label">Federated Campus</div>
+            <div class="metric-sub">21.35 P1 + 12.45 P2</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">1,200</div>
+            <div class="metric-label">Track A K&ndash;12 Academy</div>
+            <div class="metric-sub">12:1 Ratio &middot; GA GSE / Cognia</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">1,200</div>
+            <div class="metric-label">Track B Omni University</div>
+            <div class="metric-sub">10:1 Ratio &middot; SACSCOC / ABET</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">24&rarr;48 MW</div>
+            <div class="metric-label">Microgrid &amp; Ops</div>
+            <div class="metric-sub">285 FTE &middot; $67.0M/yr</div>
+          </div>
+        </div>
+
+        <div class="tour-shell">
+          <div id="tour-stops" class="tour-stops" role="tablist" aria-label="Virtual Campus Tour stops"></div>
+
+          <div class="tour-stage-card">
+            <div class="tour-viewport" id="tour-viewport">
+              <img id="tour-img" src="assets/omni_campus_mp102_3d.jpg" alt="Campus virtual tour sheet">
+              <model-viewer id="tour-glb" src="assets/glb/campus_master_b1_b8.glb" alt="Campus 3D wing view" camera-controls auto-rotate exposure="1.08" shadow-intensity="1" hidden></model-viewer>
+            </div>
+
+            <div class="tour-controls-bar">
+              <div class="viewer-btn-group">
+                <button id="tour-prev-btn" class="btn btn-secondary btn-sm" type="button">&larr; Prev Wing</button>
+                <button id="tour-next-btn" class="btn btn-primary btn-sm" type="button">Next Wing &rarr;</button>
+              </div>
+              <div class="viewer-btn-group">
+                <button id="tour-mode-cad" class="tab-btn" type="button" aria-selected="true">CAD / 3D Render</button>
+                <button id="tour-mode-alt" class="tab-btn" type="button" aria-selected="false">Elevation / Floorplan</button>
+                <button id="tour-mode-3d" class="tab-btn" type="button" aria-selected="false">Interactive 3D .GLB</button>
+              </div>
+            </div>
+
+            <div class="tour-details">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+                <div>
+                  <span id="tour-zone-badge" class="badge badge-pass">Master Plan</span>
+                  <h3 id="tour-title" style="font-size:1.3rem; margin-top:6px;">33.80-Acre Federated Campus Overview</h3>
+                  <div id="tour-subtitle" class="mono" style="font-size:0.78rem; color:var(--ink-muted); margin-top:2px;"></div>
+                </div>
+                <span id="tour-step-counter" class="mono" style="font-size:0.8rem; color:var(--ink-muted);">Stop 1 / 12</span>
+              </div>
+              <p id="tour-summary" style="margin:0; color:var(--ink-muted); font-size:0.94rem;"></p>
+              <div id="tour-metrics" class="tour-metrics-row"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin:8px 0 14px; font-size:1.25rem;">Academy &amp; University Curriculum Tracks + Lab Sandboxes</h3>
+        <div id="curriculum-grid" class="grid-3"></div>
+
+        <!-- Complete 217-Book McGraw-Hill-Style Textbook Library -->
+        <div id="textbooks" class="textbook-section">
+          <div class="section-head" style="margin-bottom:18px;">
+            <p class="eyebrow">06_McGrawStyle_Textbooks_and_Lab_Sandboxes</p>
+            <h3 style="font-size:1.65rem;">McGraw-Style Textbook Library (All 217 PDFs Local)</h3>
+            <p>Read every textbook directly in your browser &mdash; Kindergarten, Grades 1&ndash;2, Grades 3&ndash;5, Middle School 6&ndash;8 (104 pp Student / Teacher&rsquo;s / Fully Illustrated editions), High School Dual-Enrollment, AS/BS College, MS Graduate, and PhD Monographs.</p>
+          </div>
+          <div class="table-controls">
+            <label for="tb-search" class="sr-only">Search textbooks</label>
+            <input id="tb-search" class="search-input" type="search" placeholder="Search textbook title, grade, volume, or edition (e.g. OPO-MS1, Kindergarten, Teacher, QKD, Lean4)...">
+            <span id="tb-count" class="mono" style="font-size:0.78rem; color:var(--ink-muted);">Loading textbooks&hellip;</span>
+          </div>
+          <div id="tb-filters" class="tab-list" role="tablist" aria-label="Filter textbooks by level">
+            <button class="tab-btn" type="button" role="tab" aria-selected="true" data-tb-level="all">All (217)</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Kindergarten">Kindergarten</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Grades 1–2">Grades 1&ndash;2</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Grades 3–5 & K–5">Grades 3&ndash;5 &amp; K&ndash;5</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Middle School (6–8)">Middle School</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="High School / DE">High School / DE</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="AS / BS College">AS / BS College</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Master's (MS)">Master&rsquo;s (MS)</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Doctoral (PhD)">Doctoral (PhD)</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tb-level="Reference Sample">Reference Sample</button>
+          </div>
+          <div id="tb-edition-filters" class="edition-chip-row" aria-label="Filter textbooks by edition">
+            <button class="tab-btn" type="button" data-tb-edition="all" aria-selected="true" style="min-height:32px; font-size:0.76rem; padding:0 10px;">All Editions</button>
+            <button class="tab-btn" type="button" data-tb-edition="Student Edition" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">Student Edition</button>
+            <button class="tab-btn" type="button" data-tb-edition="Teacher's Edition" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">Teacher&rsquo;s Edition</button>
+            <button class="tab-btn" type="button" data-tb-edition="Fully Illustrated" aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">Fully Illustrated</button>
+            <button class="tab-btn" type="button" data-tb-edition="McGraw-Style Ch." aria-selected="false" style="min-height:32px; font-size:0.76rem; padding:0 10px;">McGraw-Style Ch.</button>
+          </div>
+          <div id="book-grid" class="book-grid"></div>
+          <div class="load-more-wrap">
+            <button id="tb-load-more" class="btn btn-secondary" type="button" hidden>Load 24 More Textbooks</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Labs & Robotics Simulations -->
+    <section id="labs" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Simulation Hub &middot; 162 Parametric Models</p>
+          <h2>Interactive Robotics, Networking &amp; Subsea Labs</h2>
+          <p>Live browser simulations driven by the physical equations and logged telemetry from your OPO v4.0 engineering monographs.</p>
+        </div>
+
+        <div class="tab-list" role="tablist" aria-label="Select engineering simulation lab">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-lab-tab="robotics">Robotics QDD Kinematics Lab</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-lab-tab="network">RedComm XG+ &amp; RFC 10069 Lab</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-lab-tab="subsea">OPO-SUB-07 Subsea &amp; QKD Lab</button>
+        </div>
+
+        <!-- Lab 1: Robotics QDD -->
+        <div class="lab-panel" id="lab-robotics">
+          <div class="lab-canvas-wrap">
+            <canvas id="canvas-robotics" width="640" height="400" aria-label="Axial-Flux QDD Robotic Actuator Simulation"></canvas>
+          </div>
+          <div class="lab-controls">
+            <div>
+              <span class="badge badge-pass">OPO-MAR-BOT-01 &middot; Pavilion C</span>
+              <h3 style="margin-top:6px;">Axial-Flux QDD Immersion Actuator</h3>
+              <p style="margin:4px 0 0; font-size:0.86rem; color:var(--ink-muted);">25 Nm/kg @ 95% eff, 5.25&times; rotor inertia cut (1.30 g&middot;cm&sup2;), 3.7&times; immersion thermal resistance gain.</p>
+            </div>
+            <label class="range-field">
+              <span class="range-field-head"><span>Torque Load</span><span class="mono" id="qdd-torque-val">18 Nm</span></span>
+              <input id="qdd-torque" type="range" min="2" max="45" value="18">
+            </label>
+            <label class="range-field">
+              <span class="range-field-head"><span>Joint Cycle Speed</span><span class="mono" id="qdd-speed-val">2.4 rad/s</span></span>
+              <input id="qdd-speed" type="range" min="0.5" max="6" step="0.1" value="2.4">
+            </label>
+            <label style="display:flex; align-items:center; gap:8px; font-size:0.86rem; cursor:pointer;">
+              <input id="qdd-immersion" type="checkbox" checked>
+              <span>Single-Phase Shell S3 X GTL Immersion Cooling (3.7&times; gain)</span>
+            </label>
+            <div class="lab-readouts">
+              <div class="lab-kpi"><strong id="qdd-temp">54.2 &deg;C</strong><span>Stator Junction (Tj &le; 85&deg;C)</span></div>
+              <div class="lab-kpi"><strong id="qdd-power">45.5 W</strong><span>Mechanical + Copper Loss</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 2: RedComm + RFC 10069 -->
+        <div class="lab-panel" id="lab-network" hidden>
+          <div class="lab-canvas-wrap">
+            <canvas id="canvas-network" width="640" height="400" aria-label="RedComm XG+ SCION MPQUIC Failover Simulator"></canvas>
+          </div>
+          <div class="lab-controls">
+            <div>
+              <span class="badge badge-blue">RedComm XG+ &middot; RFC 10069</span>
+              <h3 style="margin-top:6px;">SCION + NTN + Hollow-Core Fiber</h3>
+              <p style="margin:4px 0 0; font-size:0.86rem; color:var(--ink-muted);">Test CNSA 2.0 server flight (8,787 B) vs RFC 9000 3&times; amplification and DNANF HCF (3.33 &mu;s/km) vs SMF (4.90 &mu;s/km).</p>
+            </div>
+            <label class="range-field">
+              <span class="range-field-head"><span>Client Initial Datagram Padding</span><span class="mono" id="net-pad-val">3,072 B</span></span>
+              <input id="net-pad" type="range" min="1200" max="4096" step="64" value="3072">
+            </label>
+            <label class="range-field">
+              <span class="range-field-head"><span>Fiber Backbone Span</span><span class="mono" id="net-dist-val">1,000 km</span></span>
+              <input id="net-dist" type="range" min="100" max="4000" step="100" value="1000">
+            </label>
+            <div style="display:flex; gap:8px;">
+              <button id="net-fault-btn" class="btn btn-primary btn-sm" type="button">Inject Fiber Cut Failover</button>
+            </div>
+            <div class="lab-readouts">
+              <div class="lab-kpi"><strong id="net-amp">9,216 B (+429 B)</strong><span>3&times; Window vs 8,787 B Flight</span></div>
+              <div class="lab-kpi"><strong id="net-hcf">3.33 ms (saved 1.57 ms)</strong><span>HCF Propagation vs SMF</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 3: Subsea & QKD -->
+        <div class="lab-panel" id="lab-subsea" hidden>
+          <div class="lab-canvas-wrap">
+            <canvas id="canvas-subsea" width="640" height="400" aria-label="OPO-SUB-07 DeepBlue Subsea & QKD Simulator"></canvas>
+          </div>
+          <div class="lab-controls">
+            <div>
+              <span class="badge badge-pass">OPO-SUB-07 &amp; OPO-QKD-12</span>
+              <h3 style="margin-top:6px;">2,000 m DeepBlue Hull &amp; QKD Link</h3>
+              <p style="margin:4px 0 0; font-size:0.86rem; color:var(--ink-muted);">Ti-6Al-4V Grade 5 STA (1,070 MPa yield) pressure envelope and ETSI QKD 014/020 key reserve.</p>
+            </div>
+            <label class="range-field">
+              <span class="range-field-head"><span>Subsea Deployment Depth</span><span class="mono" id="sub-depth-val">2,000 m</span></span>
+              <input id="sub-depth" type="range" min="100" max="2500" step="50" value="2000">
+            </label>
+            <label class="range-field">
+              <span class="range-field-head"><span>Pod Thermal Load</span><span class="mono" id="sub-mw-val">50 MW</span></span>
+              <input id="sub-mw" type="range" min="10" max="60" step="5" value="50">
+            </label>
+            <div class="lab-readouts">
+              <div class="lab-kpi"><strong id="sub-mpa">20.11 MPa (SF 3.19)</strong><span>Hydrostatic Load</span></div>
+              <div class="lab-kpi"><strong id="sub-qkd">216.35 kbps · 1,024+</strong><span>QKD Rate &amp; Key Pool</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CAD Video Theatre & Full DualCAD Rev B Plate Gallery -->
+    <section id="cad" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">All 4 Drive Roots &middot; Complete Recursive Archive</p>
+          <h2>4,726 Images, 767 SVGs, 134 3D .GLBs &amp; 102 MP4 Videos</h2>
+          <p>Browse <strong>830</strong> cached DualCAD Rev B plates across Core, Ecosystem, Guidebooks, and Campus sheets (plus hundreds of <code>New opo cad</code> plates above) &mdash; or search every single image, 3D <code>.glb</code>, and video across all <strong>14,969</strong> indexed Drive files below.</p>
+        </div>
+
+        <div class="video-grid">
+          <div class="video-card">
+            <video controls preload="metadata" poster="assets/plate082_qdd_thermal.png">
+              <source src="assets/video/cad_flipthrough_331plates.mp4" type="video/mp4">
+            </video>
+            <div class="video-card-body">
+              <h3>OPO v4.0 DualCAD Rev B &mdash; 331-Plate Sequential Flip-Through (720p)</h3>
+              <p>Continuous sequential walkthrough across Core Rev B and Ecosystem DualCAD engineering plates from <code>Opo cad</code>.</p>
+            </div>
+          </div>
+          <div class="video-card">
+            <video controls preload="metadata" poster="assets/devices/hub08_exploded_callout.png">
+              <source src="assets/video/opo_showcase.mp4" type="video/mp4">
+            </video>
+            <div class="video-card-body">
+              <h3>OPO Hardware Concept &amp; Motion Showcase</h3>
+              <p>Rendered video asset pulled directly from your <code>OPO v4.0 &amp; RedComm XG+</code> Google Drive binder.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-controls">
+          <label for="cad-search" class="sr-only">Search visual CAD plates</label>
+          <input id="cad-search" class="search-input" type="search" placeholder="Filter local CAD plate gallery (e.g. Campus, Plate_71, GLV-06, QKD, HVDC, SUB, WCH)...">
+          <span id="cad-visible-count" class="mono" style="font-size:0.8rem; color:var(--ink-muted);">Loading gallery&hellip;</span>
+        </div>
+
+        <div id="cad-filter-tabs" class="tab-list" role="tablist" aria-label="Filter CAD plates">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-cad-filter="all">All Visual Plates</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cad-filter="Campus">Campus Sheets</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cad-filter="Core Rev B Batches">Core Rev B Batches</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cad-filter="Ecosystem & Devices">Ecosystem &amp; Devices</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cad-filter="2D Vector Guidebooks">2D Vector Guidebooks</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cad-filter="Phase XII-XIII">Phase XII&ndash;XIII</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cad-filter="Other">Other / Binder</button>
+        </div>
+
+        <div class="cad-grid" id="cad-grid"></div>
+        <div class="load-more-wrap">
+          <button id="cad-load-more" class="btn btn-secondary" type="button" hidden>Load 24 More Plates</button>
+        </div>
+
+        <!-- Complete 14,969-File Recursive Drive Master Index -->
+        <div class="archive-box">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
+            <div>
+              <h3 style="font-size:1.2rem;">Complete Recursive Drive Master Index (14,969 Unique Files)</h3>
+              <p style="margin:2px 0 0; font-size:0.86rem; color:var(--ink-muted);">Combined across <code>New opo cad</code> (2,427), <code>OPO product showcase</code> (97), <code>OPO v4.0 Master</code> (7,530), and <code>Opo cad</code> (4,915).</p>
+            </div>
+            <div class="tab-list" style="margin:0;">
+              <button class="tab-btn" type="button" data-idx-type="images" aria-selected="true">Images (4,726)</button>
+              <button class="tab-btn" type="button" data-idx-type="glbs" aria-selected="false">3D .GLBs (134)</button>
+              <button class="tab-btn" type="button" data-idx-type="videos" aria-selected="false">Videos (102)</button>
+            </div>
+          </div>
+          <div class="table-controls">
+            <label for="idx-search" class="sr-only">Search complete Drive index</label>
+            <input id="idx-search" class="search-input" type="search" placeholder="Search all 4,726 images, 134 3D .glb models, or 102 MP4 videos...">
+            <span id="idx-count" class="mono" style="font-size:0.78rem; color:var(--ink-muted);"></span>
+          </div>
+          <div class="table-wrap" style="max-height:420px; overflow-y:auto;">
+            <table>
+              <thead><tr><th>Filename</th><th>Folder / Batch</th><th>Root</th><th>Size</th><th>Open</th></tr></thead>
+              <tbody id="idx-tbody"></tbody>
+            </table>
+          </div>
+          <div class="load-more-wrap">
+            <button id="idx-load-more" class="btn btn-secondary btn-sm" type="button" hidden>Show 50 More Results</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 5-Plane Architecture + 10-Step Pillars -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">System Architecture</p>
+          <h2>5-Plane Optical-Compute Stack &amp; 10-Step Delta Matrix</h2>
+          <p>Vertically decoupled from nanometer electro-optic modulators to formal verification hygiene, replacing theoretical v3.0 assumptions with 2025&ndash;2026 empirical foundry and standards baselines.</p>
+        </div>
+
+        <div class="plane-panel" role="region" aria-label="5-plane interactive architecture">
+          <div class="plane-stack" role="tablist" aria-label="Architecture planes">
+            <button class="plane-row" role="tab" type="button" aria-selected="true" data-plane="5">
+              <span class="plane-num">PLANE 5</span>
+              <span class="plane-row-title">Governance &amp; Formal Verification</span>
+              <span class="plane-row-tag">T0001&ndash;T5520</span>
+            </button>
+            <button class="plane-row" role="tab" type="button" aria-selected="false" data-plane="4">
+              <span class="plane-num">PLANE 4</span>
+              <span class="plane-row-title">Deterministic CRDT &amp; Cyber-Physical</span>
+              <span class="plane-row-tag">OWebSync MST</span>
+            </button>
+            <button class="plane-row" role="tab" type="button" aria-selected="false" data-plane="3">
+              <span class="plane-num">PLANE 3</span>
+              <span class="plane-row-title">SCION Wide-Area Mesh &amp; PQC Trust</span>
+              <span class="plane-row-tag">10,355 B &middot; 7d Gate</span>
+            </button>
+            <button class="plane-row" role="tab" type="button" aria-selected="false" data-plane="2">
+              <span class="plane-num">PLANE 2</span>
+              <span class="plane-row-title">Subsea &amp; Space Optical Transport</span>
+              <span class="plane-row-tag">OPO-OIS-103 &middot; SUB-07</span>
+            </button>
+            <button class="plane-row" role="tab" type="button" aria-selected="false" data-plane="1">
+              <span class="plane-num">PLANE 1</span>
+              <span class="plane-row-title">Photonic Compute &amp; Optical Fabric</span>
+              <span class="plane-row-tag">OPA-104 &middot; HOLO-106</span>
+            </button>
+          </div>
+
+          <div class="plane-detail" id="plane-detail" aria-live="polite">
+            <span class="badge badge-pass">Plane 5 &middot; Phase XLV D09</span>
+            <h3 style="margin-top:10px;">Governance &amp; Formal Verification (5,520 Theorems)</h3>
+            <p>Cumulative <strong>5,520</strong> canonical theorems across 276 batches (<code>T0001&ndash;T5520</code>). Phase XLIV closed 20/20 at <code>T5340</code>; Phase XLV Domain 09 verified 20/20 exact Python/SymPy arithmetic and zero-dependency Lean 4.37.x static hygiene (0 real <code>sorry</code>, <code>admit</code>, or custom axioms).</p>
+            <ul class="spec-list">
+              <li><strong>Honesty Gate:</strong> Cloud VM lacks <code>lean</code>/<code>lake</code>/<code>z3</code>/<code>cvc5</code> binaries; local/CI kernel compilation remains queued (and P45 D06 awaits local Python replay).</li>
+              <li><strong>Legacy ID Separation:</strong> Canonical <code>T1921&ndash;T1940</code> isolated from legacy alias <code>T1921-L&ndash;T1940-L</code>.</li>
+              <li><strong>CNSA 2.0 Countdown:</strong> <strong>7 inclusive days</strong> (Dec 25&ndash;31, 2026) to Jan 1, 2027 CNSSP 15 NSS gate (design alignment only).</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 style="margin:28px 0 14px; font-size:1.25rem;">Dec 25, 2026 Latest Program Waves &amp; Contract-Manufacturing Briefs</h3>
+        <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-pass" style="align-self:start;">CM Queue #15 &middot; Rev A</span>
+            <h3>OPO-MAR-DRN-02 Recon Quadcopter</h3>
+            <p>Pilot lot (<code>N=100</code>): <strong>$2,516.44/unit</strong> ($251,644 lot). <strong>102.2 min</strong> hover @ 148 W (252 Wh), <strong>5.48&times;</strong> T/W, 2.74 L stowed. Standing: <strong>7 PASS / 5 FAIL_FLAG</strong> (TH-02 86.9 &deg;C hot hover, IP67 Cpk 0.85, ICM-42688-P 45w LT, BMP390 16w LT).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-amber" style="align-self:start;">BioSim &amp; Aerospace Wave 13</span>
+            <h3>Organ-on-a-Chip &amp; DBD Plasma Physics</h3>
+            <p>1D O<sub>2</sub> BVP over 300 &mu;m hydrogel retains <code>Cmin = 0.1380 mol/m&sup3;</code> (RK45 err <code>8.33e-17</code>). DBD plasma verdict: <code>BOUNDARY_LAYER_FLOW_CONTROL_ONLY</code>. <em>Non-clinical R&amp;D concept only &mdash; NOT medical advice or FDA/IEC 60601 cert.</em></p>
+          </div>
+          <div class="card">
+            <span class="badge badge-blue" style="align-self:start;">Swarm01&ndash;10 &middot; Waves 19&ndash;22</span>
+            <h3>100K Unified Swarm Rollup &amp; Parity v0.62</h3>
+            <p>10 active swarm tracks rolling up executive decks (233 PPTX), JSON index shards, and audio briefings (125 WAV). <code>OPO_RSI v0.67</code> promotes hardware/dataset RAG entries including <code>liboqs</code>, <code>peft</code>, <code>gorilla</code>, and <code>unsloth</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Hardware Fleet & Mating Interfaces -->
+    <section id="hardware" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Hardware Track v0.8.92 &middot; 145 BOM Lines</p>
+          <h2>KV-FAB Stackup &amp; OPO-HUB-08 Mating-Interface Registry</h2>
+          <p>Grounded in <code>OPO-HUB-08 v0.8.39</code> (17/17 OpenCASCADE boolean checks), updated with <code>OPO_HW v0.8.92</code> (<code>BOM-143..145</code>): NRND <code>PCA9548APWR</code> blocked and replaced with Active <code>TCA9548APWR</code> (53,216 DK stock).</p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:34px; align-items:start;">
+          <div class="card">
+            <span class="card-kicker">KV-FAB EVT-1 &middot; v0.8.10</span>
+            <h3>6-Layer Controlled-Impedance PCB Stackup</h3>
+            <p>1.6 mm nominal FR-4 (IPC-4101E /29 Class B). Targets: 50 &Omega; SE (&plusmn;10%), 100 &Omega; Diff (&plusmn;10%), 3.473 W continuous, $888.88 10-board BOM (RFQ staged only).</p>
+            <div class="pcb-stack">
+              <div class="pcb-layer cu"><span class="pcb-layer-id">L1 TOP</span><span>LFE5U-85F FPGA, TCA9548APWR, QSFP-DD buses</span><span class="mono">35 &mu;m</span></div>
+              <div class="pcb-layer gnd"><span class="pcb-layer-id">L2 GND1</span><span>Continuous unbroken reference ground plane</span><span class="mono">35 &mu;m</span></div>
+              <div class="pcb-layer cu"><span class="pcb-layer-id">L3 IN1</span><span>I&sup2;C fanout, MEMS_SW_SEL/FAULT_N, 100 &Omega; diff</span><span class="mono">18 &mu;m</span></div>
+              <div class="pcb-layer pwr"><span class="pcb-layer-id">L4 PWR</span><span>Split VCC_3V3_DIG + isolated VCC_1V8_OPT_LDO</span><span class="mono">35 &mu;m</span></div>
+              <div class="pcb-layer gnd"><span class="pcb-layer-id">L5 GND2</span><span>Secondary solid shield &amp; thermal spreader</span><span class="mono">35 &mu;m</span></div>
+              <div class="pcb-layer cu"><span class="pcb-layer-id">L6 BOT</span><span>Decoupling arrays &amp; DFT test points TP1&ndash;TP12</span><span class="mono">35 &mu;m</span></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="card-kicker">Procurement &amp; Active Defects (v0.8.92)</span>
+            <h3>800G OSFP Transceiver Pricing (Dec 2026)</h3>
+            <div class="table-wrap" style="margin-top:6px;">
+              <table style="min-width:0;">
+                <thead>
+                  <tr><th>Tier</th><th>Price Range</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>FiberMall</strong> (Direct Fab)</td><td class="mono">$550 &ndash; $800</td><td><span class="badge badge-pass">In Stock</span></td></tr>
+                  <tr><td><strong>NSComm</strong> (Enterprise)</td><td class="mono">$791 &ndash; $1,682</td><td><span class="badge badge-blue">Qualified</span></td></tr>
+                  <tr><td><strong>MSA</strong> (High Power / ZR+)</td><td class="mono">$1,199 &ndash; $3,749</td><td><span class="badge badge-amber">Benchmark</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mono" style="margin-top:10px; font-size:0.78rem;">
+              HW v0.8.92: +BOM-143 TPS259827ONRGER &middot; +BOM-145 TCA9548APWR<br>
+              DEF-HW-081: TMP117AIDRVR (0 DK stock, 26w LT)<br>
+              DEF-HW-043: ADAU1761BCPZ (OPO-HDP-04, 52w LT)
+            </p>
+          </div>
+        </div>
+
+        <h3 style="margin-bottom:10px; font-size:1.25rem;">OPO Shared Mating-Interface Registry (v1)</h3>
+        <div class="table-controls">
+          <label for="mi-search" class="sr-only">Filter mating interfaces</label>
+          <input id="mi-search" class="search-input" type="search" placeholder="Search interface ID, feature, component, or rule (e.g. USB-C, SFP+, M2.5, QKD)...">
+          <button class="tab-btn" type="button" data-mi-status="all" aria-selected="true">All (14)</button>
+          <button class="tab-btn" type="button" data-mi-status="VERIFIED" aria-selected="false">Verified (11)</button>
+          <button class="tab-btn" type="button" data-mi-status="PLACEHOLDER" aria-selected="false">Placeholder (3)</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Category</th>
+                <th>Feature Name</th>
+                <th>Nominal (mm)</th>
+                <th>Tolerance</th>
+                <th>Fit / Clearance Rule</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="mi-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Runtime Software & CLI -->
+    <section id="software" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Software Stack &middot; OPO_SW v2.02.0 (2026-12-25)</p>
+          <h2>Zero-Dependency CLI, 721 Tests &amp; MCP Skills Extension</h2>
+          <p>Pure-Python stdlib-first CLI across Linux, macOS, Windows, and Termux (ARM64). Integrates <code>OPO_HW v0.8.92</code> (145 BOM lines), <code>OPO_RSI v0.67</code>, and <code>CAPABILITY_PARITY_ROADMAP v0.62</code>: <code>gpt-6.3-astra</code> 272K cliff guard, official <code>io.modelcontextprotocol/skills</code> (<code>skills/list</code> &amp; <code>skills/get</code>, SHA-256, <code>512 files / 16 MiB</code> cap), and server-origin binding.</p>
+        </div>
+
+        <div class="cli-panel">
+          <div class="cli-cmds" role="tablist" aria-label="OPO CLI commands">
+            <button class="cli-cmd-btn" type="button" role="tab" aria-selected="true" data-cli="status">/status</button>
+            <button class="cli-cmd-btn" type="button" role="tab" aria-selected="false" data-cli="engines">/engines --json</button>
+            <button class="cli-cmd-btn" type="button" role="tab" aria-selected="false" data-cli="redcomm">/redcomm priority</button>
+            <button class="cli-cmd-btn" type="button" role="tab" aria-selected="false" data-cli="pqc">/pqc check ML-DSA-87</button>
+            <button class="cli-cmd-btn" type="button" role="tab" aria-selected="false" data-cli="mcp">/mcp skills-ext</button>
+            <button class="cli-cmd-btn" type="button" role="tab" aria-selected="false" data-cli="hdp04">doctor --hw-v0892</button>
+          </div>
+          <div class="terminal-box" aria-live="polite">
+            <div class="terminal-bar">
+              <span>opo v2.02.0 &middot; 127.0.0.1 loopback read-only telemetry</span>
+              <span id="cli-endpoint">GET /status</span>
+            </div>
+            <pre id="cli-output"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Standards & CNSA 2.0 -->
+    <section id="standards" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Security &amp; Compliance &middot; 7 Incl. Days to Jan 1, 2027</p>
+          <h2>CNSA 2.0 Parameter Gate &amp; External Standards Matrix</h2>
+          <p>Strict design-alignment validator mirroring <code>validate_pqc_parameter_set()</code> (<code>ML-KEM-1024 + ML-DSA-87 = 10,355 B</code> combined transcript, <code>SLH-DSA = 0</code> in Approved Mode). <strong>Disclaimer:</strong> NOT official FIPS 140-3 / CMVP or NIAP lab certification.</p>
+        </div>
+
+        <div class="pqc-box">
+          <div class="pqc-controls">
+            <label for="pqc-select" style="font-weight:600; font-size:0.88rem;">Check Algorithm:</label>
+            <select id="pqc-select" class="pqc-select">
+              <option value="ML-KEM-1024">ML-KEM-1024 (FIPS 203)</option>
+              <option value="ML-DSA-87">ML-DSA-87 (FIPS 204)</option>
+              <option value="AES-256">AES-256 (FIPS 197)</option>
+              <option value="SHA-384">SHA-384 / SHA-512 (FIPS 180-4)</option>
+              <option value="LMS">Single-tree LMS (SP 800-208)</option>
+              <option value="XMSS">Single-tree XMSS (SP 800-208)</option>
+              <option value="SLH-DSA">SLH-DSA (FIPS 205)</option>
+              <option value="ML-KEM-768">ML-KEM-768</option>
+              <option value="ML-DSA-65">ML-DSA-65</option>
+              <option value="HSS">Multi-tree HSS</option>
+              <option value="XMSSMT">Multi-tree XMSS^MT</option>
+            </select>
+            <label style="display:inline-flex; align-items:center; gap:6px; font-size:0.86rem; cursor:pointer;">
+              <input id="pqc-approved-mode" type="checkbox" checked>
+              <code>--approved-mode</code>
+            </label>
+          </div>
+          <div id="pqc-result" class="pqc-result" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>OPO v4.0 &amp; RedComm XG+</h4>
+          <p style="margin:0; max-width:44ch;">Built directly from <code>OPO v4.0 &amp; RedComm XG+ Master Binder</code>, <code>New opo cad</code>, <code>OPO product showcase</code>, and <code>Opo cad</code> by Blake Prather (<code>@omniguyx3</code>), Lawrenceville, GA, USA.</p>
+          <p style="margin:10px 0 0; font-size:0.78rem;">CNSA 2.0 design alignment only &mdash; NOT official FIPS 140-3, CMVP, or NIAP lab certification. BioSim R&amp;D concepts are non-clinical only.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Identifiers</h4>
+          <ul>
+            <li><a href="https://doi.org/10.5281/zenodo.25337300" target="_blank" rel="noopener">Zenodo DOI: 10.5281/zenodo.25337300</a></li>
+            <li><a href="https://orcid.org/0009-0006-3507-3172" target="_blank" rel="noopener">ORCID: 0009-0006-3507-3172</a></li>
+            <li><a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus" target="_blank" rel="noopener">GitHub: X3DevBlake/opo-v4-redcomm-xgplus</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Companion Experience</h4>
+          <ul>
+            <li><a href="../omni-agent/index.html">Omni &mdash; Neural-Isomorphic Agent</a></li>
+            <li><a href="#showcase">1080p Product Showcase Theatre (40)</a></li>
+            <li><a href="#new-cad">New opo cad (110 Folders)</a></li>
+            <li><a href="#textbooks">217 McGraw-Style Textbooks (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 OPO &middot; Omni-Present Omega &middot; Synced 2026-12-25</span>
+        <span>4,726 images &middot; 134 GLBs &middot; 40/96 showcases &middot; 217 Textbooks &middot; 5,520 theorems &middot; 14,969 Drive files</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="cad-lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-head">
+      <h1 id="lightbox-title">CAD Plate</h1>
+      <button class="icon-btn" type="button" command="close" commandfor="cad-lightbox" aria-label="Close plate preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <div class="lightbox-foot" id="lightbox-meta"></div>
+  </dialog>
+
+  <dialog id="pdf-modal" class="pdf-modal" closedby="any" aria-labelledby="pdf-modal-title">
+    <div class="lightbox-head">
+      <h1 id="pdf-modal-title" style="font-size:0.95rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Textbook Reader</h1>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <a id="pdf-open-tab" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener">Open PDF</a>
+        <a id="pdf-drive-link" class="btn btn-omni btn-sm" href="#" target="_blank" rel="noopener">Drive</a>
+        <button class="icon-btn" type="button" command="close" commandfor="pdf-modal" aria-label="Close textbook reader">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <iframe id="pdf-frame" class="pdf-frame" title="OPO Textbook PDF Reader" src="about:blank"></iframe>
+  </dialog>
+
+  <dialog id="video-modal" class="video-modal" closedby="any" aria-labelledby="video-modal-title">
+    <div class="lightbox-head">
+      <h1 id="video-modal-title" style="font-size:0.95rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Product Showcase (1080p)</h1>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <a id="video-drive-link" class="btn btn-omni btn-sm" href="#" target="_blank" rel="noopener">Open in Drive</a>
+        <button class="icon-btn" type="button" command="close" commandfor="video-modal" aria-label="Close video player">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <video id="video-modal-player" class="video-modal-player" controls playsinline preload="metadata"></video>
+    <div class="lightbox-foot" id="video-modal-meta"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
