@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Launch Omni Agent — Flagship AI Studio Website">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B1C"/>
+      <stop offset="45%" stop-color="#0D1F45"/>
+      <stop offset="80%" stop-color="#17163B"/>
+      <stop offset="100%" stop-color="#060F24"/>
+    </linearGradient>
+    <linearGradient id="gemAura" x1="0%" y1="0%" x2="100%" y2="0%" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="22%" stop-color="#4285F4"/>
+      <stop offset="48%" stop-color="#9B72CB"/>
+      <stop offset="74%" stop-color="#D96570"/>
+      <stop offset="90%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="52%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+    <radialGradient id="haloL" cx="12%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.46"/>
+      <stop offset="60%" stop-color="#9B72CB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050B1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloR" cx="88%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#D96570" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#2DD4BF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050B1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="venusOrb" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="38%" stop-color="#F59E0B"/>
+      <stop offset="78%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#2A0F05"/>
+    </radialGradient>
+    <filter id="neonHalo" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+    <clipPath id="clip"><rect x="3" y="3" width="1194" height="214" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <rect width="1200" height="220" fill="url(#haloL)"/>
+    <rect width="1200" height="220" fill="url(#haloR)"/>
+
+    <!-- Living neural arcs behind spotlight -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 40,188 C 230,110 420,210 640,132 C 810,72 950,155 1170,40" stroke="url(#gemAura)" stroke-opacity="0.28" stroke-width="1.6"/>
+      <path d="M 40,188 C 230,110 420,210 640,132 C 810,72 950,155 1170,40" stroke="#E0F2FE" stroke-width="2" stroke-dasharray="48 290" opacity="0.65">
+        <animate attributeName="stroke-dashoffset" from="338" to="0" dur="4.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 10,36 C 220,96 360,12 580,68 C 760,114 960,18 1190,178" stroke="#2DD4BF" stroke-opacity="0.2" stroke-width="1.2"/>
+    </g>
+
+    <!-- Flagship Venus + Gemini sparkle emblem -->
+    <g transform="translate(108,110)">
+      <circle r="54" fill="url(#gemAura)" opacity="0.28" filter="url(#softGlow)">
+        <animate attributeName="r" values="48;58;48" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="44" fill="#07122B" stroke="url(#gemAura)" stroke-width="2.4"/>
+      <circle cx="-12" cy="4" r="21" fill="url(#venusOrb)"/>
+      <path d="M16,-32 C19,-16 24,-11 40,-8 C24,-5 19,0 16,16 C13,0 8,-5 -8,-8 C8,-11 13,-16 16,-32 Z" fill="url(#gemAura)">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="2.5s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="16" cy="-8" r="3.2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <g transform="translate(190,34)">
+      <rect width="268" height="26" rx="13" fill="#0F2A56" stroke="url(#gemAura)" stroke-width="1.3"/>
+      <circle cx="15" cy="13" r="4" fill="#4ADE80">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="17.5" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2" fill="#DCFCE7">#1 FLAGSHIP  •  LIVE ON CLOUD RUN</text>
+    </g>
+
+    <!-- Title & copy -->
+    <text x="190" y="102" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#FFFFFF">Omni Agent <tspan fill="url(#gemAura)">Studio</tspan></text>
+    <text x="190" y="134" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="500" fill="#CBD5E1">Build interactive websites in plain English, create images &amp; video, save Artifacts, search Google &amp; explore live 3D NASA space.</text>
+
+    <!-- Feature Chips -->
+    <g transform="translate(190,154)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#E0F2FE">
+      <rect x="0" y="0" width="128" height="28" rx="14" fill="#0B2545" stroke="#38BDF8" stroke-opacity="0.55"/>
+      <text x="64" y="18" text-anchor="middle">Website Builder</text>
+      <rect x="138" y="0" width="128" height="28" rx="14" fill="#0B2545" stroke="#4285F4" stroke-opacity="0.55"/>
+      <text x="202" y="18" text-anchor="middle">Nano Banana 2.1</text>
+      <rect x="276" y="0" width="124" height="28" rx="14" fill="#0B2545" stroke="#9B72CB" stroke-opacity="0.55"/>
+      <text x="338" y="18" text-anchor="middle">Omni 1.2 Flash</text>
+      <rect x="410" y="0" width="136" height="28" rx="14" fill="#0B2545" stroke="#D96570" stroke-opacity="0.55"/>
+      <text x="478" y="18" text-anchor="middle">Artifacts &amp; Design</text>
+      <rect x="556" y="0" width="126" height="28" rx="14" fill="#0B2545" stroke="#2DD4BF" stroke-opacity="0.55"/>
+      <text x="619" y="18" text-anchor="middle">Skills &amp; RSI</text>
+    </g>
+
+    <!-- Big Neon CTA Button -->
+    <g transform="translate(924,74)">
+      <rect x="-4" y="-4" width="234" height="72" rx="36" fill="url(#btnGrad)" opacity="0.45" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.28;0.78;0.28" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect width="226" height="64" rx="32" fill="url(#btnGrad)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
+      <text x="113" y="39" text-anchor="middle" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="800" letter-spacing="0.4" fill="#FFFFFF">LAUNCH OMNI  →</text>
+    </g>
+    <text x="1037" y="164" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#93C5FD">Mobile-First • Zero-Key Local + Live API</text>
+  </g>
+
+  <!-- Breathing Gemini neon outer border -->
+  <rect x="2.5" y="2.5" width="1195" height="215" rx="22" fill="none" stroke="url(#gemAura)" stroke-width="7" filter="url(#neonHalo)" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.88;0.3" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="1196" height="216" rx="22" fill="none" stroke="url(#gemAura)" stroke-width="2.8"/>
+  <rect x="2" y="2" width="1196" height="216" rx="22" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="180 2652" stroke-linecap="round" opacity="0.82">
+    <animate attributeName="stroke-dashoffset" from="2832" to="0" dur="5.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

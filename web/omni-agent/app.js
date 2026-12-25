@@ -1211,23 +1211,23 @@
     scroll.scrollTop = scroll.scrollHeight;
   }
 
-  const STUDIO_CMD_RE = /^(?:\/(?:image|img|video|vid|build|site|webpage|website|design|web|google|artifact|artifacts|install-skill|install-tool|custom-tools|rsi)\b)/i;
-
   function isStudioCommand(raw) {
-    return STUDIO_CMD_RE.test(String(raw || "").trim());
+    return !!STUDIO?.detectStudioIntent?.(raw);
   }
 
   async function runStudioCommand(rawPrompt, onStatus) {
     await corpusReady;
-    const text = String(rawPrompt || "").trim();
-    const low = text.toLowerCase();
+    const intent = STUDIO?.detectStudioIntent?.(rawPrompt);
+    if (!intent) return null;
+    const cmd = intent.cmd;
+    const argText = intent.prompt || "";
     const gemKey = getProviderKey("gemini");
     const activeObj = getActiveModelObj();
     const liveBackend = activeObj.backend !== "offline" && (activeObj.backend === "ollama" || !!getProviderKey(activeObj.backend)) ? activeObj.backend : "offline";
-    const thoughts = [`Omni Studio (${STUDIO.listArtifacts().length} saved artifacts, geminiKey=${gemKey ? "set" : "none"})`];
+    const thoughts = [`Omni Studio intent="${cmd}" (${STUDIO.listArtifacts().length} saved artifacts, geminiKey=${gemKey ? "set" : "none"})`];
 
-    // /artifacts
-    if (/^\/artifacts?\b/i.test(low)) {
+    // artifacts
+    if (cmd === "artifacts") {
       STUDIO.openArtifactsModal();
       const arts = STUDIO.listArtifacts();
       return {
@@ -1235,67 +1235,111 @@
         thoughts, plan: ["Load omni_artifacts_v1", "Open Artifacts preview modal"],
         text: arts.length
           ? `Opened your **Saved Artifacts Library** (**${arts.length}** item${arts.length === 1 ? "" : "s"}).\n\n` + arts.slice(0, 8).map((a) => `- **${a.title}** (\`${a.kind}\`, ${a.liveGenerated ? "LIVE" : "LOCAL"})`).join("\n")
-          : "Your **Artifacts Library** is empty. Try `/build a robotics landing page`, `/image photonic core`, `/video orbital launch`, or `/design neon SaaS kit`."
+          : "Your **Artifacts Library** is empty. Try asking me to build a website, create an image, video clip, or design kit."
       };
     }
 
-    // /image <prompt>
-    if (/^\/(?:image|img)\b/i.test(low)) {
-      const prompt = text.replace(/^\/(?:image|img)\s*/i, "").trim() || "Futuristic Prussian-navy photonic quantum computer core with breathing cyan neon";
-      onStatus?.(gemKey ? "Generating image via Nano Banana 2.1…" : "Rendering local concept wireframe PNG…");
-      const r = await STUDIO.generateImage(prompt, gemKey);
+    // explicit /wireframe <prompt>
+    if (cmd === "wireframe") {
+      const prompt = argText || "Photonic quantum computer core";
+      const title = STUDIO.extractTitle(prompt, "Concept Wireframe");
+      const local = STUDIO.makeOfflineBlueprintPoster(prompt, title);
       return {
-        stage: "acting", focus: r.live ? "Nano Banana 2.1 image created" : "Local wireframe PNG saved",
-        thoughts: [...thoughts, r.live ? `Model: ${r.model}` : `Fallback: ${r.fallbackReason}`],
-        plan: [r.live ? "Call Gemini Nano Banana 2.1" : "Render 1024×600 Canvas wireframe", "Save PNG to Artifacts"],
-        text: r.live
-          ? `Created image via **${r.model}** and saved to **Artifacts** (**${r.artifact.title}**).`
-          : `Created a local **1024×600 PNG concept wireframe** and saved it to **Artifacts** (**${r.artifact.title}**).\n\n*Reason live generation didn't run: ${r.fallbackReason}. Add a Gemini key in **Settings & API** to generate photorealistic images with **Nano Banana 2.1**.*`,
+        stage: "acting", focus: "Blueprint wireframe saved",
+        thoughts: [...thoughts, "Explicit /wireframe request"],
+        plan: ["Render 1024×600 blueprint wireframe", "Save PNG to Artifacts"],
+        text: `Saved procedural blueprint wireframe **${local.artifact.title}** to **Artifacts**.`,
+        widget: { type: "generated_image", artId: local.artifact.id, title: local.artifact.title }
+      };
+    }
+
+    // image
+    if (cmd === "image") {
+      const prompt = argText || "Futuristic Prussian-navy photonic quantum computer core with breathing cyan neon";
+      onStatus?.(gemKey || STUDIO.isServerGeminiReady() ? "Generating image via Nano Banana 2.1…" : "Checking Gemini image API connection…");
+      const r = await STUDIO.generateImage(prompt, gemKey);
+      if (!r.ok) {
+        return {
+          stage: "verifying", focus: r.needsKey ? "Gemini key needed for images" : "Image generation failed",
+          thoughts: [...thoughts, r.error],
+          plan: ["Check browser/server Gemini key", "Explain live requirement honestly"],
+          text: r.needsKey
+            ? `I can't generate a real image of **"${prompt}"** yet because no **Gemini API key** is connected.\n\nTap **Connect Live AI** below to add a free key from [Google AI Studio](https://aistudio.google.com/apikey) (stored only in your browser), and I'll generate real images with **Nano Banana 2.1**. *(Or type \`/wireframe ${prompt}\` if you want a procedural blueprint card.)*`
+            : `Image generation failed: \`${r.error}\``,
+          widget: r.needsKey ? { type: "connect_cta" } : null
+        };
+      }
+      return {
+        stage: "acting", focus: "Nano Banana 2.1 image created",
+        thoughts: [...thoughts, `Model: ${r.model}`],
+        plan: ["Call Gemini Nano Banana 2.1", "Save PNG to Artifacts"],
+        text: `Created image via **${r.model}** and saved to **Artifacts** (**${r.artifact.title}**).`,
         widget: { type: "generated_image", artId: r.artifact.id, title: r.artifact.title }
       };
     }
 
-    // /video <prompt>
-    if (/^\/(?:video|vid)\b/i.test(low)) {
-      const prompt = text.replace(/^\/(?:video|vid)\s*/i, "").trim() || "Spacecraft gliding past ringed Saturn toward Venus";
+    // video
+    if (cmd === "video") {
+      const prompt = argText || "Spacecraft gliding past ringed Saturn toward Venus";
       const r = await STUDIO.generateVideo(prompt, gemKey, onStatus);
+      if (!r.ok) {
+        return {
+          stage: "verifying", focus: r.needsKey ? "Gemini key needed for video" : "Video generation failed",
+          thoughts: [...thoughts, r.error],
+          plan: ["Check browser/server Gemini key", "Explain live requirement honestly"],
+          text: r.needsKey
+            ? `I can't generate a real video of **"${prompt}"** yet because no **Gemini API key** is connected.\n\nTap **Connect Live AI** below to add a key from [Google AI Studio](https://aistudio.google.com/apikey) and unlock **Gemini Omni 1.2 Flash** MP4 video + audio.`
+            : `Video generation failed: \`${r.error}\``,
+          widget: r.needsKey ? { type: "connect_cta" } : null
+        };
+      }
       return {
-        stage: "acting", focus: r.live ? "Omni 1.2 Flash MP4 created" : "Local storyboard clip saved",
-        thoughts: [...thoughts, r.live ? `Model: ${r.model}` : `Fallback: ${r.fallbackReason}`],
-        plan: [r.live ? "Call Gemini Omni 1.2 Flash" : "Render animated Canvas/WebM clip", "Save clip to Artifacts"],
-        text: r.live
-          ? `Generated video via **${r.model}** and saved to **Artifacts** (**${r.artifact.title}**).`
-          : `Rendered a **local animated storyboard clip** (${r.mime}) and saved it to **Artifacts** (**${r.artifact.title}**).\n\n*Reason live MP4 didn't run: ${r.fallbackReason}. Add a Gemini key in **Settings & API** for **Gemini Omni 1.2 Flash** video + audio.*`,
+        stage: "acting", focus: "Omni 1.2 Flash MP4 created",
+        thoughts: [...thoughts, `Model: ${r.model}`],
+        plan: ["Call Gemini Omni 1.2 Flash", "Save clip to Artifacts"],
+        text: `Generated video via **${r.model}** and saved to **Artifacts** (**${r.artifact.title}**).`,
         widget: { type: "generated_video", artId: r.artifact.id, title: r.artifact.title }
       };
     }
 
-    // /build <prompt> | /site <prompt>
-    if (/^\/(?:build|site|webpage|website)\b/i.test(low)) {
-      const prompt = text.replace(/^\/(?:build|site|webpage|website)\s*/i, "").trim() || "Sleek modern robotics lab landing page with interactive specs";
-      onStatus?.(liveBackend !== "offline" ? `Building website with ${liveBackend}…` : "Building responsive HTML5/CSS/JS site…");
+    // build / website
+    if (cmd === "build") {
+      const prompt = argText || "Sleek modern landing page";
+      const useBackend = liveBackend !== "offline" ? liveBackend : (STUDIO.isServerGeminiReady() ? "gemini" : "offline");
+      onStatus?.(useBackend !== "offline" ? `Coding custom website with ${useBackend}…` : "Checking live LLM connection…");
       const callTextLLM = async (sysAndBrief) => {
         const hist = [{ role: "user", text: sysAndBrief }];
-        const res = liveBackend === "gemini"
+        const res = useBackend === "gemini"
           ? await callLiveGemini(hist)
-          : liveBackend === "anthropic"
+          : useBackend === "anthropic"
             ? await callAnthropic(hist)
-            : await callOpenAICompat(liveBackend, hist);
+            : await callOpenAICompat(useBackend, hist);
         return res.text || "";
       };
-      const r = await STUDIO.buildWebsite(prompt, liveBackend, callTextLLM);
+      const r = await STUDIO.buildWebsite(prompt, useBackend, callTextLLM);
+      if (!r.ok) {
+        return {
+          stage: "verifying", focus: r.needsKey ? "Live AI key needed to code site" : "Website build failed",
+          thoughts: [...thoughts, r.error],
+          plan: ["Check browser/server LLM connection", "Avoid fake placeholder templates"],
+          text: r.needsKey
+            ? `I won't fake a generic template for **"${prompt}"** — coding a real custom interactive website requires a live LLM.\n\nTap **Connect Live AI** below to add a free key from **Google AI Studio (Gemini)**, **Groq**, or **OpenRouter**, then ask again and I'll build your exact website with a live preview & \`.html\` download!`
+            : `Website build failed: \`${r.error}\``,
+          widget: r.needsKey ? { type: "connect_cta" } : null
+        };
+      }
       return {
         stage: "acting", focus: `Built site: ${r.artifact.title}`,
         thoughts: [...thoughts, `Generator: ${r.modelNote}`],
-        plan: ["Design responsive layout", "Compile single-file HTML5/CSS/JS", "Save to Artifacts & mount sandboxed preview"],
-        text: `Built **${r.artifact.title}** (*${r.modelNote}*) and saved it to your **Artifacts Library**.\n\nUse **Fullscreen** or **Download .html** below to open or deploy it anywhere.`,
+        plan: ["Send brief to live LLM", "Verify HTML5 output", "Save to Artifacts & mount live preview"],
+        text: `Built **${r.artifact.title}** (*${r.modelNote}*) and saved it to your **Artifacts Library**.\n\nInteract inside the preview below, or hit **Fullscreen** / **Download .html**.`,
         widget: { type: "artifact_site", artId: r.artifact.id, title: r.artifact.title }
       };
     }
 
-    // /design <prompt>
-    if (/^\/design\b/i.test(low)) {
-      const prompt = text.replace(/^\/design\s*/i, "").trim() || "Minimal neural dashboard with neon accents";
+    // design
+    if (cmd === "design") {
+      const prompt = argText || "Minimal neural dashboard with neon accents";
       const r = STUDIO.generateDesignSystem(prompt);
       return {
         stage: "acting", focus: `Design Kit: ${r.pal.name}`,
@@ -1306,10 +1350,10 @@
       };
     }
 
-    // /web <query> | /google <query>
-    if (/^\/(?:web|google)\b/i.test(low)) {
-      const q = text.replace(/^\/(?:web|google)\s*/i, "").trim();
-      if (!q) return { stage: "reading", focus: "Google Search usage", thoughts, plan: ["Show syntax"], text: "Usage: `/web <query>` — e.g. `/web latest NIST CNSA 2.0 guidance`." };
+    // web / google search
+    if (cmd === "web") {
+      const q = argText;
+      if (!q) return { stage: "reading", focus: "Google Search usage", thoughts, plan: ["Show syntax"], text: "Usage: `/web <query>` or *\"search google for ...\"*." };
       onStatus?.(gemKey ? "Searching Google via Gemini 4 Hydrogen…" : "Searching local Drive RAG + preparing Google link…");
       const r = await STUDIO.googleSearchGround(q, gemKey);
       if (r.live) {
@@ -1323,7 +1367,7 @@
       }
       const ragR = await fnEngine.dispatchOne({ name: "search_rag", arguments: { query: q, top_k: 3 } });
       const hits = ragR.result?.hits || [];
-      const localBlock = hits.length
+      const localBlock = hits.length && hits[0].score >= 4.0
         ? "\n\n### Local Drive RAG Matches\n" + hits.map((h) => `- **${h.title}**: ${h.snippet.slice(0, 160)}`).join("\n")
         : "";
       return {
@@ -1335,10 +1379,9 @@
       };
     }
 
-    // /install-skill [catalog | name | desc | body]
-    if (/^\/install-skill\b/i.test(low)) {
-      const arg = text.replace(/^\/install-skill\s*/i, "").trim();
-      if (!arg || /^catalog$/i.test(arg)) {
+    // install-skill
+    if (cmd === "install-skill") {
+      if (!argText || /^catalog$/i.test(argText)) {
         return {
           stage: "planning", focus: "Skill Catalog",
           thoughts, plan: ["Display 1-click installable SKILL.md presets"],
@@ -1346,9 +1389,9 @@
           widget: { type: "skill_catalog" }
         };
       }
-      const parts = arg.split("|").map((x) => x.trim());
+      const parts = argText.split("|").map((x) => x.trim());
       const name = (parts[0] || "custom-skill").toLowerCase().replace(/[^a-z0-9-_]+/g, "-");
-      const description = parts[1] || arg.slice(0, 90);
+      const description = parts[1] || argText.slice(0, 90);
       const body = parts.slice(2).join(" — ") || description;
       if (!state.customSkills.some((s) => s.name === name)) {
         state.customSkills.push({ name, description, body });
@@ -1362,10 +1405,9 @@
       };
     }
 
-    // /install-tool <name> | <url|template> | <description> | <value>
-    if (/^\/install-tool\b/i.test(low)) {
-      const arg = text.replace(/^\/install-tool\s*/i, "").trim();
-      const parts = arg.split("|").map((x) => x.trim());
+    // install-tool
+    if (cmd === "install-tool") {
+      const parts = argText.split("|").map((x) => x.trim());
       if (parts.length < 4) {
         return {
           stage: "planning", focus: "Custom Tool Installer",
@@ -1390,7 +1432,7 @@
       };
     }
 
-    if (/^\/custom-tools\b/i.test(low)) {
+    if (cmd === "custom-tools") {
       const list = STUDIO.loadCustomTools();
       return {
         stage: "reading", focus: `Custom tools (${list.length})`,
@@ -1401,8 +1443,8 @@
       };
     }
 
-    // /rsi
-    if (/^\/rsi\b/i.test(low)) {
+    // rsi
+    if (cmd === "rsi") {
       const audit = STUDIO.runRsiAudit({
         toolCount: fnEngine.listSpecs().length,
         ragChunks: rag.chunks.length,
@@ -1937,7 +1979,11 @@
     const effectiveQuery = /^(more|tell me more|go on|continue|elaborate)$/i.test(t) && state.lastTopic ? state.lastTopic : text;
     const ragRes = await fnEngine.dispatchOne({ name: "search_rag", arguments: { query: effectiveQuery, top_k: 4 } });
     const hits = ragRes.result?.hits || [];
-    if (hits.length && hits[0].score >= 2.2) {
+    const STOP = new Set(["the", "and", "for", "with", "that", "this", "from", "want", "you", "build", "make", "create", "give", "show", "tell", "like", "what", "how", "can", "could", "would", "please", "about", "into", "life", "your", "have", "need"]);
+    const qTokens = effectiveQuery.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !STOP.has(w));
+    const topHay = hits[0] ? `${hits[0].title || ""} ${hits[0].snippet || ""}`.toLowerCase() : "";
+    const hasTopicHit = qTokens.length === 0 ? false : qTokens.some((tok) => topHay.includes(tok));
+    if (hits.length && hits[0].score >= 4.2 && hasTopicHit) {
       state.lastTopic = effectiveQuery;
       const body = hits.map((h, i) => `**${i + 1}. ${h.title}** (*${h.category}*)\n${h.snippet}`).join("\n\n");
       return {
@@ -1955,7 +2001,7 @@
       stage: "thinking", focus: "Open-ended chat needs Live LLM",
       thoughts: [...thoughts, "Query outside deterministic tools & low TF-IDF corpus match"],
       plan: ["Search local RAG corpus", "Check executable tools", "Offer Live AI connection"],
-      text: `I'm currently in **zero-key Local Studio** mode, so I can build **HTML5 websites (\`/build\`)**, generate **local concept PNGs (\`/image\`) & WebM clips (\`/video\`)**, craft **design kits (\`/design\`)**, save **Artifacts**, install skills, run **${fnEngine.listSpecs().length} executable tools**, and run **\`/rsi\`** audits — **but I need a live LLM key** for free-form conversation about *"${text.slice(0, 90)}"*.\n\nTap **Connect Live AI** below to unlock **Nano Banana 2.1 images**, **Omni 1.2 Flash video**, **Google Search grounding**, and full LLM chat.`,
+      text: `I'm currently in **zero-key local mode**, so I can run **${fnEngine.listSpecs().length} deterministic OPO tools**, search Drive specs, build **design kits (\`/design\`)**, save **Artifacts**, install skills, and run **\`/rsi\`** audits — **but I need a live AI key** to chat freely, code custom websites, or generate real images/video for *"${text.slice(0, 90)}"*.\n\nTap **Connect Live AI** below to unlock **Gemini chat**, **custom website coding**, **Nano Banana 2.1 images**, **Omni 1.2 Flash video**, and **Google Search grounding**.`,
       widget: { type: "connect_cta" }
     };
   }
@@ -1965,8 +2011,12 @@
     const key = getProviderKey("gemini");
     const model = getProviderModel("gemini");
     const base = getProviderBase("gemini");
-    if (!key) throw new Error("Missing Gemini API key in Settings.");
-    const url = `${base}/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`;
+    await STUDIO?.serverHealthReady;
+    const useProxy = !key && STUDIO?.isServerGeminiReady?.();
+    if (!key && !useProxy) throw new Error("Missing Gemini API key in Settings.");
+    const url = useProxy
+      ? "/api/gemini/chat"
+      : `${base}/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`;
     const contents = history.slice(-14).map((m) => ({
       role: m.role === "user" ? "user" : "model",
       parts: [{ text: m.text }]
@@ -1975,10 +2025,12 @@
     const toolLog = [];
     for (let round = 0; round < 4; round++) {
       onStatus?.(round === 0 ? `Calling ${model}` : `Tool round ${round} → ${model}`);
+      const payload = { systemInstruction: { parts: [{ text: buildSystemInstruction() }] }, contents, tools };
+      if (useProxy) payload.model = model;
       const res = await fetch(url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ systemInstruction: { parts: [{ text: buildSystemInstruction() }] }, contents, tools })
+        body: JSON.stringify(payload)
       });
       if (!res.ok) throw new Error(`Gemini API HTTP ${res.status}: ${(await res.text()).slice(0, 160)}`);
       const json = await res.json();
@@ -2118,7 +2170,9 @@
       m.role === "user" && idx === arr.length - 1 ? { ...m, text: fullPrompt } : m
     );
 
+    await STUDIO?.serverHealthReady;
     const isLiveReady = backend !== "offline" && (backend === "ollama" || !!getProviderKey(backend));
+    const effectiveBackend = isLiveReady ? backend : (STUDIO?.isServerGeminiReady?.() ? "gemini" : "offline");
     if (isStudioCommand(text)) {
       const onStatus = (s) => { focusLabel = s; assistantMsg.focus = s; setNeuroState("acting", s); renderChat(); };
       const res = await runStudioCommand(text, onStatus);
@@ -2128,9 +2182,9 @@
       targetStage = res.stage;
       focusLabel = res.focus;
       widget = res.widget || pendingWidget;
-    } else if (isLiveReady) {
-      focusLabel = `Calling ${getProviderModel(backend)}`;
-      planTitles = ["Build multi-turn history", `Invoke ${getProviderModel(backend)}`, "Execute requested tools", "Render reply"];
+    } else if (effectiveBackend !== "offline") {
+      focusLabel = `Calling ${getProviderModel(effectiveBackend)}`;
+      planTitles = ["Build multi-turn history", `Invoke ${getProviderModel(effectiveBackend)}`, "Execute requested tools", "Render reply"];
       setNeuroState("thinking", focusLabel);
       assistantMsg.focus = focusLabel;
       assistantMsg.steps = planTitles.map((title, i) => ({ title, status: i === 0 ? "done" : i === 1 ? "active" : "pending" }));
@@ -2138,18 +2192,18 @@
       renderChat();
       try {
         const onStatus = (s) => { focusLabel = s; assistantMsg.focus = s; setNeuroState("acting", s); renderChat(); };
-        const res = backend === "gemini"
+        const res = effectiveBackend === "gemini"
           ? await callLiveGemini(historyForApi, onStatus)
-          : backend === "anthropic"
+          : effectiveBackend === "anthropic"
             ? await callAnthropic(historyForApi, onStatus)
-            : await callOpenAICompat(backend, historyForApi, onStatus);
+            : await callOpenAICompat(effectiveBackend, historyForApi, onStatus);
         finalText = res.text;
-        thoughts = [`Live provider: ${backend} (${getProviderModel(backend)})`, ...res.toolLog];
+        thoughts = [`Live provider: ${effectiveBackend} (${getProviderModel(effectiveBackend)})`, ...res.toolLog];
         widget = pendingWidget;
         targetStage = "done";
       } catch (err) {
         const fb = await runLocalOmni(fullPrompt);
-        finalText = `*Live ${backend} call failed (${err.message}). Local Omni Engine reply:*\n\n` + fb.text;
+        finalText = `*Live ${effectiveBackend} call failed (${err.message}). Local Omni Engine reply:*\n\n` + fb.text;
         thoughts = [`Live error: ${err.message}`, ...fb.thoughts];
         planTitles = fb.plan;
         targetStage = fb.stage;
