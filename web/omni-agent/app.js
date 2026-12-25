@@ -655,7 +655,9 @@
   }
 
   // Living Antigravity Neural-Isomorphism Ambient Field
+  window.getOmniNeuroStage = () => currentNeuroStage;
   (function initNeuralField() {
+    if (window.OPO_COSMIC_ACTIVE) return;
     const canvas = $("#neural-field-canvas");
     if (!canvas) return;
     const ctx = canvas.getContext("2d");

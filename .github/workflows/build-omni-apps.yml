@@ -1,0 +1,103 @@
+name: Build Omni Cross-Platform Apps
+
+on:
+  push:
+    branches: [ main, feat/omni-agent-native-apps-cli ]
+    paths:
+      - "apps/omni_app/**"
+      - "omni_runtime/**"
+      - "training/**"
+      - "installers/**"
+  pull_request:
+    paths:
+      - "apps/omni_app/**"
+      - "omni_runtime/**"
+      - "training/**"
+      - "installers/**"
+
+jobs:
+  python-runtime-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sh -n installers/install.sh
+          python3 training/eval_omni_harness.py --dry-run
+          python3 -m unittest omni_runtime/tests/test_omni_runtime.py -v
+
+  build-android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - working-directory: apps/omni_app
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+          flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-android-apk
+          path: apps/omni_app/build/app/outputs/flutter-apk/app-release.apk
+
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - working-directory: apps/omni_app
+        run: |
+          flutter pub get
+          flutter build macos --release
+          cd build/macos/Build/Products/Release && zip -r omni-macos.zip omni_app.app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-macos-app
+          path: apps/omni_app/build/macos/Build/Products/Release/omni-macos.zip
+
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - working-directory: apps/omni_app
+        run: |
+          flutter pub get
+          flutter build windows --release
+          Compress-Archive -Path build\windows\x64\runner\Release\* -DestinationPath omni-windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-windows-zip
+          path: apps/omni_app/omni-windows-x64.zip
+
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - working-directory: apps/omni_app
+        run: |
+          flutter pub get
+          flutter build linux --release
+          tar -czf omni-linux-x64.tar.gz -C build/linux/x64/release/bundle .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-linux-tar
+          path: apps/omni_app/omni-linux-x64.tar.gz

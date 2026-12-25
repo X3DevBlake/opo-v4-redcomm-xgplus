@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT))
 
+from omni_runtime.antigravity_parity import get_parity_summary, plan_then_execute_spec
 from omni_runtime.computer_use import (
     ComputerUseAction,
     execute_computer_use_step,
@@ -123,6 +124,18 @@ class TestOmniRuntime(unittest.TestCase):
         finally:
             srv.shutdown()
             srv.server_close()
+
+
+    def test_antigravity_parity_matrix(self) -> None:
+        summary = get_parity_summary()
+        self.assertGreaterEqual(summary["total_capabilities"], 13)
+        ids = {c["id"] for c in summary["capabilities"]}
+        self.assertIn("agy-orchestrator", ids)
+        self.assertIn("agy-computer-use", ids)
+        self.assertIn("agy-mcp", ids)
+        plan = plan_then_execute_spec("Verify OPO-AUG-01", effort="extra")
+        self.assertEqual(plan["mode"], "orchestrator")
+        self.assertEqual(plan["planner"]["effort"], "extra")
 
 
 if __name__ == "__main__":

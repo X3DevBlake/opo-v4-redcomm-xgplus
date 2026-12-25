@@ -1253,3 +1253,138 @@ dialog.live-modal::backdrop { background: rgba(0, 0, 0, 0.72); backdrop-filter: 
 }
 .iso-cell strong { display: block; color: var(--ink); font-size: 0.78rem; }
 .iso-cell span { color: var(--ink-muted); }
+
+/* Live NASA Deep-Space Canvas + Spinning 3D Planet Venus Widget */
+.neural-field-canvas {
+  opacity: light-dark(0.42, 0.96);
+}
+
+.topbar {
+  background: light-dark(rgba(255, 255, 255, 0.72), rgba(7, 13, 28, 0.62));
+  backdrop-filter: blur(12px);
+}
+
+.composer-dock {
+  background: linear-gradient(to top, light-dark(rgba(255,255,255,0.88), rgba(4,9,20,0.82)), transparent);
+}
+
+.space-motion-btn {
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid light-dark(rgba(11, 87, 208, 0.28), rgba(56, 189, 248, 0.35));
+  background: light-dark(rgba(255, 255, 255, 0.72), rgba(11, 37, 69, 0.62));
+  color: var(--ink);
+  cursor: pointer;
+}
+.space-motion-btn:hover {
+  border-color: var(--gem-blue);
+}
+
+.venus-float-widget {
+  position: absolute;
+  top: calc(var(--topbar-h) + 12px);
+  right: 16px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px 8px 8px;
+  border-radius: 22px;
+  background: light-dark(rgba(248, 250, 253, 0.78), rgba(7, 16, 36, 0.64));
+  backdrop-filter: blur(14px);
+  border: 1px solid light-dark(rgba(11, 87, 208, 0.18), rgba(250, 204, 21, 0.28));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32), 0 0 28px rgba(251, 191, 36, 0.12);
+  max-width: 310px;
+}
+
+.venus-orb-shell {
+  width: 78px;
+  height: 78px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  cursor: grab;
+  touch-action: none;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.14) 0%, transparent 72%);
+}
+.venus-orb-shell:active { cursor: grabbing; }
+.venus-orb-shell canvas {
+  width: 78px;
+  height: 78px;
+  display: block;
+}
+
+.venus-telemetry {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  color: var(--ink-secondary);
+}
+.venus-title-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink);
+  font-size: 0.8rem;
+}
+.venus-badge {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.18);
+  color: #7DD3FC;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+.venus-facts {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: light-dark(#9A3412, #FDE68A);
+}
+.cosmic-waypoint {
+  font-size: 0.67rem;
+  color: light-dark(#0B57D0, #93C5FD);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.venus-credit {
+  font-size: 0.6rem;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 720px) {
+  .venus-float-widget {
+    top: calc(var(--topbar-h) + 8px);
+    right: 10px;
+    padding: 4px;
+    gap: 0;
+    border-radius: 50%;
+  }
+  .venus-orb-shell, .venus-orb-shell canvas {
+    width: 58px;
+    height: 58px;
+  }
+  .venus-telemetry {
+    display: none;
+  }
+  .space-motion-btn {
+    padding: 4px 8px;
+    font-size: 0.68rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-orb {
+    animation-duration: 18s;
+  }
+}
+
