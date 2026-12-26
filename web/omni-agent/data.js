@@ -2,7 +2,7 @@
 window.OMNI_DATA = {
   providers: {
     offline: { label: "Local Omni Engine (RAG + Tools)", baseUrl: "", defaultModel: "omni-local-v2", needsKey: false },
-    gemini: { label: "Gemini API (Free tier available)", baseUrl: "https://generativelanguage.googleapis.com/v1beta", defaultModel: "gemini-flash-latest", needsKey: true, keyUrl: "https://aistudio.google.com/apikey", models: ["gemini-flash-latest", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-pro-latest", "gemma-4-31b-it"] },
+    gemini: { label: "Gemini API (Free tier available)", baseUrl: "https://generativelanguage.googleapis.com/v1beta", defaultModel: "gemini-4-hydrogen", needsKey: true, keyUrl: "https://aistudio.google.com/apikey", models: ["gemini-4-hydrogen", "gemini-4-neon", "gemini-4-carbon", "gemini-4-argon", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-flash-latest", "gemma-4-31b-it", "gemma-4-26b-a4b-it"] },
     openrouter: { label: "OpenRouter (Many free & frontier models)", baseUrl: "https://openrouter.ai/api/v1", defaultModel: "google/gemini-2.5-flash-lite", needsKey: true, keyUrl: "https://openrouter.ai/keys", models: ["google/gemini-2.5-flash-lite", "deepseek/deepseek-chat-v3-0324:free", "meta-llama/llama-3.3-70b-instruct:free"] },
     groq: { label: "Groq (Ultra-fast free tier)", baseUrl: "https://api.groq.com/openai/v1", defaultModel: "llama-3.3-70b-versatile", needsKey: true, keyUrl: "https://console.groq.com/keys", models: ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"] },
     openai: { label: "OpenAI / Compatible", baseUrl: "https://api.openai.com/v1", defaultModel: "gpt-4o-mini", needsKey: true, keyUrl: "https://platform.openai.com/api-keys", models: ["gpt-4o-mini", "gpt-4.1-mini", "gpt-4.1"] },
@@ -12,32 +12,33 @@ window.OMNI_DATA = {
   },
 
   models: [
-    { id: "opo-rag-offline", label: "Omni Local Engine (RAG + 19 Tools)", short: "Local RAG+Tools", backend: "offline", effort: "high", desc: "Zero-key TF-IDF RAG, DOM/browser, math, sims, bridge & memory" },
-    { id: "gemini-live", label: "Gemini Live API (Tool Calling)", short: "Gemini Live", backend: "gemini", apiModel: "gemini-flash-latest", effort: "high", desc: "Full open chat + 19 native function calls (key in Settings)" },
+    { id: "opo-rag-offline", label: "Omni Local Engine (Tools + Sandbox)", short: "Local Tools", backend: "offline", effort: "high", desc: "Zero-key JS sandbox, Deep Research (RAG), DOM, math, sims & RSI" },
+    { id: "gemini-live", label: "Gemini 4 Hydrogen (Tools + Thinking)", short: "Gemini 4 H", backend: "gemini", apiModel: "gemini-4-hydrogen", effort: "high", desc: "Frontier reasoning, vision, search, code & Nano Banana 2.1" },
     { id: "openrouter-live", label: "OpenRouter Live (Tool Calling)", short: "OpenRouter", backend: "openrouter", effort: "high", desc: "Free or frontier models via OpenRouter API" },
     { id: "groq-live", label: "Groq Live (Fast Llama)", short: "Groq", backend: "groq", effort: "medium", desc: "Ultra-fast open-weight chat via Groq API" },
     { id: "nvidia-nim", label: "NVIDIA NIM (OpenAI-compat)", short: "NVIDIA NIM", backend: "nvidia", effort: "high", desc: "OPO omni_router preset (NVIDIA NIM key)" },
     { id: "openai-live", label: "OpenAI / Custom Endpoint", short: "OpenAI", backend: "openai", effort: "high", desc: "OpenAI or any OpenAI-compatible chat endpoint" },
-    { id: "anthropic-live", label: "Anthropic Claude (Tool Calling)", short: "Claude", backend: "anthropic", effort: "high", desc: "Parity v0.62 coding & grounded default (key in Settings)" },
+    { id: "anthropic-live", label: "Anthropic Claude (Tool Calling)", short: "Claude", backend: "anthropic", effort: "high", desc: "Coding & grounded tool-calling default (key in Settings)" },
     { id: "ollama-local", label: "Ollama Local Workstation", short: "Ollama", backend: "ollama", effort: "medium", desc: "Talk to a local model on http://localhost:11434" }
   ],
 
   gems: [
-    { id: "build", name: "Website Builder", desc: "Build responsive single-file HTML5/CSS/JS sites", prompt: "/build a sleek robotics lab landing page" },
-    { id: "image", name: "Image Studio", desc: "Nano Banana 2.1 live or local wireframe PNG", prompt: "/image photonic quantum core glowing in Prussian navy" },
-    { id: "video", name: "Video Studio", desc: "Gemini Omni 1.2 Flash MP4 or local WebM clip", prompt: "/video orbital spacecraft approaching Venus" },
+    { id: "research", name: "Deep Research", desc: "Multi-wave cited report saved as Artifact", prompt: "/research optical KV-cache and hollow-core fiber latency" },
+    { id: "sandbox", name: "Code Sandbox", desc: "Run JavaScript safely in isolated iframe", prompt: "/run const f=[0,1]; for(let i=2;i<10;i++) f.push(f[i-1]+f[i-2]); console.log('Fibonacci:', f); return f[9];" },
+    { id: "build", name: "Website Builder", desc: "Custom LLM-coded HTML5/CSS/JS site", prompt: "/build interactive prism light refraction simulator" },
+    { id: "image", name: "Image Studio", desc: "Live Nano Banana 2.1 image creation", prompt: "/image photonic quantum core glowing in Prussian navy" },
+    { id: "video", name: "Video Studio", desc: "Live Gemini Omni 1.2 Flash MP4 video", prompt: "/video orbital spacecraft approaching Venus" },
     { id: "design", name: "Design System Kit", desc: "Generate CSS tokens & SVG wireframe kit", prompt: "/design minimal neural dashboard" },
-    { id: "web", name: "Google Search", desc: "Live Gemini Search grounding or Drive search", prompt: "/web latest NIST CNSA 2.0 timeline" },
+    { id: "web", name: "Google Search", desc: "Live Gemini Search grounding + citations", prompt: "/web latest NIST CNSA 2.0 timeline" },
     { id: "rsi", name: "Memory & RSI Audit", desc: "Self-audit tools, skills, safety & rules", prompt: "/rsi" },
-    { id: "auto", name: "Autonomous Planner", desc: "Multi-step Skynet-gated /auto tool loop", prompt: "/auto inspect dom and check system status" },
     { id: "dom", name: "Browser & DOM Control", desc: "Inspect live DOM, click/type & open URLs", prompt: "/dom summary" },
     { id: "studio3d", name: "3D CAD Explorer", desc: "Render interactive 3D .glb & mating specs", prompt: "Show me OPO-HUB-08 DVT v2 in interactive 3D and summarize its mating interfaces." }
   ],
 
   starters: [
-    { icon: "spark", text: "/build a sleek robotics lab landing page" },
-    { icon: "bolt", text: "/image photonic quantum core in deep space" },
-    { icon: "cube", text: "/design minimal neon dashboard tokens" },
+    { icon: "spark", text: "/research optical KV-cache and SCION failover" },
+    { icon: "bolt", text: "/run console.log('2^16 =', 2**16); return 252/148*60;" },
+    { icon: "cube", text: "/design prism spectrum dashboard tokens" },
     { icon: "shield", text: "/rsi — audit tools, skills & safety" }
   ],
 

@@ -997,15 +997,19 @@
   }
 
   /* 5. GOOGLE SEARCH GROUNDING (Live Gemini 4 Hydrogen + offline Drive fallback) */
-  async function googleSearchGround(query, geminiKey) {
+  async function googleSearchGround(query, geminiKey, thinkingLevel) {
     await serverHealthReady;
     if (geminiKey || serverGeminiReady) {
       try {
-        const json = await geminiInteractionFetch(geminiKey, {
+        const body = {
           model: "gemini-4-hydrogen",
           input: query,
           tools: [{ type: "google_search" }]
-        });
+        };
+        if (thinkingLevel && ["low", "medium", "high", "xhigh"].includes(thinkingLevel)) {
+          body.generation_config = { thinking_level: thinkingLevel };
+        }
+        const json = await geminiInteractionFetch(geminiKey, body);
         const textBlocks = extractInteractionBlocks(json, "text");
         const answer = textBlocks.map((b) => b.text || "").join("\n").trim();
         const citations = [];
@@ -1117,6 +1121,99 @@
     previewEl.querySelector("[data-dl-art-p]")?.addEventListener("click", () => downloadArtifact(art.id));
   }
 
+  /* 7. SANDBOXED JS CODE INTERPRETER (isolated iframe, zero parent DOM/storage access!) */
+  function runJsSandbox(code, timeoutMs = 2500) {
+    return new Promise((resolve) => {
+      const token = "omni_run_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7);
+      const t0 = performance.now();
+      const iframe = document.createElement("iframe");
+      iframe.setAttribute("sandbox", "allow-scripts");
+      iframe.style.display = "none";
+      const cleanup = () => {
+        clearTimeout(timer);
+        window.removeEventListener("message", onMsg);
+        try { iframe.remove(); } catch {}
+      };
+      const timer = setTimeout(() => {
+        cleanup();
+        resolve({ ok: false, logs: [], error: `Timed out after ${timeoutMs} ms`, elapsedMs: timeoutMs });
+      }, timeoutMs);
+      const onMsg = (ev) => {
+        const d = ev.data;
+        if (!d || d.token !== token) return;
+        cleanup();
+        resolve({
+          ok: !d.error,
+          logs: Array.isArray(d.logs) ? d.logs : [],
+          result: d.result,
+          error: d.error || null,
+          elapsedMs: Math.round((performance.now() - t0) * 10) / 10
+        });
+      };
+      window.addEventListener("message", onMsg);
+      const escapedCode = JSON.stringify(String(code || ""));
+      iframe.srcdoc = `<!doctype html><script>
+const __logs = [];
+const __fmt = (v) => { try { return typeof v === "string" ? v : JSON.stringify(v); } catch { return String(v); } };
+console.log = (...a) => __logs.push(a.map(__fmt).join(" "));
+console.warn = (...a) => __logs.push("[warn] " + a.map(__fmt).join(" "));
+console.error = (...a) => __logs.push("[err] " + a.map(__fmt).join(" "));
+try {
+  const __fn = new Function(${escapedCode});
+  const __res = __fn();
+  Promise.resolve(__res).then(
+    (val) => parent.postMessage({ token: ${JSON.stringify(token)}, logs: __logs, result: val === undefined ? "undefined" : __fmt(val), error: null }, "*"),
+    (err) => parent.postMessage({ token: ${JSON.stringify(token)}, logs: __logs, error: String(err) }, "*")
+  );
+} catch (err) {
+  parent.postMessage({ token: ${JSON.stringify(token)}, logs: __logs, error: String(err) }, "*");
+}
+<\/script>`;
+      document.body.appendChild(iframe);
+    });
+  }
+
+  /* 8. ITERATIVE ARTIFACT EDITOR (modifies latest saved website/HTML artifact via live LLM) */
+  async function editLatestArtifact(instruction, activeBackend, callTextLLM) {
+    await serverHealthReady;
+    const latest = listArtifacts().find((a) => a.kind === "website" && a.content);
+    if (!latest) return { ok: false, error: "No saved website Artifact found yet. Ask me to build one first (with a live AI key)." };
+    const hasLLM = (activeBackend && activeBackend !== "offline") || serverGeminiReady;
+    if (!hasLLM || typeof callTextLLM !== "function") {
+      return { ok: false, needsKey: true, error: "No live LLM API key connected." };
+    }
+    try {
+      const prompt = `Modify this single-file HTML5 website strictly according to the user's instruction. Keep all working features unless asked to remove them, keep zero external network dependencies, and return ONLY the updated raw HTML starting with <!doctype html>.\n\nInstruction: ${instruction}\n\nCurrent HTML:\n${latest.content.slice(0, 26000)}`;
+      const reply = await callTextLLM(prompt);
+      const fenced = reply.match(/```(?:html)?\s*([\s\S]*?)```/i);
+      const candidate = (fenced ? fenced[1] : reply).trim();
+      if (/<!doctype html|<html/i.test(candidate) && candidate.length > 200) {
+        const modelNote = activeBackend && activeBackend !== "offline" ? `Live ${activeBackend} Edit` : "Live Server Gemini Edit";
+        const art = saveArtifact({
+          title: `${latest.title} (Edited)`, kind: "website", mime: "text/html",
+          filename: `${safeSlug(latest.title, "omni-site")}-v2.html`,
+          content: candidate, liveGenerated: true,
+          summary: `${modelNote} — "${instruction.slice(0, 80)}"`
+        });
+        return { ok: true, artifact: art, modelNote };
+      }
+      return { ok: false, error: "LLM did not return valid HTML5 output." };
+    } catch (err) {
+      return { ok: false, error: err.message };
+    }
+  }
+
+  /* 9. DEEP RESEARCH REPORT ARTIFACT SAVER */
+  function saveResearchReport(topic, markdown, liveUsed) {
+    const title = extractTitle(topic, "Research Brief");
+    return saveArtifact({
+      title: `Research: ${title}`, kind: "markdown", mime: "text/markdown",
+      filename: `${safeSlug(title, "research")}-report.md`,
+      content: markdown, liveGenerated: !!liveUsed,
+      summary: `${liveUsed ? "Grounded Gemini 4 + Drive" : "Drive RAG + Files + Textbooks"} research dossier`
+    });
+  }
+
   /* Natural-language + slash-command Studio intent router */
   function detectStudioIntent(raw) {
     const text = String(raw || "").trim();
@@ -1125,6 +1222,9 @@
 
     // Exact slash commands always take priority
     if (/^\/artifacts?\b/i.test(low)) return { cmd: "artifacts", prompt: "" };
+    if (/^\/run\b/i.test(low)) return { cmd: "run", prompt: text.replace(/^\/run\s*/i, "").trim() };
+    if (/^\/research\b/i.test(low)) return { cmd: "research", prompt: text.replace(/^\/research\s*/i, "").trim() };
+    if (/^\/edit\b/i.test(low)) return { cmd: "edit", prompt: text.replace(/^\/edit\s*/i, "").trim() };
     if (/^\/wireframe\b/i.test(low)) return { cmd: "wireframe", prompt: text.replace(/^\/wireframe\s*/i, "").trim() };
     if (/^\/(?:image|img)\b/i.test(low)) return { cmd: "image", prompt: text.replace(/^\/(?:image|img)\s*/i, "").trim() };
     if (/^\/(?:video|vid)\b/i.test(low)) return { cmd: "video", prompt: text.replace(/^\/(?:video|vid)\s*/i, "").trim() };
@@ -1139,6 +1239,12 @@
     // Avoid hijacking pure questions about OPO docs/history
     if (/^(?:what|when|where|who|why)\s+(?:does|is|was|are|did)\s+(?:the\s+)?(?:opo|binder|redcomm|cnsa|drive)\b/i.test(low)) return null;
 
+    // Natural-language Code Sandbox
+    const runM = text.match(/^(?:run|execute)\s+(?:this\s+)?(?:js|javascript|code)[:\s]+([\s\S]+)/i);
+    if (runM) return { cmd: "run", prompt: runM[1].trim() };
+    // Natural-language Deep Research
+    const resM = text.match(/^(?:deep\s+research|research(?:\s+in\s+depth)?)\s+(?:on\s+|about\s+)?(.+)/i);
+    if (resM) return { cmd: "research", prompt: resM[1].trim() };
     // Natural-language Artifacts
     if (/\b(?:open|show|view|list)\s+(?:my\s+|the\s+|saved\s+)?artifacts?\b/i.test(low)) return { cmd: "artifacts", prompt: "" };
     // Natural-language RSI / Self-Audit
@@ -1175,6 +1281,9 @@
     serverHealthReady,
     extractTitle,
     makeOfflineBlueprintPoster,
+    runJsSandbox,
+    editLatestArtifact,
+    saveResearchReport,
     listArtifacts,
     getArtifact,
     saveArtifact,
