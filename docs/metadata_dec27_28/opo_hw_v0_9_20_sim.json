@@ -1,0 +1,49 @@
+{
+  "version": "OPO_HW_v0.9.20",
+  "date": "2026-12-28",
+  "sectors": [
+    "SEC-00099 v01",
+    "SEC-00100 v01",
+    "SEC-00101 v01"
+  ],
+  "bom_delta": [
+    "BOM-227",
+    "BOM-228",
+    "BOM-229"
+  ],
+  "cumulative_bom_lines": 229,
+  "defect_closed": "DEF-HW-054",
+  "toolchain": {
+    "python": "3.11.2",
+    "numpy": "2.1.3",
+    "z3": "5.5.0",
+    "lean4_installed": false
+  },
+  "def_hw_054_analysis": {
+    "component": "U227 TMC2209-LA-T (Stepper R_sense RMS Current Limit)",
+    "baseline_rsense_mohm": 50.0,
+    "baseline_irms_a": 3.283,
+    "fix_rsense_mohm": 150.0,
+    "fix_irms_a": 1.352,
+    "limit_irms_a": 1.7,
+    "z3_fix": "sat",
+    "z3_base": "unsat",
+    "monte_carlo_N": 25000,
+    "monte_carlo_seed": 2026122854,
+    "mc_pass_count": 25000,
+    "mc_pass_rate_pct": 100.0,
+    "mc_max_irms_a": 1.424,
+    "mc_p99_irms_a": 1.402
+  },
+  "checks": {
+    "A1_z3_fix_sat": true,
+    "A2_z3_base_unsat": true,
+    "A3_fix_irms_le_170a": true,
+    "A4_base_irms_gt_200a": true,
+    "A5_mc_25k_pass_100pct": true,
+    "A6_tmc2209_stock_gt_25k": true,
+    "A7_sn74hc595_alt_12wk_logged": true,
+    "A8_cumulative_bom_229_verified": true
+  },
+  "checks_passed": "8/8"
+}

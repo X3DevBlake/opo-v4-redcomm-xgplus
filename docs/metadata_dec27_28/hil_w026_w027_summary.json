@@ -1,0 +1,247 @@
+{
+  "disclaimer": "Pre-EVT and pre-compliance design alignment only \u2014 not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+  "waves": [
+    {
+      "wave": "Wave_026",
+      "date": "2026-12-28T13:57:22-05:00",
+      "icd_version": "OPO-ICD-HW-HIL-v1.0.25",
+      "icd_prev_version": "OPO-ICD-HW-HIL-v1.0.24",
+      "icd_prev_sha256_prefix": "a6d0aed3e5d81119",
+      "icd_sha256": "bbcd963b7d039a4575afec60279adff5e94d82f25bd202b6b1d3002f0d726e9c",
+      "icd_sha256_prefix": "bbcd963b7d039a45",
+      "carved_block": "0x120..0x127 (8 bytes)",
+      "remaining_bytes_bank1": 216,
+      "registers": {
+        "0x120": "LM358_SENSE_OK",
+        "0x121": "TL431_REF_2V5_OK",
+        "0x122": "LVC1G14_RST_DEBOUNCE",
+        "0x123": "W25Q64_JEDEC_ID_OK",
+        "0x124": "W25Q64_QSPI_CRC32",
+        "0x125": "W026_SUPPLY_FLAG",
+        "0x126": "W026_CRC8_TAG",
+        "0x127": "ICD_SCHEMA_REV_0x19"
+      },
+      "summary": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0,
+        "exit_code": 0
+      },
+      "toolchain": {
+        "python": "3.11.2",
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "z3": "5.5.0",
+        "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+      },
+      "monte_carlo_trials": 25000,
+      "results": [
+        {
+          "test": "ICD-LOCK-W026",
+          "status": "PASS",
+          "detail": "OPO-ICD-HW-HIL-v1.0.25 512B_BANK1 SHA256_PREFIX=bbcd963b7d039a45 chained_from=a6d0aed3e5d81119 rem=216B"
+        },
+        {
+          "test": "ADV-01-TL431-VREF-TOL",
+          "status": "PASS",
+          "detail": "P99 rel err=1.79% <= 2.2% (0..70C commercial)"
+        },
+        {
+          "test": "ADV-02-LM358-HEADROOM",
+          "status": "PASS",
+          "detail": "Min VOH=3.03V >= 3.0V (onsemi LM358DR2G 51,565 stk alt)"
+        },
+        {
+          "test": "ADV-03-W25Q64-VCC-SAFE",
+          "status": "PASS",
+          "detail": "Out-of-spec rate=0.000000 over N=25000 (2.7..3.6V; 5V forbidden)"
+        },
+        {
+          "test": "ADV-04-LVC1G14-HYST",
+          "status": "PASS",
+          "detail": "P01 hysteresis=0.66V >= 0.40V (OOS DBVR -> Q100/DBVT alt)"
+        },
+        {
+          "test": "ADV-05-SUPPLY-CHAIN-ALERT",
+          "status": "PASS",
+          "detail": "OOS: SN74LVC1G14DBVR (ETA 19-Jan-2027); Constrained: W25Q64JVSSIQ (no backorders, use TR reel 137k stk)"
+        },
+        {
+          "test": "ADV-06-TEMP-GRADE-CHECK",
+          "status": "PASS",
+          "detail": "Flagged TL431CDBVR as 0..70C commercial; verify -40..85C IDBVR before industrial deployment"
+        },
+        {
+          "test": "Z3-TL431-VK-DERATE",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "Z3-W25Q64-NO-5V",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "Z3-LVC1G14-VCC",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "Z3-BANK1-REM-216",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "GT-W026-01-FLASH-JEDEC",
+          "status": "PASS",
+          "detail": "W25Q64JVSSIQ JEDEC ID=0xEF4017 read @ 133MHz QSPI CRC-32 OK"
+        },
+        {
+          "test": "GT-W026-02-VREF-DEBOUNCE",
+          "status": "PASS",
+          "detail": "TL431 VREF 2.495V +/-2.2%; LVC1G14 reset bounce rejected <1ms"
+        },
+        {
+          "test": "GT-W026-03-ICD-BANK1-LOCK",
+          "status": "PASS",
+          "detail": "OPO-ICD-HW-HIL-v1.0.25 (bbcd963b7d039a45) carved 0x120..0x127, 216B free"
+        },
+        {
+          "test": "LEAN-4.37.1-PROOFS",
+          "status": "PASS",
+          "detail": "exit=0, sorry=False, axiom=False, output=clean"
+        }
+      ],
+      "honest_gaps": [
+        "Physical HIL QSPI 133MHz eye diagram on W25Q64JVSSIQ pending EVT PCB.",
+        "TL431 temperature drift sweep -40..85C pending industrial IDBVR swap & thermal chamber.",
+        "SN74LVC1G14 button bounce waveform capture pending switch matrix assembly."
+      ],
+      "disclaimers": [
+        "Pre-compliance & safety prep ONLY (NOT official FCC/CE/UL/IEC certification).",
+        "CNSA 2.0 / ML-KEM-1024 design alignment ONLY (NOT FIPS 140-3, CMVP, or NIAP certification)."
+      ]
+    },
+    {
+      "wave": "Wave_027",
+      "date": "2026-12-28T15:33:47-05:00",
+      "icd_version": "OPO-ICD-HW-HIL-v1.0.26",
+      "icd_prev_version": "OPO-ICD-HW-HIL-v1.0.25",
+      "icd_prev_sha256_prefix": "bbcd963b7d039a45",
+      "icd_sha256": "75970a332072678a4f162c3ebaac632a3c48bc30f9e09ef3ca2410605078af7b",
+      "icd_sha256_prefix": "75970a332072678a",
+      "carved_block": "0x128..0x12F (8 bytes)",
+      "remaining_bytes_bank1": 208,
+      "registers": {
+        "0x128": "TPS3823_WDT_OK",
+        "0x129": "TPS3823_RST_N",
+        "0x12A": "AO3400A_LOAD_EN",
+        "0x12B": "LVC1G08_INTERLOCK",
+        "0x12C": "MBRS340_OR_OK",
+        "0x12D": "W027_LOW_STK_FLAG",
+        "0x12E": "W027_CRC8_TAG",
+        "0x12F": "ICD_SCHEMA_REV_0x1A"
+      },
+      "summary": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0,
+        "exit_code": 0
+      },
+      "toolchain": {
+        "python": "3.11.2",
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "z3": "5.5.0",
+        "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+      },
+      "monte_carlo_trials": 25000,
+      "results": [
+        {
+          "test": "ICD-LOCK-W027",
+          "status": "PASS",
+          "detail": "OPO-ICD-HW-HIL-v1.0.26 512B_BANK1 SHA256_PREFIX=75970a332072678a chained_from=bbcd963b7d039a45 rem=208B"
+        },
+        {
+          "test": "ADV-01-TPS3823-THRESHOLD",
+          "status": "PASS",
+          "detail": "P01..P99 VIT=2.876..2.985V (EOL G4 blocked)"
+        },
+        {
+          "test": "ADV-02-AO3400A-THERMAL",
+          "status": "PASS",
+          "detail": "P99 Tj=97.53C <= 125.0C (low AOS stk 767 -> UMW 11,725 stk)"
+        },
+        {
+          "test": "ADV-03-LVC1G08-INTERLOCK",
+          "status": "PASS",
+          "detail": "100.0% in-spec supply window (166,501 TI + 20,009 UMW stk)"
+        },
+        {
+          "test": "ADV-04-MBRS340-THERMAL",
+          "status": "PASS",
+          "detail": "P99 Tj=93.56C <= 125.0C (181,956 stk)"
+        },
+        {
+          "test": "ADV-05-SUPPLY-CHAIN-ALERT",
+          "status": "PASS",
+          "detail": "Obsolete: TPS3823-33DBVRG4 (EOL 16-Jun-2023); OOS: TPS3823A-33DBVR (ETA 04-Jan-2027); Low Stock: AO3400A AOS (767 pcs)"
+        },
+        {
+          "test": "ADV-06-WDT-FAULT-INJECT",
+          "status": "PASS",
+          "detail": "Simulated MCU lockup triggers TPS3823 WDT RESET_N pulse (200ms typ) forcing deterministic reboot"
+        },
+        {
+          "test": "Z3-AO3400A-VDS",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "Z3-MBRS340-VR",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "Z3-TPS3823-VIT",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "Z3-BANK1-REM-208",
+          "status": "PASS",
+          "detail": "Z3 result=unsat"
+        },
+        {
+          "test": "GT-W027-01-WDT-RESET",
+          "status": "PASS",
+          "detail": "TPS3823 asserts RESET_N <2.93V & after 1.6s missed WDI kick"
+        },
+        {
+          "test": "GT-W027-02-INTERLOCK-GATE",
+          "status": "PASS",
+          "detail": "SN74LVC1G08 blocks AO3400A gate unless PWR_OK && ARM_EN high"
+        },
+        {
+          "test": "GT-W027-03-ICD-BANK1-LOCK",
+          "status": "PASS",
+          "detail": "OPO-ICD-HW-HIL-v1.0.26 (75970a332072678a) carved 0x128..0x12F, 208B free"
+        },
+        {
+          "test": "LEAN-4.37.1-PROOFS",
+          "status": "PASS",
+          "detail": "exit=0, sorry=False, axiom=False, output=clean"
+        }
+      ],
+      "honest_gaps": [
+        "Physical HIL watchdog timeout & brownout ramp scope capture pending EVT PCB.",
+        "AO3400A load-switch thermal camera test at 3.0A continuous pending board spin.",
+        "MBRS340T3G reverse-recovery surge waveform pending test jig."
+      ],
+      "disclaimers": [
+        "Pre-compliance & safety prep ONLY (NOT official FCC/CE/UL/IEC certification).",
+        "CNSA 2.0 / ML-KEM-1024 design alignment ONLY (NOT FIPS 140-3, CMVP, or NIAP certification)."
+      ]
+    }
+  ]
+}

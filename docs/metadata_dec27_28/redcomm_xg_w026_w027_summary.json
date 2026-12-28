@@ -1,0 +1,867 @@
+{
+  "disclaimer": "CNSA 2.0 / ML-KEM-1024 design alignment only \u2014 NOT FIPS 140-3, CMVP, or NIAP certification.",
+  "waves": [
+    {
+      "wave": 26,
+      "name": "Wave_026_RFC9001_KeyUpdate_8021Qbu_Preemption_ICD_v1_25",
+      "seed": 2026122826,
+      "elapsed_s": 1.329,
+      "disclaimer": "CNSA 2.0 / ML-KEM-1024 is design alignment only \u2014 NOT FIPS 140-3, CMVP, or NIAP certification.",
+      "toolchain": {
+        "python": "3.11.2",
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "z3": "5.5.0",
+        "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+      },
+      "monte_carlo": {
+        "n_screened": 500000,
+        "total_passed": 499899,
+        "total_failed": 101,
+        "overall_pass_rate": 0.999798,
+        "suites": {
+          "rfc9001_key_update": {
+            "n": 160000,
+            "passed": 159985,
+            "failed": 15,
+            "pass_rate": 0.99990625,
+            "p99_retain_to_pto_ratio": 4.484685095226071,
+            "max_pkt_count": 7969154
+          },
+          "ieee8021qbu_preemption": {
+            "n": 120000,
+            "passed": 120000,
+            "failed": 0,
+            "pass_rate": 1.0,
+            "p99_interference_ns": 936.0,
+            "p99_e2e_ns": 12114.873244960943
+          },
+          "rf_mlo_jamming": {
+            "n": 70000,
+            "passed": 69922,
+            "failed": 78,
+            "pass_rate": 0.9988857142857143,
+            "p01_best_sinr_db": 6.127903367198208
+          },
+          "byzantine_forgery_3f1": {
+            "n": 50000,
+            "passed": 49992,
+            "failed": 8,
+            "pass_rate": 0.99984
+          },
+          "thermal_2node": {
+            "n": 50000,
+            "passed": 50000,
+            "failed": 0,
+            "pass_rate": 1.0,
+            "p99_tj_c": 91.66630816784156,
+            "max_tj_c": 98.1659528675185
+          },
+          "brownout_tps3808": {
+            "n": 50000,
+            "passed": 50000,
+            "failed": 0,
+            "pass_rate": 1.0,
+            "p99_recovery_us": 24150.44713878478
+          }
+        }
+      },
+      "z3": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "Z3-01_rfc9001_aead_limit_safe",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-02_rfc9001_key_retention_3pto",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-03_qbu_preempt_min_124B",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-04_qbu_123B_10G_interference_ns",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-05_qbu_e2e_express_budget",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-06_key_update_reg_monotonic",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-07_byzantine_3f1_quorum",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-08_thermal_105C_ceiling",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-09_brownout_tps3808_sla",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-10_hal_stride_0x0078",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          }
+        ]
+      },
+      "lean": {
+        "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+        "exit_code": 0,
+        "forbidden_counts": {
+          "sorry": 0,
+          "axiom": 0,
+          "admit": 0
+        },
+        "stdout": "",
+        "stderr": "",
+        "passed": true
+      },
+      "sil": {
+        "total": 16,
+        "passed": 16,
+        "failed": 0,
+        "vectors": [
+          {
+            "id": "SIL-01",
+            "desc": "RFC 9001 AEAD_AES_128_GCM limit <= 2^23",
+            "passed": true
+          },
+          {
+            "id": "SIL-02",
+            "desc": "RFC 9001 Key Update pass rate >= 99.9%",
+            "passed": true
+          },
+          {
+            "id": "SIL-03",
+            "desc": "RFC 9001 key retention >= 3*PTO",
+            "passed": true
+          },
+          {
+            "id": "SIL-04",
+            "desc": "802.1Qbu 123B interference p99 bounded",
+            "passed": true
+          },
+          {
+            "id": "SIL-05",
+            "desc": "802.1Qbu express latency pass rate == 100%",
+            "passed": true
+          },
+          {
+            "id": "SIL-06",
+            "desc": "RF MLO jamming best-path SINR >= 3 dB (p01)",
+            "passed": true
+          },
+          {
+            "id": "SIL-07",
+            "desc": "Byzantine 3f+1 quorum pass rate >= 99.9%",
+            "passed": true
+          },
+          {
+            "id": "SIL-08",
+            "desc": "Thermal 2-node max Tj <= 105 C",
+            "passed": true
+          },
+          {
+            "id": "SIL-09",
+            "desc": "Brownout TPS3808 recovery <= 30 ms",
+            "passed": true
+          },
+          {
+            "id": "SIL-10",
+            "desc": "Z3 SMT 10/10 UNSAT proofs",
+            "passed": true
+          },
+          {
+            "id": "SIL-11",
+            "desc": "Lean 4.37.1 compile 0 errors/warnings",
+            "passed": true
+          },
+          {
+            "id": "SIL-12",
+            "desc": "Lean 0 sorry / 0 axiom / 0 admit",
+            "passed": true
+          },
+          {
+            "id": "SIL-13",
+            "desc": "ICD header block SHA-256 immutable",
+            "passed": true
+          },
+          {
+            "id": "SIL-14",
+            "desc": "HAL register count == 31 (0x0000..0x0078)",
+            "passed": true
+          },
+          {
+            "id": "SIL-15",
+            "desc": "IPC ring 4096 x 128 B = 524288 B",
+            "passed": true
+          },
+          {
+            "id": "SIL-16",
+            "desc": "Total screened candidates == 500000",
+            "passed": true
+          }
+        ]
+      },
+      "icd": {
+        "icd_version": "RCXG-ICD-v1.25.0",
+        "parent_icd_version": "RCXG-ICD-v1.24.0",
+        "parent_icd_sha256": "5f195207ebd56b0d8b2f9635f8ff556edecc29e1e28dab3da7e4611cea00358d",
+        "header_block_sha256": "5f40172ae8d1feaf4741f1a10c75008aaeafa64e3851f57be5999fe4fabee3ef",
+        "ipc_ring": {
+          "entries": 4096,
+          "entry_bytes": 128,
+          "total_bytes": 524288
+        },
+        "hil_pins": "J1_1..J1_9 (unchanged)",
+        "hal_register_count": 31,
+        "hal_registers": [
+          {
+            "offset": "0x0000",
+            "name": "CTRL_REG",
+            "access": "RW",
+            "desc": "Global control register"
+          },
+          {
+            "offset": "0x0004",
+            "name": "STATUS_REG",
+            "access": "RO",
+            "desc": "Global status & link mask"
+          },
+          {
+            "offset": "0x0008",
+            "name": "ACTIVE_PATH_MASK_REG",
+            "access": "RW",
+            "desc": "Active SCION multipath bitmask"
+          },
+          {
+            "offset": "0x000C",
+            "name": "FAILOVER_COUNT_REG",
+            "access": "RO",
+            "desc": "Cumulative path failover count"
+          },
+          {
+            "offset": "0x0010",
+            "name": "SINR_MIN_THRESH_REG",
+            "access": "RW",
+            "desc": "Minimum SINR threshold (0.1 dB)"
+          },
+          {
+            "offset": "0x0014",
+            "name": "THERMAL_LIMIT_MC_REG",
+            "access": "RW",
+            "desc": "Junction thermal limit (mC)"
+          },
+          {
+            "offset": "0x0018",
+            "name": "BROWNOUT_STATUS_REG",
+            "access": "RO",
+            "desc": "TPS3808 brownout supervisor status"
+          },
+          {
+            "offset": "0x001C",
+            "name": "PTO_BACKOFF_COUNT_REG",
+            "access": "RO",
+            "desc": "QUIC PTO backoff trigger count"
+          },
+          {
+            "offset": "0x0020",
+            "name": "DAPS_SWITCH_LAT_US_REG",
+            "access": "RO",
+            "desc": "3GPP DAPS handover latency (us)"
+          },
+          {
+            "offset": "0x0024",
+            "name": "MLDSA_VERIFY_FAIL_REG",
+            "access": "RO",
+            "desc": "ML-DSA-87 signature verify failures"
+          },
+          {
+            "offset": "0x0028",
+            "name": "FEC_RECOVERED_PKTS_REG",
+            "access": "RO",
+            "desc": "RS/RLNC FEC recovered packet count"
+          },
+          {
+            "offset": "0x002C",
+            "name": "GE_BURST_DROP_REG",
+            "access": "RO",
+            "desc": "Gilbert-Elliott burst loss drop count"
+          },
+          {
+            "offset": "0x0030",
+            "name": "RS74_DECODE_OK_REG",
+            "access": "RO",
+            "desc": "RS(7,4) successful decodes"
+          },
+          {
+            "offset": "0x0034",
+            "name": "ADAPT_FEC_MODE_REG",
+            "access": "RW",
+            "desc": "Adaptive FEC redundancy mode"
+          },
+          {
+            "offset": "0x0038",
+            "name": "PPN_PATH_ABANDON_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9369/MP-QUIC abandoned paths"
+          },
+          {
+            "offset": "0x003C",
+            "name": "SPURIOUS_LOSS_COUNT_REG",
+            "access": "RO",
+            "desc": "Spurious loss detections"
+          },
+          {
+            "offset": "0x0040",
+            "name": "EHT_PUNCT_BITMAP_REG",
+            "access": "RW",
+            "desc": "802.11be EHT preamble puncturing bitmap"
+          },
+          {
+            "offset": "0x0044",
+            "name": "EPIC_HVF_DROP_COUNT_REG",
+            "access": "RO",
+            "desc": "SCION EPIC HVF verification drops"
+          },
+          {
+            "offset": "0x0048",
+            "name": "NR_HARQ_RETX_COUNT_REG",
+            "access": "RO",
+            "desc": "5G NR HARQ retransmission count"
+          },
+          {
+            "offset": "0x004C",
+            "name": "AEAD_AUTH_FAIL_COUNT_REG",
+            "access": "RO",
+            "desc": "AEAD authentication failures"
+          },
+          {
+            "offset": "0x0050",
+            "name": "SCMP_REVOC_DROP_COUNT_REG",
+            "access": "RO",
+            "desc": "SCION SCMP revocation drops"
+          },
+          {
+            "offset": "0x0054",
+            "name": "BROWNOUT_RECONCILE_US_REG",
+            "access": "RO",
+            "desc": "Post-brownout state reconcile (us)"
+          },
+          {
+            "offset": "0x0058",
+            "name": "ACK_FREQ_THRESH_REG",
+            "access": "RW",
+            "desc": "QUIC ACK Frequency threshold"
+          },
+          {
+            "offset": "0x005C",
+            "name": "DPLPMTUD_PMTU_BYTES_REG",
+            "access": "RO",
+            "desc": "DPLPMTUD discovered PMTU (bytes)"
+          },
+          {
+            "offset": "0x0060",
+            "name": "TWT_WAKE_INTERVAL_US_REG",
+            "access": "RW",
+            "desc": "802.11ax TWT wake interval (us)"
+          },
+          {
+            "offset": "0x0064",
+            "name": "DGRAM_DROP_MAXSZ_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9221 DATAGRAM oversized drops"
+          },
+          {
+            "offset": "0x0068",
+            "name": "CDRX_SLEEP_MISS_COUNT_REG",
+            "access": "RO",
+            "desc": "TS 38.321 cDRX sleep miss count"
+          },
+          {
+            "offset": "0x006C",
+            "name": "OBSS_PD_SR_OPP_COUNT_REG",
+            "access": "RO",
+            "desc": "802.11ax OBSS/PD spatial reuse opps"
+          },
+          {
+            "offset": "0x0070",
+            "name": "RLC_STATUS_PROHIBIT_COUNT_REG",
+            "access": "RO",
+            "desc": "TS 38.322 RLC status prohibit hits"
+          },
+          {
+            "offset": "0x0074",
+            "name": "ATS_RESIDENCE_DROP_COUNT_REG",
+            "access": "RO",
+            "desc": "IEEE 802.1Qcr ATS residence drops"
+          },
+          {
+            "offset": "0x0078",
+            "name": "KEY_UPDATE_ROT_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9001 1-RTT Key Phase rotation count"
+          }
+        ],
+        "icd_sha256": "79b96fc62e76fe33de319d3ef16518ddb501e5c4ddbcb87b25107f49aebbbae7"
+      },
+      "honest_gaps": [
+        "GV-HIL-01..04 verified at schema/spec level only; physical bench ADC/GPIO injection pending EVT hardware.",
+        "Android/Cortex-A78 power-rail energy (mJ) measurements for ML-KEM-1024/ML-DSA-87 remain pending live device instrumentation."
+      ]
+    },
+    {
+      "wave": 27,
+      "name": "Wave_027_RFC9000_Migration_8021Qbv_TAS_ICD_v1_26",
+      "seed": 2026122827,
+      "elapsed_s": 1.251,
+      "disclaimer": "CNSA 2.0 / ML-KEM-1024 is design alignment only \u2014 NOT FIPS 140-3, CMVP, or NIAP certification.",
+      "toolchain": {
+        "python": "3.11.2",
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "z3": "5.5.0",
+        "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+      },
+      "monte_carlo": {
+        "n_screened": 500000,
+        "total_passed": 499871,
+        "total_failed": 129,
+        "overall_pass_rate": 0.999742,
+        "suites": {
+          "rfc9000_migration": {
+            "n": 160000,
+            "passed": 159979,
+            "failed": 21,
+            "pass_rate": 0.99986875,
+            "max_amp_ratio": 2.999791579824927,
+            "p99_migrate_rtt_ms": 118.80276932171424
+          },
+          "ieee8021qbv_tas": {
+            "n": 120000,
+            "passed": 120000,
+            "failed": 0,
+            "pass_rate": 1.0,
+            "p99_guard_band_ns": 123360.0,
+            "p99_tx_time_ns": 112240.0
+          },
+          "rf_mlo_jamming": {
+            "n": 70000,
+            "passed": 69898,
+            "failed": 102,
+            "pass_rate": 0.9985428571428572,
+            "p01_best_sinr_db": 6.0671767170828295
+          },
+          "byzantine_forgery_3f1": {
+            "n": 50000,
+            "passed": 49994,
+            "failed": 6,
+            "pass_rate": 0.99988
+          },
+          "thermal_2node": {
+            "n": 50000,
+            "passed": 50000,
+            "failed": 0,
+            "pass_rate": 1.0,
+            "p99_tj_c": 91.85576978531924,
+            "max_tj_c": 98.40779877936055
+          },
+          "brownout_tps3808": {
+            "n": 50000,
+            "passed": 50000,
+            "failed": 0,
+            "pass_rate": 1.0,
+            "p99_recovery_us": 24176.245388356478
+          }
+        }
+      },
+      "z3": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "Z3-01_rfc9000_anti_amp_3x",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-02_rfc9000_path_token_8B",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-03_rfc9000_dcid_le_20",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-04_qbv_gcl_cycle_safe",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-05_qbv_1542B_guard_10G",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-06_qbv_gptp_offset_safe",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-07_path_val_reg_monotonic",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-08_byzantine_3f1_quorum",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-09_thermal_105C_ceiling",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          },
+          {
+            "name": "Z3-10_hal_stride_0x007C",
+            "status": "UNSAT_PROVED",
+            "passed": true
+          }
+        ]
+      },
+      "lean": {
+        "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+        "exit_code": 0,
+        "forbidden_counts": {
+          "sorry": 0,
+          "axiom": 0,
+          "admit": 0
+        },
+        "stdout": "",
+        "stderr": "",
+        "passed": true
+      },
+      "sil": {
+        "total": 16,
+        "passed": 16,
+        "failed": 0,
+        "vectors": [
+          {
+            "id": "SIL-01",
+            "desc": "RFC 9000 anti-amplification ratio <= 3.0x",
+            "passed": true
+          },
+          {
+            "id": "SIL-02",
+            "desc": "RFC 9000 migration pass rate >= 99.9%",
+            "passed": true
+          },
+          {
+            "id": "SIL-03",
+            "desc": "RFC 9000 p99 migration RTT <= 150 ms",
+            "passed": true
+          },
+          {
+            "id": "SIL-04",
+            "desc": "802.1Qbv TAS guard-band pass rate == 100%",
+            "passed": true
+          },
+          {
+            "id": "SIL-05",
+            "desc": "802.1Qbv 1542B wire frame <= guard band",
+            "passed": true
+          },
+          {
+            "id": "SIL-06",
+            "desc": "RF MLO jamming best-path SINR >= 3 dB (p01)",
+            "passed": true
+          },
+          {
+            "id": "SIL-07",
+            "desc": "Byzantine 3f+1 quorum pass rate >= 99.9%",
+            "passed": true
+          },
+          {
+            "id": "SIL-08",
+            "desc": "Thermal 2-node max Tj <= 105 C",
+            "passed": true
+          },
+          {
+            "id": "SIL-09",
+            "desc": "Brownout TPS3808 recovery <= 30 ms",
+            "passed": true
+          },
+          {
+            "id": "SIL-10",
+            "desc": "Z3 SMT 10/10 UNSAT proofs",
+            "passed": true
+          },
+          {
+            "id": "SIL-11",
+            "desc": "Lean 4.37.1 compile 0 errors/warnings",
+            "passed": true
+          },
+          {
+            "id": "SIL-12",
+            "desc": "Lean 0 sorry / 0 axiom / 0 admit",
+            "passed": true
+          },
+          {
+            "id": "SIL-13",
+            "desc": "ICD header block SHA-256 immutable",
+            "passed": true
+          },
+          {
+            "id": "SIL-14",
+            "desc": "HAL register count == 32 (0x0000..0x007C)",
+            "passed": true
+          },
+          {
+            "id": "SIL-15",
+            "desc": "IPC ring 4096 x 128 B = 524288 B",
+            "passed": true
+          },
+          {
+            "id": "SIL-16",
+            "desc": "Total screened candidates == 500000",
+            "passed": true
+          }
+        ]
+      },
+      "icd": {
+        "icd_version": "RCXG-ICD-v1.26.0",
+        "parent_icd_version": "RCXG-ICD-v1.25.0",
+        "parent_icd_sha256": "79b96fc62e76fe33de319d3ef16518ddb501e5c4ddbcb87b25107f49aebbbae7",
+        "header_block_sha256": "5f40172ae8d1feaf4741f1a10c75008aaeafa64e3851f57be5999fe4fabee3ef",
+        "ipc_ring": {
+          "entries": 4096,
+          "entry_bytes": 128,
+          "total_bytes": 524288
+        },
+        "hil_pins": "J1_1..J1_9 (unchanged)",
+        "hal_register_count": 32,
+        "hal_registers": [
+          {
+            "offset": "0x0000",
+            "name": "CTRL_REG",
+            "access": "RW",
+            "desc": "Global control register"
+          },
+          {
+            "offset": "0x0004",
+            "name": "STATUS_REG",
+            "access": "RO",
+            "desc": "Global status & link mask"
+          },
+          {
+            "offset": "0x0008",
+            "name": "ACTIVE_PATH_MASK_REG",
+            "access": "RW",
+            "desc": "Active SCION multipath bitmask"
+          },
+          {
+            "offset": "0x000C",
+            "name": "FAILOVER_COUNT_REG",
+            "access": "RO",
+            "desc": "Cumulative path failover count"
+          },
+          {
+            "offset": "0x0010",
+            "name": "SINR_MIN_THRESH_REG",
+            "access": "RW",
+            "desc": "Minimum SINR threshold (0.1 dB)"
+          },
+          {
+            "offset": "0x0014",
+            "name": "THERMAL_LIMIT_MC_REG",
+            "access": "RW",
+            "desc": "Junction thermal limit (mC)"
+          },
+          {
+            "offset": "0x0018",
+            "name": "BROWNOUT_STATUS_REG",
+            "access": "RO",
+            "desc": "TPS3808 brownout supervisor status"
+          },
+          {
+            "offset": "0x001C",
+            "name": "PTO_BACKOFF_COUNT_REG",
+            "access": "RO",
+            "desc": "QUIC PTO backoff trigger count"
+          },
+          {
+            "offset": "0x0020",
+            "name": "DAPS_SWITCH_LAT_US_REG",
+            "access": "RO",
+            "desc": "3GPP DAPS handover latency (us)"
+          },
+          {
+            "offset": "0x0024",
+            "name": "MLDSA_VERIFY_FAIL_REG",
+            "access": "RO",
+            "desc": "ML-DSA-87 signature verify failures"
+          },
+          {
+            "offset": "0x0028",
+            "name": "FEC_RECOVERED_PKTS_REG",
+            "access": "RO",
+            "desc": "RS/RLNC FEC recovered packet count"
+          },
+          {
+            "offset": "0x002C",
+            "name": "GE_BURST_DROP_REG",
+            "access": "RO",
+            "desc": "Gilbert-Elliott burst loss drop count"
+          },
+          {
+            "offset": "0x0030",
+            "name": "RS74_DECODE_OK_REG",
+            "access": "RO",
+            "desc": "RS(7,4) successful decodes"
+          },
+          {
+            "offset": "0x0034",
+            "name": "ADAPT_FEC_MODE_REG",
+            "access": "RW",
+            "desc": "Adaptive FEC redundancy mode"
+          },
+          {
+            "offset": "0x0038",
+            "name": "PPN_PATH_ABANDON_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9369/MP-QUIC abandoned paths"
+          },
+          {
+            "offset": "0x003C",
+            "name": "SPURIOUS_LOSS_COUNT_REG",
+            "access": "RO",
+            "desc": "Spurious loss detections"
+          },
+          {
+            "offset": "0x0040",
+            "name": "EHT_PUNCT_BITMAP_REG",
+            "access": "RW",
+            "desc": "802.11be EHT preamble puncturing bitmap"
+          },
+          {
+            "offset": "0x0044",
+            "name": "EPIC_HVF_DROP_COUNT_REG",
+            "access": "RO",
+            "desc": "SCION EPIC HVF verification drops"
+          },
+          {
+            "offset": "0x0048",
+            "name": "NR_HARQ_RETX_COUNT_REG",
+            "access": "RO",
+            "desc": "5G NR HARQ retransmission count"
+          },
+          {
+            "offset": "0x004C",
+            "name": "AEAD_AUTH_FAIL_COUNT_REG",
+            "access": "RO",
+            "desc": "AEAD authentication failures"
+          },
+          {
+            "offset": "0x0050",
+            "name": "SCMP_REVOC_DROP_COUNT_REG",
+            "access": "RO",
+            "desc": "SCION SCMP revocation drops"
+          },
+          {
+            "offset": "0x0054",
+            "name": "BROWNOUT_RECONCILE_US_REG",
+            "access": "RO",
+            "desc": "Post-brownout state reconcile (us)"
+          },
+          {
+            "offset": "0x0058",
+            "name": "ACK_FREQ_THRESH_REG",
+            "access": "RW",
+            "desc": "QUIC ACK Frequency threshold"
+          },
+          {
+            "offset": "0x005C",
+            "name": "DPLPMTUD_PMTU_BYTES_REG",
+            "access": "RO",
+            "desc": "DPLPMTUD discovered PMTU (bytes)"
+          },
+          {
+            "offset": "0x0060",
+            "name": "TWT_WAKE_INTERVAL_US_REG",
+            "access": "RW",
+            "desc": "802.11ax TWT wake interval (us)"
+          },
+          {
+            "offset": "0x0064",
+            "name": "DGRAM_DROP_MAXSZ_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9221 DATAGRAM oversized drops"
+          },
+          {
+            "offset": "0x0068",
+            "name": "CDRX_SLEEP_MISS_COUNT_REG",
+            "access": "RO",
+            "desc": "TS 38.321 cDRX sleep miss count"
+          },
+          {
+            "offset": "0x006C",
+            "name": "OBSS_PD_SR_OPP_COUNT_REG",
+            "access": "RO",
+            "desc": "802.11ax OBSS/PD spatial reuse opps"
+          },
+          {
+            "offset": "0x0070",
+            "name": "RLC_STATUS_PROHIBIT_COUNT_REG",
+            "access": "RO",
+            "desc": "TS 38.322 RLC status prohibit hits"
+          },
+          {
+            "offset": "0x0074",
+            "name": "ATS_RESIDENCE_DROP_COUNT_REG",
+            "access": "RO",
+            "desc": "IEEE 802.1Qcr ATS residence drops"
+          },
+          {
+            "offset": "0x0078",
+            "name": "KEY_UPDATE_ROT_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9001 1-RTT Key Phase rotation count"
+          },
+          {
+            "offset": "0x007C",
+            "name": "PATH_VAL_FAIL_COUNT_REG",
+            "access": "RO",
+            "desc": "RFC 9000 PATH_CHALLENGE/RESPONSE failures"
+          }
+        ],
+        "icd_sha256": "8fb91197b12c622610ee72730436796d62805269b376ca41fe6153bf1793620b"
+      },
+      "honest_gaps": [
+        "GV-HIL-01..04 verified at schema/spec level only; physical bench ADC/GPIO injection pending EVT hardware.",
+        "Android/Cortex-A78 power-rail energy (mJ) measurements for ML-KEM-1024/ML-DSA-87 remain pending live device instrumentation."
+      ]
+    }
+  ]
+}

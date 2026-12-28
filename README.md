@@ -40,7 +40,7 @@
 
 <img src="assets/svg/sub_summary.svg" alt="Executive Summary" width="100%" />
 
-**OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and interactive engineering showcase created by **Blake Prather (`@X3DevBlake`)**. Rather than scattering designs across closed slides, this repository unifies **14,969 indexed research assets** across four master Google Drive roots into a single explorable hub:
+**OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and interactive engineering showcase created by **Blake Prather**, Founder & Global Executive Officer, OPO RedComm XG+ (`@X3DevBlake`) · ORCID: [`https://orcid.org/0009-0006-3507-3172`](https://orcid.org/0009-0006-3507-3172) · Zenodo: [`https://doi.org/10.5281/zenodo.25337300`](https://doi.org/10.5281/zenodo.25337300). Rather than scattering designs across closed slides, this repository unifies **14,969 indexed research assets** across four master Google Drive roots into a single explorable hub:
 
 - **Industrial CAD & Blueprints (`New opo cad`):** `103` product folders (`2,427` files), including **`1,352` Prussian-navy (`#0B2545`) engineering blueprints and exploded assembly plates** across bionic hands, robotics, cinema cameras, tri-fold field slates, dual-OLED workstations, AR/VR optics, marine vessels, drones, and EV aero concepts.
 - **3D Digital Twins & 1080p Showcases:** `29` interactive `.glb` models bundled locally with `model-viewer.min.js`, plus **`40` bundled 1080p product showcase MP4 reels** (`96` total on Drive) and **22 Omni Campus architectural sheets**.
@@ -198,7 +198,14 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/sub_disclaimers.svg" alt="Pre-EVT / Pre-Compliance Disclaimers" width="100%" />
 
-> **Important:** All OPO v4.0, RedComm XG+, CNSA 2.0 (`ML-KEM-1024`, `ML-DSA-87`; `SLH-DSA` disabled in Approved Mode), FIPS, ISO 26262, FMVSS, and BioSim Wave 13 materials in this repository denote **pre-EVT / pre-compliance R&D concepts and internal design alignment only**. They are **NOT** official FIPS 140-3, CMVP, NIAP, FDA, IEC 60601, or regulatory type-approval certifications. Restricted Google Drive links remain governed by their Drive sharing settings.
+> **Important — Verified Dec 27–28, 2026 Sync & Mandatory Disclaimers:**
+> - **Full Report & Snapshots:** [`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`docs/OPO_5M_WORLD_ATLAS_AND_CAD_STUDIO.md`](docs/OPO_5M_WORLD_ATLAS_AND_CAD_STUDIO.md) · [`docs/metadata_dec27_28/`](docs/metadata_dec27_28/)
+> - **Latest Verified Releases:** `OPO_SW_v2.30.0` (**`955` cumulative PASS**, `OPO_RSI_v0.80`, `datasets_manifest v0.2.65` `194` entries) · `OPO_HW_v0.9.19–v0.9.21` (**`232` cumulative BOM lines**, `DEF-HW-053`–`055` closed) · RedComm XG+ Waves `026–027` (`RCXG-ICD-v1.25.0–1.26.0`) · `OPO-OS` Wave `026` · Campus **`800`-sheet milestone** (`Wave 78`) · `OPO_100K` Rollup **`11,505 / 100,000`** (`11.51%`) · Doctoral Monograph **Series 1 (`75/75` COMPLETE), Series 2 (`100/100` COMPLETE), Series 3 (`145/300` = `320/475`, `67.37%` checkpoint; `184/300` = `359/475`, `75.58%` live Dec 28)** · Zenodo 86-batch manifest (`2` published DOIs, `84` staged/queued) · **OPO 5M Unified Universe Stage 1 (`5,000,000 / 5,000,000` `.blend` assets across `535` off-repo shards, `543.09 GB`)** · **`OPO-MAR-ORB-08` (`Orb`) = aerial / wingless aerospace R&D concept (NOT subsea-only)**.
+> - **Verbatim Disclaimers:**
+>   - Non-clinical R&D engineering concept only — NOT medical advice, clinical approval, or FDA/IEC 60601 certification.
+>   - CNSA 2.0 / ML-KEM-1024 design alignment only — NOT FIPS 140-3, CMVP, or NIAP certification.
+>   - Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.
+> - Restricted Google Drive links remain governed by their Drive sharing settings; no secrets, private emails, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed in this PR.
 
 <details>
 <summary><strong>Developer Reference: CLI (`v1.4.0`), Cross-OS Installers & Companion Portal</strong></summary>

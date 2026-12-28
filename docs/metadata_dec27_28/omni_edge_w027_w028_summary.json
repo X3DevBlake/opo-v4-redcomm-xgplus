@@ -1,0 +1,283 @@
+{
+  "disclaimer": "Pre-EVT and pre-compliance design alignment only \u2014 not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+  "cnsa2_disclaimer": "CNSA 2.0 / ML-KEM-1024 design alignment only \u2014 NOT FIPS 140-3, CMVP, or NIAP certification.",
+  "waves": [
+    {
+      "wave": "Wave_027_Cycle5_Deterministic_Safety_Offline",
+      "cycle": 5,
+      "bottleneck": "3 \u2014 Deterministic safety & offline failover (microkernel isolation, formal invariants, physical kill-switches)",
+      "status": "HYPOTHESIS / R&D concept only",
+      "timestamp_utc": "2026-12-28T19:24:00Z",
+      "seed": 2026122827,
+      "n_screened": 1000000,
+      "n_surviving": 333951,
+      "n_killed": 666049,
+      "survival_pct": 33.4,
+      "sweep_seconds": 0.179,
+      "limits": {
+        "wcet_us": 20.0,
+        "failover_ms": 10.0,
+        "watchdog_ms": 5.0,
+        "isolation_fault_prob": 1e-06,
+        "offline_avail_pct": 99.9,
+        "killswitch_ms": 1.0
+      },
+      "architectures": {
+        "monolithic_cloud_dependent_baseline": {
+          "n_screened": 333004,
+          "n_surviving": 0,
+          "n_killed": 333004,
+          "survival_pct": 0.0,
+          "wcet_us_med": 141.91,
+          "wcet_us_p99": 193.29,
+          "failover_ms_med": 480.12,
+          "watchdog_ms_med": 67.98,
+          "isolation_fault_prob_med": 0.001586658502264588,
+          "offline_avail_pct_med": 86.496,
+          "killswitch_ms_med": 24.01
+        },
+        "hypervisor_vm_soft_fallback_baseline": {
+          "n_screened": 333045,
+          "n_surviving": 0,
+          "n_killed": 333045,
+          "survival_pct": 0.0,
+          "wcet_us_med": 38.0,
+          "wcet_us_p99": 52.44,
+          "failover_ms_med": 42.0,
+          "watchdog_ms_med": 12.5,
+          "isolation_fault_prob_med": 7.932425259842461e-06,
+          "offline_avail_pct_med": 99.2,
+          "killswitch_ms_med": 4.8
+        },
+        "opo_sel4_mcs_hw_killswitch": {
+          "n_screened": 333951,
+          "n_surviving": 333951,
+          "n_killed": 0,
+          "survival_pct": 100.0,
+          "wcet_us_med": 10.8,
+          "wcet_us_p99": 13.36,
+          "failover_ms_med": 3.9,
+          "watchdog_ms_med": 1.9,
+          "isolation_fault_prob_med": 6.300129296696781e-09,
+          "offline_avail_pct_med": 99.97,
+          "killswitch_ms_med": 0.32
+        }
+      },
+      "sympy_metrics": {
+        "wcet_speedup_vs_monolithic": 13.15,
+        "failover_speedup_vs_monolithic": 123.1,
+        "killswitch_speedup_vs_monolithic": 75.0
+      },
+      "scipy_metrics": {
+        "p_exceed_wcet_20us": 0.0,
+        "p_exceed_failover_10ms": 0.0,
+        "normal_cdf_failover_10ms": 1.0,
+        "welch_t_failover_m2_vs_m1": -286.72
+      },
+      "z3": {
+        "passed": true,
+        "checks_passed": 6,
+        "total": 6,
+        "details": [
+          {
+            "check": "c1_opo_safety_sat",
+            "result": "sat"
+          },
+          {
+            "check": "c2_monolithic_unsat",
+            "result": "unsat"
+          },
+          {
+            "check": "c3_hypervisor_kill_unsat",
+            "result": "unsat"
+          },
+          {
+            "check": "c4_combined_recovery_sat",
+            "result": "sat"
+          },
+          {
+            "check": "c5_frame_budget_overflow_unsat",
+            "result": "unsat"
+          },
+          {
+            "check": "c6_disjoint_domain_sat",
+            "result": "sat"
+          }
+        ]
+      },
+      "cvxpy": {
+        "status": "optimal",
+        "sense_us": 1600.0,
+        "safety_loop_us": 2000.0,
+        "failover_us": 3800.0,
+        "watchdog_us": 1100.0,
+        "slack_us": 1500.0,
+        "total_us": 10000.0
+      },
+      "lean4": {
+        "exit_code": 0,
+        "theorems": 15,
+        "sorry": 0,
+        "admit": 0,
+        "axiom": 0,
+        "seconds": 0.679
+      },
+      "versions": {
+        "lean": "4.37.1",
+        "z3": "5.5.0",
+        "sympy": "1.13.3",
+        "scipy": "1.15.2",
+        "numpy": "2.1.3",
+        "cvxpy": "1.10.0",
+        "matplotlib": "3.10.1"
+      },
+      "disclaimers": {
+        "cnsa_2_0": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+        "non_clinical": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+      },
+      "downstream_wiring_hooks": {
+        "swarms": "Enforce <=20 us WCET, <=10 ms offline failover, and <=1.0 ms physical kill-switch gates across safety-critical catalog sectors",
+        "hardware": "Mandate dedicated real-time safety domain + hardwired physical cutoff rail (<=0.32 ms target)",
+        "software": "Configure OPO-OS capability-isolated MCS partitions with local-only failover independent of cloud RTT",
+        "textbooks": "Archive Lean 4.37.1 spatial/temporal isolation & kill-switch proofs in Edge Systems assurance module",
+        "mission_control_hub": "Register Wave 027 COMPLETE; queue Wave_028_Cycle5_Privacy_ZeroTrust_Enclaves"
+      }
+    },
+    {
+      "wave": "Wave_028_Cycle5_Privacy_ZeroTrust_Enclaves",
+      "cycle": 5,
+      "bottleneck": "4 \u2014 Privacy/security & zero-trust enclaves (local data minimization, cryptographic boundaries, ML-KEM-1024 alignment)",
+      "status": "HYPOTHESIS / R&D concept only",
+      "timestamp_utc": "2026-12-28T20:46:00Z",
+      "seed": 2026122828,
+      "n_screened": 1000000,
+      "n_surviving": 333658,
+      "n_killed": 666342,
+      "survival_pct": 33.37,
+      "sweep_seconds": 0.17,
+      "limits": {
+        "dp_epsilon": 1.5,
+        "pii_egress_pct": 0.1,
+        "tee_overhead_pct": 6.0,
+        "kem_ms": 5.0,
+        "attest_ms": 25.0,
+        "mem_enc_pct": 99.5
+      },
+      "architectures": {
+        "cloud_plaintext_telemetry_baseline": {
+          "n_screened": 333252,
+          "n_surviving": 0,
+          "n_killed": 333252,
+          "survival_pct": 0.0,
+          "dp_epsilon_med": 12.5,
+          "pii_egress_pct_med": 17.998,
+          "tee_overhead_pct_med": 0.4,
+          "kem_ms_med": 16.0,
+          "attest_ms_med": 180.07,
+          "mem_enc_pct_med": 15.01
+        },
+        "hybrid_tls_central_dp_baseline": {
+          "n_screened": 333090,
+          "n_surviving": 0,
+          "n_killed": 333090,
+          "survival_pct": 0.0,
+          "dp_epsilon_med": 4.2,
+          "pii_egress_pct_med": 3.4,
+          "tee_overhead_pct_med": 9.5,
+          "kem_ms_med": 6.8,
+          "attest_ms_med": 61.97,
+          "mem_enc_pct_med": 78.0
+        },
+        "opo_mlkem1024_cca_ldp_enclave": {
+          "n_screened": 333658,
+          "n_surviving": 333658,
+          "n_killed": 0,
+          "survival_pct": 100.0,
+          "dp_epsilon_med": 1.18,
+          "pii_egress_pct_med": 0.02,
+          "tee_overhead_pct_med": 3.4,
+          "kem_ms_med": 1.45,
+          "attest_ms_med": 12.0,
+          "mem_enc_pct_med": 99.92
+        }
+      },
+      "sympy_metrics": {
+        "dp_epsilon_reduction_vs_cloud": 10.59,
+        "pii_egress_cut_pct_vs_cloud": 99.89,
+        "kem_speedup_vs_cloud": 11.03
+      },
+      "scipy_metrics": {
+        "p_exceed_eps_1p50": 3.167e-05,
+        "normal_cdf_eps_1p50": 0.9999683,
+        "welch_t_eps_m2_vs_m1": -267.51
+      },
+      "z3": {
+        "passed": true,
+        "checks_passed": 6,
+        "total": 6,
+        "details": [
+          {
+            "check": "c1_opo_enclave_sat",
+            "result": "sat"
+          },
+          {
+            "check": "c2_cloud_plaintext_unsat",
+            "result": "unsat"
+          },
+          {
+            "check": "c3_hybrid_tee_unsat",
+            "result": "unsat"
+          },
+          {
+            "check": "c4_handshake_under_30ms_sat",
+            "result": "sat"
+          },
+          {
+            "check": "c5_dp_budget_overflow_unsat",
+            "result": "unsat"
+          },
+          {
+            "check": "c6_mlkem1024_sizes_sat",
+            "result": "sat"
+          }
+        ]
+      },
+      "cvxpy": {
+        "status": "optimal",
+        "intent_eps": 0.7,
+        "telemetry_eps": 0.25,
+        "audit_eps": 0.15,
+        "slack_eps": 0.4,
+        "total_eps": 1.5
+      },
+      "lean4": {
+        "exit_code": 0,
+        "theorems": 15,
+        "sorry": 0,
+        "admit": 0,
+        "axiom": 0,
+        "seconds": 0.552
+      },
+      "versions": {
+        "lean": "4.37.1",
+        "z3": "5.5.0",
+        "sympy": "1.13.3",
+        "scipy": "1.15.2",
+        "numpy": "2.1.3",
+        "cvxpy": "1.10.0",
+        "matplotlib": "3.10.1"
+      },
+      "disclaimers": {
+        "cnsa_2_0": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+        "non_clinical": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+      },
+      "downstream_wiring_hooks": {
+        "swarms": "Enforce <=1.50 daily local DP epsilon, <=0.10% raw PII egress, and >=99.5% encrypted memory across privacy-scoped sectors",
+        "hardware": "Mandate ARM CCA / Edge TEE hardware attestation root + ML-KEM-1024 alignment (NOT FIPS 140-3/CMVP/NIAP cert)",
+        "software": "Enable SafeTensors-only model loading inside attested enclaves + local DP noise before SCION egress",
+        "textbooks": "Archive Lean 4.37.1 attestation-gated key release & DP composition theorems in Security PhD module",
+        "mission_control_hub": "Register Wave 028 COMPLETE; queue Wave_029_Cycle5_Dynamic_Intent_UI"
+      }
+    }
+  ]
+}

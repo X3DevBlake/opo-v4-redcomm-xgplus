@@ -30,3 +30,7 @@
 
 ### Queued for v1.5.0
 - Live `official_live` BFCL & SWE-bench runner integration in `benchmarks_runner.py` connected to `opo_core_service.py` `/benchmarks` telemetry + `rsi_runner.py` automated candidate diff promotion.
+
+### Dec 27–28, 2026 Verified Sync (`OPO_SW_v2.29.0`–`v2.30.0`, `OPO_HW_v0.9.19`–`v0.9.21`, 5M Universe Stage 1)
+- See root [`CHANGELOG.md`](CHANGELOG.md) and [`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md) for exact live-verified metrics (`955` cumulative SW PASS, `232` HW BOM lines, `DEF-HW-053`–`055`, `OPO_5M` `5,000,000 / 5,000,000` across `535` off-repo shards, and sanitized JSON snapshots under `docs/metadata_dec27_28/`).
+

@@ -1,0 +1,1284 @@
+{
+  "epistemic_honesty_note": "Established peer-reviewed physics and standards-aligned engineering are strictly separated from Tier 2 / R&D concepts.",
+  "bt_100k_catalog_header": {
+    "catalog_name": "OPO_100K_Breakthrough_Targets_Catalog_v1",
+    "generated_at_utc": "2026-12-27T01:48:32Z",
+    "read_only_anchor_sheet": {
+      "title": "OPO_Breakthrough_Targets_2020_2027_v1",
+      "rows": 35,
+      "mode": "read-only preserved anchor index"
+    },
+    "disclaimer": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification.",
+    "epistemic_honesty_note": "Machine-checked or cataloged claims marked disputed remain provisional until refereed/community-verified.",
+    "tiers": {
+      "tier_0_grand_challenges": {
+        "title": "OPO_Tier0_Grand_Challenges_Master",
+        "rows": 124,
+        "anchors_preserved": 35,
+        "csv_sha256": "254e587785ee94e443d1f911a4334ec75519321e60cd1d1bd7911f374f552b52"
+      },
+      "tier_1_named_open_problems": {
+        "title": "OPO_Tier1_Named_Open_Problems_Master",
+        "rows": 798,
+        "csv_sha256": "7cac2987157e77c69965410f1c44cf2ab2e0dd3d00d656e18aec9330d5776225"
+      },
+      "tier_2_sub_targets": {
+        "total_rows": 100000,
+        "total_shards": 10,
+        "rows_per_shard": 10000,
+        "total_csv_bytes": 35980390,
+        "default_status": "queued",
+        "domain_totals": {
+          "CS & AI": 19352,
+          "Mathematics": 46305,
+          "Chemistry & Materials": 5594,
+          "Astronomy & Cosmology": 1101,
+          "Physics & Materials": 11192,
+          "Engineering & Aero": 5055,
+          "Biology & Medicine": 10533,
+          "Earth & Climate": 868
+        },
+        "track_totals": {
+          "Frontier": 48576,
+          "Core": 28910,
+          "Wingless": 11981,
+          "Pathogen": 7957,
+          "StrepA": 2576
+        },
+        "shards": [
+          {
+            "shard_num": 1,
+            "shard_id": "SHARD-01",
+            "filename": "OPO_100K_BT_Shard_01.csv",
+            "rows": 10000,
+            "start_id": "BT-000001",
+            "end_id": "BT-010000",
+            "bytes": 2783826,
+            "sha256": "27dd43cf39afd61cc375bd84ff9f1c7a98025de22165ed308c4813d26b240c32",
+            "domain_counts": {
+              "CS & AI": 10000
+            },
+            "track_counts": {
+              "Frontier": 5000,
+              "Core": 5000
+            }
+          },
+          {
+            "shard_num": 2,
+            "shard_id": "SHARD-02",
+            "filename": "OPO_100K_BT_Shard_02.csv",
+            "rows": 10000,
+            "start_id": "BT-010001",
+            "end_id": "BT-020000",
+            "bytes": 2790136,
+            "sha256": "8983b709213f1524db944abd39f0203b6781fcc6ad065e5f2498cd3b4cd6056d",
+            "domain_counts": {
+              "Mathematics": 10000
+            },
+            "track_counts": {
+              "Frontier": 10000
+            }
+          },
+          {
+            "shard_num": 3,
+            "shard_id": "SHARD-03",
+            "filename": "OPO_100K_BT_Shard_03.csv",
+            "rows": 10000,
+            "start_id": "BT-020001",
+            "end_id": "BT-030000",
+            "bytes": 3488236,
+            "sha256": "eb33535fa3c3836e76bb1868511cbea644d4f3e1911256579838cff9107e9cb0",
+            "domain_counts": {
+              "Mathematics": 8750,
+              "Chemistry & Materials": 1250
+            },
+            "track_counts": {
+              "Frontier": 8750,
+              "Core": 1250
+            }
+          },
+          {
+            "shard_num": 4,
+            "shard_id": "SHARD-04",
+            "filename": "OPO_100K_BT_Shard_04.csv",
+            "rows": 10000,
+            "start_id": "BT-030001",
+            "end_id": "BT-040000",
+            "bytes": 3900416,
+            "sha256": "d8abeee892d4ccf872389c0b48a50d2350b481abdb52d555901e79813e14664a",
+            "domain_counts": {
+              "Mathematics": 10000
+            },
+            "track_counts": {
+              "Frontier": 10000
+            }
+          },
+          {
+            "shard_num": 5,
+            "shard_id": "SHARD-05",
+            "filename": "OPO_100K_BT_Shard_05.csv",
+            "rows": 10000,
+            "start_id": "BT-040001",
+            "end_id": "BT-050000",
+            "bytes": 2376982,
+            "sha256": "a32869de9078f3165a70a1ca7bc81222d3313f8815c5016d77cd73f6fcafc4c6",
+            "domain_counts": {
+              "Mathematics": 9334,
+              "Astronomy & Cosmology": 666
+            },
+            "track_counts": {
+              "Frontier": 6665,
+              "Core": 3335
+            }
+          },
+          {
+            "shard_num": 6,
+            "shard_id": "SHARD-06",
+            "filename": "OPO_100K_BT_Shard_06.csv",
+            "rows": 10000,
+            "start_id": "BT-050001",
+            "end_id": "BT-060000",
+            "bytes": 4675032,
+            "sha256": "[redacted-id]",
+            "domain_counts": {
+              "Mathematics": 1112,
+              "CS & AI": 8888
+            },
+            "track_counts": {
+              "Frontier": 1112,
+              "Core": 8888
+            }
+          },
+          {
+            "shard_num": 7,
+            "shard_id": "SHARD-07",
+            "filename": "OPO_100K_BT_Shard_07.csv",
+            "rows": 10000,
+            "start_id": "BT-060001",
+            "end_id": "BT-070000",
+            "bytes": 3714560,
+            "sha256": "2c85f2eaa0119b5d68fe9170b4107e8a2de098dd6faf8e655d61f0ec899b2c73",
+            "domain_counts": {
+              "Physics & Materials": 6924,
+              "Engineering & Aero": 3076
+            },
+            "track_counts": {
+              "Wingless": 10000
+            }
+          },
+          {
+            "shard_num": 8,
+            "shard_id": "SHARD-08",
+            "filename": "OPO_100K_BT_Shard_08.csv",
+            "rows": 10000,
+            "start_id": "BT-070001",
+            "end_id": "BT-080000",
+            "bytes": 3553715,
+            "sha256": "7ae06499faabe3db7cc77cf7469862b420ca6ade8d8896328d14fee30b0817b2",
+            "domain_counts": {
+              "Physics & Materials": 3045,
+              "Astronomy & Cosmology": 435,
+              "Chemistry & Materials": 3915,
+              "Biology & Medicine": 869,
+              "Engineering & Aero": 868,
+              "Earth & Climate": 868
+            },
+            "track_counts": {
+              "Core": 8261,
+              "Wingless": 870,
+              "Pathogen": 435,
+              "StrepA": 434
+            }
+          },
+          {
+            "shard_num": 9,
+            "shard_id": "SHARD-09",
+            "filename": "OPO_100K_BT_Shard_09.csv",
+            "rows": 10000,
+            "start_id": "BT-080001",
+            "end_id": "BT-090000",
+            "bytes": 4861019,
+            "sha256": "4a5f1c7037ab2466ccf5beda4bfd004b4f725efc3c30d32679304222636523cb",
+            "domain_counts": {
+              "Mathematics": 1112,
+              "Physics & Materials": 1111,
+              "Biology & Medicine": 6666,
+              "Engineering & Aero": 1111
+            },
+            "track_counts": {
+              "Frontier": 1112,
+              "Core": 1111,
+              "Pathogen": 6666,
+              "Wingless": 1111
+            }
+          },
+          {
+            "shard_num": 10,
+            "shard_id": "SHARD-10",
+            "filename": "OPO_100K_BT_Shard_10.csv",
+            "rows": 10000,
+            "start_id": "BT-090001",
+            "end_id": "BT-100000",
+            "bytes": 3836468,
+            "sha256": "955c66b0007c9c060e57917284649297aecaf270569df85730d8e48576f7205c",
+            "domain_counts": {
+              "Mathematics": 5997,
+              "Chemistry & Materials": 429,
+              "Biology & Medicine": 2998,
+              "CS & AI": 464,
+              "Physics & Materials": 112
+            },
+            "track_counts": {
+              "Frontier": 5937,
+              "Core": 1065,
+              "StrepA": 2142,
+              "Pathogen": 856
+            }
+          }
+        ]
+      }
+    },
+    "verifier": {
+      "script": "verify_100k_bt_catalog.py",
+      "total_passes": 16,
+      "total_fails": 0,
+      "exit_code": 0,
+      "unique_bt_ids": 100000,
+      "unique_signatures": 100000,
+      "foreign_key_integrity": "100%"
+    }
+  },
+  "breakthrough_wave036": {
+    "wave": "Wave036_DualTrack_Coanda_PQC_and_qLDPC",
+    "focus_areas": [
+      3,
+      4,
+      7
+    ],
+    "bt_targets": [
+      {
+        "id": "BT-000079",
+        "track": "Track A / Focus #3 (Wingless Coanda Lifting-Body \u2014 No Wings/Rotors)",
+        "title": "Coanda Momentum Coefficient C_mu & Lift Augmentation Scaling",
+        "status_transition": "queued -> swept / surviving",
+        "n_screened": 200000,
+        "n_surviving": 78677,
+        "n_killed": 121323,
+        "survival_rate_pct": 39.3385,
+        "metrics": {
+          "median_cmu": 0.0561,
+          "median_delta_cl": 0.7581
+        },
+        "epistemic_tag": "ESTABLISHED_FLUID_MECHANICS / TIER_2_VEHICLE_CONCEPT"
+      },
+      {
+        "id": "BT-000080",
+        "track": "Track B / Focus #4 (PQC / ML-KEM-1024 Design Alignment Only)",
+        "title": "LWE / ML-KEM Security Margin vs. Ciphertext Size Tradeoff",
+        "status_transition": "queued -> swept / surviving",
+        "n_screened": 150000,
+        "n_surviving": 51853,
+        "n_killed": 98147,
+        "survival_rate_pct": 34.5687,
+        "metrics": {
+          "max_sec_bits_proxy": 691.94,
+          "median_ct_bytes": 3379.2
+        },
+        "epistemic_tag": "DESIGN_ALIGNMENT_ONLY \u2014 NOT FIPS 140-3, CMVP, or NIAP certification"
+      },
+      {
+        "id": "BT-000081",
+        "track": "Quantum Track Tier 2 / Focus #7 ([[144,12,12]] BB qLDPC)",
+        "title": "Distributed Bivariate Bicycle qLDPC Nonlocal Noise & CSS No-Signaling",
+        "status_transition": "queued -> swept / surviving",
+        "n_screened": 150000,
+        "n_surviving": 9581,
+        "n_killed": 140419,
+        "survival_rate_pct": 6.3873,
+        "metrics": {
+          "median_p_L": 3.410293747737086e-08,
+          "max_alpha_nonlocal": 7.9968
+        },
+        "epistemic_tag": "HYPOTHESIS / R&D concept only (Tier 2 Quantum Hardware)"
+      }
+    ],
+    "stage1_summary": {
+      "n_screened_total": 500000,
+      "n_surviving_total": 140111,
+      "n_killed_total": 359889,
+      "survival_rate_pct": 28.0222,
+      "runtime_sec": 0.0206
+    },
+    "stage2_checks": [
+      {
+        "name": "sympy_coanda_cmu_identity",
+        "passed": true
+      },
+      {
+        "name": "sympy_bb144_css_commutation",
+        "passed": true
+      },
+      {
+        "name": "sympy_qldpc_local_cptp",
+        "passed": true
+      },
+      {
+        "name": "scipy_coanda_transient_ode",
+        "passed": true,
+        "cl_at_2_5s": 1.4489
+      },
+      {
+        "name": "scipy_bb_erasure_benchmark",
+        "passed": true,
+        "wer_at_p040": 0.1516
+      },
+      {
+        "name": "z3_coanda_momentum_pos",
+        "passed": true
+      },
+      {
+        "name": "z3_pqc_margin_monotone",
+        "passed": true
+      },
+      {
+        "name": "z3_bb_nonlocal_penalty",
+        "passed": true
+      }
+    ],
+    "passed_count": 8,
+    "total_checks": 8,
+    "tool_versions": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "sympy": "1.13.3",
+      "z3": "5.5.0",
+      "python": "3.11.2"
+    },
+    "sources": [
+      "https://arxiv.org/html/2512.06411v1",
+      "https://arxiv.org/pdf/2604.03813",
+      "https://arxiv.org/html/2605.04663v1",
+      "https://arxiv.org/html/2603.19062v1"
+    ]
+  },
+  "breakthrough_wave038": {
+    "wave": "Wave038_DualTrack_AlonBoppana_Thermoelectric_and_CSAC",
+    "focus_areas": [
+      1,
+      2,
+      7
+    ],
+    "bt_targets": [
+      {
+        "id": "BT-000085",
+        "track": "Track A",
+        "topic": "Alon-Boppana spectral gap bound & Ramanujan graph window",
+        "tier": "Established Math / Open Construction & Density Frontiers",
+        "status_transition": "queued -> swept -> surviving",
+        "n_screened": 200000,
+        "n_surviving": 51378,
+        "n_killed": 148622,
+        "kill_breakdown": {
+          "below_alon_boppana_lower_bound": 37749,
+          "above_ramanujan_threshold": 110873
+        },
+        "median_lambda2_surviving": 10.854961,
+        "anchor_urls": [
+          "https://arxiv.org/pdf/2507.10037",
+          "https://arxiv.org/html/2601.13988v1"
+        ]
+      },
+      {
+        "id": "BT-000086",
+        "track": "Track B",
+        "topic": "Thermoelectric zT & Wiedemann-Franz metallic limit",
+        "tier": "Established Physics / HYPOTHESIS (nanostructured k_ph suppression window)",
+        "status_transition": "queued -> swept -> surviving",
+        "n_screened": 150000,
+        "n_surviving": 3462,
+        "n_killed": 146538,
+        "median_zT_surviving": 1.769,
+        "median_kappa_ph_surviving": 0.7384,
+        "anchor_urls": [
+          "https://arxiv.org/html/2612.17268v1",
+          "https://arxiv.org/pdf/2504.17450"
+        ]
+      },
+      {
+        "id": "BT-000087",
+        "track": "Quantum Track (Tier 1 & Tier 2)",
+        "topic": "CSAC Allan deviation & power budget + CPTP dephasing / no-signaling",
+        "tier": "Tier 1 (CSAC sensing & CPTP/no-signaling) / Tier 2 (R&D concept only: transmon/anharmonicity context)",
+        "status_transition": "queued -> swept -> surviving",
+        "n_screened": 150000,
+        "n_surviving": 42589,
+        "n_killed": 107411,
+        "median_adev_tau_surviving": 9.8992e-12,
+        "median_power_mW_surviving": 130.13,
+        "anchor_urls": [
+          "https://arxiv.org/html/2608.29317v1",
+          "https://tf.nist.gov/general/pdf/3281.pdf"
+        ]
+      }
+    ],
+    "funnel_summary": {
+      "n_screened_total": 500000,
+      "n_surviving_total": 97429,
+      "surviving_pct": 19.4858,
+      "n_killed_total": 402571,
+      "stage1_runtime_sec": 0.0144
+    },
+    "stage2_checks": [
+      {
+        "name": "sympy_wiedemann_franz_metallic_limit",
+        "passed": true,
+        "residual": "0"
+      },
+      {
+        "name": "ramanujan_k5_exact_spectrum",
+        "passed": true,
+        "max_nontriv": 1.0,
+        "bound": 3.46410162
+      },
+      {
+        "name": "scipy_csac_adev_variance_integral",
+        "passed": true,
+        "integral": 4.342353555027354e-19,
+        "expected": 4.342353555027354e-19
+      },
+      {
+        "name": "quantum_tier1_phase_damping_cptp",
+        "passed": true,
+        "max_err": 0.0
+      },
+      {
+        "name": "quantum_strict_no_signaling_dephasing",
+        "passed": true,
+        "max_trace_diff": 5.551115123125783e-17
+      },
+      {
+        "name": "sympy_thermoelectric_kph_monotonicity",
+        "passed": true,
+        "derivative": "-S**2*T*sigma/(L*T*sigma + k_ph)**2"
+      },
+      {
+        "name": "z3_zt_exceeds_wf_limit_unsat",
+        "passed": true,
+        "z3_result": "unsat"
+      },
+      {
+        "name": "z3_ramanujan_window_inconsistency_unsat",
+        "passed": true,
+        "z3_result": "unsat"
+      }
+    ],
+    "checks_passed": 8,
+    "checks_total": 8,
+    "all_passed": true,
+    "tool_versions": {
+      "python": "Python 3.11.2",
+      "numpy": "2.1.3",
+      "scipy": "1.15.2",
+      "sympy": "1.13.3",
+      "z3": "5.5.0",
+      "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+    },
+    "breakthrough_alert": false,
+    "next_bt_pointer": "BT-000088"
+  },
+  "quantum_stack_results": {
+    "generated_utc": "2026-12-27T18:47:59Z",
+    "python_version": "3.11.2",
+    "numpy_version": "2.1.3",
+    "matplotlib_version": "3.10.1",
+    "disclaimer": "CNSA 2.0 / ML-KEM-1024 / ML-DSA-87 / SLH-DSA design alignment ONLY \u2014 NOT FIPS 140-3, CMVP, or NIAP certification. Pre-compliance engineering research package; Tier 1 (deployable) strictly separated from Tier 2 (R&D/theory).",
+    "overall_pass": true,
+    "passed_count": 6,
+    "total_checks": 6,
+    "checks": {
+      "z3_all_pass": true,
+      "bell_chsh_violation_pass": true,
+      "bell_no_signaling_pass": true,
+      "lindblad_ode_vs_analytical_pass": true,
+      "qec_scaling_pass": true,
+      "cryo_budget_pass": true
+    },
+    "z3_smt": {
+      "z3_version": "5.5.0",
+      "checks": {
+        "surface_code_d7_better_than_d5_below_threshold": {
+          "z3_result": "unsat",
+          "expected": "unsat",
+          "pass": true
+        },
+        "qldpc_gross_over_10x_overhead_savings_vs_d11": {
+          "z3_result": "unsat",
+          "expected": "unsat",
+          "pass": true
+        },
+        "cryo_5stage_budget_all_within_capacity": {
+          "z3_result": "unsat",
+          "expected": "unsat",
+          "pass": true
+        },
+        "ml_kem_1024_quantum_margin_ge_200_bits": {
+          "z3_result": "unsat",
+          "expected": "unsat",
+          "pass": true
+        }
+      },
+      "passed": 4,
+      "total": 4
+    },
+    "bell_chsh": {
+      "E00": 0.707107,
+      "E01": 0.707107,
+      "E10": 0.707107,
+      "E11": -0.707107,
+      "CHSH_S": 2.828427,
+      "tsirelson_bound": 2.828427,
+      "classical_lhv_bound": 2.0,
+      "abs_error_vs_tsirelson": 4.440892098500626e-16,
+      "alice_marginal_b0": 0.5,
+      "alice_marginal_b1": 0.5,
+      "alice_marginal_b_arb": 0.5,
+      "max_no_signaling_diff": 0.0,
+      "no_signaling_pass": true,
+      "chsh_violation_pass": true
+    },
+    "lindblad_summary": {
+      "Superconducting Transmon": {
+        "T1_us": 200.0,
+        "T2_us": 150.0,
+        "max_ode_vs_analytical_err": 7.497658049970823e-11,
+        "fidelity_at_100us": 0.756709,
+        "fidelity_at_1ms": 0.500636
+      },
+      "Silicon Spin (Si/SiGe)": {
+        "T1_us": 1000.0,
+        "T2_us": 100.0,
+        "max_ode_vs_analytical_err": 1.7054890832923775e-10,
+        "fidelity_at_100us": 0.68394,
+        "fidelity_at_1ms": 0.500023
+      },
+      "Trapped Ion (171Yb+ / Ba+)": {
+        "T1_us": 1000000.0,
+        "T2_us": 100000.0,
+        "max_ode_vs_analytical_err": 1.6525647517084963e-10,
+        "fidelity_at_100us": 0.9995,
+        "fidelity_at_1ms": 0.995025
+      }
+    },
+    "qec_target_table_at_p_0_001": [
+      {
+        "target_pL": 1e-06,
+        "surface_code_min_d": 11,
+        "surface_code_actual_pL": 1.0000000000000005e-07,
+        "surface_code_phys_per_logical": 241,
+        "qldpc_bb_144_12_12_phys_per_logical": 24.0,
+        "qldpc_bb_288_12_18_phys_per_logical": 48.0
+      },
+      {
+        "target_pL": 1e-09,
+        "surface_code_min_d": 17,
+        "surface_code_actual_pL": 1.0000000000000006e-10,
+        "surface_code_phys_per_logical": 577,
+        "qldpc_bb_144_12_12_phys_per_logical": 24.0,
+        "qldpc_bb_288_12_18_phys_per_logical": 48.0
+      },
+      {
+        "target_pL": 1e-12,
+        "surface_code_min_d": 23,
+        "surface_code_actual_pL": 1.0000000000000007e-13,
+        "surface_code_phys_per_logical": 1057,
+        "qldpc_bb_144_12_12_phys_per_logical": 24.0,
+        "qldpc_bb_288_12_18_phys_per_logical": 48.0
+      }
+    ],
+    "pqc_vs_shor": [
+      {
+        "name": "RSA-2048",
+        "pubkey_bytes": 256,
+        "ciphertext_or_sig_bytes": 256,
+        "quantum_attack": "Shor (polynomial time)",
+        "est_logical_qubits_to_break": 4099,
+        "cnsa_2_0_status": "Deprecated (transition Jan 1, 2027 NSS new acquisitions)"
+      },
+      {
+        "name": "ECDSA P-384 / ECDH",
+        "pubkey_bytes": 97,
+        "ciphertext_or_sig_bytes": 96,
+        "quantum_attack": "Shor (polynomial time)",
+        "est_logical_qubits_to_break": 3484,
+        "cnsa_2_0_status": "Deprecated (transition Jan 1, 2027 NSS new acquisitions)"
+      },
+      {
+        "name": "ML-KEM-1024",
+        "pubkey_bytes": 1568,
+        "ciphertext_or_sig_bytes": 1568,
+        "quantum_attack": "No known polynomial quantum break (Core-SVP lattice)",
+        "est_logical_qubits_to_break": null,
+        "cnsa_2_0_status": "Design-alignment target ONLY (NOT FIPS 140-3/CMVP/NIAP cert)"
+      },
+      {
+        "name": "ML-DSA-87",
+        "pubkey_bytes": 2592,
+        "ciphertext_or_sig_bytes": 4627,
+        "quantum_attack": "No known polynomial quantum break (Module-LWE/SIS)",
+        "est_logical_qubits_to_break": null,
+        "cnsa_2_0_status": "Design-alignment target ONLY (NOT FIPS 140-3/CMVP/NIAP cert)"
+      },
+      {
+        "name": "SLH-DSA-256f",
+        "pubkey_bytes": 64,
+        "ciphertext_or_sig_bytes": 49856,
+        "quantum_attack": "Grover only (hash preimage; no Shor break)",
+        "est_logical_qubits_to_break": null,
+        "cnsa_2_0_status": "Conservative hash-based backup (non-lattice diversity)"
+      }
+    ],
+    "cryo_budget": [
+      {
+        "stage": "50 K (PT1)",
+        "temp_K": 50.0,
+        "heat_load_W": 26.5,
+        "capacity_W": 40.0,
+        "notes": "Coax conduction + radiation + IR filters",
+        "margin_pct": 33.75,
+        "pass": true
+      },
+      {
+        "stage": "4 K (PT2)",
+        "temp_K": 4.0,
+        "heat_load_W": 0.92,
+        "capacity_W": 1.5,
+        "notes": "20 dB attenuators + HEMT LNAs + NbTi lines",
+        "margin_pct": 38.67,
+        "pass": true
+      },
+      {
+        "stage": "100 mK (Still/CP)",
+        "temp_K": 0.1,
+        "heat_load_W": 0.00021,
+        "capacity_W": 0.00045,
+        "notes": "Bluefors LD-class 450 uW spec",
+        "margin_pct": 53.33,
+        "pass": true
+      },
+      {
+        "stage": "10-20 mK (MXC)",
+        "temp_K": 0.02,
+        "heat_load_W": 6.8e-06,
+        "capacity_W": 1.4e-05,
+        "notes": "Bluefors LD-class 14 uW @ 20 mK spec",
+        "margin_pct": 51.43,
+        "pass": true
+      }
+    ],
+    "plots_generated": [
+      "opo_quantum_decoherence_chsh.png",
+      "opo_quantum_decoherence_chsh.svg",
+      "opo_quantum_qec_cryo_scaling.png",
+      "opo_quantum_qec_cryo_scaling.svg"
+    ]
+  },
+  "hologram_wave001_metrics": {
+    "metadata": {
+      "project": "OPO Free-Space Hologram & Laser-Atom Projection R&D",
+      "wave": "Wave_001_Feasibility_Physics",
+      "generated_utc": "2026-12-27T15:55:11.557035+00:00",
+      "disclaimer": "PRE-COMPLIANCE R&D ANALYSIS ONLY. NOT official IEC 60825-1, FDA CDRH (21 CFR 1040.10), FCC, or UL certification.",
+      "environment": {
+        "python": "3.11.2",
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "z3": "5.5.0",
+        "lean4": "4.37.1 (verified via lean CLI, exit code 0, 0 sorry / 0 axiom / 0 admit)"
+      }
+    },
+    "tier1_benchmarks": {
+      "swept_volume_vled": {
+        "voxon_vx2_voxels_per_sec": 240000000,
+        "voxon_vx2_vol_refresh_hz": 30,
+        "voxon_vx2xl_voxels_per_sec": 480000000,
+        "voxon_vx2xl_vol_refresh_hz": 20,
+        "voxon_vx2xl_volume_mm": "512 dia x 256 tall"
+      },
+      "hoe_waveguide_ar_opo_glass05_reva": {
+        "substrate_index": 1.85,
+        "engine": "Micro-OLED 600x600 @ 90 Hz",
+        "collimator": "f=6.2 mm, NA=0.25 doublet",
+        "p5_luminance_nits": 2224,
+        "mean_luminance_nits": 2451,
+        "p95_leakage_pct": 1.8,
+        "mean_leakage_pct": 1.45,
+        "source_drive_doc": "03_OPO-GLASS-05_RevA_Simulation_and_Verification_Report"
+      },
+      "slm_diffraction": [
+        {
+          "model": "HOLOEYE GAEA-2.1 (4K)",
+          "resolution": "4160x2464",
+          "pitch_um": 3.74,
+          "fill_factor": 0.9,
+          "refresh_hz": 60,
+          "max_zero_order_eff_pct": 81.0,
+          "half_angle_2px_deg": {
+            "450nm_deg": 3.45,
+            "532nm_deg": 4.08,
+            "633nm_deg": 4.85,
+            "1550nm_deg": 11.96
+          }
+        },
+        {
+          "model": "HOLOEYE LETO-3 / PLUTO-2.1",
+          "resolution": "1920x1080",
+          "pitch_um": 6.4,
+          "fill_factor": 0.93,
+          "refresh_hz": 60,
+          "max_zero_order_eff_pct": 86.49,
+          "half_angle_2px_deg": {
+            "450nm_deg": 2.01,
+            "532nm_deg": 2.38,
+            "633nm_deg": 2.83,
+            "1550nm_deg": 6.96
+          }
+        },
+        {
+          "model": "Thorlabs EXULUS-HD2 / HD3HP",
+          "resolution": "1920x1200",
+          "pitch_um": 8.0,
+          "fill_factor": 0.92,
+          "refresh_hz": 60,
+          "max_zero_order_eff_pct": 84.64,
+          "half_angle_2px_deg": {
+            "450nm_deg": 1.61,
+            "532nm_deg": 1.91,
+            "633nm_deg": 2.27,
+            "1550nm_deg": 5.56
+          }
+        }
+      ]
+    },
+    "tier2_rnd_physics": {
+      "femtosecond_plasma_air": {
+        "regime_clamp_w_cm2": 30000000000000.0,
+        "regime_tunnel_w_cm2": 1e+16,
+        "pulse_duration_fs": 50.0,
+        "na_sweep_at_3e13_w_cm2": [
+          {
+            "wavelength_nm": 800.0,
+            "na": 0.05,
+            "w0_um": 5.093,
+            "rayleigh_range_um": 101.859,
+            "spot_area_cm2": 8.1487e-07,
+            "p_peak_gw": 0.0122,
+            "pulse_energy_uj": 0.65
+          },
+          {
+            "wavelength_nm": 800.0,
+            "na": 0.1,
+            "w0_um": 2.546,
+            "rayleigh_range_um": 25.465,
+            "spot_area_cm2": 2.0372e-07,
+            "p_peak_gw": 0.0031,
+            "pulse_energy_uj": 0.163
+          },
+          {
+            "wavelength_nm": 800.0,
+            "na": 0.2,
+            "w0_um": 1.273,
+            "rayleigh_range_um": 6.366,
+            "spot_area_cm2": 5.093e-08,
+            "p_peak_gw": 0.0008,
+            "pulse_energy_uj": 0.041
+          },
+          {
+            "wavelength_nm": 800.0,
+            "na": 0.35,
+            "w0_um": 0.728,
+            "rayleigh_range_um": 2.079,
+            "spot_area_cm2": 1.663e-08,
+            "p_peak_gw": 0.0002,
+            "pulse_energy_uj": 0.013
+          },
+          {
+            "wavelength_nm": 800.0,
+            "na": 0.5,
+            "w0_um": 0.509,
+            "rayleigh_range_um": 1.019,
+            "spot_area_cm2": 8.1487e-09,
+            "p_peak_gw": 0.0001,
+            "pulse_energy_uj": 0.007
+          }
+        ],
+        "voxel_power_sweep_na_0p20": [
+          {
+            "voxel_rate_hz": 1000,
+            "avg_optical_power_w": 0.0,
+            "est_wall_plug_elec_w_at_1pct": 0.0,
+            "est_thermal_load_w_50pct_abs": 0.0,
+            "ratio_vs_class3b_0p5w": 0.0
+          },
+          {
+            "voxel_rate_hz": 5000,
+            "avg_optical_power_w": 0.0,
+            "est_wall_plug_elec_w_at_1pct": 0.0,
+            "est_thermal_load_w_50pct_abs": 0.0,
+            "ratio_vs_class3b_0p5w": 0.0
+          },
+          {
+            "voxel_rate_hz": 10000,
+            "avg_optical_power_w": 0.0,
+            "est_wall_plug_elec_w_at_1pct": 0.0,
+            "est_thermal_load_w_50pct_abs": 0.0,
+            "ratio_vs_class3b_0p5w": 0.0
+          },
+          {
+            "voxel_rate_hz": 50000,
+            "avg_optical_power_w": 0.002,
+            "est_wall_plug_elec_w_at_1pct": 0.2,
+            "est_thermal_load_w_50pct_abs": 0.001,
+            "ratio_vs_class3b_0p5w": 0.0
+          },
+          {
+            "voxel_rate_hz": 100000,
+            "avg_optical_power_w": 0.004,
+            "est_wall_plug_elec_w_at_1pct": 0.4,
+            "est_thermal_load_w_50pct_abs": 0.002,
+            "ratio_vs_class3b_0p5w": 0.01
+          },
+          {
+            "voxel_rate_hz": 1000000,
+            "avg_optical_power_w": 0.041,
+            "est_wall_plug_elec_w_at_1pct": 4.1,
+            "est_thermal_load_w_50pct_abs": 0.021,
+            "ratio_vs_class3b_0p5w": 0.08
+          }
+        ]
+      },
+      "photophoretic_otd_smalley_2018": {
+        "trap_405nm_mw": 80.0,
+        "red_mw": 24.4,
+        "green_mw": 30.5,
+        "blue_mw": 15.89,
+        "total_optical_mw": 150.79,
+        "particle_scale_um": 10.0,
+        "note": "Requires free-floating absorbing particle in open/still air; sensitive to airflow & safety hazard (>Class 3R)."
+      },
+      "two_photon_upconversion_notes": {
+        "rb_vapor_cell_example": "775.98 nm + 780.23 nm counter-propagating in ~100 C Rb vapor cell -> 420 nm blue fluorescence (enclosed cell required)",
+        "lanthanide_ucnp_qy": "Bare 10-100 nm particles: 0.005%-0.3% QY; bulk ~3%; core-ultrathick shell up to 13% (980 nm Yb3+/Er3+)."
+      }
+    },
+    "iec_60825_1_safety": {
+      "pupil_diameter_mm": 7.0,
+      "pupil_area_m2": 3.8485e-05,
+      "mpe_0p25s_j_m2": 6.364,
+      "mpe_0p25s_w_m2": 25.456,
+      "pupil_power_0p25s_mw": 0.98,
+      "class1_ael_500_700nm_mw": 0.39,
+      "approx_e_mpe_class1_100s_w_m2": 10.134,
+      "beam_assumptions": {
+        "divergence_mrad": 1.5,
+        "exit_diameter_mm": 1.5
+      },
+      "nohd_sweep": [
+        {
+          "power_mw": 0.39,
+          "approx_iec_class": "Class 1 (500-700 nm)",
+          "nohd_0p25s_m": 1.94,
+          "ratio_vs_class1": 1.0
+        },
+        {
+          "power_mw": 1.0,
+          "approx_iec_class": "Class 2 (visible CW)",
+          "nohd_0p25s_m": 3.71,
+          "ratio_vs_class1": 2.56
+        },
+        {
+          "power_mw": 5.0,
+          "approx_iec_class": "Class 3R (visible CW)",
+          "nohd_0p25s_m": 9.54,
+          "ratio_vs_class1": 12.82
+        },
+        {
+          "power_mw": 50.0,
+          "approx_iec_class": "Class 3B",
+          "nohd_0p25s_m": 32.34,
+          "ratio_vs_class1": 128.21
+        },
+        {
+          "power_mw": 110.0,
+          "approx_iec_class": "Class 3B",
+          "nohd_0p25s_m": 48.45,
+          "ratio_vs_class1": 282.05
+        },
+        {
+          "power_mw": 500.0,
+          "approx_iec_class": "Class 3B",
+          "nohd_0p25s_m": 104.43,
+          "ratio_vs_class1": 1282.05
+        },
+        {
+          "power_mw": 1000.0,
+          "approx_iec_class": "Class 4",
+          "nohd_0p25s_m": 148.1,
+          "ratio_vs_class1": 2564.1
+        },
+        {
+          "power_mw": 10000.0,
+          "approx_iec_class": "Class 4",
+          "nohd_0p25s_m": 470.49,
+          "ratio_vs_class1": 25641.03
+        }
+      ]
+    },
+    "z3_checks": [
+      {
+        "check_id": "Z3-01",
+        "claim": "Unenclosed fs plasma (>=1 uJ, >=1 kHz) cannot meet Class 1 AEL (0.39 mW)",
+        "solver_result": "unsat",
+        "verified": true
+      },
+      {
+        "check_id": "Z3-02",
+        "claim": "OTD Smalley 2018 total beam power (150.79 mW) exceeds Class 3R (5 mW)",
+        "solver_result": "unsat",
+        "verified": true
+      },
+      {
+        "check_id": "Z3-03",
+        "claim": "10 W CW expanded across EXULUS-HD3HP (1.49 cm^2) stays <= 200 W/cm^2 damage limit",
+        "solver_result": "unsat",
+        "verified": true
+      },
+      {
+        "check_id": "Z3-04",
+        "claim": "OPO-GLASS-05 RevA meets P5 >= 2000 nits and P95 leakage < 2.00%",
+        "solver_result": "unsat",
+        "verified": true
+      }
+    ],
+    "vendor_matrix": [
+      {
+        "category": "Phase-Only LCoS SLM",
+        "part_number": "EXULUS-HD2",
+        "vendor": "Thorlabs",
+        "specs": "1920x1200 WUXGA, 400-850 nm, 8 um pitch, >92% fill factor, 60 FPS",
+        "price_ref": "13,197.13 EUR (excl. VAT)",
+        "stock_lead_time": "In stock (Today, DE warehouse)",
+        "url": "https://www.thorlabs.com/spatial-light-modulators"
+      },
+      {
+        "category": "Phase-Only LCoS SLM (High Power)",
+        "part_number": "EXULUS-HD3HP",
+        "vendor": "Thorlabs / MEETOPTICS",
+        "specs": "1920x1200 WUXGA, 650-1100 nm, <=200 W/cm^2 CW, liquid cooled",
+        "price_ref": "$21,775.09 USD / 19,793.56 EUR (excl. VAT)",
+        "stock_lead_time": "In stock overseas (3-4 wks transfer)",
+        "url": "https://www.meetoptics.com/electro-optics-and-electronics/electro-optics/spatial-light-modulators/spatial-light-modulator/s/thorlabs/p/spatial_light_modulators_--_exulus_spatial_light_modulators_with_wuxga_resolution%2C_high_power?option=EXULUS-HD3HP"
+      },
+      {
+        "category": "Compact Phase-Only SLM",
+        "part_number": "EXULUS-SE1",
+        "vendor": "Thorlabs",
+        "specs": "1920x1080 Full HD, 400-850 nm, compact",
+        "price_ref": "7,294.73 EUR (excl. VAT)",
+        "stock_lead_time": "In stock (Today, DE warehouse)",
+        "url": "https://www.thorlabs.com/spatial-light-modulators"
+      },
+      {
+        "category": "2D Galvanometer Scanner",
+        "part_number": "GVS002",
+        "vendor": "Thorlabs",
+        "specs": "2D silver-coated mirrors, small beam dia, PSU not included",
+        "price_ref": "2,283.68 EUR (excl. VAT)",
+        "stock_lead_time": "Lead Time",
+        "url": "https://www.thorlabs.com/small-beam-diameter-scanning-galvo-mirror-systems"
+      },
+      {
+        "category": "2D Galvanometer Scanner Kit",
+        "part_number": "GVSK2-US",
+        "vendor": "Thorlabs",
+        "specs": "2D silver-coated mirrors + 115 VAC linear PSU",
+        "price_ref": "2,984.18 EUR (excl. VAT)",
+        "stock_lead_time": "In stock overseas",
+        "url": "https://www.thorlabs.com/small-beam-diameter-scanning-galvo-mirror-systems"
+      },
+      {
+        "category": "Laser Diode (520 nm, 110 mW)",
+        "part_number": "PLT5 520B",
+        "vendor": "ams OSRAM / Newark / DigiKey",
+        "specs": "520 nm, 110 mW, TO-56-3 metal can, 225-300 mA",
+        "price_ref": "$37.05 USD (qty 1+, Newark)",
+        "stock_lead_time": "57 in stock (Newark); 12 wks mfr std LT",
+        "url": "https://www.newark.com/ams-osram-group/plt5-520b/laser-diode-grn-520nm-metal-can/dp/45AJ6907"
+      },
+      {
+        "category": "Laser Diode (520 nm, low-cost)",
+        "part_number": "PLT5 520DB_P",
+        "vendor": "ams OSRAM / DigiKey",
+        "specs": "520 nm green laser diode",
+        "price_ref": "$15.71 USD (qty 1, DigiKey)",
+        "stock_lead_time": "1,960 in stock (DigiKey)",
+        "url": "https://www.digikey.com/en/products/detail/ams-osram-ag/PLT5-520DB-P/20534484"
+      },
+      {
+        "category": "Laser Diode (520 nm, 50 mW)",
+        "part_number": "L520P50",
+        "vendor": "Thorlabs",
+        "specs": "520 nm, 50 mW, dia 5.6 mm, A pin code",
+        "price_ref": "74.51 EUR (qty 1-5, excl. VAT)",
+        "stock_lead_time": "Check live stock",
+        "url": "https://www.thorlabs.com/item/L520P50"
+      },
+      {
+        "category": "Benchtop LD Current Controller",
+        "part_number": "LDC205C",
+        "vendor": "Thorlabs / MEETOPTICS",
+        "specs": "0 to +-500 mA, <3 uA noise, >10 V compliance, interlock",
+        "price_ref": "$1,295.03 USD / 1,177.18 EUR (excl. VAT)",
+        "stock_lead_time": "In stock overseas",
+        "url": "https://www.meetoptics.com/electro-optics-and-electronics/electronics/drivers-and-controllers/laser-diode-current-controller/s/thorlabs/p/LDC205C"
+      },
+      {
+        "category": "LED/LD Buck Driver IC",
+        "part_number": "LM3409QMY/NOPB",
+        "vendor": "Texas Instruments / DigiKey",
+        "specs": "PFET controller buck driver (auto-grade Q100 substitute)",
+        "price_ref": "$3.53 USD (qty 1, DigiKey)",
+        "stock_lead_time": "2,162 in stock (DigiKey)",
+        "url": "https://www.digikey.com/en/products/detail/texas-instruments/LM3409QMY-NOPB/2346516"
+      },
+      {
+        "category": "Achromatic Doublet Lens",
+        "part_number": "AC254-100-A",
+        "vendor": "Thorlabs",
+        "specs": "f = 100 mm, dia 1 inch, ARC 400-700 nm",
+        "price_ref": "86.66 EUR (excl. VAT)",
+        "stock_lead_time": "In stock overseas (3-4 wks transfer)",
+        "url": "https://www.thorlabs.com/item/AC254-100-A"
+      },
+      {
+        "category": "Zero-Order Half-Wave Plate",
+        "part_number": "WPH10M-532",
+        "vendor": "Thorlabs",
+        "specs": "dia 1 inch, SM1 mount, 532 nm zero-order",
+        "price_ref": "605.44 EUR (excl. VAT)",
+        "stock_lead_time": "In stock overseas",
+        "url": "https://www.thorlabs.com/item/WPH10M-532"
+      }
+    ],
+    "all_z3_passed": true
+  },
+  "wingless_wave021_verifier": {
+    "wave": "Wave_021_EHD_Multistage_Series_Staging",
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "C01_env_versions",
+        "status": "PASS",
+        "detail": "Python 3.11.2, NumPy 2.1.3, SciPy 1.15.2, Matplotlib 3.10.1"
+      },
+      {
+        "check": "C02_e_field_below_breakdown",
+        "status": "PASS",
+        "detail": "Max E=1.8 MV/m < 3.0 MV/m"
+      },
+      {
+        "check": "C03_tp_inverse_E_trend",
+        "status": "PASS",
+        "detail": "T/P falls monotonically as E rises"
+      },
+      {
+        "check": "C04_ta_quadratic_E_trend",
+        "status": "PASS",
+        "detail": "T/A rises quadratically with E"
+      },
+      {
+        "check": "C05_tp_real_below_ideal",
+        "status": "PASS",
+        "detail": "Drag & collection losses strictly applied"
+      },
+      {
+        "check": "C06_tp_low_E_range",
+        "status": "PASS",
+        "detail": "At 1.5 kV/cm, T/P_ideal=33.3 N/kW"
+      },
+      {
+        "check": "C07_msd_stages_count",
+        "status": "PASS",
+        "detail": "1 to 16 series EHD stages modeled"
+      },
+      {
+        "check": "C08_msd_ta_grows",
+        "status": "PASS",
+        "detail": "1-st=1.11, 16-st=16.10 N/m^2"
+      },
+      {
+        "check": "C09_msd_8st_efficiency",
+        "status": "PASS",
+        "detail": "8-stage efficiency=93.7%"
+      },
+      {
+        "check": "C10_msd_area_reduction",
+        "status": "PASS",
+        "detail": "8-stage duct cuts required frontal area by >6.5x"
+      },
+      {
+        "check": "C11_paschen_maxwell_bound",
+        "status": "PASS",
+        "detail": "0.5*eps0*Eb^2 = 39.84 N/m^2"
+      },
+      {
+        "check": "C12_tier2_gap_explicit",
+        "status": "PASS",
+        "detail": "Tier 2 500 N/m^2 is 59.6x above Tier 1 8-stage"
+      },
+      {
+        "check": "C13_fleet_count",
+        "status": "PASS",
+        "detail": "6 OPO vehicle classes scaled"
+      },
+      {
+        "check": "C14_hybrid_trim_role_valid",
+        "status": "PASS",
+        "detail": "PAX-30 10% EHD trim=623.1 kW"
+      },
+      {
+        "check": "C15_wingless_rule",
+        "status": "PASS",
+        "detail": "Zero moving parts, propellers, rotors, wings, or jets in EHD module"
+      },
+      {
+        "check": "C16_digikey_hv_verified",
+        "status": "PASS",
+        "detail": "C3D06060A (24,834 stk), IDH06G65C5XKSA2 (397 stk), Lite-On 5kV opto (167,763 stk)"
+      }
+    ]
+  },
+  "wingless_wave023_verifier": {
+    "wave": "Wave_023_CryoHTS_Quench_EM_Thrust_Bounds",
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "C01_env_versions",
+        "status": "PASS",
+        "detail": "Python 3.11.2, NumPy 2.1.3, SciPy 1.15.2, Matplotlib 3.10.1"
+      },
+      {
+        "check": "C02_carnot_monotonic",
+        "status": "PASS",
+        "detail": "Carnot COP rises strictly with T_cold"
+      },
+      {
+        "check": "C03_real_cop_below_carnot",
+        "status": "PASS",
+        "detail": "Practical cryocooler COP strictly below Carnot bound"
+      },
+      {
+        "check": "C04_20k_wall_power_penalty",
+        "status": "PASS",
+        "detail": "At 20 K: 100.0 W_wall / W_cold"
+      },
+      {
+        "check": "C05_quench_hotspot_monotonic",
+        "status": "PASS",
+        "detail": "Hotspot temperature rises with detection delay"
+      },
+      {
+        "check": "C06_quench_150k_limit_found",
+        "status": "PASS",
+        "detail": "Max safe detection delay for <150 K = 1000 ms"
+      },
+      {
+        "check": "C07_nzpv_ieee_range",
+        "status": "PASS",
+        "detail": "NZPV = 6.0 mm/s (mid-range of IEEE TAS 2026 4\u20138 mm/s)"
+      },
+      {
+        "check": "C08_inductrack_ld_linear",
+        "status": "PASS",
+        "detail": "Inductrack L/D increases linearly with velocity"
+      },
+      {
+        "check": "C09_inductrack_ld_high_speed",
+        "status": "PASS",
+        "detail": "At 120 m/s: L/D = 188.5"
+      },
+      {
+        "check": "C10_fleet_count",
+        "status": "PASS",
+        "detail": "6 OPO vehicle classes scaled"
+      },
+      {
+        "check": "C11_cryo_power_positive",
+        "status": "PASS",
+        "detail": "OPO-PAX-30 cryo wall power = 11.90 kW"
+      },
+      {
+        "check": "C12_b_press_2t_high",
+        "status": "PASS",
+        "detail": "2 T magnetic pressure = 1592 kPa (requires opposing field/track)"
+      },
+      {
+        "check": "C13_geomag_gap_explicit",
+        "status": "PASS",
+        "detail": "Ambient 50 uT Earth field gap = 1.01e+07x"
+      },
+      {
+        "check": "C14_wingless_rule",
+        "status": "PASS",
+        "detail": "Zero propellers, rotors, wings, or turbojets"
+      },
+      {
+        "check": "C15_digikey_ina240_backorder",
+        "status": "PASS",
+        "detail": "INA240A1PWR backorder (0 stk, due Apr/May 2027) flagged"
+      },
+      {
+        "check": "C16_digikey_wsl2512_instock",
+        "status": "PASS",
+        "detail": "WSL2512R0300FEA (27,535 stk) & WSL2512R0120FEA18 active"
+      }
+    ]
+  },
+  "biosim_wave070": {
+    "wave": 70,
+    "date": "2026-12-28",
+    "rotation": "breadth-first v01-first random-without-replacement",
+    "sectors": {
+      "track_1": {
+        "id": "SEC-05195",
+        "version": "v01",
+        "topic": "Biocompatible & zwitterionic anti-fouling coatings on PDMS"
+      },
+      "track_2": {
+        "id": "SEC-35191",
+        "version": "v01",
+        "topic": "UHTC ZrB2-SiC & HfB2-SiC sharp leading-edge TPS oxidation & radiative flux"
+      }
+    },
+    "disclaimers": [
+      "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification.",
+      "R&D concept only \u2014 established physics and peer-reviewed evidence are strictly separated from speculative propulsion hypotheses.",
+      "ML-KEM-1024 hardware enclave reflects CNSA 2.0 design alignment only \u2014 NOT official FIPS 140-3, CMVP, or NIAP lab certification."
+    ],
+    "verifier": {
+      "runtime": "Python 3.11.2 (in-memory)",
+      "result": "7/7 PASSED"
+    },
+    "downstream_hooks": "12+12+1 | 2DVec10+ | 3DVFX+2MP4",
+    "next_wave": {
+      "wave": 71,
+      "track_1": "SEC-05198 v01",
+      "track_2": "SEC-35194 v01"
+    }
+  }
+}

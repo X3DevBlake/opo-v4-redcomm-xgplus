@@ -1,0 +1,490 @@
+{
+  "source_csv": "rollup_v2.csv",
+  "macro_domain_count": 25,
+  "total_completed_sectors": 6165,
+  "total_target_sectors": 100000,
+  "total_remaining_sectors": 93835,
+  "archetype_distribution_across_domains": {
+    "neural_cube": 1,
+    "rack_enclosure": 2,
+    "outdoor_cabinet": 1,
+    "wafer_chamber": 1,
+    "sensor_pod": 1,
+    "trifold_phone": 1,
+    "headset": 1,
+    "laptop": 1,
+    "optical_rig": 1,
+    "smartwatch": 1,
+    "bio_capsule": 1,
+    "aero_sedan": 1,
+    "aero_pod": 1,
+    "marine_hull": 1,
+    "subsea_auv": 1,
+    "drone": 1,
+    "orbital_craft": 1,
+    "utility_tower": 1,
+    "smart_habitat": 1,
+    "cnc_gantry": 1,
+    "water_unit": 1,
+    "smart_appliance": 1,
+    "agv_pallet": 1,
+    "metrology_bench": 1
+  },
+  "domains": [
+    {
+      "sector_id": "S01",
+      "macro_domain": "Compute / Silicon / Quantum",
+      "tier": "Tier A \u2014 Build-First Core (80%)",
+      "completed": 705,
+      "target": 4000,
+      "remaining": 3295,
+      "archetype": "neural_cube",
+      "sample_dimensions_mm": {
+        "width": 184.9,
+        "depth": 184.9,
+        "height": 90.0,
+        "wall_thickness": 3.2,
+        "corner_radius": 18.0,
+        "base_collar_height": 12.0,
+        "top_plate_thickness": 4.0,
+        "louver_outer_dia": 148.0,
+        "louver_inner_dia": 118.0,
+        "louver_count": 120,
+        "foot_height": 2.5
+      },
+      "recommended_render_mode": "full_12_12_1_cycles"
+    },
+    {
+      "sector_id": "S02",
+      "macro_domain": "Networking / Comms / Space",
+      "tier": "Tier A \u2014 Build-First Core (80%)",
+      "completed": 0,
+      "target": 4000,
+      "remaining": 4000,
+      "archetype": "rack_enclosure",
+      "sample_dimensions_mm": {
+        "width": 482.6,
+        "depth": 412.8,
+        "height": 177.8,
+        "wall_thickness": 2.0,
+        "corner_radius": 4.0,
+        "base_collar_height": 8.0
+      },
+      "recommended_render_mode": "full_12_12_1_cycles"
+    },
+    {
+      "sector_id": "S03",
+      "macro_domain": "Energy / Grid / Storage",
+      "tier": "Tier A \u2014 Build-First Core (80%)",
+      "completed": 0,
+      "target": 4000,
+      "remaining": 4000,
+      "archetype": "outdoor_cabinet",
+      "sample_dimensions_mm": {
+        "width": 852.0,
+        "depth": 648.0,
+        "height": 1578.0,
+        "wall_thickness": 3.0,
+        "corner_radius": 16.0,
+        "base_collar_height": 110.0
+      },
+      "recommended_render_mode": "full_12_12_1_cycles"
+    },
+    {
+      "sector_id": "S04",
+      "macro_domain": "Materials / Metamaterials / Nanotech",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 339,
+      "target": 4000,
+      "remaining": 3661,
+      "archetype": "wafer_chamber",
+      "sample_dimensions_mm": {
+        "width": 320.0,
+        "depth": 320.0,
+        "height": 160.0,
+        "wall_thickness": 4.0,
+        "corner_radius": 18.0,
+        "base_collar_height": 24.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S05",
+      "macro_domain": "Nanotech / Surface Engineering / Chemistry",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 336,
+      "target": 4000,
+      "remaining": 3664,
+      "archetype": "sensor_pod",
+      "sample_dimensions_mm": {
+        "width": 105.4,
+        "depth": 105.4,
+        "height": 155.6,
+        "wall_thickness": 4.0,
+        "corner_radius": 38.0,
+        "base_collar_height": 16.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S06",
+      "macro_domain": "Flagship Consumer / Edge Hardware (Swarm 03)",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 360,
+      "target": 4000,
+      "remaining": 3640,
+      "archetype": "trifold_phone",
+      "sample_dimensions_mm": {
+        "width": 234.0,
+        "depth": 158.0,
+        "height": 6.4,
+        "wall_thickness": 1.2,
+        "corner_radius": 10.0,
+        "base_collar_height": 1.5
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S07",
+      "macro_domain": "Wearables / Audio / Optics / XR (Swarm 03)",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 360,
+      "target": 4000,
+      "remaining": 3640,
+      "archetype": "headset",
+      "sample_dimensions_mm": {
+        "width": 192.0,
+        "depth": 108.0,
+        "height": 208.0,
+        "wall_thickness": 2.6,
+        "corner_radius": 18.0,
+        "base_collar_height": 6.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S08",
+      "macro_domain": "Flagship Consumer / Edge Electronics (label conflict w/ legacy Bio)",
+      "tier": "Tier A \u2014 Build-First Core (80%)",
+      "completed": 353,
+      "target": 4000,
+      "remaining": 3647,
+      "archetype": "laptop",
+      "sample_dimensions_mm": {
+        "width": 318.0,
+        "depth": 224.0,
+        "height": 17.8,
+        "wall_thickness": 2.0,
+        "corner_radius": 12.0,
+        "base_collar_height": 3.0
+      },
+      "recommended_render_mode": "full_12_12_1_cycles"
+    },
+    {
+      "sector_id": "S09",
+      "macro_domain": "Optics / Displays / Cameras / Spatial XR (label conflict w/ legacy Ground)",
+      "tier": "Tier A \u2014 Build-First Core (80%)",
+      "completed": 352,
+      "target": 4000,
+      "remaining": 3648,
+      "archetype": "optical_rig",
+      "sample_dimensions_mm": {
+        "width": 164.0,
+        "depth": 248.0,
+        "height": 142.0,
+        "wall_thickness": 3.0,
+        "corner_radius": 10.0,
+        "base_collar_height": 8.0
+      },
+      "recommended_render_mode": "full_12_12_1_cycles"
+    },
+    {
+      "sector_id": "S10",
+      "macro_domain": "Wearables / Audio / Smart Eyewear / Haptics",
+      "tier": "Tier A \u2014 Build-First Core (80%)",
+      "completed": 542,
+      "target": 4000,
+      "remaining": 3458,
+      "archetype": "smartwatch",
+      "sample_dimensions_mm": {
+        "width": 46.0,
+        "depth": 50.0,
+        "height": 12.8,
+        "wall_thickness": 2.0,
+        "corner_radius": 10.0,
+        "base_collar_height": 2.0
+      },
+      "recommended_render_mode": "full_12_12_1_cycles"
+    },
+    {
+      "sector_id": "S11",
+      "macro_domain": "Non-Clinical Bio / Ectogenesis / Exoskeletons R&D",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 118,
+      "target": 4000,
+      "remaining": 3882,
+      "archetype": "bio_capsule",
+      "sample_dimensions_mm": {
+        "width": 128.0,
+        "depth": 128.0,
+        "height": 220.0,
+        "wall_thickness": 3.5,
+        "corner_radius": 44.0,
+        "base_collar_height": 18.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S12",
+      "macro_domain": "Ground Mobility (Tier 1 Industrial & Tier 2 R&D)",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 351,
+      "target": 4000,
+      "remaining": 3649,
+      "archetype": "aero_sedan",
+      "sample_dimensions_mm": {
+        "width": 1940.0,
+        "depth": 4820.0,
+        "height": 1340.0,
+        "wall_thickness": 3.0,
+        "corner_radius": 120.0,
+        "base_collar_height": 145.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S13",
+      "macro_domain": "Rail, Transit & Autonomous Ground Pods",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 234,
+      "target": 4000,
+      "remaining": 3766,
+      "archetype": "aero_pod",
+      "sample_dimensions_mm": {
+        "width": 1820.0,
+        "depth": 3600.0,
+        "height": 2150.0,
+        "wall_thickness": 3.0,
+        "corner_radius": 180.0,
+        "base_collar_height": 180.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S14",
+      "macro_domain": "Marine / Surface Boats / PWC",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 368,
+      "target": 4000,
+      "remaining": 3632,
+      "archetype": "marine_hull",
+      "sample_dimensions_mm": {
+        "width": 1650.0,
+        "depth": 3400.0,
+        "height": 980.0,
+        "wall_thickness": 4.0,
+        "corner_radius": 80.0,
+        "base_collar_height": 120.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S15",
+      "macro_domain": "Subsea / Pressure Hulls / Underwater Infra",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 322,
+      "target": 4000,
+      "remaining": 3678,
+      "archetype": "subsea_auv",
+      "sample_dimensions_mm": {
+        "width": 420.0,
+        "depth": 2200.0,
+        "height": 420.0,
+        "wall_thickness": 12.0,
+        "corner_radius": 180.0,
+        "base_collar_height": 40.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S16",
+      "macro_domain": "Atmospheric & Multi-Domain Flight (label conflict w/ legacy Sec)",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 317,
+      "target": 4000,
+      "remaining": 3683,
+      "archetype": "drone",
+      "sample_dimensions_mm": {
+        "width": 460.0,
+        "depth": 460.0,
+        "height": 148.0,
+        "wall_thickness": 2.2,
+        "corner_radius": 12.0,
+        "base_collar_height": 8.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S17",
+      "macro_domain": "Zero-Jet Hover-to-Spacecraft & Orbital R&D (label conflict w/ legacy Log)",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 388,
+      "target": 4000,
+      "remaining": 3612,
+      "archetype": "orbital_craft",
+      "sample_dimensions_mm": {
+        "width": 2400.0,
+        "depth": 2400.0,
+        "height": 840.0,
+        "wall_thickness": 6.0,
+        "corner_radius": 240.0,
+        "base_collar_height": 120.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S18",
+      "macro_domain": "Civil Engineering / Smart Infrastructure / Utilities",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 210,
+      "target": 4000,
+      "remaining": 3790,
+      "archetype": "utility_tower",
+      "sample_dimensions_mm": {
+        "width": 920.0,
+        "depth": 920.0,
+        "height": 4200.0,
+        "wall_thickness": 4.0,
+        "corner_radius": 24.0,
+        "base_collar_height": 220.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S19",
+      "macro_domain": "Smart Buildings / Architecture / Habitats",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 210,
+      "target": 4000,
+      "remaining": 3790,
+      "archetype": "smart_habitat",
+      "sample_dimensions_mm": {
+        "width": 4800.0,
+        "depth": 3600.0,
+        "height": 3200.0,
+        "wall_thickness": 8.0,
+        "corner_radius": 20.0,
+        "base_collar_height": 240.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S20",
+      "macro_domain": "Manufacturing / CNC / Foundry / Additive / Tooling",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 210,
+      "target": 4000,
+      "remaining": 3790,
+      "archetype": "cnc_gantry",
+      "sample_dimensions_mm": {
+        "width": 780.0,
+        "depth": 680.0,
+        "height": 860.0,
+        "wall_thickness": 8.0,
+        "corner_radius": 14.0,
+        "base_collar_height": 65.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S21",
+      "macro_domain": "Agri / Water / Env Tech (Wave 006; legacy Photonics label)",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 18,
+      "target": 4000,
+      "remaining": 3982,
+      "archetype": "water_unit",
+      "sample_dimensions_mm": {
+        "width": 960.0,
+        "depth": 640.0,
+        "height": 1320.0,
+        "wall_thickness": 3.5,
+        "corner_radius": 16.0,
+        "base_collar_height": 80.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S22",
+      "macro_domain": "Smart Home / Appliances / HVAC (Wave 006; legacy MEMS label)",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 18,
+      "target": 4000,
+      "remaining": 3982,
+      "archetype": "smart_appliance",
+      "sample_dimensions_mm": {
+        "width": 360.0,
+        "depth": 340.0,
+        "height": 1180.0,
+        "wall_thickness": 2.8,
+        "corner_radius": 24.0,
+        "base_collar_height": 50.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S23",
+      "macro_domain": "Lawful Defensive Security / RF Audit (Wave 006; legacy Cryo label)",
+      "tier": "Tier C \u2014 Long-Horizon R&D (5%)",
+      "completed": 18,
+      "target": 4000,
+      "remaining": 3982,
+      "archetype": "rack_enclosure",
+      "sample_dimensions_mm": {
+        "width": 482.6,
+        "depth": 394.8,
+        "height": 88.9,
+        "wall_thickness": 2.0,
+        "corner_radius": 4.0,
+        "base_collar_height": 8.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S24",
+      "macro_domain": "Logistics / Packaging / Material Handling (Wave 006; legacy Textiles)",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 18,
+      "target": 4000,
+      "remaining": 3982,
+      "archetype": "agv_pallet",
+      "sample_dimensions_mm": {
+        "width": 740.0,
+        "depth": 1060.0,
+        "height": 260.0,
+        "wall_thickness": 3.5,
+        "corner_radius": 42.0,
+        "base_collar_height": 42.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    },
+    {
+      "sector_id": "S25",
+      "macro_domain": "Lab / Metrology / ESD / Edu Kits (Wave 006; legacy Safety label)",
+      "tier": "Tier B \u2014 Supporting Modules & Mfg (15%)",
+      "completed": 18,
+      "target": 4000,
+      "remaining": 3982,
+      "archetype": "metrology_bench",
+      "sample_dimensions_mm": {
+        "width": 620.0,
+        "depth": 480.0,
+        "height": 420.0,
+        "wall_thickness": 18.0,
+        "corner_radius": 8.0,
+        "base_collar_height": 36.0
+      },
+      "recommended_render_mode": "hero_bp01_exp01_plus_lazy_svg"
+    }
+  ]
+}

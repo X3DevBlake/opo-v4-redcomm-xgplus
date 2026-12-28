@@ -1,0 +1,102 @@
+{
+  "device_id": "OPO-S01",
+  "gen": "Batch v1",
+  "name": "Compute / Silicon / Quantum",
+  "subtitle": "Tier A \u2014 Build-First Core (80%) (705/4,000 sectors)",
+  "dwg_prefix": "OPO-S01-V1",
+  "rev": "A",
+  "date": "2026-12-26",
+  "drawn_by": "OPO 100K STUDIO",
+  "checked_by": "Swarm #1",
+  "archetype": "neural_cube",
+  "dimensions_mm": {
+    "width": 188.0,
+    "depth": 188.0,
+    "height": 92.0,
+    "wall_thickness": 3.2,
+    "corner_radius": 18.0,
+    "base_collar_height": 12.0,
+    "base_collar_inset": 3.5,
+    "top_plate_thickness": 4.0,
+    "louver_outer_dia": 148.0,
+    "louver_inner_dia": 118.0,
+    "louver_count": 120,
+    "foot_height": 2.5
+  },
+  "bom": [
+    [
+      "1",
+      "S01-01",
+      "Primary Chassis",
+      "Ti-6Al-4V / Al-6061",
+      "1"
+    ],
+    [
+      "2",
+      "S01-02",
+      "Thermal Core",
+      "C11000 Copper Stack",
+      "1"
+    ],
+    [
+      "3",
+      "S01-03",
+      "Control Electronics",
+      "12-Layer FR-4 PCB",
+      "1"
+    ],
+    [
+      "4",
+      "S01-04",
+      "I/O & Kill-Switch",
+      "Anodized Crimson DPST",
+      "1"
+    ]
+  ],
+  "specs_table": [
+    [
+      "DOMAIN",
+      "S01",
+      "705 / 4,000 done",
+      "17.63% complete"
+    ],
+    [
+      "ARCHETYPE",
+      "neural_cube",
+      "188.0\u00d7188.0\u00d792.0 mm",
+      "Parametric Blender 4.0"
+    ],
+    [
+      "SWARM",
+      "Swarm #1",
+      "3,295 remaining",
+      "Tier A \u2014 Build-First Core"
+    ],
+    [
+      "MATERIALS",
+      "Ti-6Al-4V / CFRP",
+      "Navy #0B2545 + Crimson",
+      "Zero image_gen pipeline"
+    ]
+  ],
+  "notes": [
+    "1. SECTOR GROUP: S01 \u2014 Compute / Silicon / Quantum",
+    "2. OWNER: Swarm #1 | COMPLETED: 705 / 4,000 | REMAINING: 3,295.",
+    "3. PARAMETRIC ARCHETYPE: NEURAL_CUBE (188.0 \u00d7 188.0 \u00d7 92.0 mm).",
+    "4. ZERO IMAGE_GEN \u2014 DETERMINISTIC BLENDER 4.0 CYCLES + FREESTYLE + SVG BLUEPRINT.",
+    "5. REFERENCE CONCEPT ENVELOPE \u2014 VERIFY DFM TOLERANCES PRIOR TO MANUFACTURING."
+  ],
+  "shots": [
+    {
+      "idx": "01",
+      "code": "C01",
+      "bp_code": "BP01",
+      "slug": "Hero_3Q",
+      "title": "S01: NEURAL CUBE",
+      "mode": "hero_3q",
+      "bg": "light",
+      "scale": "NTS",
+      "detail": "wall"
+    }
+  ]
+}

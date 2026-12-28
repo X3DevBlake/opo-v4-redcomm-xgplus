@@ -1,0 +1,96 @@
+{
+  "device_id": "OPO-S20",
+  "gen": "Batch v1",
+  "name": "Manufacturing / CNC / Foundry / Additive / T",
+  "subtitle": "Tier B \u2014 Supporting Modules & Mfg (15%) (210/4,000 sectors)",
+  "dwg_prefix": "OPO-S20-V1",
+  "rev": "A",
+  "date": "2026-12-26",
+  "drawn_by": "OPO 100K STUDIO",
+  "checked_by": "Swarm 09",
+  "archetype": "cnc_gantry",
+  "dimensions_mm": {
+    "width": 780.0,
+    "depth": 680.0,
+    "height": 860.0,
+    "wall_thickness": 8.0,
+    "corner_radius": 14.0,
+    "base_collar_height": 65.0
+  },
+  "bom": [
+    [
+      "1",
+      "S20-01",
+      "Primary Chassis",
+      "Ti-6Al-4V / Al-6061",
+      "1"
+    ],
+    [
+      "2",
+      "S20-02",
+      "Thermal Core",
+      "C11000 Copper Stack",
+      "1"
+    ],
+    [
+      "3",
+      "S20-03",
+      "Control Electronics",
+      "12-Layer FR-4 PCB",
+      "1"
+    ],
+    [
+      "4",
+      "S20-04",
+      "I/O & Kill-Switch",
+      "Anodized Crimson DPST",
+      "1"
+    ]
+  ],
+  "specs_table": [
+    [
+      "DOMAIN",
+      "S20",
+      "210 / 4,000 done",
+      "5.25% complete"
+    ],
+    [
+      "ARCHETYPE",
+      "cnc_gantry",
+      "780.0\u00d7680.0\u00d7860.0 mm",
+      "Parametric Blender 4.0"
+    ],
+    [
+      "SWARM",
+      "Swarm 09",
+      "3,790 remaining",
+      "Tier B \u2014 Supporting Modules & Mfg"
+    ],
+    [
+      "MATERIALS",
+      "Ti-6Al-4V / CFRP",
+      "Navy #0B2545 + Crimson",
+      "Zero image_gen pipeline"
+    ]
+  ],
+  "notes": [
+    "1. SECTOR GROUP: S20 \u2014 Manufacturing / CNC / Foundry / Additive / Tooling",
+    "2. OWNER: Swarm 09 | COMPLETED: 210 / 4,000 | REMAINING: 3,790.",
+    "3. PARAMETRIC ARCHETYPE: CNC_GANTRY (780.0 \u00d7 680.0 \u00d7 860.0 mm).",
+    "4. ZERO IMAGE_GEN \u2014 DETERMINISTIC BLENDER 4.0 CYCLES + FREESTYLE + SVG BLUEPRINT.",
+    "5. REFERENCE CONCEPT ENVELOPE \u2014 VERIFY DFM TOLERANCES PRIOR TO MANUFACTURING."
+  ],
+  "shots": [
+    {
+      "idx": "01",
+      "code": "C01",
+      "bp_code": "BP01",
+      "slug": "Hero_3Q",
+      "title": "S20: CNC GANTRY",
+      "mode": "hero_3q",
+      "bg": "light",
+      "scale": "NTS",
+      "detail": "wall"
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "manifest_version": "1.0.0",
+  "generated_date": "2026-12-27",
+  "author": "Blake Prather",
+  "role": "Founder & Global Executive Officer, OPO RedComm XG+",
+  "orcid": "https://orcid.org/0009-0006-3507-3172",
+  "primary_zenodo_doi": "https://doi.org/10.5281/zenodo.25337300",
+  "related_github_url": "https://github.com/X3DevBlake/opo-v4-redcomm-xgplus",
+  "default_license": "CC BY 4.0",
+  "total_batches": 86,
+  "summary_counts": {
+    "PUBLISHED_LIVE": 2,
+    "DRAFT_PARKED": 1,
+    "STAGED_CLEAN": 1,
+    "QUEUED": 82
+  },
+  "series_progress": {
+    "series_1": "75/75 COMPLETE",
+    "series_2": "100/100 COMPLETE",
+    "series_3_prompt_checkpoint": "145/300 (S3_Batch_145 -> 320/475 cumulative, 67.37%)",
+    "series_3_live_drive_verified": "184/300 (S3_Batch_184_PQ_Autonomous_Agent_LaBRADOR_ModuleSIS_Recursion_ML_KEM -> 359/475 cumulative, 75.58%)"
+  },
+  "batches_public": [
+    {
+      "batch_id": "B01",
+      "status": "PUBLISHED_LIVE",
+      "doi": "10.5281/zenodo.25699379",
+      "title": "OPO v4.0 Core Foundation & Anchor Package",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B02",
+      "status": "PUBLISHED_LIVE",
+      "doi": "10.5281/zenodo.25699587",
+      "title": "OPO 50K Product Sectors Catalog v1 (10 Shards + Masters)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B03",
+      "status": "DRAFT_PARKED",
+      "doi": "",
+      "title": "OPO 100K Breakthrough Targets Catalog v1 (Part A: Masters + Shards 01-05)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B04",
+      "status": "STAGED_CLEAN",
+      "doi": "",
+      "title": "OPO Investor Wedge & Grant Sprint v1 (10 Clean Files)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B05",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO 100K Breakthrough Targets Catalog v1 (Part B: Shards 06-10)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B06",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO DOE Grid Security Research Dossier v1 (Core PDFs & Matrix)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B07",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO DOE Grid Security Formal Verification Proof Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B08",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO DOE ASCR Deep Research Pack v1 (Core Studies & Microbenchmarks)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B09",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO DOE ASCR Deep Research Batches 02-05 (LLVM/Z3/Vellvm/Cpp23/FP)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B10",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "00_Core_Master_Volumes_Vol01_to_Vol14 (Part A)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B11",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "00_Core_Master_Volumes_Vol01_to_Vol14 (Part B)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B12",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "01_AI_Supercomputing_and_Foundation_Models",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B13",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "02_Cyber_Physical_Robotics_and_Kinematics",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B14",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "03_Distributed_Systems_and_CRDT_Lattices",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B15",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "04_SCION_Routing_and_Decentralized_Mesh",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B16",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "05_Quantum_Photonics_and_Hardware_Engineering",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B17",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "06_Synthetic_Biology_and_Epigenomics",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B18",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "07_Sovereign_Staking_and_Formal_Audit",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B19",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "08_Standalone_Blueprints_Legal_and_Outreach (Non-Privileged Only)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B20",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "09_Phase_III_Academic_Capstone_and_Peer_Review_Anthology",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B21",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "09_RealWorld_Build_Software_and_Hardware",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B22",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "[redacted-id]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B23",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "[redacted-id]",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B24",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_Wingless_Aerial_Physics & Aero Monographs",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B25",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_Quantum_Stack_Integration_v1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B26",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_Interstellar_Advanced_Materials_v1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B27",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "PhaseXLIV NTN Rel19 + PhaseXLV Acoustic Photophoretic Waveguide",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B28",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO P46 D19-D26 Engineering Monographs & Lean Proofs",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B29",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Unified Rollup v2, Benchmarks & Capability Parity Roadmaps",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B30",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Alternate Part/LeadTime Tracker & US 200 Expansion Contacts (Sanitized)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B31",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_10K_Product_Sectors_Catalog_v1 (Read-Only Historical Baseline)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B32",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm01 (S01-S03 Core Tech) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B33",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm01 (S01-S03 Core Tech) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B34",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm01 (S01-S03 Core Tech) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B35",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm02 (S04-S05 Materials/Optics) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B36",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm02 (S04-S05 Materials/Optics) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B37",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm02 (S04-S05 Materials/Optics) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B38",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm03 (S06-S07 Robotics/Actuation) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B39",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm03 (S06-S07 Robotics/Actuation) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B40",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm03 (S06-S07 Robotics/Actuation) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B41",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm04 (S08-S09 Tier A Build-First) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B42",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm04 (S08-S09 Tier A Build-First) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B43",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm04 (S08-S09 Tier A Build-First) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B44",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm05 (S10-S11 Terrestrial Full-Stack) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B45",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm05 (S10-S11 Terrestrial Full-Stack) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B46",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm05 (S10-S11 Terrestrial Full-Stack) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B47",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm06 (S12-S13 Ground Mobility & Rail) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B48",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm06 (S12-S13 Ground Mobility & Rail) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B49",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm06 (S12-S13 Ground Mobility & Rail) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B50",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm07 (S14-S15 Marine & Subsea) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B51",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm07 (S14-S15 Marine & Subsea) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B52",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm07 (S14-S15 Marine & Subsea) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B53",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm08 (S16-S17 50K Sector Expansion) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B54",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm08 (S16-S17 50K Sector Expansion) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B55",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm08 (S16-S17 50K Sector Expansion) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B56",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm09 (S18-S20 50K Sector Expansion) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B57",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm09 (S18-S20 50K Sector Expansion) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B58",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm09 (S18-S20 50K Sector Expansion) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B59",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm10 (S21-S25 50K Sector Expansion) \u2014 Latest Milestone Wave Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B60",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm10 (S21-S25 50K Sector Expansion) \u2014 Prior Waves Archive A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B61",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Swarm10 (S21-S25 50K Sector Expansion) \u2014 Earlier Waves Archive B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B62",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO BioSim & Aerospace Wave 51-53",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B63",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO BioSim & Aerospace Wave 48-50",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B64",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO BioSim & Aerospace Wave 12",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B65",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO BioSim & Aerospace Wave 02-05",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B66",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_SW v2.21-v2.24 Releases",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B67",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_HW v0.9.12-v0.9.14 Releases",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B68",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_HW v0.8.86-v0.8.95 Legacy Snapshots",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B69",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_RSI v0.77 Release Archive",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B70",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO-PHN-07 & OPO-CAM-10 OS BOM Revisions",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B71",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO-BUD-03 OS BOM Revisions & 2026-12-18 Milestone",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B72",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Kaggle v4.0 TPUv5e8 & v3.5 Dual-T4 Batches",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B73",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Free Cloud GPU Image Batch Starter Kit",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B74",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Omni v4 Training Plan & v3 MegaPack LaunchKit",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B75",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Omni Kaggle 10h/5h BatchPack & DualT4 Trainer v1",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B76",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Omni Campus + K-12 Core Curriculum Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B77",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO K-12 to PhD Textbooks Vol Set 1 (MS1/HS/Intro)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B78",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO K-12 to PhD Textbooks Vol Set 2 (Undergrad STEM)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B79",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO K-12 to PhD Textbooks Vol Set 3 (Grad/PhD & Governance v11)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B80",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO CM Build Packages \u2014 Engineering Warehouse Handoff A",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B81",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO CM Build Packages \u2014 Engineering Warehouse Handoff B",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B82",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "RedComm XG+ & OPO-OS Microkernel Architecture Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B83",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Edge-Node InfTherm, Omni-Presence & HW Bring-Up/HIL Pack",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B84",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "Frontier Breakthroughs, Pathogen Gateway & Group A Strep R&D",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B85",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO Flag Audit, Parity Audits & Verification Suite",
+      "license": "CC BY 4.0"
+    },
+    {
+      "batch_id": "B86",
+      "status": "QUEUED",
+      "doi": "",
+      "title": "OPO_Showcase_Videos & Public Visual Index",
+      "license": "CC BY 4.0"
+    }
+  ]
+}
