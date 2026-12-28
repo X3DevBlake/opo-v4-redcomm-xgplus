@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html"><img src="assets/svg/omni_agent_spotlight.svg" alt="Launch Omni Agent Studio — Flagship Live AI Website" width="100%" /></a>
+<a href="https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html"><img src="assets/svg/omni_agent_spotlight.svg" alt="Omni Agent Studio (In Development) — Preview" width="100%" /></a>
 
 <br />
 
@@ -12,7 +12,8 @@
 
 <br />
 
-**[★ Launch Omni Agent Studio (Flagship)](https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html)** ·
+**[★ Omni Agent Studio (In Development)](https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html)** ·
+**[Aerial &amp; Full Fleet Showcase](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
 **[OPO 3D & CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
 **[CAD Blueprint Showcase](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
 **[103-Folder CAD Index](docs/NEW_OPO_CAD_CATALOG.md)** ·
@@ -22,7 +23,7 @@
 **[Contribute](CONTRIBUTING.md)**
 
 <p>
-  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Omni Agent Studio (#1)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Omni Agent Studio (In Development)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Concept → #0B2545 Blueprint → Exploded Assembly</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7 Research Domains</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
@@ -55,6 +56,61 @@ flowchart LR
     D --> E["1080p Video Reel<br/>Showcase MP4"]
     E --> F["Simulations & Docs<br/>7 Research Domains"]
 ```
+
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
+
+<img src="assets/svg/section_aerial.svg" alt="Aerial, Wingless &amp; Full OPO Fleet" width="100%" />
+
+<img src="assets/svg/aerial_radar_backdrop.svg" alt="OPO Aerial, Wingless &amp; Orbital Telemetry Horizon" width="100%" />
+
+> **Starting with the Orb (`OPO-MAR-ORB-08`) and Triangle (`OPO-MAR-TRI-07`).** Browse every already-made aerial craft, wingless concept, plane, jet, drone, satellite, gimbal, and all **31 v5+ Cinema procedural Blender hero renders** in **[`docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md`](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)**. Click any plate for full resolution.
+
+| Craft / Aerial Family | Concept Render | `#0B2545` Blueprint | Exploded Assembly |
+| :--- | :---: | :---: | :---: |
+| **1. Orb — Wingless Aerospace R&D**<br/>`OPO-MAR-ORB-08` *(NOT subsea-only)* | [![OPO-MAR-ORB-08 Concept](media/aerial_gallery/OPO-MAR-ORB-08_concept.jpg)](media/aerial_gallery/OPO-MAR-ORB-08_concept.jpg) | [![OPO-MAR-ORB-08 Blueprint](media/aerial_gallery/OPO-MAR-ORB-08_blueprint.jpg)](media/aerial_gallery/OPO-MAR-ORB-08_blueprint.jpg) | [![OPO-MAR-ORB-08 Exploded](media/aerial_gallery/OPO-MAR-ORB-08_exploded.jpg)](media/aerial_gallery/OPO-MAR-ORB-08_exploded.jpg) |
+| **2. Triangle Lifting-Body Craft**<br/>`OPO-MAR-TRI-07` | [![OPO-MAR-TRI-07 Concept](media/aerial_gallery/OPO-MAR-TRI-07_concept.jpg)](media/aerial_gallery/OPO-MAR-TRI-07_concept.jpg) | [![OPO-MAR-TRI-07 Blueprint](media/aerial_gallery/OPO-MAR-TRI-07_blueprint.jpg)](media/aerial_gallery/OPO-MAR-TRI-07_blueprint.jpg) | [![OPO-MAR-TRI-07 Exploded](media/aerial_gallery/OPO-MAR-TRI-07_exploded.jpg)](media/aerial_gallery/OPO-MAR-TRI-07_exploded.jpg) |
+| **3. Electric Aero-Plane Platform**<br/>`OPO-MAR-PLN-03` | [![OPO-MAR-PLN-03 Concept](media/aerial_gallery/OPO-MAR-PLN-03_concept.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_concept.jpg) | [![OPO-MAR-PLN-03 Blueprint](media/aerial_gallery/OPO-MAR-PLN-03_blueprint.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_blueprint.jpg) | [![OPO-MAR-PLN-03 Exploded](media/aerial_gallery/OPO-MAR-PLN-03_exploded.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_exploded.jpg) |
+| **4. AeroTourer Aircraft Gen2**<br/>`OPO-MAR-PLN-03_Gen2_AeroTourer` | [![OPO-MAR-PLN-03 Gen2 Concept](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_concept.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_concept.jpg) | [![OPO-MAR-PLN-03 Gen2 Blueprint](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_blueprint.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_blueprint.jpg) | [![OPO-MAR-PLN-03 Gen2 Exploded](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_exploded.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_exploded.jpg) |
+| **5. Stratospheric Jet Craft**<br/>`OPO-MAR-JET-04` | [![OPO-MAR-JET-04 Concept](media/aerial_gallery/OPO-MAR-JET-04_concept.jpg)](media/aerial_gallery/OPO-MAR-JET-04_concept.jpg) | [![OPO-MAR-JET-04 Blueprint](media/aerial_gallery/OPO-MAR-JET-04_blueprint.jpg)](media/aerial_gallery/OPO-MAR-JET-04_blueprint.jpg) | [![OPO-MAR-JET-04 Exploded](media/aerial_gallery/OPO-MAR-JET-04_exploded.jpg)](media/aerial_gallery/OPO-MAR-JET-04_exploded.jpg) |
+| **6. Wingless Aero-Ekranoplan**<br/>`OPO-MAR-AEX-05` | [![OPO-MAR-AEX-05 Concept](media/aerial_gallery/OPO-MAR-AEX-05_concept.jpg)](media/aerial_gallery/OPO-MAR-AEX-05_concept.jpg) | [![OPO-MAR-AEX-05 Blueprint](media/aerial_gallery/OPO-MAR-AEX-05_blueprint.jpg)](media/aerial_gallery/OPO-MAR-AEX-05_blueprint.jpg) | [![OPO-MAR-AEX-05 Exploded](media/aerial_gallery/OPO-MAR-AEX-05_exploded.jpg)](media/aerial_gallery/OPO-MAR-AEX-05_exploded.jpg) |
+| **7. Recon Drone Platform**<br/>`OPO-MAR-DRN-02` | [![OPO-MAR-DRN-02 Concept](media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg) | [![OPO-MAR-DRN-02 Blueprint](media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg) | [![OPO-MAR-DRN-02 Exploded](media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg) |
+| **8. ReconQuad Drone Gen2**<br/>`OPO-MAR-DRN-02_Gen2_ReconQuad` | [![OPO-MAR-DRN-02 Gen2 Concept](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_concept.jpg)](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_concept.jpg) | [![OPO-MAR-DRN-02 Gen2 Blueprint](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_blueprint.jpg)](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_blueprint.jpg) | [![OPO-MAR-DRN-02 Gen2 Exploded](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_exploded.jpg)](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_exploded.jpg) |
+| **9. Orbital Laser-Comms Satellite**<br/>`OPO-INF-SAT-06` | [![OPO-INF-SAT-06 Concept](media/aerial_gallery/OPO-INF-SAT-06_concept.jpg)](media/aerial_gallery/OPO-INF-SAT-06_concept.jpg) | [![OPO-INF-SAT-06 Blueprint](media/aerial_gallery/OPO-INF-SAT-06_blueprint.jpg)](media/aerial_gallery/OPO-INF-SAT-06_blueprint.jpg) | [![OPO-INF-SAT-06 Exploded](media/aerial_gallery/OPO-INF-SAT-06_exploded.jpg)](media/aerial_gallery/OPO-INF-SAT-06_exploded.jpg) |
+| **10. Aerial Gimbal Payload**<br/>`OPO-CAM-10_Gen7_Aerial_Gimbal_Payload` | [![OPO-CAM-10 Gen7 Concept](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_concept.jpg)](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_concept.jpg) | [![OPO-CAM-10 Gen7 Blueprint](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_blueprint.jpg)](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_blueprint.jpg) | [![OPO-CAM-10 Gen7 Exploded](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_exploded.jpg)](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_exploded.jpg) |
+
+| Aero-Hydro Disc (v5+)<br/>`OPO-MAR-DSC-09` | Mothership Carrier (v5+)<br/>`OPO-MAR-MTH-10` | Tri-Domain Vehicle (v5+)<br/>`OPO-MOB-CAR-04_Tier2` |
+| :---: | :---: | :---: |
+| [![OPO-MAR-DSC-09 v5+](media/v5p_heroes_gallery/OPO-MAR-DSC-09_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-DSC-09_v5p.jpg) | [![OPO-MAR-MTH-10 v5+](media/v5p_heroes_gallery/OPO-MAR-MTH-10_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-MTH-10_v5p.jpg) | [![Tri-Domain v5+](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Tier2_TriDomain_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Tier2_TriDomain_v5p.jpg) |
+
+<details>
+<summary><strong>Click to expand ALL 31 v5+ Cinema OPO Device Renders (Orb, Triangle, Disc, Vehicles, Robots, Wearables, XR, Audio, Mesh &amp; Industrial)</strong></summary>
+<br />
+
+| Orb (`OPO-MAR-ORB-08`) | Triangle (`OPO-MAR-TRI-07`) | Apex GT (`OPO-MOB-CAR-04_Gen2`) | Sport Tourer (`OPO-MAR-BOT-01_Gen2`) |
+| :---: | :---: | :---: | :---: |
+| [![Orb](media/v5p_heroes_gallery/OPO-MAR-ORB-08_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-ORB-08_v5p.jpg) | [![Tri](media/v5p_heroes_gallery/OPO-MAR-TRI-07_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-TRI-07_v5p.jpg) | [![ApexGT](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Gen2_ApexGT_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Gen2_ApexGT_v5p.jpg) | [![Tourer](media/v5p_heroes_gallery/OPO-MAR-BOT-01_Gen2_SportTourer_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-BOT-01_Gen2_SportTourer_v5p.jpg) |
+
+| SUV (`OPO-MOB-SUV-07`) | Truck (`OPO-MOB-TRK-06`) | AeroGravel Bike (`OPO-MOB-BIK-02`) | Precision Hand (`OPO-AUG-01_Gen3`) |
+| :---: | :---: | :---: | :---: |
+| [![SUV](media/v5p_heroes_gallery/OPO-MOB-SUV-07_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-SUV-07_v5p.jpg) | [![TRK](media/v5p_heroes_gallery/OPO-MOB-TRK-06_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-TRK-06_v5p.jpg) | [![Bike](media/v5p_heroes_gallery/OPO-MOB-BIK-02_Gen2_AeroGravel_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-BIK-02_Gen2_AeroGravel_v5p.jpg) | [![Hand](media/v5p_heroes_gallery/OPO-AUG-01_Gen3_Precision_v5p.jpg)](media/v5p_heroes_gallery/OPO-AUG-01_Gen3_Precision_v5p.jpg) |
+
+| Heavy Manipulator (`OPO-ROB-01_Gen2`) | Cinema Camera (`OPO-CAM-10_Gen4`) | Tri-Fold Slate (`OPO-PHN-07_Gen11`) | Dual-OLED Laptop (`OPO-LAP-01_Gen5`) |
+| :---: | :---: | :---: | :---: |
+| [![Rob](media/v5p_heroes_gallery/OPO-ROB-01_Gen2_HeavyManipulator_v5p.jpg)](media/v5p_heroes_gallery/OPO-ROB-01_Gen2_HeavyManipulator_v5p.jpg) | [![Cam](media/v5p_heroes_gallery/OPO-CAM-10_Gen4_Cinema_Modular_v5p.jpg)](media/v5p_heroes_gallery/OPO-CAM-10_Gen4_Cinema_Modular_v5p.jpg) | [![Phn](media/v5p_heroes_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_v5p.jpg)](media/v5p_heroes_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_v5p.jpg) | [![Lap](media/v5p_heroes_gallery/OPO-LAP-01_Gen5_DualOLED_Field_v5p.jpg)](media/v5p_heroes_gallery/OPO-LAP-01_Gen5_DualOLED_Field_v5p.jpg) |
+
+| Prism VR (`OPO-VR-01_Gen5`) | Display Glasses (`OPO-GLASS-05_Gen2`) | Carbon Headphones (`OPO-HDP-04_Gen6`) | Dive Chrono (`OPO-WCH-02_Gen3`) |
+| :---: | :---: | :---: | :---: |
+| [![VR](media/v5p_heroes_gallery/OPO-VR-01_Gen5_Prism_Tactical_v5p.jpg)](media/v5p_heroes_gallery/OPO-VR-01_Gen5_Prism_Tactical_v5p.jpg) | [![Glass](media/v5p_heroes_gallery/OPO-GLASS-05_Gen2_DisplaySunglasses_Band05_v5p.jpg)](media/v5p_heroes_gallery/OPO-GLASS-05_Gen2_DisplaySunglasses_Band05_v5p.jpg) | [![HDP](media/v5p_heroes_gallery/OPO-HDP-04_Gen6_Audiophile_Carbon_v5p.jpg)](media/v5p_heroes_gallery/OPO-HDP-04_Gen6_Audiophile_Carbon_v5p.jpg) | [![WCH](media/v5p_heroes_gallery/OPO-WCH-02_Gen3_Dive_Chrono_v5p.jpg)](media/v5p_heroes_gallery/OPO-WCH-02_Gen3_Dive_Chrono_v5p.jpg) |
+
+| sEMG Band (`OPO-BAND-05`) | BioSensor Pod *(Non-Clinical)* | WiFi-7 Mesh (`OPO-MESH-01`) | Smart Speaker (`OPO-SPK-01`) |
+| :---: | :---: | :---: | :---: |
+| [![Band](media/v5p_heroes_gallery/OPO-BAND-05_Gen1_sEMG_NeuralWristband_v5p.jpg)](media/v5p_heroes_gallery/OPO-BAND-05_Gen1_sEMG_NeuralWristband_v5p.jpg) | [![Bio](media/v5p_heroes_gallery/OPO-BIO-01_Gen1_NonClinical_BioSensor_ConceptPod_v5p.jpg)](media/v5p_heroes_gallery/OPO-BIO-01_Gen1_NonClinical_BioSensor_ConceptPod_v5p.jpg) | [![Mesh](media/v5p_heroes_gallery/OPO-MESH-01_Gen1_WiFi7_TriBand_MeshRouter_v5p.jpg)](media/v5p_heroes_gallery/OPO-MESH-01_Gen1_WiFi7_TriBand_MeshRouter_v5p.jpg) | [![Spk](media/v5p_heroes_gallery/OPO-SPK-01_Gen1_Reference_SmartSpeaker_Monolith_v5p.jpg)](media/v5p_heroes_gallery/OPO-SPK-01_Gen1_Reference_SmartSpeaker_Monolith_v5p.jpg) |
+
+| Air Purifier (`OPO-FAN-01`) | LiDAR Vac (`OPO-VAC-01`) | Washer/Dryer (`OPO-WASH-01`) | MRAM (`SEC-00038`) / PBS (`SEC-21713`) |
+| :---: | :---: | :---: | :---: |
+| [![Fan](media/v5p_heroes_gallery/OPO-FAN-01_Gen1_Bladeless_AirPurifierTower_v5p.jpg)](media/v5p_heroes_gallery/OPO-FAN-01_Gen1_Bladeless_AirPurifierTower_v5p.jpg) | [![Vac](media/v5p_heroes_gallery/OPO-VAC-01_Gen1_LiDAR_RoboticVacuum_Dock_v5p.jpg)](media/v5p_heroes_gallery/OPO-VAC-01_Gen1_LiDAR_RoboticVacuum_Dock_v5p.jpg) | [![Wash](media/v5p_heroes_gallery/OPO-WASH-01_Gen1_HeatPump_WasherDryer_Monolith_v5p.jpg)](media/v5p_heroes_gallery/OPO-WASH-01_Gen1_HeatPump_WasherDryer_Monolith_v5p.jpg) | [![MRAM](media/v5p_heroes_gallery/SEC-00038_v01_MRAM_ReRAM_NVM_v5p.jpg)](media/v5p_heroes_gallery/SEC-00038_v01_MRAM_ReRAM_NVM_v5p.jpg) |
+
+</details>
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -101,6 +157,8 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 </details>
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
+
+<img src="assets/svg/cosmic_matrix_backdrop.svg" alt="Animated OPO Photonic Quantum Matrix" width="100%" />
 
 <img src="assets/svg/section_research.svg" alt="OPO Research Domains & Empirical Engineering SVG Charts" width="100%" />
 
