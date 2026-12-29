@@ -779,7 +779,11 @@
   function saveState() {
     if (!state.modes.persist) return;
     try {
-      localStorage.setItem(STORE_KEY, JSON.stringify({ ...state, attachments: [] }));
+      const liteThreads = state.threads.map((t) => ({
+        ...t,
+        messages: t.messages.map((m) => (m.images ? { ...m, images: undefined, imageNames: m.images.map((im) => im.name) } : m))
+      }));
+      localStorage.setItem(STORE_KEY, JSON.stringify({ ...state, threads: liteThreads, attachments: [] }));
     } catch {}
     $("#hud-thread-count").textContent = `Threads saved: ${state.threads.length}`;
     $("#hud-actions-count").textContent = `Actions logged: ${state.actionsLogged}`;
@@ -1081,6 +1085,33 @@
         ${w.suggestions.map((sg) => `<button class="hud-mini-btn" type="button" data-save-rsi="${esc(sg.name)}||${esc(sg.desc)}">+ ${esc(sg.name)}</button>`).join("")}
       </div>`;
     }
+    if (w.type === "js_console") {
+      const logHtml = (w.logs || []).length ? `${w.logs.map((l) => esc(l)).join("\n")}\n` : "";
+      const outHtml = w.error
+        ? `<span class="sb-err">Error: ${esc(w.error)}</span>`
+        : `<span class="sb-ret">&rarr; ${esc(w.result !== undefined ? w.result : "undefined")}</span>`;
+      return `<div class="studio-card">
+        <pre class="sandbox-pre"><code>${logHtml}${outHtml}</code></pre>
+        <div class="studio-card-foot">
+          <div><strong>JS Sandbox</strong><span class="studio-badge${w.ok ? " live" : ""}">${w.ok ? `OK · ${esc(w.elapsedMs)} ms` : "ERROR"}</span></div>
+          <div class="studio-actions"><span style="font-size:0.72rem;color:var(--ink-muted);">Isolated iframe &middot; no DOM/keys</span></div>
+        </div>
+      </div>`;
+    }
+    if (w.type === "research_report") {
+      const art = STUDIO.getArtifact(w.artId);
+      if (!art) return "";
+      return `<div class="studio-card">
+        <div class="studio-card-foot">
+          <div><strong>${esc(art.title)}</strong><span class="studio-badge${w.live ? " live" : ""}">${w.live ? "GEMINI 4 + DRIVE" : "DRIVE RAG DOSSIER"}</span></div>
+          <div class="studio-actions">
+            <button class="hud-mini-btn" type="button" data-art-open="${esc(art.id)}">Open Tab</button>
+            <button class="hud-mini-btn" type="button" data-art-dl="${esc(art.id)}">Download .md</button>
+            <button class="hud-mini-btn" type="button" data-art-lib="1">Artifacts</button>
+          </div>
+        </div>
+      </div>`;
+    }
     if (w.type === "connect_cta") {
       return `<div class="gen-card" style="padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
         <div style="font-size:0.8rem;color:var(--ink-secondary);"><strong style="color:var(--ink);">Unlock live Gemini Studio &amp; open chat</strong><br>Add a key in Settings for Nano Banana 2.1 images, Omni 1.2 Flash video, Google Search grounding &amp; full LLM chat.</div>
@@ -1101,7 +1132,7 @@
             <object class="neuro-hero-svg" type="image/svg+xml" data="assets/neural_thinking.svg" aria-label="Omni Neuro-Expression Core"></object>
           </div>
           <h1>Hello, Blake</h1>
-          <p class="welcome-sub">Build websites, create images &amp; video, design kits, search Google, save Artifacts, install skills, or run OPO engineering tools.</p>
+          <p class="welcome-sub">Build websites, create images &amp; video, run sandboxed JS, deep-research Drive &amp; web, analyze images, or run OPO engineering tools.</p>
           <div class="starter-grid">
             ${DATA.starters.map((s) =>
               `<button class="starter-chip" type="button" data-starter="${esc(s.text)}">
@@ -1118,7 +1149,12 @@
     }
 
     container.innerHTML = thread.messages.map((m, idx) => {
-      if (m.role === "user") return `<div class="msg-user">${esc(m.text)}</div>`;
+      if (m.role === "user") {
+        const imgsHtml = Array.isArray(m.images) && m.images.length
+          ? `<div class="msg-att-thumbs">${m.images.map((im) => `<img src="${esc(im.dataUrl)}" alt="${esc(im.name)}" />`).join("")}</div>`
+          : (Array.isArray(m.imageNames) && m.imageNames.length ? `<div style="font-size:0.72rem;opacity:0.72;margin-bottom:4px;">&#128247; ${m.imageNames.map((n) => esc(n)).join(", ")}</div>` : "");
+        return `<div class="msg-user">${imgsHtml}${esc(m.text)}</div>`;
+      }
       const traceHtml = (state.modes.thinking || state.modes.planning) && m.steps?.length
         ? `<details class="agy-trace-box"${m.streaming ? " open" : ""}>
             <summary>
@@ -1239,6 +1275,144 @@
       };
     }
 
+    // /run <code> — isolated sandboxed JS code interpreter (100% offline!)
+    if (cmd === "run") {
+      const codeRaw = argText.replace(/^```(?:js|javascript)?\s*/i, "").replace(/\s*```$/i, "").trim();
+      if (!codeRaw) {
+        return {
+          stage: "reading", focus: "Code Sandbox usage", thoughts, plan: ["Show syntax"],
+          text: "Usage: `/run <javascript code>` — runs offline inside an opaque `sandbox=\"allow-scripts\"` iframe (zero access to parent DOM or keys).\n\nExample: `/run const a=[1,2,3]; console.log('sq:', a.map(x=>x*x)); return a.length*10;`"
+        };
+      }
+      onStatus?.("Executing code in isolated JS sandbox…");
+      const res = await STUDIO.runJsSandbox(codeRaw, 2500);
+      const summary = res.ok
+        ? `Executed in **${res.elapsedMs} ms** inside an isolated \`sandbox="allow-scripts"\` iframe.`
+        : `Sandbox execution stopped after **${res.elapsedMs} ms** with an error.`;
+      return {
+        stage: res.ok ? "acting" : "verifying",
+        focus: res.ok ? `Sandbox OK (${res.elapsedMs} ms)` : "Sandbox error",
+        thoughts: [...thoughts, `Isolated iframe run: ok=${res.ok}, logs=${(res.logs || []).length}, elapsed=${res.elapsedMs}ms`],
+        plan: ["Mount opaque sandbox iframe", "Capture console output & return value", "Tear down iframe & render console"],
+        text: summary,
+        widget: { type: "js_console", ok: res.ok, logs: res.logs || [], result: res.result, error: res.error, elapsedMs: res.elapsedMs }
+      };
+    }
+
+    // /research <topic> — multi-wave Deep Research dossier saved as Markdown Artifact
+    if (cmd === "research") {
+      const topic = argText;
+      if (!topic) {
+        return {
+          stage: "reading", focus: "Deep Research usage", thoughts, plan: ["Show syntax"],
+          text: "Usage: `/research <topic>` — runs parallel searches across Drive RAG, all 14,969 indexed Drive files, 217 K–PhD textbooks (+ live Gemini 4 `google_search` when keyed), and saves a cited Markdown Report Artifact."
+        };
+      }
+      onStatus?.(`Researching "${topic.slice(0, 32)}" across Drive & web…`);
+      const effLevel = state.effort === "max" ? "xhigh" : (["low", "medium", "high"].includes(state.effort) ? state.effort : "high");
+      const shortTerm = topic.split(/\s+/).find((w) => w.length > 2) || topic;
+      const [ragR, drvR, tbR, webR] = await Promise.all([
+        fnEngine.dispatchOne({ name: "search_rag", arguments: { query: topic, top_k: 5 } }),
+        fnEngine.dispatchOne({ name: "search_drive_files", arguments: { query: shortTerm, limit: 8 } }),
+        fnEngine.dispatchOne({ name: "lookup_textbooks", arguments: { query: shortTerm, limit: 6 } }),
+        STUDIO.googleSearchGround(topic, gemKey, effLevel)
+      ]);
+      const rHits = ragR.result?.hits || [];
+      const dHits = drvR.result?.hits || [];
+      const tbHits = tbR.result?.sample || [];
+      const liveUsed = !!(webR && webR.live);
+      const mdLines = [
+        `# Deep Research Dossier: ${topic}`,
+        "",
+        `- **Generated:** ${new Date().toISOString()}`,
+        `- **Sources Queried:** Local TF-IDF RAG (${rag.chunks.length} chunks), Drive Index (${(drvR.result?.totalIndexed || 14969).toLocaleString()} files), McGraw-Style Textbooks (${tbR.result?.totalTextbooks || 217} PDFs)${liveUsed ? `, Live Gemini 4 \`google_search\` (${effLevel})` : " (Live web grounding requires Gemini key)"}`,
+        ""
+      ];
+      if (liveUsed) {
+        mdLines.push("## Live Web Synthesis (Gemini 4 Hydrogen)", "", webR.answer, "");
+        if (webR.citations?.length) {
+          mdLines.push("### Web Citations", ...webR.citations.map((c) => `- [${c.title}](${c.url})`), "");
+        }
+      }
+      mdLines.push("## Drive Knowledge Base Matches (RAG)", "");
+      if (rHits.length) {
+        for (const h of rHits) mdLines.push(`### ${h.title} (\`${h.category || "doc"}\` · score ${Number(h.score || 0).toFixed(2)})`, h.snippet, "");
+      } else {
+        mdLines.push("_No high-confidence RAG chunks matched this query directly._", "");
+      }
+      mdLines.push("## Matching Google Drive Files", "");
+      if (dHits.length) {
+        for (const f of dHits) mdLines.push(`- [${f.name}](${f.driveUrl}) — \`${f.ext || "file"}\` (*${f.root}*)`);
+        mdLines.push("");
+      } else {
+        mdLines.push(`_No indexed filenames matched \`${shortTerm}\`._`, "");
+      }
+      mdLines.push("## Related Curriculum Textbooks", "");
+      if (tbHits.length) {
+        for (const b of tbHits) mdLines.push(`- [${b.title}](${b.driveUrl}) — ${b.level} · ${b.edition} (${b.size || "PDF"})`);
+        mdLines.push("");
+      } else {
+        mdLines.push(`_No textbook titles matched \`${shortTerm}\`._`, "");
+      }
+      const md = mdLines.join("\n");
+      const art = STUDIO.saveResearchReport(topic, md, liveUsed);
+      const preview = [
+        `Compiled **${art.title}** and saved it to your **Artifacts Library** (\`${art.filename}\`).`,
+        `- **RAG Hits:** ${rHits.length} chunks`,
+        `- **Drive Files:** ${dHits.length} matched (${(drvR.result?.totalIndexed || 14969).toLocaleString()} indexed)`,
+        `- **Textbooks:** ${tbHits.length} matched`,
+        `- **Live Web Grounding:** ${liveUsed ? `✅ Gemini 4 Hydrogen (${webR.citations?.length || 0} web citations)` : "Offline — add a Gemini key to include live Google Search citations"}`
+      ].join("\n");
+      const topList = rHits.slice(0, 3).map((h) => `- **${h.title}**: ${h.snippet.slice(0, 150)}`).join("\n");
+      return {
+        stage: "reading", focus: `Research saved: ${art.title.slice(0, 26)}`,
+        thoughts: [...thoughts, `Multi-wave research: rag=${rHits.length}, drive=${dHits.length}, tb=${tbHits.length}, live=${liveUsed}`],
+        plan: ["Wave 1: Parallel RAG + Drive + Textbooks (+ Web)", "Synthesize cited Markdown dossier", "Persist Artifact & mount export actions"],
+        text: preview + (topList ? `\n\n### Top Highlights\n${topList}` : ""),
+        widget: { type: "research_report", artId: art.id, title: art.title, live: liveUsed }
+      };
+    }
+
+    // /edit <instruction> — iterative modification of latest saved website Artifact
+    if (cmd === "edit") {
+      if (!argText) {
+        return {
+          stage: "reading", focus: "Artifact Edit usage", thoughts, plan: ["Show syntax"],
+          text: "Usage: `/edit <instruction>` — sends your latest saved HTML website Artifact to your live LLM to apply targeted edits and save a new version."
+        };
+      }
+      const useBackend = liveBackend !== "offline" ? liveBackend : (STUDIO.isServerGeminiReady() ? "gemini" : "offline");
+      onStatus?.(useBackend !== "offline" ? `Iterating on latest Artifact via ${useBackend}…` : "Checking live LLM connection…");
+      const callTextLLM = async (editPrompt) => {
+        const hist = [{ role: "user", text: editPrompt }];
+        const res = useBackend === "gemini"
+          ? await callLiveGemini(hist)
+          : useBackend === "anthropic"
+            ? await callAnthropic(hist)
+            : await callOpenAICompat(useBackend, hist);
+        return res.text || "";
+      };
+      const r = await STUDIO.editLatestArtifact(argText, useBackend, callTextLLM);
+      if (!r.ok) {
+        return {
+          stage: "verifying", focus: r.needsKey ? "Live AI key needed to edit" : "Artifact edit failed",
+          thoughts: [...thoughts, r.error],
+          plan: ["Locate latest website Artifact", "Check live LLM availability"],
+          text: r.needsKey
+            ? `Editing an existing website Artifact requires a live LLM key. Tap **Connect Live AI** below to add a free key from **Google AI Studio (Gemini)**, **Groq**, or **OpenRouter**.`
+            : `Could not edit Artifact: \`${r.error}\``,
+          widget: r.needsKey ? { type: "connect_cta" } : null
+        };
+      }
+      return {
+        stage: "acting", focus: `Edited: ${r.artifact.title}`,
+        thoughts: [...thoughts, `Editor: ${r.modelNote}`],
+        plan: ["Load latest HTML Artifact", "Apply requested edit via live LLM", "Save new version to Artifacts"],
+        text: `Saved updated version **${r.artifact.title}** (*${r.modelNote}*) to **Artifacts**.`,
+        widget: { type: "artifact_site", artId: r.artifact.id, title: r.artifact.title }
+      };
+    }
+
     // explicit /wireframe <prompt>
     if (cmd === "wireframe") {
       const prompt = argText || "Photonic quantum computer core";
@@ -1354,8 +1528,9 @@
     if (cmd === "web") {
       const q = argText;
       if (!q) return { stage: "reading", focus: "Google Search usage", thoughts, plan: ["Show syntax"], text: "Usage: `/web <query>` or *\"search google for ...\"*." };
-      onStatus?.(gemKey ? "Searching Google via Gemini 4 Hydrogen…" : "Searching local Drive RAG + preparing Google link…");
-      const r = await STUDIO.googleSearchGround(q, gemKey);
+      onStatus?.(gemKey || STUDIO.isServerGeminiReady() ? "Searching Google via Gemini 4 Hydrogen…" : "Searching local Drive RAG + preparing Google link…");
+      const effLevel = state.effort === "max" ? "xhigh" : (["low", "medium", "high"].includes(state.effort) ? state.effort : "high");
+      const r = await STUDIO.googleSearchGround(q, gemKey, effLevel);
       if (r.live) {
         const cites = r.citations.length ? "\n\n### Sources\n" + r.citations.map((c) => `- [${c.title}](${c.url})`).join("\n") : "";
         return {
@@ -1536,7 +1711,7 @@
         stage: "verifying", focus: `Listing ${specs.length} executable tools`,
         thoughts: [...thoughts, "Called FunctionsEngine.listSpecs()"],
         plan: ["Inspect registered functions", "Summarize capabilities"],
-        text: `I'm **Omni** — Gemini-style Studio + OPO v4.0 agent harness.\n\n### Studio Commands (Gemini-Class Workflows)\n- **Websites:** \`/build <prompt>\` — responsive single-file HTML5/CSS/JS site with live preview & download\n- **Images:** \`/image <prompt>\` — live Nano Banana 2.1 (with Gemini key) or local 1024×600 PNG wireframe\n- **Video:** \`/video <prompt>\` — live Gemini Omni 1.2 Flash MP4 (with key) or local WebM storyboard clip\n- **Design:** \`/design <prompt>\` — palette, \`tokens.css\`, and SVG wireframe kit\n- **Search:** \`/web <query>\` — live Gemini Google Search grounding (with key) or Drive RAG + Search link\n- **Artifacts:** \`/artifacts\` — persistent saved gallery with preview & download\n- **Skills & Tools:** \`/install-skill catalog\`, \`/install-tool name | url|template | desc | value\`, \`/custom-tools\`\n- **Memory & RSI:** *"Remember that ..."*, \`/learn\`, \`/memory\`, \`/rsi\`\n\n### ${specs.length} Registered Executable Functions\n\n| Function | What it does |\n| --- | --- |\n${rows}`,
+        text: `I'm **Omni** — Gemini-style Studio + OPO v4.0 agent harness.\n\n### Studio & Frontier Commands\n- **Code Sandbox:** \`/run <code>\` — isolated JS interpreter (100% offline, sandboxed iframe, \`console.log\` & return output)\n- **Deep Research:** \`/research <topic>\` — multi-wave Drive RAG + 14,969 files + 217 textbooks (+ live Gemini 4 \`google_search\` when keyed), saved as a Markdown Artifact\n- **Websites:** \`/build <prompt>\` — custom HTML5/CSS/JS site (live LLM) + \`/edit <instruction>\` to iterate on your latest Artifact\n- **Images & Vision:** \`/image <prompt>\` (live Nano Banana 2.1) or attach PNG/JPG/WebP in the composer for Gemini 4 Vision\n- **Video:** \`/video <prompt>\` — live Gemini Omni 1.2 Flash MP4 (with key)\n- **Design:** \`/design <prompt>\` — palette, \`tokens.css\`, and SVG wireframe kit\n- **Search:** \`/web <query>\` — live Gemini 4 \`google_search\` grounding (with key) or Drive RAG + Search link\n- **Artifacts:** \`/artifacts\` — persistent saved gallery with preview & download\n- **Skills & Tools:** \`/install-skill catalog\`, \`/install-tool name | url|template | desc | value\`, \`/custom-tools\`\n- **Memory & RSI:** *"Remember that ..."*, \`/learn\`, \`/memory\`, \`/rsi\`\n\n### ${specs.length} Registered Executable Functions\n\n| Function | What it does |\n| --- | --- |\n${rows}`,
         widget: { type: "connect_cta" }
       };
     }
@@ -2006,6 +2181,16 @@
     };
   }
 
+  function getGeminiThinkingLevel(model) {
+    if (/^gemma-/i.test(model || "")) return null;
+    const raw = state.effort || "high";
+    if (raw === "max") {
+      return /^gemini-4-(?:neon|hydrogen)/i.test(model || "") ? "XHIGH" : "HIGH";
+    }
+    if (["low", "medium", "high"].includes(raw)) return raw.toUpperCase();
+    return null;
+  }
+
   /* Live Multi-Provider Tool-Calling Adapters (ported from omni_router_v1.2.0.py + functions_engine.py) */
   async function callLiveGemini(history, onStatus) {
     const key = getProviderKey("gemini");
@@ -2017,21 +2202,44 @@
     const url = useProxy
       ? "/api/gemini/chat"
       : `${base}/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`;
-    const contents = history.slice(-14).map((m) => ({
-      role: m.role === "user" ? "user" : "model",
-      parts: [{ text: m.text }]
-    }));
+    const contents = history.slice(-14).map((m) => {
+      const parts = [{ text: m.text }];
+      if (m.role === "user" && Array.isArray(m.images)) {
+        for (const im of m.images) {
+          if (im && im.base64 && im.mime) {
+            parts.push({ inline_data: { mime_type: im.mime, data: im.base64 } });
+          }
+        }
+      }
+      return { role: m.role === "user" ? "user" : "model", parts };
+    });
     const tools = [{ functionDeclarations: fnEngine.exportSchemas("gemini") }];
     const toolLog = [];
+    let sendThinking = getGeminiThinkingLevel(model);
     for (let round = 0; round < 4; round++) {
-      onStatus?.(round === 0 ? `Calling ${model}` : `Tool round ${round} → ${model}`);
+      onStatus?.(round === 0 ? `Calling ${model}${sendThinking ? ` (${sendThinking.toLowerCase()})` : ""}` : `Tool round ${round} → ${model}`);
       const payload = { systemInstruction: { parts: [{ text: buildSystemInstruction() }] }, contents, tools };
+      if (sendThinking) payload.generationConfig = { thinkingConfig: { thinkingLevel: sendThinking } };
       if (useProxy) payload.model = model;
-      const res = await fetch(url, {
+      let res = await fetch(url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
       });
+      if (!res.ok && res.status === 400 && sendThinking) {
+        const errBody = await res.text().catch(() => "");
+        if (/thinking/i.test(errBody)) {
+          sendThinking = null;
+          delete payload.generationConfig;
+          res = await fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+        } else {
+          throw new Error(`Gemini API HTTP 400: ${errBody.slice(0, 160)}`);
+        }
+      }
       if (!res.ok) throw new Error(`Gemini API HTTP ${res.status}: ${(await res.text()).slice(0, 160)}`);
       const json = await res.json();
       const cand = json?.candidates?.[0]?.content;
@@ -2138,15 +2346,19 @@
   async function sendPrompt(rawText) {
     if (state.skynetKilled) { setNeuroState("killed", "Kill switch active — reset Skynet"); return; }
     const text = (rawText || "").trim();
-    if (!text) return;
+    const imageAttachments = state.attachments.filter((a) => a.isImage && a.base64);
+    const textAttachments = state.attachments.filter((a) => !a.isImage && a.content);
+    if (!text && !imageAttachments.length) return;
 
-    const attPrefix = state.attachments.length
-      ? `[Attached context: ${state.attachments.map((a) => `${a.name} (${a.content.slice(0, 400)})`).join("; ")}]\n\n` : "";
+    const attPrefix = textAttachments.length
+      ? `[Attached context: ${textAttachments.map((a) => `${a.name} (${String(a.content || "").slice(0, 400)})`).join("; ")}]\n\n` : "";
     const fullPrompt = attPrefix + text;
 
     const thread = getActiveThread();
-    if (!thread.messages.length) thread.title = text.slice(0, 34) + (text.length > 34 ? "…" : "");
-    thread.messages.push({ role: "user", text });
+    if (!thread.messages.length) thread.title = (text || imageAttachments[0]?.name || "Image chat").slice(0, 34) + (text.length > 34 ? "…" : "");
+    const userMsg = { role: "user", text };
+    if (imageAttachments.length) userMsg.images = imageAttachments;
+    thread.messages.push(userMsg);
     state.attachments = [];
     renderAttachments();
     state.actionsLogged++;
@@ -2167,7 +2379,7 @@
     pendingWidget = null;
 
     const historyForApi = thread.messages.slice(0, -1).map((m, idx, arr) =>
-      m.role === "user" && idx === arr.length - 1 ? { ...m, text: fullPrompt } : m
+      m.role === "user" && idx === arr.length - 1 ? { ...m, text: fullPrompt, images: imageAttachments.length ? imageAttachments : undefined } : m
     );
 
     await STUDIO?.serverHealthReady;
@@ -2182,6 +2394,13 @@
       targetStage = res.stage;
       focusLabel = res.focus;
       widget = res.widget || pendingWidget;
+    } else if (imageAttachments.length && effectiveBackend !== "gemini") {
+      focusLabel = "Gemini key needed for vision";
+      thoughts = [`Attached ${imageAttachments.length} image(s) (${imageAttachments.map((im) => im.name).join(", ")})`];
+      planTitles = ["Validate multimodal attachment", "Check Gemini Vision connection"];
+      targetStage = "verifying";
+      finalText = `I received **${imageAttachments.length} image${imageAttachments.length === 1 ? "" : "s"}** (${imageAttachments.map((im) => `\`${im.name}\``).join(", ")}), **but multimodal vision analysis requires a live Gemini API key**.\n\nTap **Connect Live AI** below to add a free key from [Google AI Studio](https://aistudio.google.com/apikey), switch to **Gemini 4 Hydrogen / Neon**, and ask again!`;
+      widget = { type: "connect_cta" };
     } else if (effectiveBackend !== "offline") {
       focusLabel = `Calling ${getProviderModel(effectiveBackend)}`;
       planTitles = ["Build multi-turn history", `Invoke ${getProviderModel(effectiveBackend)}`, "Execute requested tools", "Render reply"];
@@ -2259,11 +2478,14 @@
     saveState();
   }
 
-  // Attachments
+  // Attachments (text + multimodal images up to 4 MB)
   function renderAttachments() {
     const bar = $("#attachment-bar");
     bar.classList.toggle("has-items", state.attachments.length > 0);
-    bar.innerHTML = state.attachments.map((a, i) => `<span class="att-chip">${esc(a.name)} <button type="button" data-rm-att="${i}" aria-label="Remove attachment">&times;</button></span>`).join("");
+    bar.innerHTML = state.attachments.map((a, i) => {
+      const thumb = a.isImage && a.dataUrl ? `<img class="att-thumb" src="${esc(a.dataUrl)}" alt="" />` : "";
+      return `<span class="att-chip">${thumb}${esc(a.name)} <button type="button" data-rm-att="${i}" aria-label="Remove attachment">&times;</button></span>`;
+    }).join("");
     bar.querySelectorAll("[data-rm-att]").forEach((b) => {
       b.addEventListener("click", () => { state.attachments.splice(Number(b.dataset.rmAtt), 1); renderAttachments(); });
     });
@@ -2272,9 +2494,28 @@
   $("#file-input").addEventListener("change", (e) => {
     const f = e.target.files?.[0];
     if (!f) return;
-    const reader = new FileReader();
-    reader.onload = () => { state.attachments.push({ name: f.name, content: String(reader.result || "").slice(0, 4000) }); renderAttachments(); };
-    reader.readAsText(f);
+    if (f.type && f.type.startsWith("image/")) {
+      if (f.size > 4 * 1024 * 1024) {
+        setNeuroState("verifying", "Image too large (max 4 MB)");
+        e.target.value = "";
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = () => {
+        const dataUrl = String(reader.result || "");
+        const comma = dataUrl.indexOf(",");
+        const base64 = comma >= 0 ? dataUrl.slice(comma + 1) : "";
+        if (base64) {
+          state.attachments.push({ name: f.name, mime: f.type, dataUrl, base64, isImage: true });
+          renderAttachments();
+        }
+      };
+      reader.readAsDataURL(f);
+    } else {
+      const reader = new FileReader();
+      reader.onload = () => { state.attachments.push({ name: f.name, content: String(reader.result || "").slice(0, 4000) }); renderAttachments(); };
+      reader.readAsText(f);
+    }
     e.target.value = "";
   });
 
@@ -2292,10 +2533,10 @@
     e.preventDefault();
     if (streamingAbort) { streamingAbort(); return; }
     const val = textarea.value;
-    if (!val.trim()) return;
+    if (!val.trim() && !state.attachments.some((a) => a.isImage)) return;
     textarea.value = "";
     textarea.dispatchEvent(new Event("input"));
-    sendPrompt(val);
+    sendPrompt(val.trim() ? val : "Analyze this attached image.");
   });
   if (!CSS.supports("field-sizing", "content")) {
     textarea.addEventListener("input", () => { textarea.style.height = "auto"; textarea.style.height = Math.min(textarea.scrollHeight, 180) + "px"; });

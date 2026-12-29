@@ -211,8 +211,8 @@
 
             <div class="composer-bar">
               <div class="composer-tools">
-                <input id="file-input" type="file" accept=".txt,.md,.json,.csv,.py,.lean" hidden>
-                <button id="attach-btn" class="icon-btn" type="button" aria-label="Attach text or spec file" title="Attach file context">
+                <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif,.txt,.md,.json,.csv,.py,.lean,.js,.html,.css" hidden>
+                <button id="attach-btn" class="icon-btn" type="button" aria-label="Attach image, code, or spec file" title="Attach image (vision) or file context">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
                     <path d="M12 5v14M5 12h14"/>
                   </svg>
@@ -328,21 +328,20 @@
 
   <!-- Quick Tools Popover -->
   <div id="tools-popover" popover aria-label="Quick Omni Studio and OPO tools">
-    <button class="pop-item" type="button" data-quick="/build a modern robotics lab landing page"><strong>/build</strong><small>Build responsive HTML5 website &amp; save Artifact</small></button>
-    <button class="pop-item" type="button" data-quick="/image glowing photonic quantum chip"><strong>/image</strong><small>Nano Banana 2.1 live or local wireframe PNG</small></button>
-    <button class="pop-item" type="button" data-quick="/video spacecraft passing ringed Saturn"><strong>/video</strong><small>Gemini Omni 1.2 Flash MP4 or WebM storyboard</small></button>
+    <button class="pop-item" type="button" data-quick="/research optical KV-cache and hollow-core fiber"><strong>/research</strong><small>Multi-wave cited report saved to Artifacts</small></button>
+    <button class="pop-item" type="button" data-quick="/run console.log('Ready:', [1,2,3].map(x=>x*x)); return 252/148*60;"><strong>/run</strong><small>Execute JS live in isolated sandbox iframe</small></button>
+    <button class="pop-item" type="button" data-quick="/build interactive prism light refraction simulator"><strong>/build</strong><small>Live LLM custom HTML5/CSS/JS site builder</small></button>
+    <button class="pop-item" type="button" data-quick="/edit make the background darker with cyan neon glow"><strong>/edit</strong><small>Iterate on your latest saved HTML Artifact</small></button>
+    <button class="pop-item" type="button" data-quick="/image glowing photonic quantum chip"><strong>/image</strong><small>Live Nano Banana 2.1 image (Gemini key)</small></button>
+    <button class="pop-item" type="button" data-quick="/video spacecraft passing ringed Saturn"><strong>/video</strong><small>Live Gemini Omni 1.2 Flash MP4 (Gemini key)</small></button>
     <button class="pop-item" type="button" data-quick="/design neon dark SaaS dashboard"><strong>/design</strong><small>Color palette, tokens.css &amp; SVG kit</small></button>
-    <button class="pop-item" type="button" data-quick="/web latest Gemini API features"><strong>/web</strong><small>Live Google Search grounding or Drive search</small></button>
-    <button class="pop-item" type="button" data-open-artifacts="1"><strong>/artifacts</strong><small>Open saved websites, media &amp; designs library</small></button>
+    <button class="pop-item" type="button" data-quick="/web latest Gemini 4 features"><strong>/web</strong><small>Live Google Search grounding + citations</small></button>
+    <button class="pop-item" type="button" data-open-artifacts="1"><strong>/artifacts</strong><small>Open saved websites, reports &amp; media library</small></button>
     <button class="pop-item" type="button" data-quick="/install-skill catalog"><strong>/install-skill</strong><small>Install SKILL.md presets or custom tools</small></button>
     <button class="pop-item" type="button" data-quick="/rsi"><strong>/rsi</strong><small>Audit tools, skills, safety &amp; self-improvement</small></button>
-    <button class="pop-item" type="button" data-quick="/auto inspect dom and check system status"><strong>/auto</strong><small>Multi-step autonomous tool planner (Skynet-gated)</small></button>
     <button class="pop-item" type="button" data-quick="/dom summary"><strong>/dom summary</strong><small>Inspect live page DOM headings, buttons &amp; inputs</small></button>
-    <button class="pop-item" type="button" data-quick="/browser ../opo-website/index.html#studio-3d"><strong>/browser</strong><small>Open URL or OPO section safely</small></button>
     <button class="pop-item" type="button" data-quick="/device probe"><strong>/device probe</strong><small>Probe ADB/Termux/Linux/macOS/Windows bridge</small></button>
-    <button class="pop-item" type="button" data-quick="/parity"><strong>/parity</strong><small>Frontier lab capability parity &amp; RSI v0.65 evals</small></button>
     <button class="pop-item" type="button" data-quick="/tools"><strong>/tools</strong><small>List all executable functions</small></button>
-    <button class="pop-item" type="button" data-quick="/status"><strong>/status</strong><small>Runtime backend, bridge, skills &amp; Drive counts</small></button>
   </div>
 
   <!-- Settings, Multi-Provider Live AI Router & Local Device Bridge Modal -->
