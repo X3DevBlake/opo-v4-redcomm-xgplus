@@ -1,0 +1,77 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Blake Prather",
+    "email": "omniguyx3@gmail.com",
+    "description": "Independent developer and sole proprietor (pre-LLC; free sole proprietorship under legal name Blake Prather, Lawrenceville, GA, USA) maintaining the open-source OPO v4.0 & RedComm XG+ repository. ORCID: https://orcid.org/0009-0006-3507-3172 | Zenodo DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+    "webpageUrl": {
+      "url": "https://github.com/X3DevBlake/opo-v4-redcomm-xgplus"
+    }
+  },
+  "projects": [
+    {
+      "guid": "opo-v4-redcomm-xgplus",
+      "name": "OPO v4.0 & RedComm XG+",
+      "description": "Open-source (MIT) Python runtime, CLI, benchmark/simulation scripts, failover modules, test harnesses, and verification tooling in the OPO v4.0 & RedComm XG+ repository. Archival monograph DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals. No external revenue, employees, or formal certifications claimed.",
+      "webpageUrl": {
+        "url": "https://github.com/X3DevBlake/opo-v4-redcomm-xgplus"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/X3DevBlake/opo-v4-redcomm-xgplus"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "hardware",
+        "communication",
+        "security",
+        "privacy",
+        "scientific-computing",
+        "software-engineering",
+        "programming"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "address": "",
+        "description": "Direct bank transfer or grant disbursement upon verification. Contact omniguyx3@gmail.com for details."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "annual-oss-development",
+        "status": "active",
+        "name": "Annual Open-Source Engineering & Verification",
+        "description": "Supports ongoing open-source development of OPO firmware, simulation/benchmark scripts, failover tooling, and public verification harnesses. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "bank-transfer"
+        ]
+      },
+      {
+        "guid": "one-time-grant",
+        "status": "active",
+        "name": "One-Time Project Support",
+        "description": "Flexible one-time grant or contribution toward open-source tooling, test harnesses, and public documentation.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank-transfer"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
