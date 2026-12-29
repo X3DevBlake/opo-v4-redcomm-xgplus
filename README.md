@@ -30,6 +30,10 @@
 
 </div>
 
+**Sponsor this project:** [GitHub Sponsors — X3DevBlake](https://github.com/sponsors/X3DevBlake)
+
+Support ongoing open R&D, simulation work, and prototype bench hardware for OPO v4.0 and RedComm XG+ via [GitHub Sponsors](https://github.com/sponsors/X3DevBlake).
+
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
 <img src="assets/svg/section_mission.svg" alt="Mission, Vision & Executive Summary" width="100%" />
