@@ -1,0 +1,64 @@
+{
+  "wave": 120,
+  "date": "2026-12-30",
+  "milestone": "15.00% Exact Anchor Milestone (600 ea / 1,800 Swarm 09 Total)",
+  "toolchain": {
+    "python": "3.11.2",
+    "numpy": "2.1.3",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3",
+    "z3": "present",
+    "lean4_lake_cvc5": "missing"
+  },
+  "monte_carlo": {
+    "trials": 5000,
+    "seed": 2026122520,
+    "passed": 7,
+    "total": 7
+  },
+  "results": {
+    "C1_STM32F103_Supply_Clock": {
+      "pass": true,
+      "v_mcu_range_v": [3.155, 3.443],
+      "f_clk_p99_mhz": 72.29,
+      "limit": "VCC in [2.0, 3.6] V; f_clk_99 <= 72.5 MHz"
+    },
+    "C2_TCA9555_IO_Sink": {
+      "pass": true,
+      "i_pin_p99_ma": 14.23,
+      "i_tot_p99_ma": 170.8,
+      "limit": "I_pin_99 <= 25 mA; I_tot_99 <= 200 mA"
+    },
+    "C3_LM2596S_Buck_Thermal": {
+      "pass": true,
+      "p_loss_mean_w": 1.984,
+      "tj_mean_c": 82.77,
+      "tj_p99_c": 106.98,
+      "limit": "Tj_99 <= 125 C; I_out_99 <= 3.0 A"
+    },
+    "C4_SN65HVD230_CAN_Supply": {
+      "pass": true,
+      "v_can_range_v": [3.162, 3.441],
+      "limit": "VCC in [3.0, 3.6] V"
+    },
+    "C5_SEC40531_CO2_HeatPump_COP": {
+      "pass": true,
+      "cop_mean": 3.7,
+      "cop_p01": 3.01,
+      "sympy_expr": "Q_h/W_e",
+      "limit": "COP p01 >= 3.0"
+    },
+    "C6_SEC41676_Ultrasonic_Lock": {
+      "pass": true,
+      "f_mean_hz": 19999.8,
+      "f_range_hz": [19897.5, 20101.1],
+      "limit": "f in [19850, 20150] Hz"
+    },
+    "C7_SEC40606_FireSmoke_Latency": {
+      "pass": true,
+      "t_mean_s": 1.65,
+      "t_p99_s": 2.23,
+      "limit": "Damper trip latency p99 <= 3.0 s"
+    }
+  }
+}

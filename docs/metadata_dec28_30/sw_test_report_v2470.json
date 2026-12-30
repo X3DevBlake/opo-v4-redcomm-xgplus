@@ -1,0 +1,86 @@
+{
+  "version": "OPO_SW_v2.47.0",
+  "date": "2026-12-30",
+  "previous_pass_total": 1115,
+  "new_tests_run": 10,
+  "new_tests_passed": 10,
+  "cumulative_pass_total": 1125,
+  "offline_smoke": {
+    "BFCL": "PASS",
+    "Terminal-Bench": "PASS",
+    "SWE-bench": "PASS",
+    "LiveCodeBench": "PASS",
+    "MMLU-Pro": "PASS"
+  },
+  "official_live_status": "SKIPPED_NO_LIVE_KEY",
+  "official_live_score": null,
+  "tps54560_mc": {
+    "avg_loss_w": 3.88,
+    "max_loss_w": 4.67,
+    "pass": true
+  },
+  "redcomm_mc": {
+    "trials": 1000,
+    "availability_pct": 100.0,
+    "switches": 255,
+    "holddowns": 745,
+    "max_lat_ms": 1.8
+  },
+  "toolchain": {
+    "python": "3.11.2",
+    "lean4_installed": false
+  },
+  "tests": [
+    {
+      "name": "cli_file_preflight_oob",
+      "pass": true,
+      "detail": "131072B -> out_of_band_https"
+    },
+    {
+      "name": "cli_file_preflight_inline",
+      "pass": true,
+      "detail": "4096B -> inline"
+    },
+    {
+      "name": "hw_v0936_tps54560_and_si8641",
+      "pass": true,
+      "detail": "avg=3.88W, max=4.67W, BOM=277"
+    },
+    {
+      "name": "cli_stt_and_egress",
+      "pass": true,
+      "detail": "opo stt + egress-check PASS"
+    },
+    {
+      "name": "rsi_v089_license_gate",
+      "pass": true,
+      "detail": "non-MIT revenue-capped blocked"
+    },
+    {
+      "name": "benchmarks_offline_vs_live",
+      "pass": true,
+      "detail": "5/5 offline_smoke PASS; live=null"
+    },
+    {
+      "name": "jsonl_session_compaction",
+      "pass": true,
+      "detail": "4 turns compacted to last 2"
+    },
+    {
+      "name": "redcomm_xgplus_failover_mc",
+      "pass": true,
+      "detail": "100.0% avail, switches=255, holddowns=745, max_lat=1.8ms"
+    },
+    {
+      "name": "qkd_bft_kvcache_skynet_cli",
+      "pass": true,
+      "detail": "CLI=0, QKD+BFT(10,3,7)+KV(32GB)+dry_run"
+    },
+    {
+      "name": "secret_scan_and_shell_syntax",
+      "pass": true,
+      "detail": "secrets=0, bash_n=(0,0)"
+    }
+  ],
+  "zip_bytes": 9598
+}

@@ -1,0 +1,23 @@
+{
+  "batch": "P48_D04_S247_B374",
+  "theorems": "T7461-T7480",
+  "cumulative_theorems": 7480,
+  "epoch_8_pct": 48.0,
+  "python_version": "3.11.2",
+  "z3_status": "unsat",
+  "lean_binary": "unavailable",
+  "tests_passed": 6,
+  "tests_total": 6,
+  "metrics": {
+    "aes_gcm_pps_10g_1500b": 833333,
+    "aes_gcm_tmax_s": 5154.0,
+    "rekey_policy_s": 3600.0,
+    "ntn_ka_doppler_khz": 500.35,
+    "metasurface_532_pitch_nm": 266.0
+  },
+  "disclaimers": {
+    "cnsa2": "Design alignment only - NOT FIPS 140-3, CMVP, or NIAP certification",
+    "metasurface": "Tier 2 R&D concept only - zero free-energy claims",
+    "lean_binary": "Unavailable in runtime; cross-verified via Python 3.11.2 + z3"
+  }
+}

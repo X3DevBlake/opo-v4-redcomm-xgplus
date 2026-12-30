@@ -1,0 +1,31 @@
+{
+  "schema": "OPO_100K_Unified_Index_v2",
+  "wave": 132,
+  "milestone": "Balanced 1,980-Node Milestone",
+  "swarm": "Swarm 04",
+  "sectors": {
+    "S08": {
+      "completed": 990,
+      "total": 4000,
+      "pct": 24.75
+    },
+    "S09": {
+      "completed": 990,
+      "total": 4000,
+      "pct": 24.75
+    }
+  },
+  "combined_s08_s09": {
+    "completed": 1980,
+    "total": 8000,
+    "pct": 24.75
+  },
+  "v13_progress": {
+    "completed": 60,
+    "total": 160,
+    "pct": 37.5
+  },
+  "immediate_stock_units": 678249,
+  "sub_stock_units": 4664,
+  "verification": "12/12 PASSED, Z3=unsat"
+}

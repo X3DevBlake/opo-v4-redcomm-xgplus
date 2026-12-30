@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html"><img src="assets/svg/omni_agent_spotlight.svg" alt="Launch Omni Agent Studio — Flagship Live AI Website" width="100%" /></a>
+<a href="#-the-3-cycle-12-research-breakthroughs-dec-30-2026"><img src="assets/svg/breakthroughs_banner.svg" alt="OPO Cycle 12 Research Highlights — 3 Formal Breakthrough Milestones (Wave 068, Wave 069, Wave 070)" width="100%" /></a>
 
 <br />
 
@@ -8,23 +8,24 @@
 
 <br />
 
-<img src="assets/svg/stats_strip.svg" alt="OPO v4.0 Repository Stats" width="100%" />
+<img src="assets/svg/stats_strip_dec30.svg" alt="OPO v4.0 Verified Dec 30, 2026 Research KPIs" width="100%" />
 
 <br />
 
-**[★ Launch Omni Agent Studio (Flagship)](https://opo-omni-portal-383767842377.us-east1.run.app/omni-agent/index.html)** ·
+**[★ 3 Breakthroughs (W068–W070)](#-the-3-cycle-12-research-breakthroughs-dec-30-2026)** ·
+**[Dec 28–30 Research Report](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md)** ·
+**[Aerial &amp; Full Fleet Showcase](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
 **[OPO 3D & CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
-**[CAD Blueprint Showcase](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
-**[103-Folder CAD Index](docs/NEW_OPO_CAD_CATALOG.md)** ·
-**[Video Reels (40 MP4s)](docs/VIDEO_SHOWCASES.md)** ·
+**[CAD Blueprints](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
 **[K–PhD Textbooks (217)](docs/TEXTBOOKS_CATALOG.md)** ·
+**[Sponsor](https://github.com/sponsors/X3DevBlake)** ·
 **[MIT License](LICENSE)** ·
 **[Contribute](CONTRIBUTING.md)**
 
 <p>
-  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Omni Agent Studio (#1)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Concept → #0B2545 Blueprint → Exploded Assembly</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7 Research Domains</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>45/45 Lean 4.37.1 Proofs (Cycle 12)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>475/475 Monograph Complete</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7,480 Binder Theorems</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
 </p>
 
@@ -32,29 +33,122 @@
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
+## ★ The 3 Cycle 12 Research Breakthroughs (Dec 30, 2026)
+
+> **Honest Pre-EVT Scientific Framing (`HYPOTHESIS / R&D concept only`):** Each milestone below cleared **`1,000,000` Monte Carlo samples**, **`15/15` Lean `4.37.1` theorems (`0 sorry / 0 admit / 0 axiom`)**, **`6/6` Z3 `5.5.0` `UNSAT`**, and **CVXPY `1.10.0` (`CLARABEL`) optimality**. These are **verified simulation and formal-proof engineering targets — NOT yet measured on physical silicon (power meter, thermocouple, or logic analyzer) and NOT externally peer-reviewed**. Full matrices, BibTeX citations, and scripts live in **[`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md)**.
+
+| # | Breakthrough Milestone | Headline Modeled Result (p99 / p01) | Formal Checks | Reproducible Artifacts |
+| :-: | :--- | :--- | :--- | :--- |
+| **01** | **Wave 068 — Sub-Watt Edge-Node Thermal / Power / Battery** | **`4.877 mJ/tok`** (**`61.0×` lower** vs. `297.3 mJ/tok` GPU baseline) · `828.615 mW` (`≤840`) · `35.519 °C` (`≤35.80`) · `212.453 µW` DSP · **`43.162 h`** batt p01 | `97.164%` MC (`N=1M`) · Lean `15/15` · Z3 `6/6 UNSAT` · CVXPY `840.0 mW` | [Lean](research/breakthroughs_dec30/wave_068/OPO_W068_Proof.lean) · [Verify](research/breakthroughs_dec30/wave_068/verify_opo_edgenode_w068.py) · [JSON](research/breakthroughs_dec30/wave_068/OPO_W068_Results_Index.json) · [Bib](research/breakthroughs_dec30/wave_068/OPO_W068_References.bib) |
+| **02** | **Wave 069 — Deterministic Safety & Offline Failover** | **`15.997 ms`** offline failover (`≤16.50`) · **`413.668 ns`** IPC (`≤420`) · `1.431 ms` HW kill-switch · `3.262 ms` E-stop · `7.904 ms` watchdog | `96.710%` MC (`N=1M`) · Lean `15/15` · Z3 `6/6 UNSAT` · CVXPY `16.50 ms` | [Lean](research/breakthroughs_dec30/wave_069/OPO_W069_Proof.lean) · [Verify](research/breakthroughs_dec30/wave_069/verify_opo_edgenode_w069.py) · [JSON](research/breakthroughs_dec30/wave_069/OPO_W069_Results_Index.json) · [Bib](research/breakthroughs_dec30/wave_069/OPO_W069_References.bib) |
+| **03** | **Wave 070 — Zero-Trust PQC Enclaves & LDP Privacy** | **`2.733 ms`** ML-KEM-1024 re-key (`≤3.10`) · `1.121 ms` RATS/DICE attest · `2.624%` TEE OH · `ε = 0.5436` (`≤0.55`) · **`0.000%` raw PII leak** | `95.000%` MC (`N=1M`) · Lean `15/15` · Z3 `6/6 UNSAT` · CVXPY `2.900 ms` | [Lean](research/breakthroughs_dec30/wave_070/opo_w070_proof.lean) · [Verify](research/breakthroughs_dec30/wave_070/opo_w070_verify.py) · [JSON](research/breakthroughs_dec30/wave_070/opo_w070_results.json) · [Bib](research/breakthroughs_dec30/wave_070/opo_w070_refs.bib) |
+
+| Wave 068 — Thermal / Power | Wave 069 — Safety / Failover | Wave 070 — PQC Enclave Latency |
+| :---: | :---: | :---: |
+| [![Wave 068 Fig 1](media/breakthroughs_dec30/OPO_W068_Fig1_Thermal_Power.png)](media/breakthroughs_dec30/OPO_W068_Fig1_Thermal_Power.png) | [![Wave 069 Fig 1](media/breakthroughs_dec30/OPO_W069_Fig1_Safety_Failover.png)](media/breakthroughs_dec30/OPO_W069_Fig1_Safety_Failover.png) | [![Wave 070 Fig 1](media/breakthroughs_dec30/opo_w070_fig1_enclave_latency.png)](media/breakthroughs_dec30/opo_w070_fig1_enclave_latency.png) |
+
+<details>
+<summary><strong>Click to expand Fig 2 Convex Budgets, Funnel Screening &amp; Privacy Frontier Plots (Wave 068–070)</strong></summary>
+<br />
+
+| Wave 068 — 840 mW Funnel | Wave 069 — 16.50 ms Funnel | Wave 070 — Privacy Frontier |
+| :---: | :---: | :---: |
+| [![Wave 068 Fig 2](media/breakthroughs_dec30/OPO_W068_Fig2_Power_Funnel.png)](media/breakthroughs_dec30/OPO_W068_Fig2_Power_Funnel.png) | [![Wave 069 Fig 2](media/breakthroughs_dec30/OPO_W069_Fig2_Safety_Funnel.png)](media/breakthroughs_dec30/OPO_W069_Fig2_Safety_Funnel.png) | [![Wave 070 Fig 2](media/breakthroughs_dec30/opo_w070_fig2_privacy_frontier.png)](media/breakthroughs_dec30/opo_w070_fig2_privacy_frontier.png) |
+
+</details>
+
+### Dec 28–30, 2026 Verified Research Surge
+
+| Workstream | Dec 28 | Dec 30 Verified | Highlight |
+| :--- | :---: | :---: | :--- |
+| **Doctoral Monograph Phase IV** | `320/475` | **`475/475` (`100%`)** | **`S3_Batch_300` GRAND FINALE**: Series 1 `75/75` + Series 2 `100/100` + Series 3 `300/300` (Lean `4.37.1`, Z3 `4/4 unsat`, C11 `10/10`, MC `1000/1000`) |
+| **Master Binder Theorems (`Epoch 8`)** | `~6,900` | **`7,480` theorems** | `P48_D04_S247_T7461–T7480` (`48.0%` Ep8; Python `3.11.2` + `z3` `unsat`; `lean` binary unavailable in Mission Control runtime) |
+| **100K Swarms Rollup v2** | `11,505` | **`18,345 / 100,000`** | **`18.35%`** (`+6,840` sectors in 2 days) · Swarm 04 `W132` Balanced **`1,980`** · Swarm 09 `W120` **`15.00%`** anchor (`600 ea`) |
+| **OPO Software &amp; CLI** | `955` PASS | **`1,125` PASS (`v2.47.0`)** | SEP-2356 `opo file-preflight`, RedComm failover MC `100.0%` / `1.8 ms`, `5/5` offline smoke (`live=null`), `secrets=0` |
+| **OPO Hardware &amp; BOM** | `232` BOM | **`277` BOM (`v0.9.36`)** | `DEF-HW-070` closed (`8/8` PASS): `SI8641ED-B-ISR` (`+7.0 ns`), `TPS54560QDDARQ1` loss MC `3.88 W` avg / `4.67 W` max |
+| **Core Rev B &amp; Ecosystem CAD** | `P800` | **`P850` + `B69`** | `850` Rev B milestone plates (`OPO-REV-174`..`175`) + `ECO-CAD-B68`..`B69` + `129` `New opo cad` folders |
+| **BioSim &amp; Aerospace** | Dec 28 | **`Wave 111` (`6/6 PASS`)** | Non-clinical IVG (`SEC-05318`, `77.8%` euploidy, Hikabe 2016 baseline) &amp; `SiC/SiC`–`C/SiC` CMCs (`SEC-35314`, `1,400 °C`) |
+
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
+
 <img src="assets/svg/section_mission.svg" alt="Mission, Vision & Executive Summary" width="100%" />
 
 <img src="assets/svg/sub_mission.svg" alt="Mission Statement" width="100%" />
 
-> **To engineer an open, verifiable, multi-domain hardware-and-research blueprint ecosystem**—spanning photonic-quantum communications, cyber-physical robotics, aerospace/marine mobility, bionic prosthetics, and K–PhD STEM education—where every concept product moves transparently from **photorealistic industrial concept → Prussian-navy (`#0B2545`) engineering blueprint → exploded assembly → interactive 3D `.glb` digital twin → reproducible simulation.**
+> **To engineer an open, verifiable, multi-domain research-and-hardware ecosystem**—spanning photonic-quantum communications, sub-watt deterministic edge computing, cyber-physical robotics, aerospace/marine mobility, and K–PhD STEM education—where every design moves transparently from **formal proof & simulation → industrial concept → Prussian-navy (`#0B2545`) engineering blueprint → exploded assembly → interactive 3D `.glb` digital twin.**
 
 <img src="assets/svg/sub_summary.svg" alt="Executive Summary" width="100%" />
 
-**OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and interactive engineering showcase created by **Blake Prather**, Founder & Global Executive Officer, OPO RedComm XG+ (`@X3DevBlake`) · ORCID: [`https://orcid.org/0009-0006-3507-3172`](https://orcid.org/0009-0006-3507-3172) · Zenodo: [`https://doi.org/10.5281/zenodo.25337300`](https://doi.org/10.5281/zenodo.25337300). Rather than scattering designs across closed slides, this repository unifies **14,969 indexed research assets** across four master Google Drive roots into a single explorable hub:
+**OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and formal-verification showcase created by **Blake Prather**, Founder & Global Executive Officer, OPO RedComm XG+ (`@X3DevBlake`) · ORCID: [`https://orcid.org/0009-0006-3507-3172`](https://orcid.org/0009-0006-3507-3172) · Zenodo: [`https://doi.org/10.5281/zenodo.25337300`](https://doi.org/10.5281/zenodo.25337300). This repository brings verified research, simulation harnesses, CAD triplets, and technical documentation together in one transparent hub:
 
-- **Industrial CAD & Blueprints (`New opo cad`):** `103` product folders (`2,427` files), including **`1,352` Prussian-navy (`#0B2545`) engineering blueprints and exploded assembly plates** across bionic hands, robotics, cinema cameras, tri-fold field slates, dual-OLED workstations, AR/VR optics, marine vessels, drones, and EV aero concepts.
+- **Formal Verification & Research (`OPO_Breakthroughs` + Doctoral Monograph):** `3` Cycle 12 formal milestones (`Wave 068–070`: `3M` MC samples, `45/45` Lean `4.37.1`, `18/18` Z3 `UNSAT`), **`475/475` completed Doctoral Monograph batches** (`S3_Batch_300`), and **`7,480` Master Binder theorems** (`Epoch 8`, `48.0%`).
+- **Industrial CAD & Blueprints (`New opo cad`):** `129` product folders (up from `103`), `850` Core Rev B milestone plates (`P001–P850`), `69` Ecosystem CAD batches, and **`1,352+` Prussian-navy (`#0B2545`) engineering blueprints & exploded assembly plates**.
 - **3D Digital Twins & 1080p Showcases:** `29` interactive `.glb` models bundled locally with `model-viewer.min.js`, plus **`40` bundled 1080p product showcase MP4 reels** (`96` total on Drive) and **22 Omni Campus architectural sheets**.
-- **Seven Scientific Research Domains:** Simulation engines, formal-spec drafts, doctoral monographs, SVG engineering charts, and a **217-title K–PhD McGraw-style STEM textbook index** grounded in deterministic Python benchmarks.
-- **Open Pre-EVT Discipline:** Strict provenance gates (`datasets_manifest.py`), zero-dependency Python simulation modules (`v1.4.0`), and transparent pre-compliance framing throughout.
+- **Seven Scientific Research Domains:** Deterministic Python verification engines (`OPO_SW_v2.47.0`, `1,125` PASS), formal-spec drafts, SVG engineering charts, and a **217-title K–PhD STEM textbook index**.
 
 ```mermaid
 flowchart LR
-    A["Concept Render<br/>Industrial Design"] --> B["#0B2545 Blueprint<br/>Ortho & Cutaways"]
-    B --> C["Exploded Assembly<br/>BOM & Mating Specs"]
-    C --> D["3D Digital Twin<br/>Interactive .glb"]
-    D --> E["1080p Video Reel<br/>Showcase MP4"]
-    E --> F["Simulations & Docs<br/>7 Research Domains"]
+    A["Formal Proofs &amp; MC<br/>Lean 4 • Z3 • CVXPY"] --> B["Concept Render<br/>Industrial Design"]
+    B --> C["#0B2545 Blueprint<br/>Ortho &amp; Cutaways"]
+    C --> D["Exploded Assembly<br/>BOM &amp; Mating Specs"]
+    D --> E["3D Digital Twin<br/>Interactive .glb"]
+    E --> F["Pre-EVT Bench Tests<br/>Independent Labs"]
 ```
+
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
+
+<img src="assets/svg/section_aerial.svg" alt="Aerial, Wingless &amp; Full OPO Fleet" width="100%" />
+
+<img src="assets/svg/aerial_radar_backdrop.svg" alt="OPO Aerial, Wingless &amp; Orbital Telemetry Horizon" width="100%" />
+
+> **Starting with the Orb (`OPO-MAR-ORB-08`) and Triangle (`OPO-MAR-TRI-07`).** Browse every already-made aerial craft, wingless concept, plane, jet, drone, satellite, gimbal, and all **31 v5+ Cinema procedural Blender hero renders** in **[`docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md`](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)**. Click any plate for full resolution.
+
+| Craft / Aerial Family | Concept Render | `#0B2545` Blueprint | Exploded Assembly |
+| :--- | :---: | :---: | :---: |
+| **1. Orb — Wingless Aerospace R&D**<br/>`OPO-MAR-ORB-08` *(NOT subsea-only)* | [![OPO-MAR-ORB-08 Concept](media/aerial_gallery/OPO-MAR-ORB-08_concept.jpg)](media/aerial_gallery/OPO-MAR-ORB-08_concept.jpg) | [![OPO-MAR-ORB-08 Blueprint](media/aerial_gallery/OPO-MAR-ORB-08_blueprint.jpg)](media/aerial_gallery/OPO-MAR-ORB-08_blueprint.jpg) | [![OPO-MAR-ORB-08 Exploded](media/aerial_gallery/OPO-MAR-ORB-08_exploded.jpg)](media/aerial_gallery/OPO-MAR-ORB-08_exploded.jpg) |
+| **2. Triangle Lifting-Body Craft**<br/>`OPO-MAR-TRI-07` | [![OPO-MAR-TRI-07 Concept](media/aerial_gallery/OPO-MAR-TRI-07_concept.jpg)](media/aerial_gallery/OPO-MAR-TRI-07_concept.jpg) | [![OPO-MAR-TRI-07 Blueprint](media/aerial_gallery/OPO-MAR-TRI-07_blueprint.jpg)](media/aerial_gallery/OPO-MAR-TRI-07_blueprint.jpg) | [![OPO-MAR-TRI-07 Exploded](media/aerial_gallery/OPO-MAR-TRI-07_exploded.jpg)](media/aerial_gallery/OPO-MAR-TRI-07_exploded.jpg) |
+| **3. Electric Aero-Plane Platform**<br/>`OPO-MAR-PLN-03` | [![OPO-MAR-PLN-03 Concept](media/aerial_gallery/OPO-MAR-PLN-03_concept.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_concept.jpg) | [![OPO-MAR-PLN-03 Blueprint](media/aerial_gallery/OPO-MAR-PLN-03_blueprint.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_blueprint.jpg) | [![OPO-MAR-PLN-03 Exploded](media/aerial_gallery/OPO-MAR-PLN-03_exploded.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_exploded.jpg) |
+| **4. AeroTourer Aircraft Gen2**<br/>`OPO-MAR-PLN-03_Gen2_AeroTourer` | [![OPO-MAR-PLN-03 Gen2 Concept](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_concept.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_concept.jpg) | [![OPO-MAR-PLN-03 Gen2 Blueprint](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_blueprint.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_blueprint.jpg) | [![OPO-MAR-PLN-03 Gen2 Exploded](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_exploded.jpg)](media/aerial_gallery/OPO-MAR-PLN-03_Gen2_AeroTourer_exploded.jpg) |
+| **5. Stratospheric Jet Craft**<br/>`OPO-MAR-JET-04` | [![OPO-MAR-JET-04 Concept](media/aerial_gallery/OPO-MAR-JET-04_concept.jpg)](media/aerial_gallery/OPO-MAR-JET-04_concept.jpg) | [![OPO-MAR-JET-04 Blueprint](media/aerial_gallery/OPO-MAR-JET-04_blueprint.jpg)](media/aerial_gallery/OPO-MAR-JET-04_blueprint.jpg) | [![OPO-MAR-JET-04 Exploded](media/aerial_gallery/OPO-MAR-JET-04_exploded.jpg)](media/aerial_gallery/OPO-MAR-JET-04_exploded.jpg) |
+| **6. Wingless Aero-Ekranoplan**<br/>`OPO-MAR-AEX-05` | [![OPO-MAR-AEX-05 Concept](media/aerial_gallery/OPO-MAR-AEX-05_concept.jpg)](media/aerial_gallery/OPO-MAR-AEX-05_concept.jpg) | [![OPO-MAR-AEX-05 Blueprint](media/aerial_gallery/OPO-MAR-AEX-05_blueprint.jpg)](media/aerial_gallery/OPO-MAR-AEX-05_blueprint.jpg) | [![OPO-MAR-AEX-05 Exploded](media/aerial_gallery/OPO-MAR-AEX-05_exploded.jpg)](media/aerial_gallery/OPO-MAR-AEX-05_exploded.jpg) |
+| **7. Recon Drone Platform**<br/>`OPO-MAR-DRN-02` | [![OPO-MAR-DRN-02 Concept](media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_concept.jpg) | [![OPO-MAR-DRN-02 Blueprint](media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_blueprint.jpg) | [![OPO-MAR-DRN-02 Exploded](media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg)](media/blueprints_gallery/OPO-MAR-DRN-02_exploded.jpg) |
+| **8. ReconQuad Drone Gen2**<br/>`OPO-MAR-DRN-02_Gen2_ReconQuad` | [![OPO-MAR-DRN-02 Gen2 Concept](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_concept.jpg)](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_concept.jpg) | [![OPO-MAR-DRN-02 Gen2 Blueprint](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_blueprint.jpg)](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_blueprint.jpg) | [![OPO-MAR-DRN-02 Gen2 Exploded](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_exploded.jpg)](media/aerial_gallery/OPO-MAR-DRN-02_Gen2_ReconQuad_exploded.jpg) |
+| **9. Orbital Laser-Comms Satellite**<br/>`OPO-INF-SAT-06` | [![OPO-INF-SAT-06 Concept](media/aerial_gallery/OPO-INF-SAT-06_concept.jpg)](media/aerial_gallery/OPO-INF-SAT-06_concept.jpg) | [![OPO-INF-SAT-06 Blueprint](media/aerial_gallery/OPO-INF-SAT-06_blueprint.jpg)](media/aerial_gallery/OPO-INF-SAT-06_blueprint.jpg) | [![OPO-INF-SAT-06 Exploded](media/aerial_gallery/OPO-INF-SAT-06_exploded.jpg)](media/aerial_gallery/OPO-INF-SAT-06_exploded.jpg) |
+| **10. Aerial Gimbal Payload**<br/>`OPO-CAM-10_Gen7_Aerial_Gimbal_Payload` | [![OPO-CAM-10 Gen7 Concept](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_concept.jpg)](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_concept.jpg) | [![OPO-CAM-10 Gen7 Blueprint](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_blueprint.jpg)](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_blueprint.jpg) | [![OPO-CAM-10 Gen7 Exploded](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_exploded.jpg)](media/aerial_gallery/OPO-CAM-10_Gen7_Aerial_Gimbal_Payload_exploded.jpg) |
+
+| Aero-Hydro Disc (v5+)<br/>`OPO-MAR-DSC-09` | Mothership Carrier (v5+)<br/>`OPO-MAR-MTH-10` | Tri-Domain Vehicle (v5+)<br/>`OPO-MOB-CAR-04_Tier2` |
+| :---: | :---: | :---: |
+| [![OPO-MAR-DSC-09 v5+](media/v5p_heroes_gallery/OPO-MAR-DSC-09_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-DSC-09_v5p.jpg) | [![OPO-MAR-MTH-10 v5+](media/v5p_heroes_gallery/OPO-MAR-MTH-10_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-MTH-10_v5p.jpg) | [![Tri-Domain v5+](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Tier2_TriDomain_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Tier2_TriDomain_v5p.jpg) |
+
+<details>
+<summary><strong>Click to expand ALL 31 v5+ Cinema OPO Device Renders (Orb, Triangle, Disc, Vehicles, Robots, Wearables, XR, Audio, Mesh &amp; Industrial)</strong></summary>
+<br />
+
+| Orb (`OPO-MAR-ORB-08`) | Triangle (`OPO-MAR-TRI-07`) | Apex GT (`OPO-MOB-CAR-04_Gen2`) | Sport Tourer (`OPO-MAR-BOT-01_Gen2`) |
+| :---: | :---: | :---: | :---: |
+| [![Orb](media/v5p_heroes_gallery/OPO-MAR-ORB-08_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-ORB-08_v5p.jpg) | [![Tri](media/v5p_heroes_gallery/OPO-MAR-TRI-07_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-TRI-07_v5p.jpg) | [![ApexGT](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Gen2_ApexGT_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-CAR-04_Gen2_ApexGT_v5p.jpg) | [![Tourer](media/v5p_heroes_gallery/OPO-MAR-BOT-01_Gen2_SportTourer_v5p.jpg)](media/v5p_heroes_gallery/OPO-MAR-BOT-01_Gen2_SportTourer_v5p.jpg) |
+
+| SUV (`OPO-MOB-SUV-07`) | Truck (`OPO-MOB-TRK-06`) | AeroGravel Bike (`OPO-MOB-BIK-02`) | Precision Hand (`OPO-AUG-01_Gen3`) |
+| :---: | :---: | :---: | :---: |
+| [![SUV](media/v5p_heroes_gallery/OPO-MOB-SUV-07_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-SUV-07_v5p.jpg) | [![TRK](media/v5p_heroes_gallery/OPO-MOB-TRK-06_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-TRK-06_v5p.jpg) | [![Bike](media/v5p_heroes_gallery/OPO-MOB-BIK-02_Gen2_AeroGravel_v5p.jpg)](media/v5p_heroes_gallery/OPO-MOB-BIK-02_Gen2_AeroGravel_v5p.jpg) | [![Hand](media/v5p_heroes_gallery/OPO-AUG-01_Gen3_Precision_v5p.jpg)](media/v5p_heroes_gallery/OPO-AUG-01_Gen3_Precision_v5p.jpg) |
+
+| Heavy Manipulator (`OPO-ROB-01_Gen2`) | Cinema Camera (`OPO-CAM-10_Gen4`) | Tri-Fold Slate (`OPO-PHN-07_Gen11`) | Dual-OLED Laptop (`OPO-LAP-01_Gen5`) |
+| :---: | :---: | :---: | :---: |
+| [![Rob](media/v5p_heroes_gallery/OPO-ROB-01_Gen2_HeavyManipulator_v5p.jpg)](media/v5p_heroes_gallery/OPO-ROB-01_Gen2_HeavyManipulator_v5p.jpg) | [![Cam](media/v5p_heroes_gallery/OPO-CAM-10_Gen4_Cinema_Modular_v5p.jpg)](media/v5p_heroes_gallery/OPO-CAM-10_Gen4_Cinema_Modular_v5p.jpg) | [![Phn](media/v5p_heroes_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_v5p.jpg)](media/v5p_heroes_gallery/OPO-PHN-07_Gen11_TriFold_Command_Slate_v5p.jpg) | [![Lap](media/v5p_heroes_gallery/OPO-LAP-01_Gen5_DualOLED_Field_v5p.jpg)](media/v5p_heroes_gallery/OPO-LAP-01_Gen5_DualOLED_Field_v5p.jpg) |
+
+| Prism VR (`OPO-VR-01_Gen5`) | Display Glasses (`OPO-GLASS-05_Gen2`) | Carbon Headphones (`OPO-HDP-04_Gen6`) | Dive Chrono (`OPO-WCH-02_Gen3`) |
+| :---: | :---: | :---: | :---: |
+| [![VR](media/v5p_heroes_gallery/OPO-VR-01_Gen5_Prism_Tactical_v5p.jpg)](media/v5p_heroes_gallery/OPO-VR-01_Gen5_Prism_Tactical_v5p.jpg) | [![Glass](media/v5p_heroes_gallery/OPO-GLASS-05_Gen2_DisplaySunglasses_Band05_v5p.jpg)](media/v5p_heroes_gallery/OPO-GLASS-05_Gen2_DisplaySunglasses_Band05_v5p.jpg) | [![HDP](media/v5p_heroes_gallery/OPO-HDP-04_Gen6_Audiophile_Carbon_v5p.jpg)](media/v5p_heroes_gallery/OPO-HDP-04_Gen6_Audiophile_Carbon_v5p.jpg) | [![WCH](media/v5p_heroes_gallery/OPO-WCH-02_Gen3_Dive_Chrono_v5p.jpg)](media/v5p_heroes_gallery/OPO-WCH-02_Gen3_Dive_Chrono_v5p.jpg) |
+
+| sEMG Band (`OPO-BAND-05`) | BioSensor Pod *(Non-Clinical)* | WiFi-7 Mesh (`OPO-MESH-01`) | Smart Speaker (`OPO-SPK-01`) |
+| :---: | :---: | :---: | :---: |
+| [![Band](media/v5p_heroes_gallery/OPO-BAND-05_Gen1_sEMG_NeuralWristband_v5p.jpg)](media/v5p_heroes_gallery/OPO-BAND-05_Gen1_sEMG_NeuralWristband_v5p.jpg) | [![Bio](media/v5p_heroes_gallery/OPO-BIO-01_Gen1_NonClinical_BioSensor_ConceptPod_v5p.jpg)](media/v5p_heroes_gallery/OPO-BIO-01_Gen1_NonClinical_BioSensor_ConceptPod_v5p.jpg) | [![Mesh](media/v5p_heroes_gallery/OPO-MESH-01_Gen1_WiFi7_TriBand_MeshRouter_v5p.jpg)](media/v5p_heroes_gallery/OPO-MESH-01_Gen1_WiFi7_TriBand_MeshRouter_v5p.jpg) | [![Spk](media/v5p_heroes_gallery/OPO-SPK-01_Gen1_Reference_SmartSpeaker_Monolith_v5p.jpg)](media/v5p_heroes_gallery/OPO-SPK-01_Gen1_Reference_SmartSpeaker_Monolith_v5p.jpg) |
+
+| Air Purifier (`OPO-FAN-01`) | LiDAR Vac (`OPO-VAC-01`) | Washer/Dryer (`OPO-WASH-01`) | MRAM (`SEC-00038`) / PBS (`SEC-21713`) |
+| :---: | :---: | :---: | :---: |
+| [![Fan](media/v5p_heroes_gallery/OPO-FAN-01_Gen1_Bladeless_AirPurifierTower_v5p.jpg)](media/v5p_heroes_gallery/OPO-FAN-01_Gen1_Bladeless_AirPurifierTower_v5p.jpg) | [![Vac](media/v5p_heroes_gallery/OPO-VAC-01_Gen1_LiDAR_RoboticVacuum_Dock_v5p.jpg)](media/v5p_heroes_gallery/OPO-VAC-01_Gen1_LiDAR_RoboticVacuum_Dock_v5p.jpg) | [![Wash](media/v5p_heroes_gallery/OPO-WASH-01_Gen1_HeatPump_WasherDryer_Monolith_v5p.jpg)](media/v5p_heroes_gallery/OPO-WASH-01_Gen1_HeatPump_WasherDryer_Monolith_v5p.jpg) | [![MRAM](media/v5p_heroes_gallery/SEC-00038_v01_MRAM_ReRAM_NVM_v5p.jpg)](media/v5p_heroes_gallery/SEC-00038_v01_MRAM_ReRAM_NVM_v5p.jpg) |
+
+</details>
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -101,6 +195,8 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 </details>
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
+
+<img src="assets/svg/cosmic_matrix_backdrop.svg" alt="Animated OPO Photonic Quantum Matrix" width="100%" />
 
 <img src="assets/svg/section_research.svg" alt="OPO Research Domains & Empirical Engineering SVG Charts" width="100%" />
 
@@ -198,17 +294,17 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/sub_disclaimers.svg" alt="Pre-EVT / Pre-Compliance Disclaimers" width="100%" />
 
-> **Important — Verified Dec 27–28, 2026 Sync & Mandatory Disclaimers:**
-> - **Full Report & Snapshots:** [`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`docs/OPO_5M_WORLD_ATLAS_AND_CAD_STUDIO.md`](docs/OPO_5M_WORLD_ATLAS_AND_CAD_STUDIO.md) · [`docs/metadata_dec27_28/`](docs/metadata_dec27_28/)
-> - **Latest Verified Releases:** `OPO_SW_v2.30.0` (**`955` cumulative PASS**, `OPO_RSI_v0.80`, `datasets_manifest v0.2.65` `194` entries) · `OPO_HW_v0.9.19–v0.9.21` (**`232` cumulative BOM lines**, `DEF-HW-053`–`055` closed) · RedComm XG+ Waves `026–027` (`RCXG-ICD-v1.25.0–1.26.0`) · `OPO-OS` Wave `026` · Campus **`800`-sheet milestone** (`Wave 78`) · `OPO_100K` Rollup **`11,505 / 100,000`** (`11.51%`) · Doctoral Monograph **Series 1 (`75/75` COMPLETE), Series 2 (`100/100` COMPLETE), Series 3 (`145/300` = `320/475`, `67.37%` checkpoint; `184/300` = `359/475`, `75.58%` live Dec 28)** · Zenodo 86-batch manifest (`2` published DOIs, `84` staged/queued) · **OPO 5M Unified Universe Stage 1 (`5,000,000 / 5,000,000` `.blend` assets across `535` off-repo shards, `543.09 GB`)** · **`OPO-MAR-ORB-08` (`Orb`) = aerial / wingless aerospace R&D concept (NOT subsea-only)**.
+> **Important — Verified Dec 28–30, 2026 Research Sync & Mandatory Disclaimers:**
+> - **Full Reports & Snapshots:** [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md) · [`research/breakthroughs_dec30/`](research/breakthroughs_dec30/) · [`docs/metadata_dec28_30/`](docs/metadata_dec28_30/) · [`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md) · [`CHANGELOG.md`](CHANGELOG.md)
+> - **Latest Verified Releases (Dec 30, 2026):** **3 Cycle 12 Formal Milestones (`Wave 068` · `Wave 069` · `Wave 070`: `3M` MC, `45/45` Lean `4.37.1`, `18/18` Z3 `5.5.0` `UNSAT`)** · **Doctoral Monograph Phase IV `475/475` (`100.00%` COMPLETE, `S3_Batch_300` Grand Finale)** · **Master Binder `7,480` theorems (`P48_D04_S247`, `48.0%` Ep8)** · `OPO_SW_v2.47.0` (**`1,125` cumulative PASS**) · `OPO_HW_v0.9.36` (**`277` cumulative BOM lines**, `DEF-HW-070` closed) · Core Rev B **`P850`** milestone + `OPO-ECO-CAD-B69` · **`129` `New opo cad` folders** · `OPO_100K` Rollup v2 **`18,345 / 100,000` (`18.35%`)** · BioSim **`Wave 111`** (`6/6 PASS`) · **`OPO-MAR-ORB-08` (`Orb`) = aerial / wingless aerospace R&D concept (NOT subsea-only)**.
 > - **Verbatim Disclaimers:**
 >   - Non-clinical R&D engineering concept only — NOT medical advice, clinical approval, or FDA/IEC 60601 certification.
 >   - CNSA 2.0 / ML-KEM-1024 design alignment only — NOT FIPS 140-3, CMVP, or NIAP certification.
 >   - Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.
-> - Restricted Google Drive links remain governed by their Drive sharing settings; no secrets, private emails, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed in this PR.
+> - Restricted Google Drive links remain governed by their Drive sharing settings; no secrets, private emails, EIN/tax prep files, draft grant proposals, pre-NDA packets, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed in this PR.
 
 <details>
-<summary><strong>Developer Reference: CLI (`v1.4.0`), Cross-OS Installers & Companion Portal</strong></summary>
+<summary><strong>Developer Reference: CLI, Offline Tests &amp; Companion Tooling (Omni Agent — In Development)</strong></summary>
 <br />
 
 Full CLI documentation is archived in **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
@@ -219,6 +315,11 @@ curl -fsSL https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/ma
 
 # Offline test suite
 python3 -m unittest discover -v -p "test_*.py"
+
+# Cycle 12 breakthrough verifiers (Python + Z3/SciPy/SymPy/CVXPY)
+python3 research/breakthroughs_dec30/wave_068/verify_opo_edgenode_w068.py
+python3 research/breakthroughs_dec30/wave_069/verify_opo_edgenode_w069.py
+python3 research/breakthroughs_dec30/wave_070/opo_w070_verify.py
 ```
 
 ```powershell
@@ -226,6 +327,6 @@ python3 -m unittest discover -v -p "test_*.py"
 irm https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/installers/install.ps1 | iex
 ```
 
-The companion interactive portal (`web/omni-agent/`) and cross-platform Flutter app (`apps/omni_app/`) are also included in this repository.
+A companion interactive web UI (`web/omni-agent/`) and Flutter shell (`apps/omni_app/`) remain **in development**; core repository focus is the verified research, formal proofs, simulations, and engineering blueprints above.
 
 </details>

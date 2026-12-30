@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Animated OPO Photonic Quantum Matrix">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020714"/>
+      <stop offset="50%" stop-color="#091D3C"/>
+      <stop offset="100%" stop-color="#051026"/>
+    </linearGradient>
+    <linearGradient id="maura" x1="0%" y1="0%" x2="100%" y2="0%" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="33%" stop-color="#A855F7"/>
+      <stop offset="66%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="hex" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <filter id="mg" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="mc"><rect x="2" y="2" width="1196" height="116" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#mc)">
+    <rect width="1200" height="120" fill="url(#mbg)"/>
+    <rect width="1200" height="120" fill="url(#hex)"/>
+    <ellipse cx="300" cy="60" rx="220" ry="48" fill="#38BDF8" fill-opacity="0.16" filter="url(#mg)">
+      <animate attributeName="cx" values="200;980;200" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="900" cy="60" rx="200" ry="44" fill="#A855F7" fill-opacity="0.16" filter="url(#mg)">
+      <animate attributeName="cx" values="980;200;980" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M 0,60 Q 150,18 300,60 T 600,60 T 900,60 T 1200,60" fill="none" stroke="url(#maura)" stroke-width="2" stroke-dasharray="60 160">
+      <animate attributeName="stroke-dashoffset" from="220" to="0" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,60 Q 150,102 300,60 T 600,60 T 900,60 T 1200,60" fill="none" stroke="#2DD4BF" stroke-width="1.6" stroke-dasharray="48 172" opacity="0.82">
+      <animate attributeName="stroke-dashoffset" from="0" to="220" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <g fill="#E0F2FE">
+      <circle cx="150" cy="28" r="2.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="450" cy="92" r="2.4"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="750" cy="26" r="2.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="1050" cy="92" r="2.6"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/></circle>
+    </g>
+    <text x="600" y="54" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="800" letter-spacing="3.2" fill="#BAE6FD">5,000,000 CORE ASSETS  •  129 NEW OPO CAD HEROES  •  +1,000,000 MMORPG EXPANSION</text>
+    <text x="600" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#7DD3FC" opacity="0.9">REDCOMM XG+  ×  OMNI-PRESENT OMEGA  ×  PRUSSIAN-NAVY #0B2545 BLUEPRINTS  ×  CNSA 2.0 ALIGNMENT</text>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="117" rx="14" fill="none" stroke="url(#maura)" stroke-width="1.8"/>
+</svg>
