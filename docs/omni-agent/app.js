@@ -70,9 +70,9 @@
 
   const glbBlobCache = new Map();
   [
-    "../opo-website/assets/glb/opo_hub08.glb",
-    "../opo-website/assets/glb/campus_master_b1_b8.glb",
-    "../opo-website/assets/glb/opo_mar_bot01.glb"
+    "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/assets/glb/opo_hub08.glb",
+    "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/assets/glb/campus_master_b1_b8.glb",
+    "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/assets/glb/opo_mar_bot01.glb"
   ].forEach((u) => {
     fetch(u).then((r) => (r.ok ? r.blob() : null)).then((b) => {
       if (b) glbBlobCache.set(u, URL.createObjectURL(b));
@@ -104,8 +104,8 @@
     .catch(() => {});
 
   /* Preload textbooks & showcases silently for fast lookup */
-  ensureJson("textbooks", "../opo-website/textbooks_manifest.json").catch(() => {});
-  ensureJson("showcases", "../opo-website/showcase_manifest.json").catch(() => {});
+  ensureJson("textbooks", "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/textbooks_manifest.json").catch(() => {});
+  ensureJson("showcases", "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/showcase_manifest.json").catch(() => {});
 
   /* Register all 14 real executable functions (ported from functions_engine.py + tools_engine_v0.7.0.py) */
   let pendingWidget = null;
@@ -141,7 +141,7 @@
         required: ["query"]
       },
       handler: async ({ query, limit = 8 }) => {
-        const raw = await ensureJson("driveIndex", "../opo-website/full_drive_index.json");
+        const raw = await ensureJson("driveIndex", "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/full_drive_index.json");
         const arr = Array.isArray(raw) ? raw : (raw.files || []);
         const q = String(query || "").toLowerCase();
         const terms = q.split(/\s+/).filter(Boolean);
@@ -174,7 +174,7 @@
         required: ["query"]
       },
       handler: async ({ query, limit = 6 }) => {
-        const list = await ensureJson("textbooks", "../opo-website/textbooks_manifest.json");
+        const list = await ensureJson("textbooks", "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/textbooks_manifest.json");
         const q = String(query || "").toLowerCase();
         const hits = list.filter((b) =>
           !q || q === "all" ||
@@ -197,7 +197,7 @@
         required: ["query"]
       },
       handler: async ({ query }) => {
-        const sc = await ensureJson("showcases", "../opo-website/showcase_manifest.json");
+        const sc = await ensureJson("showcases", "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/showcase_manifest.json");
         const q = String(query || "").toLowerCase();
         const hits = sc.filter((it) => !q || q === "all" || `${it.device} ${it.kind} ${it.name} ${it.audio}`.toLowerCase().includes(q));
         return {
@@ -361,9 +361,9 @@
       },
       handler: async ({ model }) => {
         const map = {
-          hub08: { src: "../opo-website/assets/glb/opo_hub08.glb", title: "OPO-HUB-08 DVT v2 — Interactive 3D Assembly", sub: "17/17 OCCT Boolean Pass · Drag to orbit" },
-          campus: { src: "../opo-website/assets/glb/campus_master_b1_b8.glb", title: "Omni Campus Federated Master (B1–B8 · 33.80 Acres)", sub: "Track A K–12 Academy + Track B Omni University" },
-          bot01: { src: "../opo-website/assets/glb/opo_mar_bot01.glb", title: "OPO-MAR-BOT-01 Robotics Platform (Rev B)", sub: "25 Nm/kg Axial-Flux QDD · 3.7x Immersion Thermal Gain" }
+          hub08: { src: "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/assets/glb/opo_hub08.glb", title: "OPO-HUB-08 DVT v2 — Interactive 3D Assembly", sub: "17/17 OCCT Boolean Pass · Drag to orbit" },
+          campus: { src: "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/assets/glb/campus_master_b1_b8.glb", title: "Omni Campus Federated Master (B1–B8 · 33.80 Acres)", sub: "Track A K–12 Academy + Track B Omni University" },
+          bot01: { src: "https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/web/opo-website/assets/glb/opo_mar_bot01.glb", title: "OPO-MAR-BOT-01 Robotics Platform (Rev B)", sub: "25 Nm/kg Axial-Flux QDD · 3.7x Immersion Thermal Gain" }
         };
         const chosen = map[model] || map.hub08;
         pendingWidget = { type: "glb", ...chosen };
