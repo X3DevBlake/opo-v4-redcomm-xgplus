@@ -142,6 +142,9 @@
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
+    @media (max-width: 760px) {
+      header { position: static; }
+    }
     .brand {
       display: inline-flex;
       align-items: center;
@@ -888,7 +891,7 @@
         <div class="section-head">
           <h2>
             <svg viewBox="0 0 24 24" fill="none" stroke="url(#g-spark)" stroke-width="2" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
-            6M Assets, .GLB Shards, 129 CAD Heroes &amp; Reels
+            6M Assets, .GLB Shards, 129 CAD Heroes &amp; Android APK
           </h2>
           <span class="section-meta">591.24 GiB .blend → 12M LOD0/LOD1 .glb target</span>
         </div>
@@ -896,10 +899,10 @@
         <div class="progress-box">
           <div class="progress-top">
             <strong>Active <code>/goal</code> — 6M Binary <code>.glb</code> LOD0/LOD1 Conversion Pipeline</strong>
-            <span style="font-family:var(--font-mono);color:var(--gem-teal)">311 / 635 shards · 2,764,672 / 6,000,000 assets (46.08%) · 5,529,344 GLBs · 149.83 GiB</span>
+            <span style="font-family:var(--font-mono);color:var(--gem-teal)">323 / 635 shards · 2,884,672 / 6,000,000 assets (48.08%) · 5,769,344 GLBs</span>
           </div>
-          <div class="progress-track" role="progressbar" aria-valuenow="46" aria-valuemin="0" aria-valuemax="100" aria-label="6M GLB shard conversion progress">
-            <div class="progress-fill"></div>
+          <div class="progress-track" role="progressbar" aria-valuenow="48" aria-valuemin="0" aria-valuemax="100" aria-label="6M GLB shard conversion progress">
+            <div class="progress-fill" style="width:48.08%"></div>
           </div>
         </div>
 
@@ -909,7 +912,6 @@
             <button type="button" class="chip asset-chip" data-acat="cad" aria-pressed="false">129 CAD Heroes</button>
             <button type="button" class="chip asset-chip" data-acat="glb" aria-pressed="false">3D &amp; .GLB Pipeline</button>
             <button type="button" class="chip asset-chip" data-acat="apk" aria-pressed="false">Android APK</button>
-            <button type="button" class="chip asset-chip" data-acat="video" aria-pressed="false">3D Video Loops</button>
           </div>
         </div>
 
@@ -955,28 +957,6 @@
               <span class="asset-tag" style="color:var(--gem-amber)">Android APK v2.1</span>
               <h3>OPO Fractured Horizon (5.52 MB APK)</h3>
               <p>Playable FF9/FF6-inspired vertical slice bundling 385 <code>.glb</code> models, Resonance PBR mode, 560 NPCs, and 658 quests world spec.</p>
-            </div>
-          </article>
-
-          <article class="asset-card" data-acat="video">
-            <button type="button" class="asset-thumb" data-src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/showcases_dec30/omni_earth_space_loop.jpg" data-title="OMNI Earth 3D Space Loop — 16:9 · 2m30s MP4">
-              <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/showcases_dec30/omni_earth_space_loop.jpg" alt="OMNI Earth 3D Space Loop 16:9" loading="lazy" />
-            </button>
-            <div class="asset-body">
-              <span class="asset-tag" style="color:var(--gem-violet)">3D Video Loop · 16:9</span>
-              <h3>OMNI Earth Space Loop (2m30s MP4)</h3>
-              <p>Seamless orbital 3D space loop rendered in Blender from the full OMNI planetary model plus 40 bundled 1080p MP4 product reels.</p>
-            </div>
-          </article>
-
-          <article class="asset-card" data-acat="video">
-            <button type="button" class="asset-thumb tall" data-src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/showcases_dec30/omni_chibi_ontop_9x16.jpg" data-title="OMNI Chibi On-Top Neon Comets — 9:16 Vertical 2m30s MP4">
-              <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/showcases_dec30/omni_chibi_ontop_9x16.jpg" alt="OMNI Chibi On Top of Earth 9:16" loading="lazy" />
-            </button>
-            <div class="asset-body">
-              <span class="asset-tag" style="color:var(--gem-rose)">3D Video Loop · 9:16</span>
-              <h3>OMNI Chibi On-Top + 18 Comets (2m30s)</h3>
-              <p>Vertical TikTok-ready render: 2× chibi rigidly rotating on Earth's pole surrounded by 18 neon comets and 1,900 deep-space stars.</p>
             </div>
           </article>
         </div>

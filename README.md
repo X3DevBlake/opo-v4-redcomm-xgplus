@@ -277,8 +277,6 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 | [![New opo cad 12 Cinema Heroes](media/showcases_dec30/new_opo_cad_12_heroes_v5p.jpg)](media/showcases_dec30/new_opo_cad_12_heroes_v5p.jpg) | [![19 New Live-Drive Folders](media/showcases_dec30/new_opo_cad_extra19_showcase_v5p.jpg)](media/showcases_dec30/new_opo_cad_extra19_showcase_v5p.jpg) |
 | **`v4` → `v5+` Cinema PBR Pipeline** | **`OPO Fractured Horizon v2.1` Android APK** |
 | [![v4 vs v5 Cinema Pipeline](media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg)](media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg) | [![Fractured Horizon Android APK v2.1](media/showcases_dec30/fractured_horizon_apk_v21.jpg)](media/showcases_dec30/fractured_horizon_apk_v21.jpg) |
-| **OMNI Earth 3D Space Loop (`16:9` · `2m30s` MP4)** | **OMNI Chibi On-Top Neon Comets (`9:16` · `2m30s` MP4)** |
-| [![OMNI Earth Space Loop](media/showcases_dec30/omni_earth_space_loop.jpg)](media/showcases_dec30/omni_earth_space_loop.jpg) | [![OMNI Chibi On Top 9x16](media/showcases_dec30/omni_chibi_ontop_9x16.jpg)](media/showcases_dec30/omni_chibi_ontop_9x16.jpg) |
 
 - **Launch Interactive Neural Research Site (GitHub Pages):** [`x3devblake.github.io/opo-v4-redcomm-xgplus`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/) · **Companion Omni Agent *(In Development)*:** [`/omni-agent/`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)
 - **Interactive 3D Portal (`.glb` Viewer + Galleries + Campus):** [opo-omni-portal / `opo-website`](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · **Bundled 1080p MP4 Reels:** [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) *(40 bundled + 96 on Drive)*
