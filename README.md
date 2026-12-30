@@ -14,7 +14,7 @@
 
 **[★ Interactive Neural Research Site](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
 **[3 Breakthroughs (W068–W070)](#-the-3-cycle-12-research-breakthroughs-dec-30-2026)** ·
-**[6M Assets &amp; GLBs](#-6m-assets-glb-shards-129-cad-heroes--android-apk)** ·
+**[6M Assets &amp; GLBs](#-6m-assets-glb-shards--129-cad-heroes)** ·
 **[Omni Agent *(In Dev)*](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)** ·
 **[Aerial Fleet](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
 **[CAD Blueprints](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
@@ -244,9 +244,8 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 <img src="assets/svg/sub_achievements.svg" alt="Achievements & Milestones" width="100%" />
 
 - **`6,000,000` Procedural Cinema v5+ `.blend` Assets (`591.24 GiB`)** — **`5M` core (`535` ZIPs)** + **`1M` MMORPG (`100` ZIPs)** completed and stored on Google Drive.
-- **`5,529,344+` Binary `.glb` LOD0/LOD1 Assets Live** (`311 / 635` shards, `2,764,672 / 6,000,000` assets converted at **`149.83 GiB`** and actively climbing toward `12,000,000` `.glb`s).
+- **`5,829,344+` Binary `.glb` LOD0/LOD1 Assets Live** (`326 / 635` shards, `2,914,672 / 6,000,000` assets converted — **`48.58%`**, actively climbing toward `12,000,000` `.glb`s).
 - **`129 / 129` `New opo cad` Cinema v5+ Hero Suites** with **`1,352+` `#0B2545` engineering blueprint & exploded assembly plates** spanning aerial/wingless (`OPO-MAR-ORB-08`), consumer, robotics, marine, optical, and mobility lines.
-- **`OPO Fractured Horizon v2.1` Android APK (`5.52 MB`)** — playable FF9/FF6-inspired vertical slice bundling **`385` `.glb` models** + **`560` NPCs / `658` quests** world spec.
 - **`4,066` Top-Level Items in `Master_Binder`** + **`217` K–PhD STEM Textbook Index** ([`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md)) + **Open-Source MIT License** ([`LICENSE`](LICENSE)).
 
 <img src="assets/svg/sub_roadmap.svg" alt="Interactive Roadmap & Active R&D" width="100%" />
@@ -254,9 +253,9 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 | Phase | Status | Focus |
 | :--- | :---: | :--- |
 | **Phase I — Concept, 129 CAD & 6M `.blend` Archive** | ✅ Done | `129/129` `New opo cad` Cinema v5+ suites, `5M` core + `1M` MMORPG `.blend` ZIPs (`591.24 GiB`), `1,352+` `#0B2545` blueprints |
-| **Phase II — Monograph, Cycle 12 Proofs & Android APK** | ✅ Done | `475/475` monograph batches, `3` Cycle 12 formal milestones (`W068–W070`), `OPO-Fractured-Horizon-v2.1.apk` (`385` `.glb`s) |
+| **Phase II — Monograph & Cycle 12 Formal Proofs** | ✅ Done | `475/475` monograph batches, `3` Cycle 12 formal milestones (`W068–W070`), `7,480` Binder theorems |
 | **Phase III — Open-Science Governance & MIT License** | ✅ Done | Root `LICENSE` (MIT), Contributor Pack, interactive GitHub Pages Research Index & Omni Agent *(In Dev)* |
-| **Phase IV — Active `/goal`: 6M `.glb` LOD Factory** | 🚧 Active | **`311 / 635` shards live (`5,529,344+` `.glb`s, `46.08%`)** converting toward all `12,000,000` LOD0/LOD1 `.glb` assets |
+| **Phase IV — Active `/goal`: 6M `.glb` LOD Factory** | 🚧 Active | **`326 / 635` shards live (`5,829,344+` `.glb`s, `48.58%`)** converting toward all `12,000,000` LOD0/LOD1 `.glb` assets |
 | **Phase V — EVT Hardware & Open Benchmarks** | 🎯 Goal | Physical prototype bench runs (power meter, thermocouple, logic analyzer on `W068–W070` targets), `OPO-HUB-08` PCB, peer review |
 
 <img src="assets/svg/sub_goals.svg" alt="Primary Goals" width="100%" />
@@ -268,15 +267,18 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
-<h2 id="-6m-assets-glb-shards-129-cad-heroes--android-apk" align="center">6M Assets, .GLB Shards, 129 CAD Heroes &amp; Android APK</h2>
+<h2 id="-6m-assets-glb-shards--129-cad-heroes" align="center">6M Assets, .GLB Shards &amp; 129 CAD Heroes</h2>
 
-<img src="assets/svg/section_showcases.svg" alt="6M Assets, .GLB Shards, 129 CAD Heroes &amp; Reels" width="100%" />
+<img src="assets/svg/section_showcases.svg" alt="6M Assets, .GLB Shards &amp; 129 CAD Heroes" width="100%" />
 
 | `129/129` `New opo cad` Cinema v5+ Heroes | `19` Live-Drive Hero Additions (incl. `OPO-MAR-ORB-08`) |
 | :---: | :---: |
 | [![New opo cad 12 Cinema Heroes](media/showcases_dec30/new_opo_cad_12_heroes_v5p.jpg)](media/showcases_dec30/new_opo_cad_12_heroes_v5p.jpg) | [![19 New Live-Drive Folders](media/showcases_dec30/new_opo_cad_extra19_showcase_v5p.jpg)](media/showcases_dec30/new_opo_cad_extra19_showcase_v5p.jpg) |
-| **`v4` → `v5+` Cinema PBR Pipeline** | **`OPO Fractured Horizon v2.1` Android APK** |
-| [![v4 vs v5 Cinema Pipeline](media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg)](media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg) | [![Fractured Horizon Android APK v2.1](media/showcases_dec30/fractured_horizon_apk_v21.jpg)](media/showcases_dec30/fractured_horizon_apk_v21.jpg) |
+
+<p align="center">
+  <strong><code>v4</code> → <code>v5+</code> Cinema PBR Pipeline (6M Procedural Assets → Binary <code>.glb</code> LOD0/LOD1 Shards)</strong><br />
+  <a href="media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg"><img src="media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg" alt="v4 vs v5 Cinema PBR Pipeline" width="82%" /></a>
+</p>
 
 - **Launch Interactive Neural Research Site (GitHub Pages):** [`x3devblake.github.io/opo-v4-redcomm-xgplus`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/) · **Companion Omni Agent *(In Development)*:** [`/omni-agent/`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)
 - **Interactive 3D Portal (`.glb` Viewer + Galleries + Campus):** [opo-omni-portal / `opo-website`](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · **Bundled 1080p MP4 Reels:** [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) *(40 bundled + 96 on Drive)*
