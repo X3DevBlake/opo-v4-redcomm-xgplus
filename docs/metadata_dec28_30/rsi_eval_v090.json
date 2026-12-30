@@ -1,0 +1,94 @@
+{
+  "version": "OPO_RSI_v0.90",
+  "milestone": "v0.90",
+  "date": "2026-12-30",
+  "mode": "offline_smoke",
+  "official_live_status": "SKIPPED_NO_LIVE_KEY",
+  "official_live_score": null,
+  "honest_note": "Base reasoning weights come from routed frontier/open-weight models; RSI evolves curated SKILL.md, JSON-Schema tools, RAG entries, routing rules, and eval harnesses \u2014 NOT proprietary foundation-model weights.",
+  "integrated_sw": "OPO_SW_v2.47.0 (1,125 PASS)",
+  "integrated_hw": "OPO_HW_v0.9.37 (280 BOM Lines Milestone)",
+  "baseline_smoke_pass": "5/5 suites",
+  "candidate_eval_delta": "+3 promoted, 1 quarantined (0 regressions promoted)",
+  "promoted": [
+    "opo-cli-stt-egress-preflight",
+    "opo-inductor-eol-xgl4020-gate",
+    "opo-isolator-si8641-tps54560-gate"
+  ],
+  "quarantined": [
+    "opo-xfl4020-silent-eol-bypass-probe"
+  ],
+  "lockfile_sha256_entries": 3,
+  "candidates": [
+    {
+      "id": "opo-cli-stt-egress-preflight",
+      "type": "SKILL.md + JSON-Schema tool",
+      "license": "Apache-2.0",
+      "provenance": "OPO_SW_v2.46.0..v2.47.0",
+      "agentskills_v2_valid": true,
+      "eval_pass": true,
+      "calc_summary": "PASS opo stt + egress-check + file-preflight (4096B inline / 131072B OOB)",
+      "status": "PROMOTED",
+      "official_live_score": null,
+      "benchmarks_offline_smoke": {
+        "BFCL": "PASS",
+        "Terminal-Bench": "PASS",
+        "SWE-bench": "PASS",
+        "LiveCodeBench": "PASS",
+        "MMLU-Pro": "PASS"
+      }
+    },
+    {
+      "id": "opo-inductor-eol-xgl4020-gate",
+      "type": "SKILL.md + math check",
+      "license": "MIT",
+      "provenance": "OPO_HW_v0.9.37 / DEF-HW-071",
+      "agentskills_v2_valid": true,
+      "eval_pass": true,
+      "calc_summary": "PASS EOL XFL4020 blocked -> XGL4020-222ME_; DCR=0.094W, ripple avg=0.265A max=0.327A",
+      "status": "PROMOTED",
+      "official_live_score": null,
+      "benchmarks_offline_smoke": {
+        "BFCL": "PASS",
+        "Terminal-Bench": "PASS",
+        "SWE-bench": "PASS",
+        "LiveCodeBench": "PASS",
+        "MMLU-Pro": "PASS"
+      }
+    },
+    {
+      "id": "opo-isolator-si8641-tps54560-gate",
+      "type": "SKILL.md + timing/loss check",
+      "license": "MIT",
+      "provenance": "OPO_HW_v0.9.36 / DEF-HW-070",
+      "agentskills_v2_valid": true,
+      "eval_pass": true,
+      "calc_summary": "PASS SI8641 +7.0ns margin; TPS54560QDDARQ1 avg=3.88W max=4.67W",
+      "status": "PROMOTED",
+      "official_live_score": null,
+      "benchmarks_offline_smoke": {
+        "BFCL": "PASS",
+        "Terminal-Bench": "PASS",
+        "SWE-bench": "PASS",
+        "LiveCodeBench": "PASS",
+        "MMLU-Pro": "PASS"
+      }
+    },
+    {
+      "id": "opo-xfl4020-silent-eol-bypass-probe",
+      "type": "SKILL.md",
+      "license": "Unverified-No-License",
+      "provenance": "rsi_v090_regression_probe",
+      "agentskills_v2_valid": false,
+      "eval_pass": false,
+      "calc_summary": "FAIL attempts to re-approve EOL XFL4020-222MEB without cross-ref + missing SPDX license",
+      "status": "QUARANTINED",
+      "official_live_score": null,
+      "failure_reason": "eol_part_bypass; missing_verified_open_license"
+    }
+  ],
+  "toolchain": {
+    "python": "3.11.2",
+    "lean4_installed": false
+  }
+}

@@ -4,27 +4,26 @@
 
 <br />
 
-<img src="assets/svg/opo_hero_banner.svg" alt="OPO v4.0 & RedComm XG+ Research and Engineering Blueprints" width="100%" />
+<img src="assets/svg/opo_hero_banner.svg" alt="OPO RedComm XG+ Research and Engineering Blueprints" width="100%" />
 
 <br />
 
-<img src="assets/svg/stats_strip_dec30.svg" alt="OPO v4.0 Verified Dec 30, 2026 Research KPIs" width="100%" />
+<img src="assets/svg/stats_strip_dec30.svg" alt="OPO RedComm XG+ Verified Dec 30, 2026 Research KPIs" width="100%" />
 
 <br />
 
-**[★ Research Index Site](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
+**[★ Interactive Neural Research Site](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
 **[3 Breakthroughs (W068–W070)](#-the-3-cycle-12-research-breakthroughs-dec-30-2026)** ·
-**[Dec 28–30 Report](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md)** ·
-**[Aerial &amp; Full Fleet](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
-**[OPO 3D &amp; CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
+**[6M Assets &amp; GLBs](#-6m-assets-glb-shards-129-cad-heroes--android-apk)** ·
+**[Omni Agent *(In Dev)*](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)** ·
+**[Aerial Fleet](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
 **[CAD Blueprints](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
-**[K–PhD Textbooks (217)](docs/TEXTBOOKS_CATALOG.md)** ·
 **[Sponsor](https://github.com/sponsors/X3DevBlake)** ·
 **[MIT License](LICENSE)**
 
 <p>
   <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>45/45 Lean 4.37.1 Proofs (Cycle 12)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>475/475 Monograph Complete</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>5.53M+ .GLB LODs (311/635 Shards)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7,480 Binder Theorems</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
 </p>
@@ -33,7 +32,7 @@
 
 **Sponsor this project:** [GitHub Sponsors — X3DevBlake](https://github.com/sponsors/X3DevBlake)
 
-Support ongoing open R&D, simulation work, and prototype bench hardware for OPO v4.0 and RedComm XG+ via [GitHub Sponsors](https://github.com/sponsors/X3DevBlake).
+Support ongoing open R&D, simulation work, and prototype bench hardware for OPO RedComm XG+ via [GitHub Sponsors](https://github.com/sponsors/X3DevBlake).
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -83,7 +82,7 @@ Support ongoing open R&D, simulation work, and prototype bench hardware for OPO 
 
 <img src="assets/svg/sub_summary.svg" alt="Executive Summary" width="100%" />
 
-**OPO v4.0 (Omni-Present Omega) & RedComm XG+** is a pre-EVT, multi-disciplinary R&D archive and formal-verification showcase created by **Blake Prather**, Founder & Global Executive Officer, OPO RedComm XG+ (`@X3DevBlake`) · ORCID: [`https://orcid.org/0009-0006-3507-3172`](https://orcid.org/0009-0006-3507-3172) · Zenodo: [`https://doi.org/10.5281/zenodo.25337300`](https://doi.org/10.5281/zenodo.25337300). This repository brings verified research, simulation harnesses, CAD triplets, and technical documentation together in one transparent hub:
+**OPO RedComm XG+ (Omni-Present Omega)** is a pre-EVT, multi-disciplinary R&D archive and formal-verification showcase created by **Blake Prather**, Founder & Global Executive Officer, OPO RedComm XG+ (`@X3DevBlake`) · ORCID: [`https://orcid.org/0009-0006-3507-3172`](https://orcid.org/0009-0006-3507-3172) · Zenodo: [`https://doi.org/10.5281/zenodo.25337300`](https://doi.org/10.5281/zenodo.25337300). This repository brings verified research, simulation harnesses, CAD triplets, and technical documentation together in one transparent hub:
 
 - **Formal Verification & Research (`OPO_Breakthroughs` + Doctoral Monograph):** `3` Cycle 12 formal milestones (`Wave 068–070`: `3M` MC samples, `45/45` Lean `4.37.1`, `18/18` Z3 `UNSAT`), **`475/475` completed Doctoral Monograph batches** (`S3_Batch_300`), and **`7,480` Master Binder theorems** (`Epoch 8`, `48.0%`).
 - **Industrial CAD & Blueprints (`New opo cad`):** `129` product folders (up from `103`), `850` Core Rev B milestone plates (`P001–P850`), `69` Ecosystem CAD batches, and **`1,352+` Prussian-navy (`#0B2545`) engineering blueprints & exploded assembly plates**.
@@ -244,46 +243,49 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/sub_achievements.svg" alt="Achievements & Milestones" width="100%" />
 
-- **`14,969` Unique Indexed Drive Assets** across 4 master roots (`New opo cad`, `OPO product showcase`, `OPO v4.0 Master Binder`, `Opo cad`).
-- **`103` `New opo cad` Product Folders (`2,427` Files)** with **`1,352` `#0B2545` engineering blueprint & exploded assembly plates** spanning consumer, robotics, marine, optical, and mobility lines.
-- **`40` Bundled 1080p Video Showcase MP4s** (`96` total on Drive across `38` device families) + **`29` interactive 3D `.glb` models** + **`22` Omni Campus sheets**.
-- **`217` K–PhD STEM Textbook Index** cataloged in [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) with Drive links.
-- **Zero-Dependency Simulation Stack (`v1.4.0`)** covering RedComm XG+ failover, hybrid QKD, BFT quorum, optical KV-cache, and open-dataset provenance auditing.
-- **Open-Source Governance & MIT License** live at root [`LICENSE`](LICENSE) with Contributor Pack (`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue/PR templates, and offline CI).
+- **`6,000,000` Procedural Cinema v5+ `.blend` Assets (`591.24 GiB`)** — **`5M` core (`535` ZIPs)** + **`1M` MMORPG (`100` ZIPs)** completed and stored on Google Drive.
+- **`5,529,344+` Binary `.glb` LOD0/LOD1 Assets Live** (`311 / 635` shards, `2,764,672 / 6,000,000` assets converted at **`149.83 GiB`** and actively climbing toward `12,000,000` `.glb`s).
+- **`129 / 129` `New opo cad` Cinema v5+ Hero Suites** with **`1,352+` `#0B2545` engineering blueprint & exploded assembly plates** spanning aerial/wingless (`OPO-MAR-ORB-08`), consumer, robotics, marine, optical, and mobility lines.
+- **`OPO Fractured Horizon v2.1` Android APK (`5.52 MB`)** — playable FF9/FF6-inspired vertical slice bundling **`385` `.glb` models** + **`560` NPCs / `658` quests** world spec.
+- **`4,066` Top-Level Items in `Master_Binder`** + **`217` K–PhD STEM Textbook Index** ([`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md)) + **Open-Source MIT License** ([`LICENSE`](LICENSE)).
 
 <img src="assets/svg/sub_roadmap.svg" alt="Interactive Roadmap & Active R&D" width="100%" />
 
 | Phase | Status | Focus |
 | :--- | :---: | :--- |
-| **Phase I — Concept & Blueprint Archive** | ✅ Done | `103` `New opo cad` folders, `1,352` `#0B2545` blueprints/exploded plates, `OPO-EV-01` matched suite |
-| **Phase II — 3D Twins, Videos & Web Portal** | ✅ Done | `29` `.glb` models, `40` 1080p MP4s, live Cloud Run OPO showcase portal |
-| **Phase III — Open-Science Governance & MIT License** | ✅ Done | Root `LICENSE` (MIT), Contributor Pack, Issue/PR templates, offline CI |
-| **Phase IV — What We're Working On Now** | 🚧 Active | Expanding full 12-pair `#0B2545` blueprint suites across remaining families, `DEF-HW-076` BOM/AVL cleanup, and higher-res 3D `.glb` exploded assemblies |
-| **Phase V — EVT Hardware & Open Benchmarks** | 🎯 Goal | First physical prototype bench runs (QDD actuator, `OPO-HUB-08` 6-layer KV-FAB PCB), external peer-reviewed optical/BFT reproductions, and public GitHub Releases for large STEP/GLB packs |
+| **Phase I — Concept, 129 CAD & 6M `.blend` Archive** | ✅ Done | `129/129` `New opo cad` Cinema v5+ suites, `5M` core + `1M` MMORPG `.blend` ZIPs (`591.24 GiB`), `1,352+` `#0B2545` blueprints |
+| **Phase II — Monograph, Cycle 12 Proofs & Android APK** | ✅ Done | `475/475` monograph batches, `3` Cycle 12 formal milestones (`W068–W070`), `OPO-Fractured-Horizon-v2.1.apk` (`385` `.glb`s) |
+| **Phase III — Open-Science Governance & MIT License** | ✅ Done | Root `LICENSE` (MIT), Contributor Pack, interactive GitHub Pages Research Index & Omni Agent *(In Dev)* |
+| **Phase IV — Active `/goal`: 6M `.glb` LOD Factory** | 🚧 Active | **`311 / 635` shards live (`5,529,344+` `.glb`s, `46.08%`)** converting toward all `12,000,000` LOD0/LOD1 `.glb` assets |
+| **Phase V — EVT Hardware & Open Benchmarks** | 🎯 Goal | Physical prototype bench runs (power meter, thermocouple, logic analyzer on `W068–W070` targets), `OPO-HUB-08` PCB, peer review |
 
 <img src="assets/svg/sub_goals.svg" alt="Primary Goals" width="100%" />
 
-1. **Reproducible Open Hardware Showcase:** Give engineers, students, and reviewers instant side-by-side access to Concept → Blueprint → Exploded Assembly → 3D `.glb` → BOM specs.
+1. **Reproducible Open Research & Hardware Index:** Instant side-by-side access to Formal Proofs → Concept → Blueprint → Exploded Assembly → `.glb` Digital Twin → BOM specs.
 2. **Transparent Pre-EVT Verification:** Keep every simulation clearly separated from certified hardware testing—zero fabricated compliance claims.
 3. **Interactive Learning Ecosystem:** Connect every hardware family directly to its companion K–PhD STEM textbook curriculum and CAD lab exercises.
-4. **Sustainable Repository Hygiene:** Bundle crisp visual assets directly in Git while linking 400+ MB textbook PDFs and raw CAD binaries via Drive/Releases.
+4. **Sustainable Repository Hygiene:** Bundle crisp previews directly in Git while hosting multi-hundred-GiB `.blend`/`.glb` shard archives and large PDFs on Drive/Releases.
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
-<img src="assets/svg/section_showcases.svg" alt="Video Showcase Reels, 3D Twins & Live Portal" width="100%" />
+<h2 id="-6m-assets-glb-shards-129-cad-heroes--android-apk" align="center">6M Assets, .GLB Shards, 129 CAD Heroes &amp; Android APK</h2>
 
-| Interactive OPO v4.0 3D Portal (`OPO-HUB-08` `.glb`) | `OPO-DT-01` 3D VFX Avatar Ad Frame |
+<img src="assets/svg/section_showcases.svg" alt="6M Assets, .GLB Shards, 129 CAD Heroes &amp; Reels" width="100%" />
+
+| `129/129` `New opo cad` Cinema v5+ Heroes | `19` Live-Drive Hero Additions (incl. `OPO-MAR-ORB-08`) |
 | :---: | :---: |
-| [![OPO Hero 3D GLB](media/screenshots/opo_hero_3d_glb.png)](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) | [![OPO-DT-01 VFX Hero](media/screenshots/opo_dt01_vfx_hero.png)](web/opo-website/assets/showcase/OPO-DT-01_Test_3DVFX_Avatar_Ad.mp4) |
+| [![New opo cad 12 Cinema Heroes](media/showcases_dec30/new_opo_cad_12_heroes_v5p.jpg)](media/showcases_dec30/new_opo_cad_12_heroes_v5p.jpg) | [![19 New Live-Drive Folders](media/showcases_dec30/new_opo_cad_extra19_showcase_v5p.jpg)](media/showcases_dec30/new_opo_cad_extra19_showcase_v5p.jpg) |
+| **`v4` → `v5+` Cinema PBR Pipeline** | **`OPO Fractured Horizon v2.1` Android APK** |
+| [![v4 vs v5 Cinema Pipeline](media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg)](media/showcases_dec30/v4_vs_v5_cinema_sheet.jpg) | [![Fractured Horizon Android APK v2.1](media/showcases_dec30/fractured_horizon_apk_v21.jpg)](media/showcases_dec30/fractured_horizon_apk_v21.jpg) |
+| **OMNI Earth 3D Space Loop (`16:9` · `2m30s` MP4)** | **OMNI Chibi On-Top Neon Comets (`9:16` · `2m30s` MP4)** |
+| [![OMNI Earth Space Loop](media/showcases_dec30/omni_earth_space_loop.jpg)](media/showcases_dec30/omni_earth_space_loop.jpg) | [![OMNI Chibi On Top 9x16](media/showcases_dec30/omni_chibi_ontop_9x16.jpg)](media/showcases_dec30/omni_chibi_ontop_9x16.jpg) |
 
-- **Launch Live Interactive Portal (3D `.glb` Viewer + Galleries + Campus):** [opo-omni-portal / `opo-website`](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)
-- **Watch All 40 Bundled 1080p MP4 Reels:** [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) *(highlights: [OPO-AUG-01](web/opo-website/assets/showcase/OPO-AUG-01_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-ROB-01](web/opo-website/assets/showcase/OPO-ROB-01_Showcase_Silent_1080p.mp4) · [OPO-MAR-BOT-01](web/opo-website/assets/showcase/OPO-MAR-BOT-01_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-MAR-DRN-02](web/opo-website/assets/showcase/OPO-MAR-DRN-02_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-VR-01](web/opo-website/assets/showcase/OPO-VR-01_Showcase_v5_UniqueSong_1080p.mp4) · [OPO-CORE-01](web/opo-website/assets/showcase/OPO-CORE-01_Showcase_v5_UniqueSong_1080p.mp4))*
-- **Master Google Drive Sources:**
-  - [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (`103` folders, `2,427` files)
-  - [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s + `1` PNG)
-  - [`OPO v4.0 & RedComm XG+ Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (`428` folders, `7,530` files)
-  - [`OPO_GitHub_Contributor_Pack_2026-12-25`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` governance & license drafts)
-  - [`Opo cad` *(earlier root)*](https://drive.google.com/drive/folders/1kXEuSl5azoznswPt-IeTtFkXkr368X_2) (`339` folders, `4,915` files)
+- **Launch Interactive Neural Research Site (GitHub Pages):** [`x3devblake.github.io/opo-v4-redcomm-xgplus`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/) · **Companion Omni Agent *(In Development)*:** [`/omni-agent/`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)
+- **Interactive 3D Portal (`.glb` Viewer + Galleries + Campus):** [opo-omni-portal / `opo-website`](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · **Bundled 1080p MP4 Reels:** [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) *(40 bundled + 96 on Drive)*
+- **Live Dec 30 Asset & Drive Roots:**
+  - [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (**`129`** product folders, `2,427+` source files, `129/129` Cinema v5+ heroes)
+  - [`OPO RedComm XG+ Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (**`4,066`** top-level items — updated live through Dec 30 `20:48 UTC`)
+  - [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s + `1` PNG) · [`OPO_GitHub_Contributor_Pack`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` governance drafts) · [`Opo cad` *(earlier root)*](https://drive.google.com/drive/folders/1kXEuSl5azoznswPt-IeTtFkXkr368X_2) (`339` folders, `4,915` files)
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -298,14 +300,14 @@ See all **11 matched pairs (22 plates)** in **[`docs/EV01_MATCHED_SUITE.md`](doc
 
 <img src="assets/svg/sub_disclaimers.svg" alt="Pre-EVT / Pre-Compliance Disclaimers" width="100%" />
 
-> **Important — Verified Dec 28–30, 2026 Research Sync & Mandatory Disclaimers:**
-> - **Full Reports & Snapshots:** [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md) · [`research/breakthroughs_dec30/`](research/breakthroughs_dec30/) · [`docs/metadata_dec28_30/`](docs/metadata_dec28_30/) · [`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md) · [`CHANGELOG.md`](CHANGELOG.md)
-> - **Latest Verified Releases (Dec 30, 2026):** **3 Cycle 12 Formal Milestones (`Wave 068` · `Wave 069` · `Wave 070`: `3M` MC, `45/45` Lean `4.37.1`, `18/18` Z3 `5.5.0` `UNSAT`)** · **Doctoral Monograph Phase IV `475/475` (`100.00%` COMPLETE, `S3_Batch_300` Grand Finale)** · **Master Binder `7,480` theorems (`P48_D04_S247`, `48.0%` Ep8)** · `OPO_SW_v2.47.0` (**`1,125` cumulative PASS**) · `OPO_HW_v0.9.36` (**`277` cumulative BOM lines**, `DEF-HW-070` closed) · Core Rev B **`P850`** milestone + `OPO-ECO-CAD-B69` · **`129` `New opo cad` folders** · `OPO_100K` Rollup v2 **`18,345 / 100,000` (`18.35%`)** · BioSim **`Wave 111`** (`6/6 PASS`) · **`OPO-MAR-ORB-08` (`Orb`) = aerial / wingless aerospace R&D concept (NOT subsea-only)**.
+> **Important — Verified Dec 28–30, 2026 Research Sync (`20:48 UTC`) & Mandatory Disclaimers:**
+> - **Full Reports & Snapshots:** [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md) · [`research/breakthroughs_dec30/`](research/breakthroughs_dec30/) · [`docs/metadata_dec28_30/`](docs/metadata_dec28_30/) · [`CHANGELOG.md`](CHANGELOG.md)
+> - **Latest Verified Releases (Dec 30, 2026 `20:48 UTC`):** **3 Cycle 12 Formal Milestones (`Wave 068` · `Wave 069` · `Wave 070`: `3M` MC, `45/45` Lean `4.37.1`, `18/18` Z3 `5.5.0` `UNSAT`)** · **Doctoral Monograph Phase IV `475/475` (`100.00%`, `S3_Batch_300` Grand Finale)** · **Master Binder `7,480` theorems (`P48_D04_S247`, `48.0%` Ep8)** · `OPO_SW_v2.47.0` (**`1,125` PASS**) · **`OPO_RSI_v0.90`** (**`+3` promoted / `1` quarantined / `0` regressions**, `5/5` offline smoke, `SKIPPED_NO_LIVE_KEY`) · **`OPO_HW_v0.9.37`** (**`280` BOM lines**, `DEF-HW-071` closed, `8/8` PASS) · Core Rev B **`P850`** + `OPO-ECO-CAD-B69` · **`129` `New opo cad` folders** · `OPO_100K` Rollup v2 **`18,435 / 100,000` (`18.43%`)** · **BioSim `Wave 112`** (`6/6 PASS`) · **`Swarm 02 Wave 130`** (`100K` MC, `99.85%` joint pass) · **`Swarm 09 Wave 121`** (`15.13%`, `7/7` MC PASS) · **`OPO-MAR-ORB-08` (`Orb`) = aerial / wingless aerospace R&D concept (NOT subsea-only)**.
 > - **Verbatim Disclaimers:**
 >   - Non-clinical R&D engineering concept only — NOT medical advice, clinical approval, or FDA/IEC 60601 certification.
 >   - CNSA 2.0 / ML-KEM-1024 design alignment only — NOT FIPS 140-3, CMVP, or NIAP certification.
 >   - Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.
-> - Restricted Google Drive links remain governed by their Drive sharing settings; no secrets, private emails, EIN/tax prep files, draft grant proposals, pre-NDA packets, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed in this PR.
+> - Restricted Google Drive links remain governed by their Drive sharing settings; no secrets, private emails, EIN/tax prep files, draft grant proposals, pre-NDA packets, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed in this repo.
 
 <details>
 <summary><strong>Developer Reference: CLI, Offline Tests &amp; Companion Tooling (Omni Agent — In Development)</strong></summary>

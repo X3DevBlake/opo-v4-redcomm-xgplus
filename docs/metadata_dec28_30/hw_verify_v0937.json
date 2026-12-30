@@ -1,0 +1,62 @@
+{
+  "version": "OPO_HW_v0.9.37",
+  "milestone": "280 BOM Lines Milestone",
+  "date": "2026-12-30",
+  "defect_closed": "DEF-HW-071 (XFL4020-222MEB EOL flagged -> XGL4020-222ME_; TPD4E05U06DQAR & PESD5V0U1BL,315 >12wk flagged)",
+  "bom_previous": 277,
+  "bom_new": 3,
+  "bom_cumulative": 280,
+  "simulations": {
+    "inductor_dcr_loss_w": 0.094,
+    "inductor_avg_ripple_a": 0.265,
+    "inductor_max_ripple_a": 0.327
+  },
+  "tests_passed": 8,
+  "tests_total": 8,
+  "checks": [
+    {
+      "name": "tpd4e05u06_in_stock_mouser_26wk",
+      "pass": true,
+      "detail": "Mouser 425,437 in stock, 26 wk LONG_LEAD"
+    },
+    {
+      "name": "pesd5v0u1bl_nexperia_flagged",
+      "pass": true,
+      "detail": "Nexperia 20 wk DK / 53 wk Mouser; NXP legacy discontinued"
+    },
+    {
+      "name": "xfl4020_eol_crossref_xgl4020",
+      "pass": true,
+      "detail": "XFL4020-222MEB flagged Not Available -> cross-ref XGL4020-222ME_"
+    },
+    {
+      "name": "inductor_dcr_loss_calc",
+      "pass": true,
+      "detail": "2.0A @ 23.5 mOhm max -> 0.094 W"
+    },
+    {
+      "name": "inductor_ripple_mc",
+      "pass": true,
+      "detail": "500-trial MC 5V->1.8V @2MHz: avg=0.265A, max=0.327A"
+    },
+    {
+      "name": "inductor_isat_margin",
+      "pass": true,
+      "detail": "Isat(10%)=3.1A >= peak 2.163A"
+    },
+    {
+      "name": "bom_cumulative_280_milestone",
+      "pass": true,
+      "detail": "277 -> 280 cumulative BOM lines milestone (BOM-278..280)"
+    },
+    {
+      "name": "kicad_netlist_delta_valid",
+      "pass": true,
+      "detail": "D_ESD1 TPD4E05U06DQAR, D_ESD2 PESD5V0U1BL,315, L_PMIC1 XGL4020-222ME_"
+    }
+  ],
+  "toolchain": {
+    "python": "3.11.2",
+    "lean4_installed": false
+  }
+}

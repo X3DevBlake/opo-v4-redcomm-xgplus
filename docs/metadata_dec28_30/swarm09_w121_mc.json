@@ -1,0 +1,86 @@
+{
+  "wave": 121,
+  "date": "2026-12-30",
+  "seed": 2026122521,
+  "n_trials": 5000,
+  "toolchain": {
+    "python": "3.11.2",
+    "numpy": "2.1.3",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3",
+    "z3": "present",
+    "lean4": "missing",
+    "lake": "missing",
+    "cvc5": "missing"
+  },
+  "checks": [
+    {
+      "id": "CHK-1",
+      "target": "MCP2515-I/SO",
+      "metric": "Tj_p99 (C)",
+      "mean": 42.15,
+      "p99": 60.51,
+      "limit": 125.0,
+      "pass": true
+    },
+    {
+      "id": "CHK-2",
+      "target": "ACS712ELCTR-20A-T",
+      "metric": "Tj_p99 (C)",
+      "mean": 63.72,
+      "p99": 86.22,
+      "limit": 125.0,
+      "pass": true
+    },
+    {
+      "id": "CHK-3",
+      "target": "ATMEGA328P-AU",
+      "metric": "Tj_p99 (C)",
+      "mean": 48.09,
+      "p99": 66.68,
+      "limit": 105.0,
+      "pass": true
+    },
+    {
+      "id": "CHK-4",
+      "target": "AO3400A / PJA3400_R1_00001",
+      "metric": "Tj_p99 (C)",
+      "mean": 61.95,
+      "p99": 88.14,
+      "limit": 150.0,
+      "pass": true
+    },
+    {
+      "id": "CHK-5",
+      "target": "SEC-40451 CO2 Heat Pump",
+      "metric": "COP_p05 (dim)",
+      "symbolic": 2.272,
+      "mean": 2.295,
+      "p05": 1.924,
+      "limit": 1.65,
+      "pass": true
+    },
+    {
+      "id": "CHK-6",
+      "target": "SEC-41035 Induction Furnace",
+      "metric": "Skin depth p05..p95 (mm)",
+      "mean": 0.321,
+      "p05": 0.275,
+      "p95": 0.379,
+      "limit": "0.15..0.70",
+      "pass": true
+    },
+    {
+      "id": "CHK-7",
+      "target": "SEC-41984 Micro-EDM Wire",
+      "metric": "RSS pos err p99 (um)",
+      "mean": 0.612,
+      "p99": 1.2,
+      "limit": 2.5,
+      "pass": true
+    }
+  ],
+  "passed": 7,
+  "total": 7,
+  "notes": "Real executed Monte Carlo simulation (n=5,000, seed=2026122521) via NumPy/SciPy/SymPy. Lean 4, Lake, and CVC5 are absent in this VM."
+}

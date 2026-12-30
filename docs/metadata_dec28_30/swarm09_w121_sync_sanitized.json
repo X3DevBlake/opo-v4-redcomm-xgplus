@@ -1,0 +1,21 @@
+{
+  "wave": 121,
+  "date": "2026-12-30",
+  "seed": 2026122521,
+  "target_tab": "Sector_Summary",
+  "target_rows": "23:25 (S18-S20)",
+  "completed_per_sector": 605,
+  "remaining_per_sector": 3395,
+  "sector_pct": 15.125,
+  "swarm09_total_completed": 1815,
+  "swarm09_total_target": 12000,
+  "v01_pool_completed": 1710,
+  "v01_pool_total": 2310,
+  "v01_pool_pct": 74.03,
+  "mc_passed": 7,
+  "mc_total": 7,
+  "next_wave": 122,
+  "next_target_per_sector": 610,
+  "next_v01_pool_completed": 1725,
+  "next_v01_pool_pct": 74.68
+}

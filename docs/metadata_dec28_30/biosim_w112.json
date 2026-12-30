@@ -1,0 +1,40 @@
+{
+  "wave": 112,
+  "date": "2026-12-30",
+  "sectors": {
+    "track1": "SEC-05321 v01 (Rapid Endotoxin Detection: rFC/rCR vs LAL)",
+    "track2": "SEC-35317 v01 (Riblets & NLF Drag Reduction)"
+  },
+  "verifier": {
+    "runtime": "Python 3.11.2 (in-memory /tmp)",
+    "passed": 6,
+    "total": 6,
+    "status": "PASSED"
+  },
+  "metrics": {
+    "endotoxin_range_eu_ml": [
+      0.005,
+      50.0
+    ],
+    "endotoxin_kinetic_lod_eu_ml": 0.001,
+    "endotoxin_cv_pct_lt": 10,
+    "viscous_drag_share_pct": [
+      40,
+      50
+    ],
+    "riblet_total_cruise_reduction_pct": [
+      1.6,
+      3.0
+    ],
+    "nlf_plus_riblets_max_cruise_pct": 20.0,
+    "riblet_height_opt_mm": 0.023,
+    "riblet_height_penalty_mm": 0.051,
+    "digikey_obsolete_red": [
+      "TJA1051T/3,118"
+    ],
+    "digikey_active_green": [
+      "LM358DR"
+    ]
+  },
+  "downstream_hooks": "12+12+1 | 2DVec10+ | 3DVFX+2MP4"
+}

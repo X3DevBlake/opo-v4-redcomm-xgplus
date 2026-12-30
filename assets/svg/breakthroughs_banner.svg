@@ -101,5 +101,5 @@
   </g>
 
   <!-- Bottom progress line -->
-  <text x="44" y="320" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.6">OPO v4.0 &amp; RedComm XG+  •  Doctoral Monograph: 475/475 COMPLETE (S3_Batch_300)  •  CNSA 2.0 design alignment only (NOT FIPS 140-3/CMVP/NIAP cert)  •  Non-clinical R&amp;D only</text>
+  <text x="44" y="320" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.6">OPO RedComm XG+  •  Monograph: 475/475 COMPLETE  •  HW v0.9.37 (280 BOM)  •  CNSA 2.0 design alignment only (NOT FIPS 140-3/CMVP/NIAP cert)  •  Non-clinical R&amp;D only</text>
 </svg>

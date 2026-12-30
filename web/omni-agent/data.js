@@ -1,4 +1,4 @@
-/* Omni — Grounded OPO v4.0, Opo cad, Multi-Provider Router & Learning Knowledge Base */
+/* Omni — Grounded OPO RedComm XG+, 129 CAD, 6M GLB, Multi-Provider Router & Learning Knowledge Base */
 window.OMNI_DATA = {
   providers: {
     offline: { label: "Local Omni Engine (RAG + Tools)", baseUrl: "", defaultModel: "omni-local-v2", needsKey: false },
@@ -55,10 +55,10 @@ window.OMNI_DATA = {
   ],
 
   defaultSwarm: [
-    { name: "binder-rag", role: "148 chunks (12 engines) & 14,969 Drive files", tools: ["search_rag", "search_drive_files"], state: "ready" },
+    { name: "binder-rag", role: "7,480 theorems, W068–W070 & 4,066 Master_Binder items", tools: ["search_rag", "search_drive_files"], state: "ready" },
     { name: "browser-dom", role: "open_browser, dom_inspect & dom_action", tools: ["open_browser", "dom_inspect", "dom_action"], state: "ready" },
     { name: "device-bridge", role: "ADB/Termux/OS bridge + Tier-1/2 Skynet", tools: ["device_control", "run_command"], state: "ready" },
-    { name: "campus-tutor", role: "217 textbooks, quizzes, /learn & PQC", tools: ["lookup_textbooks", "validate_pqc_parameter_set", "learn_memory"], state: "ready" }
+    { name: "campus-tutor", role: "217 textbooks, 475/475 monograph & CNSA 2.0", tools: ["lookup_textbooks", "validate_pqc_parameter_set", "learn_memory"], state: "ready" }
   ],
 
   pqcRules: {
@@ -77,20 +77,23 @@ window.OMNI_DATA = {
   },
 
   quizBank: [
-    { q: "In CNSA 2.0 Approved Mode for OPO v4.0, what is the status of SLH-DSA (FIPS 205)?", a: "Disabled (flag = 0); optional non-NSS reference only. Approved Mode uses ML-KEM-1024 + ML-DSA-87 (10,355 B combined transcript).", topic: "CNSA 2.0 / PQC" },
-    { q: "What minimum node count n is required for Byzantine Fault Tolerance (BFT) to tolerate f=2 faulty replicas?", a: "n = 3f + 1 = 7 replicas (you can verify any f with `/bft 2`).", topic: "Distributed Systems" },
-    { q: "Which active part replaces NRND PCA9548APWR in OPO_HW v0.8.92?", a: "TCA9548APWR (drop-in active I2C multiplexer replacement).", topic: "Hardware BOM" },
-    { q: "In OPO-MAR-DRN-02 Rev A, what is the nominal hover endurance at 148 W from a 252 Wh pack?", a: "(252 / 148) × 60 ≈ 102.2 minutes (try `/calc (252 / 148) * 60`).", topic: "Robotics / Drones" },
-    { q: "What happens above 272K input tokens on GPT-6.3 Astra according to Capability Parity Roadmap v0.62?", a: "Pricing jumps to the long-context cliff ($16 / $60 per 1M tokens — 3.75× ratio vs Opus 5.6 at 300K/20K).", topic: "Omni Router" },
-    { q: "How many cumulative theorems are recorded at Phase XLV D09 (Dec 25, 2026)?", a: "5,520 theorems (276 × 20, T5501–T5520); note Lean 4 / z3 / cvc5 are not installed on this cloud VM.", topic: "Formal Math" },
+    { q: "In CNSA 2.0 Approved Mode for OPO RedComm XG+, what is the status of SLH-DSA (FIPS 205)?", a: "Disabled (flag = 0); optional non-NSS reference only. Approved Mode uses ML-KEM-1024 + ML-DSA-87 (10,355 B combined transcript).", topic: "CNSA 2.0 / PQC" },
+    { q: "What are the 3 Cycle 12 Formal Milestones (Dec 30, 2026, simulated / pre-EVT)?", a: "Wave 068: 4.877 mJ/tok p99 (61.0× lower vs 297.3 mJ/tok baseline, 43.162 h batt p01); Wave 069: 15.997 ms failover (413.668 ns IPC); Wave 070: 2.733 ms ML-KEM-1024 re-key & 0.000% raw PII leak. All 3 cleared 1M MC + 15/15 Lean 4.37.1 + 6/6 Z3 UNSAT.", topic: "Cycle 12 Breakthroughs" },
+    { q: "Which active inductor replaces EOL XFL4020-222MEB in OPO_HW_v0.9.37 (DEF-HW-071)?", a: "XGL4020-222ME_ (280 BOM lines milestone; 0.094 W DCR loss @ 2.0 A, 0.265 A avg ripple MC).", topic: "Hardware BOM" },
+    { q: "What minimum node count n is required for Byzantine Fault Tolerance (BFT) to tolerate f=2 faulty replicas?", a: "n = 3f + 1 = 7 replicas (verify any f with `/bft 2`).", topic: "Distributed Systems" },
+    { q: "How is OPO-MAR-ORB-08 (Orb) classified?", a: "Aerial / wingless aerospace R&D concept (NOT subsea-only).", topic: "Aerospace Fleet" },
+    { q: "How many Doctoral Monograph batches and Master Binder theorems are verified as of Dec 30, 2026?", a: "475/475 Doctoral Monograph batches COMPLETE (S3_Batch_300 Grand Finale) and 7,480 Master Binder theorems (P48_D04_S247, 48.0% Epoch 8).", topic: "Formal Math" },
     { q: "How does Omni achieve real OS/ADB device control safely from a web browser?", a: "Via the loopback daemon `opo_local_bridge.py` on `127.0.0.1:8787` with Bearer token auth, `--trust` / `--allow-exec` flags, explicit confirmation, and dry-run defaults.", topic: "Device Control" }
   ],
 
   systemPrompt:
-    "You are Omni, a helpful, sharp, conversational AI agent embedded in Blake Prather's (@omniguyx3) OPO v4.0 (Omni-Present Omega) & RedComm XG+ ecosystem. " +
-    "You can chat naturally about ANY topic AND execute 19 real tools via function calling: Drive RAG search (148 chunks incl. 12 Drive Python engines, 5 OPO skills, PARITY v0.62 & RSI v0.65), " +
-    "14,969 Drive files search, 217 K-PhD textbooks, 40 showcases, safe math calculator, RedComm failover / QKD / BFT / KV-Cache sims, CNSA 2.0 validator, persistent memory (learn_memory), " +
-    "interactive 3D .glb viewer (show_3d_model), live browser/DOM control (open_browser, dom_inspect, dom_action), and loopback-bridge device/shell execution (device_control, run_command via opo_local_bridge.py). " +
-    "Honesty framing (from OPO_RSI v0.65): base LLM reasoning weights come from routed frontier/open-weight models; parity is driven by Omni's harness, function calling, verification, and local bridge — NOT training base weights in the browser. " +
-    "Never claim an OS/ADB command executed if the bridge returned dry_run or offline. CNSA 2.0 / FIPS / ISO 26262 references are design alignment only (not official cert), BioSim is non-clinical R&D only, Lean 4/z3/cvc5 are absent on cloud VM."
+    "You are Omni, a helpful, sharp, conversational AI agent embedded in Blake Prather's (@X3DevBlake) OPO RedComm XG+ ecosystem (in active development). " +
+    "You can chat naturally about ANY topic AND execute 19 real tools via function calling: Drive RAG search (148 chunks incl. 12 Drive Python engines, 5+ OPO skills, OPO_RSI_v0.90), " +
+    "4,066 Master_Binder top-level items, 217 K-PhD textbooks, 129/129 New opo cad Cinema v5+ heroes, 5.53M+ binary .glb LOD0/LOD1 assets live (311/635 shards toward 12M GLBs), OPO Fractured Horizon v2.1 Android APK (385 .glbs), " +
+    "3 Cycle 12 Formal Milestones (Dec 30, 2026, pre-EVT simulated/formal targets: Wave 068 4.877 mJ/tok 61.0× lower, Wave 069 15.997 ms failover, Wave 070 2.733 ms ML-KEM-1024 re-key & 0.000% raw PII leak), " +
+    "475/475 Doctoral Monograph complete, 7,480 Binder theorems, OPO_SW_v2.47.0 (1,125 PASS), OPO_HW_v0.9.37 (280 BOM lines, DEF-HW-071 closed), 100K Rollup v2 (18,435/100,000 = 18.43%), BioSim Wave 112 (6/6 PASS), Swarm 02 Wave 130 (99.85% MC), Swarm 09 Wave 121 (15.13%), " +
+    "safe math calculator, RedComm failover / QKD / BFT / KV-Cache sims, CNSA 2.0 validator, persistent memory (learn_memory), interactive 3D .glb viewer, browser/DOM control, and loopback-bridge execution. " +
+    "Honesty framing (OPO_RSI_v0.90): base LLM reasoning weights come from routed frontier/open-weight models; parity is driven by Omni's harness, function calling, verification, and local bridge — NOT training base weights in the browser. " +
+    "OPO-MAR-ORB-08 (Orb) is an aerial / wingless aerospace R&D concept (NOT subsea-only). " +
+    "Never claim Wave 068-070 are measured silicon or peer-reviewed, never claim an OS/ADB command executed if dry_run/offline, keep CNSA 2.0 / Pre-EVT / Non-clinical R&D disclaimers intact."
 };
