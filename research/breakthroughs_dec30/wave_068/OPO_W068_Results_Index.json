@@ -1,0 +1,152 @@
+{
+  "wave": "Wave_068_Cycle12_Thermal_Power_Battery",
+  "cycle": 12,
+  "bottleneck_index": 2,
+  "bottleneck": "Thermal/power/battery envelopes (quantization, KV-cache compression, sparsity, wake-word DSP power)",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": {
+    "security": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "medical": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  },
+  "simulation": {
+    "n_screened": 1000000,
+    "seed": 2026123068
+  },
+  "screening": {
+    "n_screened": 1000000,
+    "n_surviving": 971644,
+    "n_killed": 28356,
+    "survival_rate_pct": 97.164,
+    "killed_reasons": {
+      "power_gt_840mw": 6848,
+      "temp_gt_35p8c": 4239,
+      "energy_gt_4p9mj": 8975,
+      "dsp_gt_215uw": 7328,
+      "battery_lt_42h": 1264
+    }
+  },
+  "lean4": {
+    "version": "4.37.1",
+    "exit_code": 0,
+    "elapsed_s": 0.649,
+    "theorems": 15,
+    "code_body_forbidden": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0
+    },
+    "stdout": "",
+    "stderr": ""
+  },
+  "z3": {
+    "z1_power_gt_840mw": "unsat",
+    "z2_temp_gt_35p8c": "unsat",
+    "z3_energy_gt_4p9mj": "unsat",
+    "z4_energy_gt_gpu": "unsat",
+    "z5_dsp_gt_215uw": "unsat",
+    "z6_batt_lt_42h": "unsat"
+  },
+  "z3_all_unsat": true,
+  "sympy": {
+    "power_cap_reduction_pct": 12.5,
+    "temp_cap_reduction_c": 0.6999969482421875,
+    "energy_cap_reduction_pct": 15.5172119140625,
+    "dsp_cap_reduction_pct": 14.0,
+    "battery_floor_gain_pct": 16.666748046875
+  },
+  "cvxpy": {
+    "status": "optimal",
+    "solver": "CLARABEL",
+    "total_mw": 840.0,
+    "stages_mw": {
+      "npu_compute": 410.0,
+      "dram_kv_cache": 165.0,
+      "scion_radio": 135.0,
+      "display_ui": 85.0,
+      "os_enclave": 45.0
+    }
+  },
+  "gpu_efficiency_gain_x": 61.0,
+  "metrics": {
+    "power_mw": {
+      "name": "Active Power (p99)",
+      "unit": "mW",
+      "mean": 655.53,
+      "std": 69.825,
+      "p50": 653.093,
+      "p95": 774.563,
+      "p99": 828.615,
+      "cap": 840.0,
+      "margin_pct": 1.36,
+      "pass_rate_pct": 99.315,
+      "c11_tail": 894.07,
+      "status": "PASS"
+    },
+    "temp_c": {
+      "name": "Surface Temp (p99)",
+      "unit": "\u00b0C",
+      "mean": 33.611,
+      "std": 0.755,
+      "p50": 33.577,
+      "p95": 34.91,
+      "p99": 35.519,
+      "cap": 35.8,
+      "margin_pct": 0.78,
+      "pass_rate_pct": 99.576,
+      "c11_tail": 36.4,
+      "status": "PASS"
+    },
+    "energy_mj_tok": {
+      "name": "Energy/Token (p99)",
+      "unit": "mJ/tok",
+      "mean": 3.712,
+      "std": 0.464,
+      "p50": 3.693,
+      "p95": 4.506,
+      "p99": 4.877,
+      "cap": 4.9,
+      "margin_pct": 0.47,
+      "pass_rate_pct": 99.103,
+      "c11_tail": 5.19,
+      "status": "PASS"
+    },
+    "dsp_uw": {
+      "name": "Wake-Word DSP (p99)",
+      "unit": "\u00b5W",
+      "mean": 164.154,
+      "std": 19.312,
+      "p50": 163.412,
+      "p95": 197.164,
+      "p99": 212.453,
+      "cap": 215.0,
+      "margin_pct": 1.18,
+      "pass_rate_pct": 99.267,
+      "c11_tail": 241.92,
+      "status": "PASS"
+    },
+    "battery_h": {
+      "name": "Battery Runtime (p01)",
+      "unit": "h",
+      "mean": 48.036,
+      "std": 2.34,
+      "p50": 47.91,
+      "p95": 44.418,
+      "p99": 43.162,
+      "cap": 42.0,
+      "margin_pct": 2.77,
+      "pass_rate_pct": 99.874,
+      "c11_tail": 40.27,
+      "status": "PASS"
+    }
+  },
+  "all_caps_pass": true,
+  "downstream_hooks": {
+    "next_wave": "Wave_069_Cycle12_Deterministic_Safety_Offline",
+    "power_p99_mw": 828.615,
+    "temp_p99_c": 35.519,
+    "energy_p99_mj_tok": 4.877,
+    "dsp_p99_uw": 212.453,
+    "battery_p01_h": 43.162,
+    "gpu_efficiency_gain_x": 61.0
+  }
+}

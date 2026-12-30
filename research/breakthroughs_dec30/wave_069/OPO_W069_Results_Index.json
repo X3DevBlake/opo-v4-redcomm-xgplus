@@ -1,0 +1,150 @@
+{
+  "wave": "Wave_069_Cycle12_Deterministic_Safety_Offline",
+  "cycle": 12,
+  "bottleneck_index": 3,
+  "bottleneck": "Deterministic safety & offline failover (microkernel isolation, formal invariants, physical hardware kill-switches)",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": {
+    "security": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "medical": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  },
+  "simulation": {
+    "n_screened": 1000000,
+    "seed": 2026123069
+  },
+  "screening": {
+    "n_screened": 1000000,
+    "n_surviving": 967099,
+    "n_killed": 32901,
+    "survival_rate_pct": 96.71,
+    "killed_reasons": {
+      "failover_gt_16p5ms": 4392,
+      "ipc_gt_420ns": 6836,
+      "killsw_gt_1p45ms": 7229,
+      "estop_gt_3p3ms": 7510,
+      "watchdog_gt_8ms": 7379
+    }
+  },
+  "lean4": {
+    "version": "4.37.1",
+    "exit_code": 0,
+    "elapsed_s": 0.7,
+    "theorems": 15,
+    "code_body_forbidden": {
+      "sorry": 0,
+      "admit": 0,
+      "axiom": 0
+    },
+    "stdout": "",
+    "stderr": ""
+  },
+  "z3": {
+    "z1_failover_gt_16p5ms": "unsat",
+    "z2_ipc_gt_420ns": "unsat",
+    "z3_killsw_gt_1p45ms": "unsat",
+    "z4_estop_gt_3p3ms": "unsat",
+    "z5_watchdog_gt_8ms": "unsat",
+    "z6_killsw_gt_estop": "unsat"
+  },
+  "z3_all_unsat": true,
+  "sympy": {
+    "failover_cap_reduction_pct": 17.5,
+    "ipc_cap_reduction_pct": 12.5,
+    "killsw_cap_reduction_pct": 19.4443359375,
+    "estop_cap_reduction_pct": 17.5,
+    "watchdog_cap_reduction_pct": 15.7894287109375
+  },
+  "cvxpy": {
+    "status": "optimal",
+    "solver": "CLARABEL",
+    "total_ms": 16.5,
+    "stages_ms": {
+      "heartbeat_det": 2.8,
+      "scion_teardown": 1.9,
+      "ipc_isolate": 1.4,
+      "local_model_load": 6.9,
+      "safe_commit": 3.5
+    }
+  },
+  "metrics": {
+    "failover_ms": {
+      "name": "Offline Failover (p99)",
+      "unit": "ms",
+      "mean": 12.479,
+      "std": 1.414,
+      "p50": 12.426,
+      "p95": 14.89,
+      "p99": 15.997,
+      "cap": 16.5,
+      "margin_pct": 3.05,
+      "pass_rate_pct": 99.561,
+      "c11_p99": 19.44,
+      "status": "PASS"
+    },
+    "ipc_ns": {
+      "name": "Microkernel IPC (p99)",
+      "unit": "ns",
+      "mean": 318.566,
+      "std": 38.063,
+      "p50": 317.032,
+      "p95": 383.68,
+      "p99": 413.668,
+      "cap": 420.0,
+      "margin_pct": 1.51,
+      "pass_rate_pct": 99.316,
+      "c11_p99": 467.24,
+      "status": "PASS"
+    },
+    "killsw_ms": {
+      "name": "HW Kill-Switch (p99)",
+      "unit": "ms",
+      "mean": 1.092,
+      "std": 0.135,
+      "p50": 1.086,
+      "p95": 1.324,
+      "p99": 1.431,
+      "cap": 1.45,
+      "margin_pct": 1.33,
+      "pass_rate_pct": 99.277,
+      "c11_p99": 1.7,
+      "status": "PASS"
+    },
+    "estop_ms": {
+      "name": "Safety E-Stop (p99)",
+      "unit": "ms",
+      "mean": 2.503,
+      "std": 0.303,
+      "p50": 2.49,
+      "p95": 3.021,
+      "p99": 3.262,
+      "cap": 3.3,
+      "margin_pct": 1.16,
+      "pass_rate_pct": 99.249,
+      "c11_p99": 3.82,
+      "status": "PASS"
+    },
+    "watchdog_ms": {
+      "name": "Watchdog Bark (p99)",
+      "unit": "ms",
+      "mean": 6.105,
+      "std": 0.72,
+      "p50": 6.077,
+      "p95": 7.336,
+      "p99": 7.904,
+      "cap": 8.0,
+      "margin_pct": 1.2,
+      "pass_rate_pct": 99.262,
+      "c11_p99": 9.15,
+      "status": "PASS"
+    }
+  },
+  "all_caps_pass": true,
+  "downstream_hooks": {
+    "next_wave": "Wave_070_Cycle12_Privacy_ZeroTrust_Enclaves",
+    "failover_p99_ms": 15.997,
+    "ipc_p99_ns": 413.668,
+    "killsw_p99_ms": 1.431,
+    "estop_p99_ms": 3.262,
+    "watchdog_p99_ms": 7.904
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "wave": "Wave_070_Cycle12_Privacy_ZeroTrust_Enclaves",
+  "cycle": 12,
+  "bottleneck": "4 - Privacy/security & zero-trust enclaves",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": {
+    "cnsa_2_0": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "non_clinical": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  },
+  "seed": 2026123070,
+  "n_screened": 1000000,
+  "n_survived": 949999,
+  "n_killed": 50001,
+  "survival_rate_pct": 95.0,
+  "stage1_elapsed_s": 0.639,
+  "metrics": {
+    "rekey_surv_p50_ms": 2.314,
+    "rekey_surv_p99_ms": 2.733,
+    "rekey_all_p99_ms": 2.734,
+    "rekey_cap_ms": 3.1,
+    "attest_surv_p50_ms": 0.963,
+    "attest_surv_p99_ms": 1.121,
+    "attest_all_p99_ms": 1.123,
+    "attest_cap_ms": 1.2,
+    "tee_oh_surv_p50_pct": 2.38,
+    "tee_oh_surv_p99_pct": 2.624,
+    "tee_oh_all_p99_pct": 2.624,
+    "tee_oh_cap_pct": 2.8,
+    "ldp_eps_surv_p50": 0.433,
+    "ldp_eps_surv_p99": 0.5436,
+    "ldp_eps_all_p99": 0.6014,
+    "ldp_eps_cap": 0.55,
+    "raw_pii_leakage_pct": 0.0
+  },
+  "kill_reasons_non_exclusive": {
+    "fail_rekey_gt_3_10ms": 29,
+    "fail_attest_gt_1_20ms": 469,
+    "fail_tee_oh_gt_2_80pct": 28,
+    "fail_ldp_eps_gt_0_55": 49505,
+    "fail_raw_pii_gt_0": 0
+  },
+  "c11_baseline": {
+    "rekey_cap_ms": 3.8,
+    "rekey_p99_ms": 3.25,
+    "attest_cap_ms": 1.45,
+    "attest_p99_ms": 1.36,
+    "tee_oh_cap_pct": 3.2,
+    "tee_oh_p99_pct": 3.17,
+    "ldp_eps_cap": 0.65,
+    "ldp_eps_p99": 0.646,
+    "raw_pii_pct": 0.0
+  },
+  "lean4": {
+    "exit_code": 0,
+    "elapsed_s": 0.665,
+    "theorems_checked": 15,
+    "sorry_count": 0,
+    "admit_count": 0,
+    "axiom_count": 0,
+    "stderr": ""
+  },
+  "z3": {
+    "passed": 6,
+    "total": 6,
+    "checks": [
+      {
+        "name": "z3_01_rekey_nominal_no_overflow",
+        "result": "unsat",
+        "expected": "unsat",
+        "pass": true
+      },
+      {
+        "name": "z3_02_attest_nominal_no_overflow",
+        "result": "unsat",
+        "expected": "unsat",
+        "pass": true
+      },
+      {
+        "name": "z3_03_tee_oh_nominal_no_overflow",
+        "result": "unsat",
+        "expected": "unsat",
+        "pass": true
+      },
+      {
+        "name": "z3_04_ldp_composition_bound",
+        "result": "unsat",
+        "expected": "unsat",
+        "pass": true
+      },
+      {
+        "name": "z3_05_anti_rollback_strict",
+        "result": "unsat",
+        "expected": "unsat",
+        "pass": true
+      },
+      {
+        "name": "z3_06_zero_raw_pii_gate",
+        "result": "unsat",
+        "expected": "unsat",
+        "pass": true
+      }
+    ]
+  },
+  "sympy": {
+    "laplace_scale_expr": "Delta_f/epsilon",
+    "laplace_scale_c12_eps055": 1.8182,
+    "laplace_scale_c11_eps065": 1.5385,
+    "noise_increase_pct": 18.18,
+    "adv_comp_k3_eps008_delta1e6": 0.7484,
+    "mlkem1024_wire_overhead_bytes": 3136,
+    "mlkem1024_vs_768_pct_increase": 38.03
+  },
+  "scipy": {
+    "ks_log_rekey_stat": 0.00546,
+    "ks_log_rekey_pvalue": 0.92484,
+    "rekey_surv_p99_ok": true,
+    "attest_surv_p99_ok": true,
+    "tee_surv_p99_ok": true,
+    "ldp_surv_p99_ok": true,
+    "laplace_tail_p_gt_5b": 0.006738
+  },
+  "cvxpy": {
+    "status": "optimal",
+    "solver": "CLARABEL",
+    "optimal_sum_ms": 2.9,
+    "allocation_ms": {
+      "encap": 0.85,
+      "decap": 0.95,
+      "hkdf_aes": 0.45,
+      "dice_rats_bind": 0.65
+    },
+    "cap_ms": 3.1
+  },
+  "downstream_wiring_hooks": {
+    "swarms": "OPO_50K_Product_Sectors_Catalog_v1 (read-only) \u2014 propagate ML-KEM-1024 + RATS/DICE enclave cap specs to security/edge-node SKUs",
+    "hardware": "OPO-OS Enclave SoC Spec \u2014 target <2.80% TEE overhead with page-granular memory tagging & physical zeroize kill-switch",
+    "software": "RedComm XG+/SCION key-ratchet daemon \u2014 integrate 3.10 ms ML-KEM-1024 re-key + 0.55 LDP window gate",
+    "textbooks": "OPO K-12 to PhD Curriculum \u2014 Module: Post-Quantum Edge Enclaves & Differential Privacy Composition",
+    "mission_control_hub": "Register Wave_070 COMPLETE (Cycle 12 Bottleneck 4), queue Wave_071_Cycle12_Dynamic_Intent_UI"
+  }
+}
