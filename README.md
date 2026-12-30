@@ -18,21 +18,21 @@
 **[Omni Agent *(In Dev)*](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)** ·
 **[Aerial Fleet](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
 **[CAD Blueprints](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
-**[Sponsor](https://github.com/sponsors/X3DevBlake)** ·
+**[Sponsor &amp; Partner](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html)** ·
 **[MIT License](LICENSE)**
 
 <p>
   <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>45/45 Lean 4.37.1 Proofs (Cycle 12)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>5.53M+ .GLB LODs (311/635 Shards)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>5.82M+ .GLB LODs (326/635 Shards)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7,480 Binder Theorems</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
 </p>
 
 </div>
 
-**Sponsor this project:** [GitHub Sponsors — X3DevBlake](https://github.com/sponsors/X3DevBlake)
+**Sponsor &amp; Partner:** [Interactive Sponsor Hub (`sponsor.html`)](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html) · [GitHub Sponsors — X3DevBlake](https://github.com/sponsors/X3DevBlake)
 
-Support ongoing open R&D, simulation work, and prototype bench hardware for OPO RedComm XG+ via [GitHub Sponsors](https://github.com/sponsors/X3DevBlake).
+Support ongoing open R&D, bench hardware, and verification tooling for OPO RedComm XG+ via [GitHub Sponsors](https://github.com/sponsors/X3DevBlake), or view separate pathways for **consulting, pre-compliance readiness, non-binding pilot waitlists, and formal equity inquiries** on the [Sponsor &amp; Partner Hub](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html).
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
