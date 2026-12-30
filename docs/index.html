@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OPO v4.0 &amp; RedComm XG+ — Open Research Index</title>
+  <meta name="description" content="Open pre-EVT research index for OPO v4.0 & RedComm XG+: 3 Cycle 12 Lean 4.37.1/Z3 formal milestones (Wave 068–070), 475/475 monograph batches, 7,480 theorems, 129 CAD suites & Prussian-navy blueprints." />
+  <meta name="color-scheme" content="dark" />
+  <style>
+    :root {
+      --bg-0: #040914;
+      --bg-1: #071226;
+      --surface: rgba(11, 27, 52, 0.78);
+      --surface-solid: #0B1B34;
+      --line: rgba(56, 189, 248, 0.22);
+      --line-strong: rgba(56, 189, 248, 0.5);
+      --ink: #F1F5F9;
+      --muted: #94A3B8;
+      --cyan: #22D3EE;
+      --sky: #38BDF8;
+      --emerald: #34D399;
+      --violet: #A78BFA;
+      --amber: #FBBF24;
+      --radius: 14px;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background: radial-gradient(circle at 18% 12%, #0B2545 0%, var(--bg-0) 48%, #02060E 100%);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    /* Animated ambient cosmos canvas */
+    #cosmos {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header.topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      backdrop-filter: blur(12px);
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 0.98rem;
+      color: #FFF;
+      text-decoration: none;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 12px var(--cyan);
+    }
+    nav.topnav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.88rem;
+    }
+    nav.topnav a {
+      color: #CBD5E1;
+      text-decoration: none;
+      transition: color 0.16s ease;
+    }
+    nav.topnav a:hover, nav.topnav a:focus-visible { color: var(--cyan); }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--line-strong);
+      background: rgba(14, 165, 233, 0.12);
+      color: #E0F2FE;
+      font: 600 0.84rem/1 var(--font-sans);
+      padding: 9px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+    }
+    .btn:hover { background: rgba(14, 165, 233, 0.24); border-color: var(--cyan); }
+    .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+    .btn-subtle {
+      background: rgba(15, 23, 42, 0.55);
+      border-color: var(--line);
+      color: #CBD5E1;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      margin-bottom: 24px;
+    }
+    .hero-banner {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: #7DD3FC;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 3.2vw, 2.55rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      color: #CBD5E1;
+      font-size: 1.02rem;
+      max-width: 78ch;
+      margin: 0 0 18px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .notice {
+      margin-top: 18px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      background: rgba(30, 27, 75, 0.45);
+      color: #DDD6FE;
+      font-size: 0.88rem;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 14px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    .kpi strong {
+      display: block;
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .kpi span { display: block; font-size: 0.84rem; color: #CBD5E1; font-weight: 600; }
+    .kpi small { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+    section { margin-bottom: 34px; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0;
+      font-size: 1.42rem;
+      letter-spacing: -0.015em;
+    }
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card-accent-cyan { border-top: 3px solid var(--cyan); }
+    .card-accent-emerald { border-top: 3px solid var(--emerald); }
+    .card-accent-violet { border-top: 3px solid var(--violet); }
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cyan);
+    }
+    .card h3 { margin: 0; font-size: 1.12rem; }
+    .big-num { font-size: 1.85rem; font-weight: 800; line-height: 1.1; color: #FFF; }
+    .big-num small { font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .metrics {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: #CBD5E1;
+      display: grid;
+      gap: 4px;
+    }
+    .plot-btn {
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #020617;
+      cursor: zoom-in;
+      display: block;
+      width: 100%;
+    }
+    .plot-btn img { width: 100%; height: auto; display: block; }
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      font-size: 0.82rem;
+    }
+    .links-row a {
+      color: #7DD3FC;
+      text-decoration: none;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: rgba(14, 165, 233, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .links-row a:hover { background: rgba(14, 165, 233, 0.22); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      flex: 1 1 240px;
+      min-width: 200px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: rgba(4, 9, 20, 0.85);
+      color: var(--ink);
+      font: inherit;
+    }
+    .search-input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      border: 1px solid var(--line);
+      background: rgba(11, 27, 52, 0.65);
+      color: #CBD5E1;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip[aria-pressed="true"] {
+      background: rgba(34, 211, 238, 0.18);
+      border-color: var(--cyan);
+      color: #FFF;
+    }
+    .index-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .index-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .index-item[hidden] { display: none; }
+    .index-item h3 { margin: 0; font-size: 1rem; }
+    .index-item p { margin: 0; font-size: 0.88rem; color: #CBD5E1; }
+    .index-item a { color: #7DD3FC; font-weight: 600; font-size: 0.84rem; text-decoration: none; margin-top: auto; }
+    .index-item a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    footer ul { margin: 10px 0 0; padding-left: 18px; }
+    /* Native modal dialog (MWG compliant) */
+    dialog:modal {
+      max-width: min(94vw, 1080px);
+      width: 100%;
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--line-strong);
+      background: #061021;
+      color: var(--ink);
+      overscroll-behavior: contain;
+    }
+    dialog::backdrop {
+      background: rgba(2, 6, 14, 0.82);
+      backdrop-filter: blur(4px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .dialog-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .dialog-head h1 { font-size: 1.05rem; margin: 0; }
+    dialog img { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    @media (prefers-reduced-motion: no-preference) {
+      .brand-dot { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cosmos" aria-hidden="true"></canvas>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>OPO v4.0 &amp; RedComm XG+ Research Index</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="#breakthroughs">Breakthroughs</a>
+        <a href="#directory">Index</a>
+        <a href="#aerial">Aerial Fleet</a>
+        <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus">GitHub Repo</a>
+        <a href="https://github.com/sponsors/X3DevBlake">Sponsor</a>
+        <button id="motionBtn" type="button" class="btn btn-subtle">Pause Background</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Research overview">
+        <img class="hero-banner" src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/breakthroughs_banner.svg" alt="OPO Cycle 12 Research Highlights — Wave 068, Wave 069, Wave 070" />
+        <div class="eyebrow">Blake Prather · OPO RedComm XG+ · Dec 30, 2026 Verified Snapshot</div>
+        <h1>Open Pre-EVT Research Index, Formal Proofs &amp; Engineering Blueprints</h1>
+        <p class="lead">
+          A searchable index of reproducible Lean 4.37.1 proofs, Z3 SMT checks, Monte Carlo screening pipelines, Doctoral Monograph batches, Prussian-navy (<code>#0B2545</code>) CAD blueprints, aerospace concepts, and K–PhD STEM curriculum metadata.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#breakthroughs">Explore 3 Cycle 12 Milestones</a>
+          <a class="btn btn-subtle" href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md">Full Dec 28–30 Report</a>
+          <button id="citeBtn" type="button" class="btn btn-subtle">Copy BibTeX / DOI</button>
+          <span id="citeStatus" role="status" aria-live="polite" style="font-size:0.82rem;color:#6EE7B7;"></span>
+        </div>
+        <div class="notice">
+          <strong>Scientific Transparency:</strong> All Cycle 12 milestones (<code>Wave 068–070</code>) are <strong>simulated / modeled engineering targets backed by formal proofs (<code>HYPOTHESIS / R&amp;D concept only</code>)</strong> — NOT yet measured on physical silicon and NOT externally peer-reviewed.
+        </div>
+      </section>
+
+      <div class="kpis" aria-label="Verified repository metrics">
+        <div class="kpi"><strong style="color:var(--cyan)">7,480</strong><span>Binder Theorems</span><small>P48 D04 · 48% Ep8</small></div>
+        <div class="kpi"><strong style="color:var(--emerald)">475 / 475</strong><span>Monograph Batches</span><small>S3_Batch_300 FINALE</small></div>
+        <div class="kpi"><strong style="color:var(--sky)">18,345</strong><span>100K Sectors Done</span><small>18.35% · Rollup v2</small></div>
+        <div class="kpi"><strong style="color:var(--violet)">1,125</strong><span>SW Tests PASS</span><small>OPO_SW_v2.47.0</small></div>
+        <div class="kpi"><strong style="color:var(--amber)">277</strong><span>HW BOM Lines</span><small>OPO_HW_v0.9.36</small></div>
+        <div class="kpi"><strong style="color:#F472B6">850</strong><span>Core Rev B Plates</span><small>P001–P850 · B69 Eco</small></div>
+      </div>
+
+      <section id="breakthroughs">
+        <div class="section-head">
+          <h2>The 3 Cycle 12 Formal Breakthrough Milestones</h2>
+          <span style="color:var(--muted);font-family:var(--font-mono);font-size:0.8rem;">3M MC · 45/45 Lean 4.37.1 · 18/18 Z3 UNSAT</span>
+        </div>
+        <div class="cards-3">
+          <article class="card card-accent-cyan">
+            <span class="tag">01 · Wave 068 · Thermal / Power / Battery</span>
+            <h3>Sub-Watt Edge-Node Envelope</h3>
+            <div class="big-num">61.0× <small>lower modeled mJ/tok vs. GPU</small></div>
+            <ul class="metrics">
+              <li>Power p99: 828.615 mW (cap ≤ 840.0)</li>
+              <li>Surface Temp p99: 35.519 °C (≤ 35.80)</li>
+              <li>Energy/Token p99: 4.877 mJ/tok (≤ 4.90)</li>
+              <li>DSP p99: 212.453 µW · Batt p01: 43.162 h</li>
+              <li>97.164% MC (N=1M) · Lean 15/15 · Z3 6/6</li>
+            </ul>
+            <button type="button" class="plot-btn" data-src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_dec30/OPO_W068_Fig1_Thermal_Power.png" data-title="Wave 068 — Thermal & Power Distributions">
+              <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_dec30/OPO_W068_Fig1_Thermal_Power.png" alt="Wave 068 Thermal and Power Distributions" loading="lazy" />
+            </button>
+            <div class="links-row">
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_068/OPO_W068_Proof.lean">Lean</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_068/verify_opo_edgenode_w068.py">Verifier</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_068/OPO_W068_Results_Index.json">JSON</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_068/OPO_W068_References.bib">BibTeX</a>
+            </div>
+          </article>
+
+          <article class="card card-accent-emerald">
+            <span class="tag" style="color:var(--emerald)">02 · Wave 069 · Safety &amp; Failover</span>
+            <h3>Deterministic Offline Failover</h3>
+            <div class="big-num">15.997 ms <small>p99 failover (≤ 16.50 ms)</small></div>
+            <ul class="metrics">
+              <li>Microkernel IPC p99: 413.668 ns (≤ 420)</li>
+              <li>HW Kill-Switch p99: 1.431 ms (≤ 1.45)</li>
+              <li>Safety E-Stop p99: 3.262 ms (≤ 3.30)</li>
+              <li>Watchdog Bark p99: 7.904 ms (≤ 8.00)</li>
+              <li>96.710% MC (N=1M) · Lean 15/15 · Z3 6/6</li>
+            </ul>
+            <button type="button" class="plot-btn" data-src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_dec30/OPO_W069_Fig1_Safety_Failover.png" data-title="Wave 069 — Safety & Offline Failover Distributions">
+              <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_dec30/OPO_W069_Fig1_Safety_Failover.png" alt="Wave 069 Safety and Failover Distributions" loading="lazy" />
+            </button>
+            <div class="links-row">
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_069/OPO_W069_Proof.lean">Lean</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_069/verify_opo_edgenode_w069.py">Verifier</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_069/OPO_W069_Results_Index.json">JSON</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_069/OPO_W069_References.bib">BibTeX</a>
+            </div>
+          </article>
+
+          <article class="card card-accent-violet">
+            <span class="tag" style="color:var(--violet)">03 · Wave 070 · Zero-Trust PQC Enclaves</span>
+            <h3>ML-KEM-1024 &amp; LDP Privacy</h3>
+            <div class="big-num">2.733 ms <small>p99 re-key (≤ 3.10 ms)</small></div>
+            <ul class="metrics">
+              <li>RATS/DICE Attest p99: 1.121 ms (≤ 1.20)</li>
+              <li>TEE Overhead p99: 2.624% (≤ 2.80%)</li>
+              <li>LDP Budget p99: ε = 0.5436 (≤ 0.55)</li>
+              <li>Raw PII Leakage: 0.000% (strict gate)</li>
+              <li>95.000% MC (N=1M) · Lean 15/15 · Z3 6/6</li>
+            </ul>
+            <button type="button" class="plot-btn" data-src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_dec30/opo_w070_fig1_enclave_latency.png" data-title="Wave 070 — ML-KEM-1024 Re-key & Attestation Envelopes">
+              <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_dec30/opo_w070_fig1_enclave_latency.png" alt="Wave 070 Enclave Latency Envelopes" loading="lazy" />
+            </button>
+            <div class="links-row">
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_070/opo_w070_proof.lean">Lean</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_070/opo_w070_verify.py">Verifier</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_070/opo_w070_results.json">JSON</a>
+              <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/research/breakthroughs_dec30/wave_070/opo_w070_refs.bib">BibTeX</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="directory">
+        <div class="section-head">
+          <h2>Searchable Research Index</h2>
+          <span id="countLabel" style="color:var(--muted);font-family:var(--font-mono);font-size:0.8rem;">10 collections</span>
+        </div>
+        <div class="toolbar">
+          <label for="searchBox" class="sr-only">Search research index</label>
+          <input id="searchBox" class="search-input" type="search" placeholder="Search Lean proofs, monograph, BOM, aerial, CAD, textbooks..." />
+          <div class="chips" role="group" aria-label="Filter by category">
+            <button type="button" class="chip" data-cat="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-cat="proofs" aria-pressed="false">Proofs &amp; Theory</button>
+            <button type="button" class="chip" data-cat="releases" aria-pressed="false">SW / HW</button>
+            <button type="button" class="chip" data-cat="cad" aria-pressed="false">CAD &amp; Fleet</button>
+            <button type="button" class="chip" data-cat="catalogs" aria-pressed="false">Catalogs &amp; Bio</button>
+          </div>
+        </div>
+        <div id="indexGrid" class="index-grid">
+          <article class="index-item" data-cat="proofs" data-text="doctoral monograph phase iv grand finale s3_batch_300 475 lean z3 c11">
+            <span class="tag">Proofs &amp; Theory</span>
+            <h3>Doctoral Monograph Phase IV (475/475)</h3>
+            <p>Series 1 (75/75), Series 2 (100/100), Series 3 (300/300) COMPLETE. S3_Batch_300 verified in Lean 4.37.1, Z3, C11, and MC.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/s3_300_verify.json">View s3_300_verify.json →</a>
+          </article>
+          <article class="index-item" data-cat="proofs" data-text="master engineering binder theorems epoch 8 p48 d04 t7480 aes-gcm ntn doppler metasurface">
+            <span class="tag">Proofs &amp; Theory</span>
+            <h3>Master Binder Theorems (7,480)</h3>
+            <p>Through P48_D04_S247 (T7461–T7480, 48.0% Epoch 8): AES-GCM, NTN Ka Doppler, and 532 nm metasurface pitch cross-verified via Python + Z3.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/p48_d04_results.json">View p48_d04_results.json →</a>
+          </article>
+          <article class="index-item" data-cat="releases" data-text="software cli opo_sw_v2.47.0 1125 pass redcomm xg+ failover sep-2356">
+            <span class="tag" style="color:var(--violet)">SW / HW</span>
+            <h3>OPO_SW_v2.47.0 (1,125 PASS)</h3>
+            <p>SEP-2356 file preflight, HW v0.9.36 hook, RedComm XG+ failover MC (100.0% avail / 1.8 ms max), 5/5 offline smoke (live=null), 0 secrets.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/sw_test_report_v2470.json">View sw_test_report_v2470.json →</a>
+          </article>
+          <article class="index-item" data-cat="releases" data-text="hardware bom opo_hw_v0.9.36 277 def-hw-070 si8641 tps54560">
+            <span class="tag" style="color:var(--amber)">SW / HW</span>
+            <h3>OPO_HW_v0.9.36 (277 BOM Lines)</h3>
+            <p>DEF-HW-070 closed (8/8 PASS): SI8641ED-B-ISR (+7.0 ns margin) &amp; TPS54560QDDARQ1 48V→12V loss MC (3.88 W avg / 4.67 W max).</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/hw_verify_v0936.json">View hw_verify_v0936.json →</a>
+          </article>
+          <article class="index-item" data-cat="catalogs" data-text="100k swarms rollup v2 18345 w132 swarm 04 swarm 09 w120 15%">
+            <span class="tag" style="color:var(--emerald)">Catalogs &amp; Bio</span>
+            <h3>100K Swarms Rollup v2 (18,345)</h3>
+            <p>18.35% complete (+6,840 since Dec 28). Includes Swarm 04 Wave 132 (1,980 balanced) &amp; Swarm 09 Wave 120 (15.00% anchor milestone).</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md#100k-swarm-rollup-v2-breakdown-opo_100k_unified_summary_rollup_v2-dec-30-2026">View Swarm Rollup Table →</a>
+          </article>
+          <article class="index-item" data-cat="catalogs" data-text="biosim aerospace wave 111 non-clinical ivg sic cmc thermal">
+            <span class="tag" style="color:var(--emerald)">Catalogs &amp; Bio</span>
+            <h3>BioSim &amp; Aerospace Wave 111</h3>
+            <p>6/6 PASS: SEC-05318 non-clinical IVG (77.8% euploidy baseline) &amp; SEC-35314 SiC/SiC–C/SiC CMCs (1,400 °C). Non-clinical R&amp;D only.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/biosim_w111.json">View biosim_w111.json →</a>
+          </article>
+          <article class="index-item" id="aerial" data-cat="cad" data-text="aerial wingless orb triangle plane jet drone satellite opo-mar-orb-08">
+            <span class="tag">CAD &amp; Fleet</span>
+            <h3>Aerial &amp; Wingless Fleet Showcase</h3>
+            <p>OPO-MAR-ORB-08 (wingless aerospace R&amp;D), Triangle, AeroTourer, Stratospheric Jet, Drones, Satellite, and 31 v5+ Cinema renders.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md">Browse Fleet Showcase →</a>
+          </article>
+          <article class="index-item" data-cat="cad" data-text="cad blueprints prussian navy #0b2545 exploded assembly 129 rev b p850">
+            <span class="tag">CAD &amp; Fleet</span>
+            <h3>CAD Blueprints &amp; Rev B (P850)</h3>
+            <p>129 New opo cad folders, 850 Core Rev B plates, B69 Ecosystem CAD, and 1,352+ Prussian-navy (#0B2545) engineering blueprints.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/CAD_BLUEPRINT_SHOWCASE.md">Browse Blueprint Matrix →</a>
+          </article>
+          <article class="index-item" data-cat="catalogs" data-text="k-phd stem textbooks 217 curriculum catalog">
+            <span class="tag" style="color:var(--emerald)">Catalogs &amp; Bio</span>
+            <h3>K–PhD STEM Textbooks (217 Titles)</h3>
+            <p>Full indexed catalog spanning foundational physics, EE, photonics, robotics, formal verification, and aerospace engineering.</p>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/TEXTBOOKS_CATALOG.md">Browse Textbooks Index →</a>
+          </article>
+          <article class="index-item" data-cat="cad" data-text="3d glb digital twins portal interactive model-viewer video reels">
+            <span class="tag">CAD &amp; Fleet</span>
+            <h3>3D Digital Twins &amp; 1080p Reels</h3>
+            <p>29 interactive .glb models in the OPO 3D Portal plus 40 bundled 1080p product showcase MP4 reels and 22 Omni Campus sheets.</p>
+            <a href="https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html">Open OPO 3D &amp; CAD Portal →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Author:</strong> Blake Prather, Founder &amp; Global Executive Officer, OPO RedComm XG+ (<code>@X3DevBlake</code>) ·
+      <a href="https://orcid.org/0009-0006-3507-3172" style="color:var(--sky)">ORCID</a> ·
+      <a href="https://doi.org/10.5281/zenodo.25337300" style="color:var(--sky)">Zenodo DOI</a> ·
+      <a href="https://github.com/sponsors/X3DevBlake" style="color:var(--sky)">GitHub Sponsors</a> ·
+      <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/LICENSE" style="color:var(--sky)">MIT License</a>
+      <ul>
+        <li>Non-clinical R&amp;D engineering concept only — NOT medical advice, clinical approval, or FDA/IEC 60601 certification.</li>
+        <li>CNSA 2.0 / ML-KEM-1024 design alignment only — NOT FIPS 140-3, CMVP, or NIAP certification.</li>
+        <li>Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.</li>
+      </ul>
+      <p style="margin:10px 0 0;font-size:0.78rem;">A companion web UI (<code>web/omni-agent/</code>) remains in development; this site focuses on verified research, proofs, and blueprints.</p>
+    </footer>
+  </div>
+
+  <!-- Native modal lightbox (MWG compliant) -->
+  <dialog id="lightbox" closedby="any" aria-labelledby="lightboxTitle">
+    <div class="dialog-head">
+      <h1 id="lightboxTitle">Figure Preview</h1>
+      <form method="dialog"><button type="submit" class="btn btn-subtle" autofocus>Close</button></form>
+    </div>
+    <img id="lightboxImg" alt="" />
+  </dialog>
+
+  <script>
+    // Animated subtle deep-space lattice backdrop (honors prefers-reduced-motion & Pause button)
+    const canvas = document.getElementById('cosmos');
+    const ctx = canvas.getContext('2d');
+    const motionBtn = document.getElementById('motionBtn');
+    const mqReduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let paused = mqReduce.matches;
+    let rafId = 0;
+
+    const nodes = Array.from({ length: 58 }, (_, i) => ({
+      x: ((i * 73) % 100) / 100,
+      y: ((i * 41 + 17) % 100) / 100,
+      vx: (((i * 19) % 11) - 5) * 0.000018,
+      vy: (((i * 29) % 11) - 5) * 0.000018,
+      r: (i % 7 === 0) ? 2.1 : 1.15
+    }));
+
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(window.innerWidth * dpr);
+      canvas.height = Math.floor(window.innerHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function drawFrame() {
+      const w = window.innerWidth, h = window.innerHeight;
+      ctx.clearRect(0, 0, w, h);
+      for (const n of nodes) {
+        if (!paused) {
+          n.x = (n.x + n.vx + 1) % 1;
+          n.y = (n.y + n.vy + 1) % 1;
+        }
+      }
+      ctx.lineWidth = 0.7;
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i], ax = a.x * w, ay = a.y * h;
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j], bx = b.x * w, by = b.y * h;
+          const dx = ax - bx, dy = ay - by;
+          const d2 = dx * dx + dy * dy;
+          if (d2 < 23000) {
+            const alpha = (1 - d2 / 23000) * 0.14;
+            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha.toFixed(3)})`;
+            ctx.beginPath();
+            ctx.moveTo(ax, ay);
+            ctx.lineTo(bx, by);
+            ctx.stroke();
+          }
+        }
+        ctx.fillStyle = i % 3 === 0 ? 'rgba(34, 211, 238, 0.7)' : 'rgba(167, 139, 250, 0.55)';
+        ctx.beginPath();
+        ctx.arc(ax, ay, a.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      if (!paused) rafId = requestAnimationFrame(drawFrame);
+    }
+
+    function syncMotionLabel() {
+      motionBtn.textContent = paused ? 'Play Background' : 'Pause Background';
+    }
+    motionBtn.addEventListener('click', () => {
+      paused = !paused;
+      syncMotionLabel();
+      cancelAnimationFrame(rafId);
+      drawFrame();
+    });
+    mqReduce.addEventListener('change', (e) => {
+      paused = e.matches;
+      syncMotionLabel();
+      cancelAnimationFrame(rafId);
+      drawFrame();
+    });
+    window.addEventListener('resize', () => { resize(); if (paused) drawFrame(); });
+    resize(); syncMotionLabel(); drawFrame();
+
+    // Live search + category filter
+    const searchBox = document.getElementById('searchBox');
+    const chips = Array.from(document.querySelectorAll('.chip'));
+    const items = Array.from(document.querySelectorAll('.index-item'));
+    const countLabel = document.getElementById('countLabel');
+    let activeCat = 'all';
+    function applyFilter() {
+      const q = searchBox.value.trim().toLowerCase();
+      let shown = 0;
+      for (const el of items) {
+        const catOk = activeCat === 'all' || el.dataset.cat === activeCat;
+        const txtOk = !q || el.dataset.text.includes(q) || el.textContent.toLowerCase().includes(q);
+        const vis = catOk && txtOk;
+        el.hidden = !vis;
+        if (vis) shown++;
+      }
+      countLabel.textContent = `${shown} collection${shown === 1 ? '' : 's'}`;
+    }
+    searchBox.addEventListener('input', applyFilter);
+    for (const c of chips) {
+      c.addEventListener('click', () => {
+        activeCat = c.dataset.cat;
+        for (const x of chips) x.setAttribute('aria-pressed', String(x === c));
+        applyFilter();
+      });
+    }
+
+    // Native <dialog> lightbox with Safari light-dismiss fallback
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbTitle = document.getElementById('lightboxTitle');
+    for (const btn of document.querySelectorAll('.plot-btn')) {
+      btn.addEventListener('click', () => {
+        lbImg.src = btn.dataset.src;
+        lbImg.alt = btn.dataset.title;
+        lbTitle.textContent = btn.dataset.title;
+        lb.showModal();
+      });
+    }
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e, d) => {
+        const r = d.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      let pressedOut = false;
+      lb.addEventListener('pointerdown', (e) => { pressedOut = outside(e, lb); });
+      lb.addEventListener('pointerup', (e) => { if (pressedOut && outside(e, lb)) lb.close(); });
+    }
+
+    // BibTeX copy
+    const citeBtn = document.getElementById('citeBtn');
+    const citeStatus = document.getElementById('citeStatus');
+    citeBtn.addEventListener('click', async () => {
+      const bib = `@misc{prather2026opo,\n  author = {Prather, Blake},\n  title  = {OPO v4.0 \\& RedComm XG+: Cycle 12 Formal Verification, Blueprints, and Research Archive},\n  year   = {2026},\n  doi    = {10.5281/zenodo.25337300},\n  url    = {https://github.com/X3DevBlake/opo-v4-redcomm-xgplus}\n}`;
+      try {
+        await navigator.clipboard.writeText(bib);
+        citeStatus.textContent = 'BibTeX copied!';
+      } catch {
+        citeStatus.textContent = 'DOI: 10.5281/zenodo.25337300';
+      }
+      setTimeout(() => { citeStatus.textContent = ''; }, 3000);
+    });
+  </script>
+</body>
+</html>

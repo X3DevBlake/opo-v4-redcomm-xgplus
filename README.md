@@ -12,15 +12,15 @@
 
 <br />
 
-**[★ 3 Breakthroughs (W068–W070)](#-the-3-cycle-12-research-breakthroughs-dec-30-2026)** ·
-**[Dec 28–30 Research Report](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md)** ·
-**[Aerial &amp; Full Fleet Showcase](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
-**[OPO 3D & CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
+**[★ Research Index Site](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
+**[3 Breakthroughs (W068–W070)](#-the-3-cycle-12-research-breakthroughs-dec-30-2026)** ·
+**[Dec 28–30 Report](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md)** ·
+**[Aerial &amp; Full Fleet](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md)** ·
+**[OPO 3D &amp; CAD Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html)** ·
 **[CAD Blueprints](docs/CAD_BLUEPRINT_SHOWCASE.md)** ·
 **[K–PhD Textbooks (217)](docs/TEXTBOOKS_CATALOG.md)** ·
 **[Sponsor](https://github.com/sponsors/X3DevBlake)** ·
-**[MIT License](LICENSE)** ·
-**[Contribute](CONTRIBUTING.md)**
+**[MIT License](LICENSE)**
 
 <p>
   <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>45/45 Lean 4.37.1 Proofs (Cycle 12)</strong> &nbsp;•&nbsp;
