@@ -1,0 +1,96 @@
+{
+  "device_id": "OPO-S17",
+  "gen": "Batch v1",
+  "name": "Zero-Jet Hover-to-Spacecraft & Orbital R&D",
+  "subtitle": "Tier C \u2014 Long-Horizon R&D (5%) (388/4,000 sectors)",
+  "dwg_prefix": "OPO-S17-V1",
+  "rev": "A",
+  "date": "2026-12-26",
+  "drawn_by": "OPO 100K STUDIO",
+  "checked_by": "Swarm 08",
+  "archetype": "orbital_craft",
+  "dimensions_mm": {
+    "width": 2400.0,
+    "depth": 2400.0,
+    "height": 840.0,
+    "wall_thickness": 6.0,
+    "corner_radius": 240.0,
+    "base_collar_height": 120.0
+  },
+  "bom": [
+    [
+      "1",
+      "S17-01",
+      "Primary Chassis",
+      "Ti-6Al-4V / Al-6061",
+      "1"
+    ],
+    [
+      "2",
+      "S17-02",
+      "Thermal Core",
+      "C11000 Copper Stack",
+      "1"
+    ],
+    [
+      "3",
+      "S17-03",
+      "Control Electronics",
+      "12-Layer FR-4 PCB",
+      "1"
+    ],
+    [
+      "4",
+      "S17-04",
+      "I/O & Kill-Switch",
+      "Anodized Crimson DPST",
+      "1"
+    ]
+  ],
+  "specs_table": [
+    [
+      "DOMAIN",
+      "S17",
+      "388 / 4,000 done",
+      "9.70% complete"
+    ],
+    [
+      "ARCHETYPE",
+      "orbital_craft",
+      "2400.0\u00d72400.0\u00d7840.0 mm",
+      "Parametric Blender 4.0"
+    ],
+    [
+      "SWARM",
+      "Swarm 08",
+      "3,612 remaining",
+      "Tier C \u2014 Long-Horizon R&D"
+    ],
+    [
+      "MATERIALS",
+      "Ti-6Al-4V / CFRP",
+      "Navy #0B2545 + Crimson",
+      "Zero image_gen pipeline"
+    ]
+  ],
+  "notes": [
+    "1. SECTOR GROUP: S17 \u2014 Zero-Jet Hover-to-Spacecraft & Orbital R&D",
+    "2. OWNER: Swarm 08 | COMPLETED: 388 / 4,000 | REMAINING: 3,612.",
+    "3. PARAMETRIC ARCHETYPE: ORBITAL_CRAFT (2400.0 \u00d7 2400.0 \u00d7 840.0 mm).",
+    "4. ZERO IMAGE_GEN \u2014 DETERMINISTIC BLENDER 4.0 CYCLES + FREESTYLE + SVG BLUEPRINT.",
+    "5. REFERENCE CONCEPT ENVELOPE \u2014 VERIFY DFM TOLERANCES PRIOR TO MANUFACTURING."
+  ],
+  "shots": [
+    {
+      "idx": "01",
+      "code": "C01",
+      "bp_code": "BP01",
+      "slug": "Hero_3Q",
+      "title": "S17: ORBITAL CRAFT",
+      "mode": "hero_3q",
+      "bg": "light",
+      "scale": "NTS",
+      "detail": "wall"
+    }
+  ]
+}

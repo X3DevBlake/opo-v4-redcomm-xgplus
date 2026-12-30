@@ -1,0 +1,61 @@
+{
+  "version": "OPO_HW_v0.9.36",
+  "date": "2026-12-30",
+  "defect_closed": "DEF-HW-070 (SI8641ED-B-ISR vetted in-stock DK vs OOS ISO7741FDWR; TPS54560QDDARQ1 live Mouser stock verified)",
+  "bom_previous": 274,
+  "bom_new": 3,
+  "bom_cumulative": 277,
+  "simulations": {
+    "si8641_margin_ns": 7.0,
+    "tps54560_avg_loss_w": 3.88,
+    "tps54560_max_loss_w": 4.67
+  },
+  "tests_passed": 8,
+  "tests_total": 8,
+  "checks": [
+    {
+      "name": "si8641_50mbps_timing_margin",
+      "pass": true,
+      "detail": "20 ns UI - 13 ns max prop -> +7.0 ns (+4.0 ns vs ISO7741)"
+    },
+    {
+      "name": "si8641_in_stock_dk_14wk",
+      "pass": true,
+      "detail": "DigiKey 1,144 in stock ($4.33 @1), 14 wk LONG_LEAD"
+    },
+    {
+      "name": "iso7741fbdwr_and_q1_alt",
+      "pass": true,
+      "detail": "FBDWR 1,987 backorder 26wk; Mouser ISO7741FQDWRQ1 1,430 in stock"
+    },
+    {
+      "name": "tps54560qddarq1_pvt_update",
+      "pass": true,
+      "detail": "OPO-HUB-08 v0.8.40 PVT: replaces NRND TPS54560DDAR; RT6365GQW secondary alt"
+    },
+    {
+      "name": "tps54560_48v_to_12v_loss_mc",
+      "pass": true,
+      "detail": "500-trial @42W out: avg=3.88W, max=4.67W"
+    },
+    {
+      "name": "tps54560_in_stock_mouser_26wk",
+      "pass": true,
+      "detail": "Mouser 1,126 in stock, 26 wk LONG_LEAD"
+    },
+    {
+      "name": "bom_cumulative_count",
+      "pass": true,
+      "detail": "274 -> 277 cumulative BOM lines (BOM-275..277)"
+    },
+    {
+      "name": "kicad_netlist_delta_valid",
+      "pass": true,
+      "detail": "U_ISO2 SI8641ED-B-ISR, U_ISO3 ISO7741FBDWR, U_PWR_Q1 TPS54560QDDARQ1"
+    }
+  ],
+  "toolchain": {
+    "python": "3.11.2",
+    "lean4_installed": false
+  }
+}

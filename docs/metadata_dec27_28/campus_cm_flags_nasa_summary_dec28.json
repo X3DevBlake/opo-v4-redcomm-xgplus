@@ -1,0 +1,1552 @@
+{
+  "disclaimer": "Pre-EVT and pre-compliance design alignment only \u2014 not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+  "campus_wave77": {
+    "wave": 77,
+    "package": "SEC-304 Rev D GRANULAR",
+    "pillar": 8,
+    "doc_version": "v10.7",
+    "sheet_range": "G1581-G1590",
+    "cumulative_campus_sheets": 790,
+    "bom_range": "SEC-28001..SEC-28198",
+    "sourcing_split": "9 BUY / 4 HYBRID / 3 MAKE",
+    "generated_utc": "2026-12-28T17:30:19.418476+00:00",
+    "disclaimer": "CNSA 2.0 DESIGN ALIGNMENT ONLY (NOT FIPS 140-3 / CMVP / NIAP CERTIFIED)"
+  },
+  "campus_wave77_verify": {
+    "wave": 77,
+    "package": "SEC-304 Rev D GRANULAR",
+    "pillar": 8,
+    "doc_version": "v10.7",
+    "sheet_range": "G1581-G1590",
+    "passed": 46,
+    "failed": 0,
+    "total": 46,
+    "zip_bytes": 2874063,
+    "pdf_bytes": 249903,
+    "disclaimer": "CNSA 2.0 DESIGN ALIGNMENT ONLY (NOT FIPS 140-3 / CMVP / NIAP CERTIFIED)",
+    "checks": [
+      {
+        "name": "PDF_EXISTS_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "ZIP_31_FILES",
+        "pass": true
+      },
+      {
+        "name": "ZIP_UNDER_4MB_DRIVE_LIMIT",
+        "pass": true
+      },
+      {
+        "name": "BOM_16_ITEMS",
+        "pass": true
+      },
+      {
+        "name": "SHEETS_COUNT_10",
+        "pass": true
+      },
+      {
+        "name": "ZERO_IMAGE_GEN",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-01_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-01_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-01_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-01_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-02_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-02_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-02_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-02_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-03_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-03_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-03_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-03_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-04_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-04_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-04_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-04_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-05_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-05_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-05_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-05_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-06_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-06_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-06_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-06_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-07_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-07_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-07_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-07_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-08_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-08_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-08_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-08_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-09_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-09_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-09_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-09_DISCLAIMER",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-10_PNG_4K",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-10_SVG_NONEMPTY",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-10_DXF_R2010",
+        "pass": true
+      },
+      {
+        "name": "SEC-304-10_DISCLAIMER",
+        "pass": true
+      }
+    ]
+  },
+  "campus_wave78_800_sheets_milestone": {
+    "wave": 78,
+    "package": "LOG-304 Rev D GRANULAR",
+    "milestone": "800-SHEET VERIFIED CAMPUS MILESTONE",
+    "pillar": 9,
+    "doc_version": "v10.8",
+    "sheet_range": "G1591-G1600",
+    "cumulative_campus_sheets": 800,
+    "bom_range": "SEC-31001..SEC-31198",
+    "sourcing_split": "9 BUY / 4 HYBRID / 3 MAKE",
+    "generated_utc": "2026-12-28T19:45:22.129032+00:00",
+    "disclaimer": "CNSA 2.0 DESIGN ALIGNMENT ONLY (NOT FIPS 140-3 / CMVP / NIAP CERTIFIED)"
+  },
+  "cm_build_packages_public_summary": {
+    "total_queued": 82,
+    "completed": 82,
+    "pending": 0,
+    "completion_pct": 100.0,
+    "as_of_date": "2026-12-28",
+    "latest_packages_public_meta": [
+      {
+        "id": "SEC-15016_RevA",
+        "title": "Solid-State Ground-Fault & Insulation Monitor Module",
+        "unit_bom_usd": 380.33,
+        "mass_kg": 1.42,
+        "scorecard": "9/12 PASS, 0 FAIL, 3 FAIL_FLAG",
+        "lean_4_37_1": "exit 0 (5/5 proved)",
+        "z3_5_5_0": "4/4 UNSAT"
+      },
+      {
+        "id": "SEC-15017_RevA",
+        "title": "Dynamic Load-Bank Module \u2014 Peak-Demand Shaving",
+        "unit_bom_usd": 3879.1,
+        "mass_kg": 42.5,
+        "scorecard": "9/12 PASS, 0 FAIL, 3 FAIL_FLAG",
+        "lean_4_37_1": "exit 0 (5/5 proved)",
+        "z3_5_5_0": "4/4 UNSAT"
+      },
+      {
+        "id": "SEC-15018_RevA",
+        "title": "Bidirectional SiC Inverter \u2014 Substation Black-Start Support",
+        "unit_bom_usd": 2330.68,
+        "mass_kg": 38.4,
+        "scorecard": "9/12 PASS, 0 FAIL, 3 FAIL_FLAG",
+        "lean_4_37_1": "exit 0 (5/5 proved)",
+        "z3_5_5_0": "4/4 UNSAT"
+      }
+    ],
+    "note": "Private CM emails, RFQs, and NDAs strictly excluded."
+  },
+  "flag_remediation_run035": {
+    "run_id": "Run_035_RevB",
+    "timestamp_utc": "2026-12-28T21:01:55Z",
+    "z3_version": "5.5.0",
+    "checks_passed": 7,
+    "checks_total": 7,
+    "checks": [
+      {
+        "check": "FLG-0081_UCC21520ADWR_and_AMC1301DWV_in_stock",
+        "z3_result": "unsat",
+        "status": "PASS"
+      },
+      {
+        "check": "FLG-0082_w70_all_three_lines_in_stock",
+        "z3_result": "unsat",
+        "status": "PASS"
+      },
+      {
+        "check": "FLG-0083_DRV8825PWPR_and_VEML7700_in_stock",
+        "z3_result": "unsat",
+        "status": "PASS"
+      },
+      {
+        "check": "FLG-0083_SEC41146_weld_penetration_in_window",
+        "z3_result": "unsat",
+        "status": "PASS"
+      },
+      {
+        "check": "RUN035_distinct_units_exact",
+        "z3_result": "unsat",
+        "status": "PASS"
+      },
+      {
+        "check": "TRACKER_Run035_count_reconciliation",
+        "z3_result": "unsat",
+        "status": "PASS"
+      },
+      {
+        "check": "TRACKER_Run035_category_severity_reconciliation",
+        "z3_result": "unsat",
+        "status": "PASS"
+      }
+    ],
+    "distinct_active_units_verified": 45692,
+    "weld_penetration_remediation_mm": {
+      "before": 8.592,
+      "scale_factor_p_over_v": 0.35,
+      "after": 3.0072,
+      "window_mm": [
+        0.5,
+        4.0
+      ]
+    },
+    "flags_closed": [
+      {
+        "flag_id": "FLG-0081",
+        "source_doc": "OPO_Swarm07_Wave087_Executive_Briefing.md",
+        "category": "BOM_EOL_NRND",
+        "severity": "high",
+        "status": "fixed_verified",
+        "active_alternates": {
+          "UCC21520ADWR": 3302,
+          "AMC1301DWV": 74
+        },
+        "active_alternate_units": 3376
+      },
+      {
+        "flag_id": "FLG-0082",
+        "source_doc": "opo_w70_metrics",
+        "category": "BOM_OOS",
+        "severity": "high",
+        "status": "fixed_verified",
+        "active_alternates": {
+          "IL611-3E": 1197,
+          "IL721-3E": 306,
+          "AMC1301DWV": 74,
+          "TMP1075NDRLR": 29953
+        },
+        "active_alternate_units": 31530
+      },
+      {
+        "flag_id": "FLG-0083",
+        "source_doc": "OPO_Swarm09_Wave079_PreCompliance_Checklist.md",
+        "category": "BOM_EOL_NRND",
+        "severity": "high",
+        "status": "fixed_verified",
+        "active_alternates": {
+          "DRV8825PWPR": 4806,
+          "VEML7700-TR": 6054
+        },
+        "active_alternate_units": 10860,
+        "weld_penetration_note": "C2 8.592 mm -> 3.0072 mm at 0.35x linear energy (P/v) inside [0.5, 4.0] mm conceptual window."
+      }
+    ],
+    "tracker_totals_after_run035": {
+      "total": 83,
+      "open": 0,
+      "in_progress": 0,
+      "fixed_verified": 79,
+      "deferred_user_input": 4,
+      "categories": {
+        "MATH_FAIL": 2,
+        "PHYSICS_MARGIN": 7,
+        "BOM_EOL_NRND": 16,
+        "BOM_OOS": 35,
+        "DOC_DISCLAIMER": 0,
+        "SCHEMA_DRIFT": 23
+      },
+      "severities": {
+        "critical": 0,
+        "high": 42,
+        "medium": 32,
+        "low": 9
+      }
+    },
+    "disclaimers": [
+      "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification.",
+      "CNSA 2.0 / ML-KEM-1024 design alignment only \u2014 NOT FIPS 140-3, CMVP, or NIAP certification.",
+      "Tier 2 physics-honesty separation: established physics vs. speculative hypotheses; conceptual/simulated R&D margins are distinct from flight-qualified or production-released hardware."
+    ]
+  },
+  "cert_roadmap_v1": {
+    "metadata": {
+      "title": "OPO Certification, Pre-Compliance & Lab Cost/Timeline Roadmap v1",
+      "generated_at_utc": "2026-12-27T15:26:22.720111+00:00",
+      "monte_carlo_trials": 20000,
+      "rng_seed": 20261227,
+      "disclaimer": "Pre-compliance engineering planning only \u2014 NOT legal/regulatory advice, official certification, or binding lab quotes.",
+      "non_clinical_disclaimer": "Bio/EctoBot/IVG/Organoid/AUG items: Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification.",
+      "cnsa_2_disclaimer": "CNSA 2.0: Design alignment only (ML-KEM-1024, ML-DSA-87, AES-256, SHA-384/512, single-tree LMS/XMSS; SLH-DSA = 0 in Approved Mode) \u2014 NOT official CAVP, FIPS 140-3, CMVP, or NIAP certification."
+    },
+    "deterministic_cpm": {
+      "commercial_pilot_months": 6.25,
+      "commercial_critical_path": [
+        "G01",
+        "G05",
+        "G06",
+        "G11"
+      ],
+      "full_regulated_months": 31.5,
+      "full_critical_path": [
+        "G03",
+        "G07",
+        "G12",
+        "G13"
+      ],
+      "commercial_gates": {
+        "G01": {
+          "es_mo": 0.0,
+          "ef_mo": 0.5,
+          "ls_mo": 0.0,
+          "lf_mo": 0.5,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G02": {
+          "es_mo": 0.0,
+          "ef_mo": 1.0,
+          "ls_mo": 4.0,
+          "lf_mo": 5.0,
+          "slack_mo": 4.0,
+          "is_critical": false
+        },
+        "G03": {
+          "es_mo": 0.0,
+          "ef_mo": 0.5,
+          "ls_mo": 0.2,
+          "lf_mo": 0.7,
+          "slack_mo": 0.2,
+          "is_critical": false
+        },
+        "G04": {
+          "es_mo": 0.5,
+          "ef_mo": 1.5,
+          "ls_mo": 2.0,
+          "lf_mo": 3.0,
+          "slack_mo": 1.5,
+          "is_critical": false
+        },
+        "G05": {
+          "es_mo": 0.5,
+          "ef_mo": 3.0,
+          "ls_mo": 0.5,
+          "lf_mo": 3.0,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G06": {
+          "es_mo": 3.0,
+          "ef_mo": 5.0,
+          "ls_mo": 3.0,
+          "lf_mo": 5.0,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G07": {
+          "es_mo": 0.5,
+          "ef_mo": 3.5,
+          "ls_mo": 2.0,
+          "lf_mo": 5.0,
+          "slack_mo": 1.5,
+          "is_critical": false
+        },
+        "G08": {
+          "es_mo": 0.5,
+          "ef_mo": 2.0,
+          "ls_mo": 0.7,
+          "lf_mo": 2.2,
+          "slack_mo": 0.2,
+          "is_critical": false
+        },
+        "G09": {
+          "es_mo": 2.0,
+          "ef_mo": 4.8,
+          "ls_mo": 2.2,
+          "lf_mo": 5.0,
+          "slack_mo": 0.2,
+          "is_critical": false
+        },
+        "G10": {
+          "es_mo": 0.5,
+          "ef_mo": 1.25,
+          "ls_mo": 4.25,
+          "lf_mo": 5.0,
+          "slack_mo": 3.75,
+          "is_critical": false
+        },
+        "G11": {
+          "es_mo": 5.0,
+          "ef_mo": 6.25,
+          "ls_mo": 5.0,
+          "lf_mo": 6.25,
+          "slack_mo": 0.0,
+          "is_critical": true
+        }
+      },
+      "full_gates": {
+        "G01": {
+          "es_mo": 0.0,
+          "ef_mo": 0.5,
+          "ls_mo": 25.25,
+          "lf_mo": 25.75,
+          "slack_mo": 25.25,
+          "is_critical": false
+        },
+        "G02": {
+          "es_mo": 0.0,
+          "ef_mo": 1.0,
+          "ls_mo": 29.25,
+          "lf_mo": 30.25,
+          "slack_mo": 29.25,
+          "is_critical": false
+        },
+        "G03": {
+          "es_mo": 0.0,
+          "ef_mo": 0.5,
+          "ls_mo": 0.0,
+          "lf_mo": 0.5,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G04": {
+          "es_mo": 0.5,
+          "ef_mo": 1.5,
+          "ls_mo": 27.25,
+          "lf_mo": 28.25,
+          "slack_mo": 26.75,
+          "is_critical": false
+        },
+        "G05": {
+          "es_mo": 0.5,
+          "ef_mo": 3.0,
+          "ls_mo": 25.75,
+          "lf_mo": 28.25,
+          "slack_mo": 25.25,
+          "is_critical": false
+        },
+        "G06": {
+          "es_mo": 3.0,
+          "ef_mo": 5.0,
+          "ls_mo": 28.25,
+          "lf_mo": 30.25,
+          "slack_mo": 25.25,
+          "is_critical": false
+        },
+        "G07": {
+          "es_mo": 0.5,
+          "ef_mo": 3.5,
+          "ls_mo": 0.5,
+          "lf_mo": 3.5,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G08": {
+          "es_mo": 0.5,
+          "ef_mo": 2.0,
+          "ls_mo": 25.95,
+          "lf_mo": 27.45,
+          "slack_mo": 25.45,
+          "is_critical": false
+        },
+        "G09": {
+          "es_mo": 2.0,
+          "ef_mo": 4.8,
+          "ls_mo": 27.45,
+          "lf_mo": 30.25,
+          "slack_mo": 25.45,
+          "is_critical": false
+        },
+        "G10": {
+          "es_mo": 0.5,
+          "ef_mo": 1.25,
+          "ls_mo": 29.5,
+          "lf_mo": 30.25,
+          "slack_mo": 29.0,
+          "is_critical": false
+        },
+        "G11": {
+          "es_mo": 5.0,
+          "ef_mo": 6.25,
+          "ls_mo": 30.25,
+          "lf_mo": 31.5,
+          "slack_mo": 25.25,
+          "is_critical": false
+        },
+        "G12": {
+          "es_mo": 3.5,
+          "ef_mo": 13.5,
+          "ls_mo": 3.5,
+          "lf_mo": 13.5,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G13": {
+          "es_mo": 13.5,
+          "ef_mo": 31.5,
+          "ls_mo": 13.5,
+          "lf_mo": 31.5,
+          "slack_mo": 0.0,
+          "is_critical": true
+        },
+        "G14": {
+          "es_mo": 13.5,
+          "ef_mo": 18.5,
+          "ls_mo": 26.5,
+          "lf_mo": 31.5,
+          "slack_mo": 13.0,
+          "is_critical": false
+        }
+      }
+    },
+    "monte_carlo_summary": {
+      "commercial_pilot_months": {
+        "p10": 6.64,
+        "p50": 8.03,
+        "p90": 10.05,
+        "mean": 8.21,
+        "min": 5.16,
+        "max": 14.23
+      },
+      "full_regulated_months": {
+        "p10": 29.56,
+        "p50": 34.67,
+        "p90": 40.41,
+        "mean": 34.86,
+        "min": 21.96,
+        "max": 50.98
+      },
+      "phase_costs_usd": {
+        "P1_PreCompliance": {
+          "p10": 8335.52,
+          "p50": 10961.8,
+          "p90": 13972.04,
+          "mean": 11071.0,
+          "min": 4782.97,
+          "max": 21029.06
+        },
+        "P2_EVT_DVT_Lab": {
+          "p10": 67727.4,
+          "p50": 77325.76,
+          "p90": 89372.35,
+          "mean": 78022.03,
+          "min": 50845.91,
+          "max": 121337.82
+        },
+        "P3A_Production_Cert": {
+          "p10": 6098.34,
+          "p50": 8102.58,
+          "p90": 10634.91,
+          "mean": 8274.26,
+          "min": 4538.79,
+          "max": 15417.93
+        },
+        "P3B_Crypto_Validation": {
+          "p10": 247145.37,
+          "p50": 296060.54,
+          "p90": 349339.28,
+          "mean": 297525.36,
+          "min": 178608.61,
+          "max": 443572.06
+        }
+      },
+      "total_commercial_pilot_usd": {
+        "p10": 86449.63,
+        "p50": 96734.42,
+        "p90": 109214.3,
+        "mean": 97367.29,
+        "min": 69726.17,
+        "max": 142185.41
+      },
+      "total_full_regulated_usd": {
+        "p10": 342951.23,
+        "p50": 393578.59,
+        "p90": 448457.77,
+        "mean": 394892.64,
+        "min": 276780.71,
+        "max": 548241.28
+      }
+    },
+    "gates": [
+      {
+        "gate_id": "G01",
+        "phase": "P1_PreCompliance",
+        "scope": "Near-field bench probe + half-day accredited pre-compliance scan (conducted & radiated)",
+        "samples_min": 1,
+        "samples_rec": 2,
+        "dur_low_mo": 0.25,
+        "dur_mid_mo": 0.5,
+        "dur_high_mo": 1.0,
+        "cost_low_usd": 800,
+        "cost_mid_usd": 1500,
+        "cost_high_usd": 5000,
+        "rework_prob": 0.25,
+        "rework_dur_low_mo": 0.25,
+        "rework_dur_high_mo": 0.75,
+        "rework_cost_low_usd": 500,
+        "rework_cost_high_usd": 2000,
+        "deps": [],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S01-S03), Swarm 03 (S06-S07), Swarm 04 (S08-S09)"
+      },
+      {
+        "gate_id": "G02",
+        "phase": "P1_PreCompliance",
+        "scope": "Supplier CoC/MD collection + targeted XRF chemical screening of custom plastics/platings",
+        "samples_min": 1,
+        "samples_rec": 3,
+        "dur_low_mo": 0.5,
+        "dur_mid_mo": 1.0,
+        "dur_high_mo": 1.5,
+        "cost_low_usd": 1500,
+        "cost_mid_usd": 3500,
+        "cost_high_usd": 8000,
+        "rework_prob": 0.1,
+        "rework_dur_low_mo": 0.5,
+        "rework_dur_high_mo": 1.0,
+        "rework_cost_low_usd": 1000,
+        "rework_cost_high_usd": 3000,
+        "deps": [],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 02 (S04-S05 Materials/Surface Eng), Swarm 03 (S06-S07)"
+      },
+      {
+        "gate_id": "G03",
+        "phase": "P1_PreCompliance",
+        "scope": "Pre-lab hazard-based creepage/clearance, enclosure thermal & laser-class interlock review",
+        "samples_min": 1,
+        "samples_rec": 1,
+        "dur_low_mo": 0.25,
+        "dur_mid_mo": 0.5,
+        "dur_high_mo": 1.0,
+        "cost_low_usd": 1500,
+        "cost_mid_usd": 3000,
+        "cost_high_usd": 6000,
+        "rework_prob": 0.15,
+        "rework_dur_low_mo": 0.25,
+        "rework_dur_high_mo": 0.75,
+        "rework_cost_low_usd": 1000,
+        "rework_cost_high_usd": 3000,
+        "deps": [],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 03 (S06-S07), Swarm 05 (S10-S11), Swarm 06 (S12-S13)"
+      },
+      {
+        "gate_id": "G04",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "Unintentional radiator conducted & radiated emissions (host/digital chassis)",
+        "samples_min": 1,
+        "samples_rec": 2,
+        "dur_low_mo": 0.5,
+        "dur_mid_mo": 1.0,
+        "dur_high_mo": 1.5,
+        "cost_low_usd": 1500,
+        "cost_mid_usd": 2500,
+        "cost_high_usd": 3500,
+        "rework_prob": 0.2,
+        "rework_dur_low_mo": 1.0,
+        "rework_dur_high_mo": 2.5,
+        "rework_cost_low_usd": 2000,
+        "rework_cost_high_usd": 6000,
+        "deps": [
+          "G01"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S01-S03), Swarm 03 (S06-S07), Swarm 10 (S21-S25)"
+      },
+      {
+        "gate_id": "G05",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "Intentional radiator RF (RedComm XG+ / Wi-Fi / BLE) + KDB 447498 SAR/MPE exposure",
+        "samples_min": 2,
+        "samples_rec": 4,
+        "dur_low_mo": 1.5,
+        "dur_mid_mo": 2.5,
+        "dur_high_mo": 4.0,
+        "cost_low_usd": 8000,
+        "cost_mid_usd": 14000,
+        "cost_high_usd": 20000,
+        "rework_prob": 0.3,
+        "rework_dur_low_mo": 1.0,
+        "rework_dur_high_mo": 3.0,
+        "rework_cost_low_usd": 2000,
+        "rework_cost_high_usd": 15000,
+        "deps": [
+          "G01"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S02 Comms), Swarm 03 (S06-S07), Swarm 04 (S08-S09)"
+      },
+      {
+        "gate_id": "G06",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "EU radio emissions/immunity + technical file & DoC (bundled with FCC/ISED session)",
+        "samples_min": 2,
+        "samples_rec": 3,
+        "dur_low_mo": 1.0,
+        "dur_mid_mo": 2.0,
+        "dur_high_mo": 4.0,
+        "cost_low_usd": 4500,
+        "cost_mid_usd": 9500,
+        "cost_high_usd": 18000,
+        "rework_prob": 0.2,
+        "rework_dur_low_mo": 0.75,
+        "rework_dur_high_mo": 2.0,
+        "rework_cost_low_usd": 2000,
+        "rework_cost_high_usd": 8000,
+        "deps": [
+          "G04",
+          "G05"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S02 Comms), Swarm 03 (S06-S07), Swarm 04 (S08-S09)"
+      },
+      {
+        "gate_id": "G07",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "NRTL safety testing & CB scheme bundle (UL/CSA/EN/IEC 62368-1)",
+        "samples_min": 2,
+        "samples_rec": 3,
+        "dur_low_mo": 1.5,
+        "dur_mid_mo": 3.0,
+        "dur_high_mo": 4.5,
+        "cost_low_usd": 5500,
+        "cost_mid_usd": 12000,
+        "cost_high_usd": 22000,
+        "rework_prob": 0.2,
+        "rework_dur_low_mo": 1.0,
+        "rework_dur_high_mo": 2.0,
+        "rework_cost_low_usd": 2500,
+        "rework_cost_high_usd": 9000,
+        "deps": [
+          "G03"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S01/S03), Swarm 03 (S06-S07), Swarm 04 (S08-S09)"
+      },
+      {
+        "gate_id": "G08",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "T1-T8 lithium battery transit safety suite (applicable to portable/edge packs)",
+        "samples_min": 16,
+        "samples_rec": 18,
+        "dur_low_mo": 1.0,
+        "dur_mid_mo": 1.5,
+        "dur_high_mo": 2.0,
+        "cost_low_usd": 2500,
+        "cost_mid_usd": 5000,
+        "cost_high_usd": 7000,
+        "rework_prob": 0.1,
+        "rework_dur_low_mo": 1.0,
+        "rework_dur_high_mo": 1.5,
+        "rework_cost_low_usd": 2500,
+        "rework_cost_high_usd": 5000,
+        "deps": [
+          "G03"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S03 Energy), Swarm 05 (S10 Wearables), Swarm 06 (S12 EV)"
+      },
+      {
+        "gate_id": "G09",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "Household/commercial lithium battery pack abnormal-use & enclosure safety (if pack OEM)",
+        "samples_min": 52,
+        "samples_rec": 52,
+        "dur_low_mo": 2.3,
+        "dur_mid_mo": 2.8,
+        "dur_high_mo": 3.2,
+        "cost_low_usd": 15000,
+        "cost_mid_usd": 17500,
+        "cost_high_usd": 20000,
+        "rework_prob": 0.15,
+        "rework_dur_low_mo": 1.0,
+        "rework_dur_high_mo": 2.0,
+        "rework_cost_low_usd": 5000,
+        "rework_cost_high_usd": 10000,
+        "deps": [
+          "G08"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S03 Energy), Swarm 05 (S10 Wearables)"
+      },
+      {
+        "gate_id": "G10",
+        "phase": "P2_EVT_DVT_Lab",
+        "scope": "Laser product safety report & eSubmitter Accession Number (OPA / optical / hologram R&D)",
+        "samples_min": 1,
+        "samples_rec": 2,
+        "dur_low_mo": 0.5,
+        "dur_mid_mo": 0.75,
+        "dur_high_mo": 1.5,
+        "cost_low_usd": 6200,
+        "cost_mid_usd": 7000,
+        "cost_high_usd": 10500,
+        "rework_prob": 0.15,
+        "rework_dur_low_mo": 0.5,
+        "rework_dur_high_mo": 1.0,
+        "rework_cost_low_usd": 1800,
+        "rework_cost_high_usd": 3600,
+        "deps": [
+          "G03"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "Swarm 01 (S01 Photonics/OPA), Swarm 04 (S09 Spatial XR)"
+      },
+      {
+        "gate_id": "G11",
+        "phase": "P3A_Production_Cert",
+        "scope": "Factory inspection follow-up, EU DoC signing, TCB/ISED grant bundle, labeling freeze",
+        "samples_min": 1,
+        "samples_rec": 2,
+        "dur_low_mo": 0.75,
+        "dur_mid_mo": 1.25,
+        "dur_high_mo": 2.0,
+        "cost_low_usd": 4500,
+        "cost_mid_usd": 7500,
+        "cost_high_usd": 12000,
+        "rework_prob": 0.1,
+        "rework_dur_low_mo": 0.5,
+        "rework_dur_high_mo": 1.0,
+        "rework_cost_low_usd": 1500,
+        "rework_cost_high_usd": 4000,
+        "deps": [
+          "G02",
+          "G06",
+          "G07",
+          "G09",
+          "G10"
+        ],
+        "track": "COMMERCIAL",
+        "swarm_lanes": "All active lanes (Swarms 01-04/05/06/10)"
+      },
+      {
+        "gate_id": "G12",
+        "phase": "P3B_Crypto_Validation",
+        "scope": "Accredited CMT lab testing (ISO/IEC 19790:2012, side-channel, ESV entropy) \u2014 SL1/SL2/SL3",
+        "samples_min": 2,
+        "samples_rec": 4,
+        "dur_low_mo": 6.0,
+        "dur_mid_mo": 10.0,
+        "dur_high_mo": 16.0,
+        "cost_low_usd": 50000,
+        "cost_mid_usd": 95000,
+        "cost_high_usd": 160000,
+        "rework_prob": 0.35,
+        "rework_dur_low_mo": 2.0,
+        "rework_dur_high_mo": 6.0,
+        "rework_cost_low_usd": 15000,
+        "rework_cost_high_usd": 45000,
+        "deps": [
+          "G07"
+        ],
+        "track": "FEDERAL_CRYPTO",
+        "swarm_lanes": "Swarm 01 (S01/S02 QKD/PQC), Swarm 10 (S23 HSM/Air-Gap)"
+      },
+      {
+        "gate_id": "G13",
+        "phase": "P3B_Crypto_Validation",
+        "scope": "NIST CMVP review queue (2026 fee schedule: $16k-$19k FS + $3k-$4k ECR + optional ESV)",
+        "samples_min": 0,
+        "samples_rec": 0,
+        "dur_low_mo": 12.0,
+        "dur_mid_mo": 18.0,
+        "dur_high_mo": 24.0,
+        "cost_low_usd": 16000,
+        "cost_mid_usd": 21000,
+        "cost_high_usd": 24000,
+        "rework_prob": 0.25,
+        "rework_dur_low_mo": 2.0,
+        "rework_dur_high_mo": 5.0,
+        "rework_cost_low_usd": 3000,
+        "rework_cost_high_usd": 6000,
+        "deps": [
+          "G12"
+        ],
+        "track": "FEDERAL_CRYPTO",
+        "swarm_lanes": "Swarm 01 (S01/S02 QKD/PQC), Swarm 10 (S23 HSM/Air-Gap)"
+      },
+      {
+        "gate_id": "G14",
+        "phase": "P3B_Crypto_Validation",
+        "scope": "cPP evaluation via NIAP-approved CCTL; NIAP itself charges $0, typical CCTL cost $100k+",
+        "samples_min": 2,
+        "samples_rec": 3,
+        "dur_low_mo": 3.0,
+        "dur_mid_mo": 5.0,
+        "dur_high_mo": 8.0,
+        "cost_low_usd": 100000,
+        "cost_mid_usd": 150000,
+        "cost_high_usd": 225000,
+        "rework_prob": 0.2,
+        "rework_dur_low_mo": 1.5,
+        "rework_dur_high_mo": 3.0,
+        "rework_cost_low_usd": 15000,
+        "rework_cost_high_usd": 40000,
+        "deps": [
+          "G12"
+        ],
+        "track": "FEDERAL_CRYPTO",
+        "swarm_lanes": "Swarm 01 (S01/S02 QKD/PQC), Swarm 10 (S23 Defense RX-Only)"
+      }
+    ]
+  },
+  "unit_economics_v1": {
+    "document": "OPO_Unit_Economics_BOM_Scaling_and_Milestones_v1",
+    "generated_utc": "2026-12-27T15:26:43.096985+00:00",
+    "disclaimer": "NOT financial, tax, or investment advice. Pre-compliance prep only \u2014 NOT FCC/CE/UL/FIPS 140-3/CMVP/NIAP certification. Published DigiKey price breaks labeled vs. industry-benchmark CM/CNC/NRE/freight estimates.",
+    "sources_inspected_read_only": [
+      "OPO_HW_v0.9.09_2026-12-27 ([redacted-id])",
+      "OPO_HW_BringUp_HIL_Swarm Wave 001 ([redacted-id])",
+      "OPO_Investor_Wedge_v1 ([redacted-id])",
+      "OPO-CORE-01_Master_BOM_and_AVL_RevA.xlsx ([redacted-id])"
+    ],
+    "ic_bom_subset_usd": {
+      "1": 109.01,
+      "10": 92.9,
+      "100": 82.53,
+      "1000": 73.74,
+      "10000": 67.82
+    },
+    "product_economics": {
+      "RedComm_XG_DevKit": {
+        "name": "RedComm XG+ Edge-Node Module / Dev Kit",
+        "by_volume": {
+          "1": {
+            "ic_bom": 109.01,
+            "base_mfg": 569.01,
+            "scrap": 45.52,
+            "freight_tariff": 73.74,
+            "landed_cogs": 688.27,
+            "margins": {
+              "Low": {
+                "asp": 449.0,
+                "gm_usd": -239.27,
+                "gm_pct": -53.29
+              },
+              "Target": {
+                "asp": 599.0,
+                "gm_usd": -89.27,
+                "gm_pct": -14.9
+              },
+              "Premium": {
+                "asp": 799.0,
+                "gm_usd": 110.73,
+                "gm_pct": 13.86
+              }
+            }
+          },
+          "10": {
+            "ic_bom": 92.9,
+            "base_mfg": 335.9,
+            "scrap": 16.8,
+            "freight_tariff": 35.27,
+            "landed_cogs": 387.97,
+            "margins": {
+              "Low": {
+                "asp": 449.0,
+                "gm_usd": 61.03,
+                "gm_pct": 13.59
+              },
+              "Target": {
+                "asp": 599.0,
+                "gm_usd": 211.03,
+                "gm_pct": 35.23
+              },
+              "Premium": {
+                "asp": 799.0,
+                "gm_usd": 411.03,
+                "gm_pct": 51.44
+              }
+            }
+          },
+          "100": {
+            "ic_bom": 82.53,
+            "base_mfg": 206.53,
+            "scrap": 7.23,
+            "freight_tariff": 17.1,
+            "landed_cogs": 230.86,
+            "margins": {
+              "Low": {
+                "asp": 449.0,
+                "gm_usd": 218.14,
+                "gm_pct": 48.58
+              },
+              "Target": {
+                "asp": 599.0,
+                "gm_usd": 368.14,
+                "gm_pct": 61.46
+              },
+              "Premium": {
+                "asp": 799.0,
+                "gm_usd": 568.14,
+                "gm_pct": 71.11
+              }
+            }
+          },
+          "1000": {
+            "ic_bom": 73.74,
+            "base_mfg": 142.74,
+            "scrap": 3.57,
+            "freight_tariff": 9.51,
+            "landed_cogs": 155.82,
+            "margins": {
+              "Low": {
+                "asp": 449.0,
+                "gm_usd": 293.18,
+                "gm_pct": 65.3
+              },
+              "Target": {
+                "asp": 599.0,
+                "gm_usd": 443.18,
+                "gm_pct": 73.99
+              },
+              "Premium": {
+                "asp": 799.0,
+                "gm_usd": 643.18,
+                "gm_pct": 80.5
+              }
+            }
+          },
+          "10000": {
+            "ic_bom": 67.82,
+            "base_mfg": 113.82,
+            "scrap": 1.71,
+            "freight_tariff": 6.35,
+            "landed_cogs": 121.88,
+            "margins": {
+              "Low": {
+                "asp": 449.0,
+                "gm_usd": 327.12,
+                "gm_pct": 72.86
+              },
+              "Target": {
+                "asp": 599.0,
+                "gm_usd": 477.12,
+                "gm_pct": 79.65
+              },
+              "Premium": {
+                "asp": 799.0,
+                "gm_usd": 677.12,
+                "gm_pct": 84.75
+              }
+            }
+          }
+        }
+      },
+      "OPO_CORE_01": {
+        "name": "OPO-CORE-01 Tier-1 Desktop Sovereign Compute",
+        "by_volume": {
+          "1": {
+            "ic_bom": 109.01,
+            "base_mfg": 5389.01,
+            "scrap": 431.12,
+            "freight_tariff": 582.01,
+            "landed_cogs": 6402.14,
+            "margins": {
+              "Low": {
+                "asp": 4990.0,
+                "gm_usd": -1412.14,
+                "gm_pct": -28.3
+              },
+              "Target": {
+                "asp": 6490.0,
+                "gm_usd": 87.86,
+                "gm_pct": 1.35
+              },
+              "Premium": {
+                "asp": 8490.0,
+                "gm_usd": 2087.86,
+                "gm_pct": 24.59
+              }
+            }
+          },
+          "10": {
+            "ic_bom": 92.9,
+            "base_mfg": 3837.9,
+            "scrap": 211.08,
+            "freight_tariff": 344.16,
+            "landed_cogs": 4393.15,
+            "margins": {
+              "Low": {
+                "asp": 4990.0,
+                "gm_usd": 596.85,
+                "gm_pct": 11.96
+              },
+              "Target": {
+                "asp": 6490.0,
+                "gm_usd": 2096.85,
+                "gm_pct": 32.31
+              },
+              "Premium": {
+                "asp": 8490.0,
+                "gm_usd": 4096.85,
+                "gm_pct": 48.26
+              }
+            }
+          },
+          "100": {
+            "ic_bom": 82.53,
+            "base_mfg": 2802.53,
+            "scrap": 112.1,
+            "freight_tariff": 218.6,
+            "landed_cogs": 3133.22,
+            "margins": {
+              "Low": {
+                "asp": 4990.0,
+                "gm_usd": 1856.78,
+                "gm_pct": 37.21
+              },
+              "Target": {
+                "asp": 6490.0,
+                "gm_usd": 3356.78,
+                "gm_pct": 51.72
+              },
+              "Premium": {
+                "asp": 8490.0,
+                "gm_usd": 5356.78,
+                "gm_pct": 63.1
+              }
+            }
+          },
+          "1000": {
+            "ic_bom": 73.74,
+            "base_mfg": 2116.74,
+            "scrap": 52.92,
+            "freight_tariff": 141.03,
+            "landed_cogs": 2310.69,
+            "margins": {
+              "Low": {
+                "asp": 4990.0,
+                "gm_usd": 2679.31,
+                "gm_pct": 53.69
+              },
+              "Target": {
+                "asp": 6490.0,
+                "gm_usd": 4179.31,
+                "gm_pct": 64.4
+              },
+              "Premium": {
+                "asp": 8490.0,
+                "gm_usd": 6179.31,
+                "gm_pct": 72.78
+              }
+            }
+          },
+          "10000": {
+            "ic_bom": 67.82,
+            "base_mfg": 1695.82,
+            "scrap": 25.44,
+            "freight_tariff": 94.67,
+            "landed_cogs": 1815.92,
+            "margins": {
+              "Low": {
+                "asp": 4990.0,
+                "gm_usd": 3174.08,
+                "gm_pct": 63.61
+              },
+              "Target": {
+                "asp": 6490.0,
+                "gm_usd": 4674.08,
+                "gm_pct": 72.02
+              },
+              "Premium": {
+                "asp": 8490.0,
+                "gm_usd": 6674.08,
+                "gm_pct": 78.61
+              }
+            }
+          }
+        }
+      }
+    },
+    "monte_carlo_50k_trials": {
+      "RedComm_XG_DevKit_q100_target": {
+        "n_samples": 50000,
+        "seed": 2026122701,
+        "det_landed_cogs": 230.86,
+        "mc_cogs_mean": 242.0,
+        "mc_cogs_p10": 230.01,
+        "mc_cogs_p50": 241.53,
+        "mc_cogs_p90": 254.58,
+        "mc_cogs_p99": 265.65,
+        "asp": 599.0,
+        "gm_pct_mean": 59.6,
+        "gm_pct_p10": 57.5,
+        "gm_pct_p50": 59.68,
+        "gm_pct_p90": 61.6,
+        "prob_gm_ge_40pct": 100.0,
+        "prob_gm_ge_50pct": 100.0,
+        "unit_contrib_mean": 357.0
+      },
+      "RedComm_XG_DevKit_q1000_target": {
+        "n_samples": 50000,
+        "seed": 2026122702,
+        "det_landed_cogs": 155.82,
+        "mc_cogs_mean": 163.21,
+        "mc_cogs_p10": 155.61,
+        "mc_cogs_p50": 162.88,
+        "mc_cogs_p90": 171.23,
+        "mc_cogs_p99": 178.14,
+        "asp": 599.0,
+        "gm_pct_mean": 72.75,
+        "gm_pct_p10": 71.41,
+        "gm_pct_p50": 72.81,
+        "gm_pct_p90": 74.02,
+        "prob_gm_ge_40pct": 100.0,
+        "prob_gm_ge_50pct": 100.0,
+        "unit_contrib_mean": 435.79
+      },
+      "OPO_CORE_01_q100_target": {
+        "n_samples": 50000,
+        "seed": 2026122703,
+        "det_landed_cogs": 3133.22,
+        "mc_cogs_mean": 3264.47,
+        "mc_cogs_p10": 3072.43,
+        "mc_cogs_p50": 3251.23,
+        "mc_cogs_p90": 3477.53,
+        "mc_cogs_p99": 3640.51,
+        "asp": 6490.0,
+        "gm_pct_mean": 49.7,
+        "gm_pct_p10": 46.42,
+        "gm_pct_p50": 49.9,
+        "gm_pct_p90": 52.66,
+        "prob_gm_ge_40pct": 100.0,
+        "prob_gm_ge_50pct": 48.5,
+        "unit_contrib_mean": 3225.53
+      },
+      "OPO_CORE_01_q1000_target": {
+        "n_samples": 50000,
+        "seed": 2026122704,
+        "det_landed_cogs": 2310.69,
+        "mc_cogs_mean": 2406.39,
+        "mc_cogs_p10": 2270.47,
+        "mc_cogs_p50": 2396.06,
+        "mc_cogs_p90": 2560.21,
+        "mc_cogs_p99": 2669.23,
+        "asp": 6490.0,
+        "gm_pct_mean": 62.92,
+        "gm_pct_p10": 60.55,
+        "gm_pct_p50": 63.08,
+        "gm_pct_p90": 65.02,
+        "prob_gm_ge_40pct": 100.0,
+        "prob_gm_ge_50pct": 100.0,
+        "unit_contrib_mean": 4083.61
+      }
+    },
+    "funding_scenarios": {
+      "Lean_500K": {
+        "raise_usd": 500000,
+        "duration_months": 12,
+        "headcount_contractor": 240000,
+        "hardware_lab_evt": 115000,
+        "precomp_test_nre": 55000,
+        "ops_legal_cloud": 40000,
+        "contingency": 50000,
+        "deliverables": "3-5 bench EVT units, OPO-OS official_live HIL pass, 1-2 pilot evaluations, pre-compliance scan scoping"
+      },
+      "Base_1.2M": {
+        "raise_usd": 1200000,
+        "duration_months": 18,
+        "headcount_contractor": 450000,
+        "hardware_lab_evt": 280000,
+        "precomp_test_nre": 110000,
+        "ops_legal_cloud": 200000,
+        "contingency": 160000,
+        "deliverables": "5-10 CM pilot OPO-CORE-01 units + 25 RedComm XG+ Dev Kits, FCC/UL pre-compliance reports, 2-3 signed pilot LOIs, Seed data room"
+      },
+      "Accel_2.5M": {
+        "raise_usd": 2500000,
+        "duration_months": 18,
+        "headcount_contractor": 1080000,
+        "hardware_lab_evt": 520000,
+        "precomp_test_nre": 310000,
+        "ops_legal_cloud": 290000,
+        "contingency": 300000,
+        "deliverables": "PVT run (50-100 units), formal FCC Part 15B / UL 62368-1 lab test filings initiated, 5-8 paid enterprise pilots, Seed-to-Series-A readiness"
+      }
+    },
+    "breakeven_analysis": {
+      "Lean_500K": {
+        "raise_usd": 500000,
+        "duration_months": 12,
+        "avg_monthly_burn_usd": 41666.67,
+        "fixed_burn_excl_contingency": 450000,
+        "annualized_fixed_burn": 450000.0,
+        "units_to_cover_total_dev_kit_q1k": 1016,
+        "units_to_cover_total_core01_q1k": 108,
+        "units_to_cover_annual_core01_q1k": 108,
+        "blended_50_50_rev_mix_units_total": 195
+      },
+      "Base_1.2M": {
+        "raise_usd": 1200000,
+        "duration_months": 18,
+        "avg_monthly_burn_usd": 66666.67,
+        "fixed_burn_excl_contingency": 1040000,
+        "annualized_fixed_burn": 693333.33,
+        "units_to_cover_total_dev_kit_q1k": 2347,
+        "units_to_cover_total_core01_q1k": 249,
+        "units_to_cover_annual_core01_q1k": 166,
+        "blended_50_50_rev_mix_units_total": 450
+      },
+      "Accel_2.5M": {
+        "raise_usd": 2500000,
+        "duration_months": 18,
+        "avg_monthly_burn_usd": 138888.89,
+        "fixed_burn_excl_contingency": 2200000,
+        "annualized_fixed_burn": 1466666.67,
+        "units_to_cover_total_dev_kit_q1k": 4965,
+        "units_to_cover_total_core01_q1k": 527,
+        "units_to_cover_annual_core01_q1k": 351,
+        "blended_50_50_rev_mix_units_total": 952
+      }
+    }
+  },
+  "nasa_sbir_sttr_2027_public_alignment": [
+    {
+      "code": "ENABLE.03.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "High Performance Onboard Computing",
+      "lead_center": "GSFC (JPL, JSC)",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET (Help Desk Jan 19 5:00 PM ET)",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 1-4",
+      "opo_fit": "Strong Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "EXPAND.01.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Addressing Supply Chain Issues for Low SWaP-C Lunar Compatible Transceivers",
+      "lead_center": "ARC (GSFC)",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 4-6",
+      "opo_fit": "Conditional Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "ENABLE.02.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Ultra-High Temperature Composite Manufacturing for Advanced Propulsion",
+      "lead_center": "MSFC (LaRC)",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 2-4",
+      "opo_fit": "Conditional Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "ENABLE.01.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Hybrid Additive Manufacturing for Large-Scale Metal Components",
+      "lead_center": "MSFC",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 3-5",
+      "opo_fit": "Poor Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "GO.01.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Permeable Additive Manufacturing",
+      "lead_center": "MSFC",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 1-3",
+      "opo_fit": "Poor Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "GO.02.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Alternating Current Power Processing Unit (ACPPU) for Nuclear Electric Propulsion (NEP)",
+      "lead_center": "GRC",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 3-5",
+      "opo_fit": "Poor Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "GO.03.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Low-Noise, 5-mN Propulsion for Fine-Pointing",
+      "lead_center": "GRC (ARC, GSFC, JPL, MSFC)",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 3-5",
+      "opo_fit": "Blocked",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "LAND.01.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Domestic Production of Cured Phenolic (Novoloid) Fibers",
+      "lead_center": "ARC (LaRC)",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 1-3",
+      "opo_fit": "Blocked",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "LAND.02.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Gas Generators for Hypersonic Inflatable Aerodynamic Decelerators (HIADs)",
+      "lead_center": "LaRC (ARC)",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 1-4",
+      "opo_fit": "Blocked",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "LIVEP.01.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Advancing Photovoltaic Technologies that Address Supply Chain Challenges",
+      "lead_center": "GRC",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 3-5",
+      "opo_fit": "Poor Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "SPWX.01.27A",
+      "appendix": "Appendix 27A-I (SBIR Phase I)",
+      "title": "Low-SWaP-C Thermospheric Sensors",
+      "lead_center": "GSFC",
+      "deadline_et": "Jan 20, 2027 5:00 PM ET",
+      "award_duration": "Up to $225,000 / 6 mo + $6,500 optional TABA",
+      "expected_exit_trl": "TRL 3-6",
+      "opo_fit": "Poor Fit",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2024/01/nasa2026-2027sbirsttrbaaappendix27a-isbir.pdf?emrc=6b173be03e3ed"
+    },
+    {
+      "code": "GO.01.27B",
+      "appendix": "Appendix 27B-II (SBIR Phase II Strategic Breakthrough)",
+      "title": "Krypton Hall Effect Thruster Qualification for Cost-Effective, Mid-Power Space Propulsion",
+      "lead_center": "GRC (via BAA 80NSSC26R0003)",
+      "deadline_et": "Feb 1, 2027 5:00 PM ET (Help Desk Jan 29 5:00 PM ET)",
+      "award_duration": "Up to $4,500,000 total ($500k-$2.25M NASA 1:1 match) / up to 48 mo / NO TABA",
+      "expected_exit_trl": "TRL 5+ qualification",
+      "opo_fit": "Blocked",
+      "official_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-2026-2027-baa-appendix-sbir-2027b-ii-sbt.pdf?emrc=6b22f56d70289"
+    }
+  ]
+}

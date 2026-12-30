@@ -1,0 +1,460 @@
+{
+  "waves": [
+    {
+      "wave": "Wave_062_GAS_SIRV_Epidemiology_and_Phage_Adjuncts",
+      "focus_area": "SIRV Epidemiology & PlyC/PlyCB Endolysin Peptidoglycan Cleavage Kinetics",
+      "pathogen_taxonomy_note": "Streptococcus pyogenes (GAS) is a Gram-positive bacterium (NOT a virus). 100% absolute sterility is NOT biologically achievable.",
+      "bt_targets": [
+        {
+          "id": "BT-090121",
+          "tier": "Tier 1 (Established Epidemiological Modeling)",
+          "title": "SIRV Transmission, Herd-Immunity Threshold & 5-10 yr Durability",
+          "status_transition": "queued -> swept / surviving",
+          "n_screened": 200000,
+          "n_surviving": 8114,
+          "n_killed": 191886,
+          "survival_rate_pct": 4.057,
+          "metrics": {
+            "median_r_eff": 0.8649
+          }
+        },
+        {
+          "id": "BT-090122",
+          "tier": "Tier 1 (Preclinical Phage/Endolysin Science)",
+          "title": "PlyC / PlyCB Peptidoglycan Cleavage Kinetics & Thermal Stability",
+          "status_transition": "queued -> swept / surviving",
+          "n_screened": 150000,
+          "n_surviving": 43409,
+          "n_killed": 106591,
+          "survival_rate_pct": 28.9393,
+          "metrics": {
+            "median_log_reduction_15min": 4.8352
+          }
+        },
+        {
+          "id": "BT-090123",
+          "tier": "Tier 1 / Modular Gateway Interface",
+          "title": "Adjunct Synergy (Gram+ Bacterium Cell-Wall Lysin vs Antibiotic)",
+          "status_transition": "queued -> swept / surviving",
+          "n_screened": 150000,
+          "n_surviving": 83655,
+          "n_killed": 66345,
+          "survival_rate_pct": 55.77,
+          "metrics": {
+            "median_combined_log_reduction": 5.712
+          }
+        }
+      ],
+      "stage1_summary": {
+        "n_screened_total": 500000,
+        "n_surviving_total": 135178,
+        "n_killed_total": 364822,
+        "survival_rate_pct": 27.0356,
+        "runtime_sec": 0.0178
+      },
+      "stage2_checks": [
+        {
+          "name": "sympy_herd_threshold_exact",
+          "passed": true
+        },
+        {
+          "name": "sympy_plyc_mm_half_vmax",
+          "passed": true
+        },
+        {
+          "name": "sympy_sirv_conservation",
+          "passed": true
+        },
+        {
+          "name": "scipy_sirv_10yr_ode",
+          "passed": true,
+          "I_at_10yr": 0.0,
+          "V_at_10yr": 0.6334,
+          "conservation_err": 4.440892098500626e-16
+        },
+        {
+          "name": "scipy_plyc_15min_lysis_ode",
+          "passed": true,
+          "residual_cfu_15min": 2535.37,
+          "log_reduction_15min": 3.596
+        },
+        {
+          "name": "z3_sirv_compartment_bound",
+          "passed": true
+        },
+        {
+          "name": "z3_plyc_rate_dominance",
+          "passed": true
+        },
+        {
+          "name": "z3_adjunct_nonsterile_pos",
+          "passed": true
+        }
+      ],
+      "passed_count": 8,
+      "total_checks": 8,
+      "tool_versions": {
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "sympy": "1.13.3",
+        "z3": "5.5.0",
+        "python": "3.11.2"
+      },
+      "new_open_license_records_v43": [
+        {
+          "id": "RCSB-4F88",
+          "type": "3D Protein Structure (.pdb/.cif)",
+          "title": "X-ray Crystal Structure of PlyC holoenzyme (hetero 9-mer, 3.30 A)",
+          "url": "https://www.rcsb.org/structure/4f88",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "attribution": "McGowan et al. (2012), PNAS / RCSB PDB 4F88 (UniProt Q7Y3F1/Q7Y3F3)",
+          "sandbox_layer": "Layer 2 (Phage Endolysin Adjunct \u2014 PlyC)"
+        },
+        {
+          "id": "RCSB-7KWY",
+          "type": "3D Protein Structure (.pdb/.cif)",
+          "title": "X-ray Crystal Structure of PlyCB Mutant R66K (1.70 A)",
+          "url": "https://www.rcsb.org/structure/7KWY",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "attribution": "Williams et al. (2021), RCSB PDB 7KWY",
+          "sandbox_layer": "Layer 2 (PlyCB Cell-Wall Binding Octamer)"
+        },
+        {
+          "id": "RCSB-6VJB",
+          "type": "3D Protein Structure (.pdb/.cif)",
+          "title": "Crystal structure of catalytically inactive SpyCEP from S. pyogenes",
+          "url": "https://www.rcsb.org/structure/6vjb",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "attribution": "Malito & Rouse (2020), RCSB PDB 6VJB",
+          "sandbox_layer": "Layer 2 (Conserved GAS Antigen \u2014 SpyCEP)"
+        },
+        {
+          "id": "PMC-13560338",
+          "type": "Open Access Research Article",
+          "title": "Directed evolution of bacteriophage endolysin PlyC reveals charge-mediated thermal stabilization",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13560338/",
+          "license": "PMC Open Access (CC BY)",
+          "attribution": "Heselpoth et al., PMC13560338",
+          "sandbox_layer": "Layer 2 (Endolysin Thermal Stability)"
+        }
+      ],
+      "delta_vs_wave_061": {
+        "wave_061_n_surviving": 261917,
+        "wave_061_survival_pct": 52.3834,
+        "wave_062_n_surviving": 135178,
+        "wave_062_survival_pct": 27.0356
+      }
+    },
+    {
+      "wave": "Wave_063_Pathogen_Gateway_EIS_SPR_and_Biosensor_Proofs",
+      "focus_area": "Focus #7 \u2014 Non-Clinical Microfluidic, EIS, SPR & LAMP Biosensing",
+      "pathogen_taxonomy_note": "Streptococcus pyogenes (GAS) is a Gram-positive bacterium (NOT a virus). 100% absolute sterility is NOT biologically achievable.",
+      "bt_targets": [
+        {
+          "id": "BT-090124",
+          "tier": "Tier 1 (Established Optical Biosensing Physics)",
+          "title": "SPR 1:1 Langmuir Binding Kinetics & 3-Sigma LOD Margin",
+          "status_transition": "queued -> swept / surviving",
+          "n_screened": 200000,
+          "n_surviving": 180140,
+          "n_killed": 19860,
+          "survival_rate_pct": 90.07,
+          "metrics": {
+            "median_snr": 62.08
+          }
+        },
+        {
+          "id": "BT-090125",
+          "tier": "Tier 1 (Established Electrochemical Biosensing)",
+          "title": "EIS Randles Rct Impedance Shift vs. Nonspecific Fouling Drift",
+          "status_transition": "queued -> swept / surviving",
+          "n_screened": 150000,
+          "n_surviving": 77033,
+          "n_killed": 72967,
+          "survival_rate_pct": 51.3553,
+          "metrics": {
+            "median_signal_to_fouling_ratio": 6.5
+          }
+        },
+        {
+          "id": "BT-090126",
+          "tier": "Tier 1 (Non-Clinical Prototype Telemetry Spec)",
+          "title": "Microfluidic LAMP (speB) Thermal Window & OPO-OS Enclave Latency",
+          "status_transition": "queued -> swept / surviving",
+          "n_screened": 150000,
+          "n_surviving": 35475,
+          "n_killed": 114525,
+          "survival_rate_pct": 23.65,
+          "metrics": {
+            "median_latency_ms": 33.941
+          }
+        }
+      ],
+      "stage1_summary": {
+        "n_screened_total": 500000,
+        "n_surviving_total": 292648,
+        "n_killed_total": 207352,
+        "survival_rate_pct": 58.5296,
+        "runtime_sec": 0.0167
+      },
+      "stage2_checks": [
+        {
+          "name": "sympy_spr_langmuir_eq",
+          "passed": true
+        },
+        {
+          "name": "sympy_spr_kd_identity",
+          "passed": true
+        },
+        {
+          "name": "sympy_eis_randles_limits",
+          "passed": true
+        },
+        {
+          "name": "scipy_spr_association_ode",
+          "passed": true,
+          "r_at_600s": 183.816,
+          "r_eq": 192.308
+        },
+        {
+          "name": "scipy_lamp_heater_ode",
+          "passed": true,
+          "temp_at_90s_c": 62.979
+        },
+        {
+          "name": "z3_spr_langmuir_bound",
+          "passed": true
+        },
+        {
+          "name": "z3_spr_lod_snr_margin",
+          "passed": true
+        },
+        {
+          "name": "z3_eis_rct_shift_pos",
+          "passed": true
+        }
+      ],
+      "passed_count": 8,
+      "total_checks": 8,
+      "tool_versions": {
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "sympy": "1.13.3",
+        "z3": "5.5.0",
+        "python": "3.11.2"
+      },
+      "new_open_license_records_v44": [
+        {
+          "id": "RCSB-3B2M",
+          "type": "3D Protein Structure (.pdb/.cif)",
+          "title": "Crystal Structure of the Major Pilin (SPy0128) from S. pyogenes M1 (2.22 A)",
+          "url": "https://www.rcsb.org/structure/3b2m",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "attribution": "Kang et al. (2007), Science / RCSB PDB 3B2M",
+          "sandbox_layer": "Layer 2 (GAS Pilus Adhesion Architecture)"
+        },
+        {
+          "id": "RCSB-4P0D",
+          "type": "3D Protein Structure (.pdb/.cif)",
+          "title": "T6 backbone pilin of serotype M6 S. pyogenes (MGAS10394)",
+          "url": "https://www.rcsb.org/structure/4p0d",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "attribution": "RCSB PDB 4P0D",
+          "sandbox_layer": "Layer 2 (GAS T-Antigen / TeeVax Pilin)"
+        },
+        {
+          "id": "PMC-12925214",
+          "type": "Open Access Review Article",
+          "title": "Surface plasmon resonance biosensors: Advancements (Langmuir kinetics, LOD)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12925214/",
+          "license": "PMC Open Access (CC BY)",
+          "attribution": "PubMed Central PMC12925214",
+          "sandbox_layer": "Layer 4 (Non-Clinical SPR Biosensor)"
+        },
+        {
+          "id": "PMC-10972244",
+          "type": "Open Access Research Article",
+          "title": "3D-printed microfluidic LAMP device for S. pyogenes (speB, kappa=0.705)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10972244/",
+          "license": "PMC Open Access (CC BY)",
+          "attribution": "Uysal et al. (2024), PMC10972244",
+          "sandbox_layer": "Layer 4 (Non-Clinical Microfluidic LAMP)"
+        }
+      ],
+      "companion_suite_queue_status": {
+        "manifest": "OPO_GAS_12x12x1_Companion_Suite_Queue_v1_Rev1.2.json",
+        "drive_id": "[redacted-id]",
+        "status": "QUEUED_STRICT_QUOTA_WAIT",
+        "vector_fallback_allowed": false,
+        "suite_count": 12
+      },
+      "delta_vs_wave_062": {
+        "wave_062_n_surviving": 135178,
+        "wave_062_survival_pct": 27.0356,
+        "wave_063_n_surviving": 292648,
+        "wave_063_survival_pct": 58.5296
+      }
+    },
+    {
+      "wave": "Wave_065_GAS_Adjuvants_and_Tfh_GC_Durability",
+      "focus": "Adjuvant-driven GC-Tfh activation, LLPC 5-10 yr durability & modular mimicry gate",
+      "pathogen_note": "Streptococcus pyogenes (GAS) is a Gram-positive bacterium (NOT a virus); 100% absolute sterility is NOT biologically achievable.",
+      "bt_targets": [
+        {
+          "id": "BT-090130",
+          "topic": "Adjuvant TLR7/8 & saponin GC-Tfh activation vs reactogenicity cap",
+          "tier": "Tier 1 (established adjuvant biology / in-silico modeling)",
+          "status_transition": "queued -> swept -> surviving",
+          "n_screened": 200000,
+          "n_surviving": 67385,
+          "n_killed": 132615,
+          "median_gc_output_surviving": 16.2949,
+          "anchor_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737721/"
+          ]
+        },
+        {
+          "id": "BT-090131",
+          "topic": "Bone-marrow LLPC niche survival & 5-10 yr antibody durability",
+          "tier": "Tier 1 (preclinical LLPC immunology / ODE model)",
+          "status_transition": "queued -> swept -> surviving",
+          "n_screened": 150000,
+          "n_surviving": 66316,
+          "n_killed": 83684,
+          "median_titer_10yr_surviving": 1.2899,
+          "anchor_urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC12920446/"
+          ]
+        },
+        {
+          "id": "BT-090132",
+          "topic": "Modular pathogen-gateway 4-stage mimicry & emm-coverage filter",
+          "tier": "Tier 1 (bioinformatics filter) / Tier 2 (R&D concept only: gateway API)",
+          "status_transition": "queued -> swept -> surviving",
+          "n_screened": 150000,
+          "n_surviving": 1322,
+          "n_killed": 148678,
+          "median_emm_cov_surviving": 0.9189,
+          "anchor_urls": [
+            "https://www.rcsb.org/structure/4rkx",
+            "https://www.rcsb.org/structure/3PSQ"
+          ]
+        }
+      ],
+      "funnel_summary": {
+        "n_screened_total": 500000,
+        "n_surviving_total": 135023,
+        "surviving_pct": 27.0046,
+        "n_killed_total": 364977,
+        "prior_wave_064_surviving": 77073,
+        "prior_wave_064_pct": 15.4146,
+        "delta_surviving_vs_wave064": 57950,
+        "stage1_runtime_sec": 0.0117
+      },
+      "stage2_checks": [
+        {
+          "name": "sympy_tlr_hill_saturation_bound",
+          "passed": true,
+          "expr": "1/(g + 1)"
+        },
+        {
+          "name": "scipy_gc_to_llpc_10yr_ode",
+          "passed": true,
+          "llpc_5yr": 0.155048,
+          "llpc_10yr": 0.109635,
+          "ratio_10_5": 0.707107
+        },
+        {
+          "name": "scipy_llpc_half_life_decay",
+          "passed": true,
+          "ab_5yr": 5.0,
+          "ab_10yr": 2.5
+        },
+        {
+          "name": "sympy_ab_monotonic_decay_derivative",
+          "passed": true,
+          "residual": "0"
+        },
+        {
+          "name": "gas_non_sterility_ceiling_lt_1",
+          "passed": true,
+          "max_efficacy": 0.99
+        },
+        {
+          "name": "z3_mimicry_gate_violation_unsat",
+          "passed": true,
+          "z3_result": "unsat"
+        },
+        {
+          "name": "z3_absolute_sterility_unsat",
+          "passed": true,
+          "z3_result": "unsat"
+        },
+        {
+          "name": "z3_adjuvant_reactogenicity_cap_unsat",
+          "passed": true,
+          "z3_result": "unsat"
+        }
+      ],
+      "checks_passed": 8,
+      "checks_total": 8,
+      "all_passed": true,
+      "new_open_license_records": [
+        {
+          "id": "RCSB-4RKX",
+          "title": "S. pyogenes ATCC 10782 cysteine protease SpeB with small molecule inhibitor 2477 (28.93 kDa, EC 3.4.22.10)",
+          "format": "PDB / mmCIF 3D structure",
+          "layer": "Layer 2",
+          "license": "CC0 1.0 Public Domain",
+          "url": "https://www.rcsb.org/structure/4rkx"
+        },
+        {
+          "id": "RCSB-3PSQ",
+          "title": "S. pyogenes M1 class B sortase Spy0129 involved in pilus biogenesis (2.32 A, 49.02 kDa)",
+          "format": "PDB / mmCIF 3D structure",
+          "layer": "Layer 2",
+          "license": "CC0 1.0 Public Domain",
+          "url": "https://www.rcsb.org/structure/3PSQ"
+        },
+        {
+          "id": "PMC-12920446",
+          "title": "Emerging novel methodologies to understand and strategically target long-lived plasma cells in vaccine design",
+          "format": "Open-access peer-reviewed article",
+          "layer": "Layer 4",
+          "license": "PMC Open Access (CC BY)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12920446/"
+        },
+        {
+          "id": "PMC-12737721",
+          "title": "Optimizing Humoral Immunity for Durable and Broad Protection (adjuvants, GC-Tfh, durability)",
+          "format": "Open-access peer-reviewed article",
+          "layer": "Layer 4",
+          "license": "PMC Open Access (CC BY)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737721/"
+        }
+      ],
+      "catalog_sync": {
+        "previous_version": "v45",
+        "previous_entries": 202,
+        "new_version": "v46",
+        "new_entries": 206
+      },
+      "governance_hooks": {
+        "companion_suite_queue": "OPO_GAS_12x12x1_Companion_Suite_Queue_v1_Rev1.2.json",
+        "companion_suite_status": "QUEUED_STRICT_QUOTA_WAIT",
+        "vector_fallback_allowed": false,
+        "pqc_alignment": "ML-KEM-1024 / CNSA 2.0 design alignment only \u2014 NOT FIPS 140-3, CMVP, or NIAP certification."
+      },
+      "tool_versions": {
+        "python": "Python 3.11.2",
+        "numpy": "2.1.3",
+        "scipy": "1.15.2",
+        "sympy": "1.13.3",
+        "z3": "5.5.0",
+        "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+      },
+      "breakthrough_alert": false,
+      "next_bt_pointer": "BT-090133"
+    }
+  ]
+}

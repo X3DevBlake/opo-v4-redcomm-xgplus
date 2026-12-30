@@ -1,0 +1,28 @@
+{
+  "version": "OPO_SW_v2.29.0",
+  "date": "2026-12-28",
+  "cli_smoke": "opo 2.29.0 (offline-safe, BOM=226, datasets=194, rsi=OPO_RSI_v0.80)",
+  "shell_syntax": "PASS (bash -n)",
+  "secret_scan": "0 hits (PASS)",
+  "tests_this_run": "10/10 PASS",
+  "cumulative_tests": "935 -> 945 PASS",
+  "integrated_hw": [
+    "OPO_HW_v0.9.10",
+    "OPO_HW_v0.9.11",
+    "OPO_HW_v0.9.12",
+    "OPO_HW_v0.9.13",
+    "OPO_HW_v0.9.14",
+    "OPO_HW_v0.9.15",
+    "OPO_HW_v0.9.16",
+    "OPO_HW_v0.9.17",
+    "OPO_HW_v0.9.18",
+    "OPO_HW_v0.9.19"
+  ],
+  "integrated_rsi": "OPO_RSI_v0.80",
+  "datasets_manifest": "v0.2.65 (194 entries)",
+  "cumulative_bom_lines": 226,
+  "toolchain": {
+    "python": "3.11.2",
+    "lean4_installed": false
+  }
+}

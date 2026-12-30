@@ -1,0 +1,96 @@
+{
+  "device_id": "OPO-S25",
+  "gen": "Batch v1",
+  "name": "Lab / Metrology / ESD / Edu Kits",
+  "subtitle": "Tier B \u2014 Supporting Modules & Mfg (15%) (18/4,000 sectors)",
+  "dwg_prefix": "OPO-S25-V1",
+  "rev": "A",
+  "date": "2026-12-26",
+  "drawn_by": "OPO 100K STUDIO",
+  "checked_by": "Swarm 10",
+  "archetype": "metrology_bench",
+  "dimensions_mm": {
+    "width": 620.0,
+    "depth": 480.0,
+    "height": 420.0,
+    "wall_thickness": 18.0,
+    "corner_radius": 8.0,
+    "base_collar_height": 36.0
+  },
+  "bom": [
+    [
+      "1",
+      "S25-01",
+      "Primary Chassis",
+      "Ti-6Al-4V / Al-6061",
+      "1"
+    ],
+    [
+      "2",
+      "S25-02",
+      "Thermal Core",
+      "C11000 Copper Stack",
+      "1"
+    ],
+    [
+      "3",
+      "S25-03",
+      "Control Electronics",
+      "12-Layer FR-4 PCB",
+      "1"
+    ],
+    [
+      "4",
+      "S25-04",
+      "I/O & Kill-Switch",
+      "Anodized Crimson DPST",
+      "1"
+    ]
+  ],
+  "specs_table": [
+    [
+      "DOMAIN",
+      "S25",
+      "18 / 4,000 done",
+      "0.45% complete"
+    ],
+    [
+      "ARCHETYPE",
+      "metrology_bench",
+      "620.0\u00d7480.0\u00d7420.0 mm",
+      "Parametric Blender 4.0"
+    ],
+    [
+      "SWARM",
+      "Swarm 10",
+      "3,982 remaining",
+      "Tier B \u2014 Supporting Modules & Mfg"
+    ],
+    [
+      "MATERIALS",
+      "Ti-6Al-4V / CFRP",
+      "Navy #0B2545 + Crimson",
+      "Zero image_gen pipeline"
+    ]
+  ],
+  "notes": [
+    "1. SECTOR GROUP: S25 \u2014 Lab / Metrology / ESD / Edu Kits",
+    "2. OWNER: Swarm 10 | COMPLETED: 18 / 4,000 | REMAINING: 3,982.",
+    "3. PARAMETRIC ARCHETYPE: METROLOGY_BENCH (620.0 \u00d7 480.0 \u00d7 420.0 mm).",
+    "4. ZERO IMAGE_GEN \u2014 DETERMINISTIC BLENDER 4.0 CYCLES + FREESTYLE + SVG BLUEPRINT.",
+    "5. REFERENCE CONCEPT ENVELOPE \u2014 VERIFY DFM TOLERANCES PRIOR TO MANUFACTURING."
+  ],
+  "shots": [
+    {
+      "idx": "01",
+      "code": "C01",
+      "bp_code": "BP01",
+      "slug": "Hero_3Q",
+      "title": "S25: METROLOGY BENCH",
+      "mode": "hero_3q",
+      "bg": "light",
+      "scale": "NTS",
+      "detail": "wall"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sync_timestamp": "2026-12-30T14:51:17-05:00",
+  "cumulative_theorems": 7460,
+  "epoch_8_pct": 46.0,
+  "rev_b_plates": 850,
+  "eco_cad_latest_batch": "OPO-ECO-CAD-B69",
+  "ingested_tests_passed": 44,
+  "ingested_tests_total": 44,
+  "hub_parity_passed": 5,
+  "hub_parity_total": 5,
+  "doi": "https://doi.org/10.5281/zenodo.25337300",
+  "python_version": "3.11.2",
+  "z3_status": "unsat",
+  "lean_binary": "unavailable",
+  "new_records": [
+    "P47_D20_S243_T7381-T7400",
+    "P48_D01_S244_T7401-T7420",
+    "P48_D02_S245_T7421-T7440",
+    "P48_D03_S246_T7441-T7460",
+    "OPO-REV-174_P841-P845",
+    "OPO-REV-175_P846-P850",
+    "OPO-ECO-CAD-B68",
+    "OPO-ECO-CAD-B69"
+  ]
+}

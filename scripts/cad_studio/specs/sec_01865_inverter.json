@@ -1,0 +1,174 @@
+{
+  "device_id": "SEC-01865",
+  "gen": "Rev A",
+  "name": "SiC Bi-Directional Inverter, EV Depot Fast Charging",
+  "subtitle": "Spreadsheet-Driven CAD Archetype (outdoor_cabinet)",
+  "dwg_prefix": "SEC-01865-A",
+  "rev": "A",
+  "date": "2026-12-26",
+  "drawn_by": "OPO BATCH STUDIO",
+  "checked_by": "SECTOR VERIFIER",
+  "archetype": "outdoor_cabinet",
+  "dimensions_mm": {
+    "width": 841.2,
+    "depth": 640.8,
+    "height": 1561.8,
+    "wall_thickness": 3.0,
+    "corner_radius": 16.0,
+    "base_collar_height": 110.0
+  },
+  "bom": [
+    [
+      "01",
+      "C3M0032120K",
+      "SiC Power Bridge",
+      "Wolfspeed",
+      "18"
+    ],
+    [
+      "02",
+      "STM32F405RGT6",
+      "Control MCU",
+      "STMicroelectronics",
+      "2"
+    ],
+    [
+      "03",
+      "SLB9672XU20FW1524XTMA1",
+      "Security TPM 2.0",
+      "Infineon",
+      "1"
+    ],
+    [
+      "04",
+      "C3M0065100K",
+      "Aux Power SiC Ref",
+      "Wolfspeed",
+      "4"
+    ],
+    [
+      "05",
+      "UCC21750-Q1",
+      "Gate Driver Iso",
+      "TI / Vendor Quote",
+      "18"
+    ],
+    [
+      "06",
+      "B25620B1118K101",
+      "DC-Link Film Cap",
+      "TDK / Vendor Quote",
+      "1"
+    ],
+    [
+      "07",
+      "OPO-MAG-150KW-LCL",
+      "LCL Filter Inductor",
+      "Custom Magnetics",
+      "1"
+    ],
+    [
+      "08",
+      "OPO-CP-18SIC-AL6061",
+      "Liquid Cold Plate",
+      "Custom CNC/Brazed",
+      "1"
+    ],
+    [
+      "09",
+      "OPO-BB-800V-LAM",
+      "Laminated Busbar",
+      "Custom Copper",
+      "1"
+    ]
+  ],
+  "specs_table": [
+    [
+      "ENVELOPE",
+      "Powder-Coat Al / Steel",
+      "841.2 \u00d7 640.8 \u00d7 1561.8 mm",
+      "Archetype: outdoor_cabinet"
+    ],
+    [
+      "WALL / IP",
+      "3.0 mm Sheet / Extrusion",
+      "IP65 Gasketed Seam",
+      "Outdoor NEMA 3R/4 align"
+    ],
+    [
+      "CHK-01",
+      "PASS",
+      "123.07 (< 135.0 \u00b0C)",
+      "3-Parallel SiC Steady-State Tj < 135 \u00b0C"
+    ],
+    [
+      "CHK-02",
+      "PASS",
+      "195.64 (> 175.0 \u00b0C)",
+      "Baseline 2-Parallel Exceeds 175 \u00b0C (Fix Validated)"
+    ],
+    [
+      "CHK-03",
+      "PASS",
+      "56.75 (< 90.0 \u00b0C)",
+      "Cold-Plate Steady-State Tcp < 90 \u00b0C"
+    ],
+    [
+      "CHK-04",
+      "PASS",
+      "1017.38 (< 1050.0 V)",
+      "MC 20K Vds P99 < 1,050 V (\u2265150 V Margin)"
+    ]
+  ],
+  "notes": [
+    "1. SOURCE WORKBOOK: SEC-01865.xlsx (SEC-01865).",
+    "2. META: Pilot Lot Qty: 5 units | Pillar: P04 Energy, Grid & Storage | Source: OPO_Swarm01_Wave044_How_",
+    "3. ALL DIMENSIONS IN MILLIMETERS (mm); CONCEPT ENVELOPE \u2014 VERIFY DFM BEFORE RELEASE.",
+    "4. GENERATED DETERMINISTICALLY BY BLENDER CYCLES + SVG COMPOSITOR (ZERO IMAGE_GEN).",
+    "5. BOM & VERIFICATION ROWS POPULATED DIRECTLY FROM EXCEL XML CELLS.",
+    "6. CNSA 2.0 / TPM 2.0 REFERENCES REPRESENT DESIGN ALIGNMENT ONLY."
+  ],
+  "shots": [
+    {
+      "idx": "01",
+      "code": "C01",
+      "bp_code": "BP01",
+      "slug": "Hero_3Q",
+      "title": "HERO 3/4 ENVELOPE",
+      "mode": "hero_3q",
+      "bg": "light",
+      "scale": "1:10",
+      "detail": "wall"
+    },
+    {
+      "idx": "02",
+      "code": "C02",
+      "bp_code": "BP02",
+      "slug": "Front_Elevation",
+      "title": "FRONT SERVICE DOORS & HMI",
+      "mode": "front",
+      "bg": "light",
+      "scale": "1:10",
+      "detail": "collar"
+    },
+    {
+      "idx": "03",
+      "code": "C03",
+      "bp_code": "BP03",
+      "slug": "Cutaway_Internals",
+      "title": "INTERNAL POWER STACK CUTAWAY",
+      "mode": "cutaway",
+      "bg": "light",
+      "scale": "1:10",
+      "detail": "pcb"
+    }
+  ],
+  "exploded_shot": {
+    "idx": "13",
+    "code": "EXP01",
+    "slug": "Exploded_Assembly",
+    "title": "EXPLODED CABINET STACK",
+    "mode": "exploded",
+    "bg": "light"
+  }
+}
