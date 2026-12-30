@@ -1,0 +1,26 @@
+{
+  "wave": 111,
+  "date": "2026-12-30",
+  "sectors": {
+    "track1": "SEC-05318 v01 (IVG — Hikabe et al. 2016)",
+    "track2": "SEC-35314 v01 (SiC/SiC & C/SiC CMCs)"
+  },
+  "verifier": {"runtime": "Python 3.11.2 (in-memory /tmp)", "passed": 6, "total": 6, "status": "PASSED"},
+  "metrics": {
+    "ivg_euploidy_pct": 77.8,
+    "ivg_rnaseq_r_gt": 0.98,
+    "ivg_degs": {"pgc": 6, "primary_oocyte": 27, "mii_oocyte": 424},
+    "ivg_full_term_in_vitro_pct": 3.5,
+    "ivg_full_term_in_vivo_pct": 61.7,
+    "ivg_efficiency_gap_x": 17.63,
+    "cmc_density_g_cm3": [2.5, 3.2],
+    "cmc_temp_limit_c": 1400,
+    "cmc_mi_residual_si_limit_c": 1350,
+    "cmc_cte_k_inv": 4.5e-6,
+    "tbc_300um_dt_c": [250.0, 375.0],
+    "csic_uts_nonwoven_mpa": 311.9,
+    "csic_uts_filament_mpa": 172.2,
+    "digikey_green_count": 2
+  },
+  "downstream_hooks": "12+12+1 | 2DVec10+ | 3DVFX+2MP4"
+}

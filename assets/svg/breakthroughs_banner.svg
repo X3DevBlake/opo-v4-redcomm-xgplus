@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="OPO Cycle 12 Research Highlights — 3 Verified Simulation &amp; Formal Proof Milestones (Wave 068, Wave 069, Wave 070)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814" />
+      <stop offset="48%" stop-color="#08162D" />
+      <stop offset="100%" stop-color="#050D1E" />
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D213F" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#071327" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="glowLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="orbLeft" cx="18%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbRight" cx="84%" cy="68%" r="42%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3A5F" stroke-width="0.6" stroke-opacity="0.32" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="340" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="340" rx="16" fill="url(#orbLeft)" />
+  <rect width="1200" height="340" rx="16" fill="url(#orbRight)" />
+  <rect x="1" y="1" width="1198" height="338" rx="15" fill="none" stroke="url(#accentCyan)" stroke-width="1.5" stroke-opacity="0.55" />
+
+  <!-- Animated signal trace along top -->
+  <line x1="60" y1="22" x2="1140" y2="22" stroke="#1E3A5F" stroke-width="1" />
+  <rect x="60" y="21" width="220" height="2" rx="1" fill="url(#glowLine)">
+    <animate attributeName="x" values="60;920;60" dur="9s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Eyebrow pill + transparent framing -->
+  <rect x="44" y="36" width="382" height="24" rx="12" fill="#0B2545" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1" />
+  <circle cx="60" cy="48" r="4" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="72" y="52" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">DEC 28–30, 2026 RESEARCH HIGHLIGHTS • CYCLE 12</text>
+
+  <rect x="816" y="36" width="340" height="24" rx="12" fill="#1E1B4B" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1" />
+  <text x="986" y="52" text-anchor="middle" fill="#DDD6FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">SIMULATED / FORMAL TARGETS • NOT MEASURED SILICON</text>
+
+  <!-- Title -->
+  <text x="44" y="96" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.4">Three Formal Breakthrough Milestones: Power, Safety &amp; Zero-Trust</text>
+  <text x="44" y="120" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5">3,000,000 Monte Carlo samples  •  45/45 Lean 4.37.1 theorems (0 sorry)  •  18/18 Z3 5.5.0 UNSAT  •  CVXPY CLARABEL optimal</text>
+
+  <!-- Card 1: Wave 068 -->
+  <g transform="translate(44, 142)">
+    <rect width="356" height="156" rx="12" fill="url(#cardBg)" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="#22D3EE" />
+    <text x="18" y="29" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">01 • WAVE 068 • THERMAL / POWER / BATTERY</text>
+    <text x="18" y="68" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="33" font-weight="800">61.0×</text>
+    <text x="128" y="60" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">lower modeled energy/tok</text>
+    <text x="128" y="76" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">4.877 vs 297.3 mJ/tok GPU</text>
+    <line x1="18" y1="90" x2="338" y2="90" stroke="#1E3A5F" stroke-width="1" />
+    <text x="18" y="110" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">Power p99: 828.6 mW (≤840)  •  35.52 °C</text>
+    <text x="18" y="128" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">DSP p99:   212.5 µW  •  Batt p01: 43.16 h</text>
+    <text x="18" y="146" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">97.164% MC (N=1M) • Lean 15/15 • Z3 6/6 UNSAT</text>
+  </g>
+
+  <!-- Card 2: Wave 069 -->
+  <g transform="translate(422, 142)">
+    <rect width="356" height="156" rx="12" fill="url(#cardBg)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="#34D399" />
+    <text x="18" y="29" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">02 • WAVE 069 • SAFETY &amp; OFFLINE FAILOVER</text>
+    <text x="18" y="68" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="33" font-weight="800">15.997 ms</text>
+    <text x="196" y="60" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">p99 failover</text>
+    <text x="196" y="76" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">cap ≤ 16.50 ms</text>
+    <line x1="18" y1="90" x2="338" y2="90" stroke="#1E3A5F" stroke-width="1" />
+    <text x="18" y="110" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">IPC p99:   413.7 ns (≤420) • E-Stop: 3.26 ms</text>
+    <text x="18" y="128" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">KillSw:    1.431 ms (≤1.45) • WDT: 7.90 ms</text>
+    <text x="18" y="146" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">96.710% MC (N=1M) • Lean 15/15 • Z3 6/6 UNSAT</text>
+  </g>
+
+  <!-- Card 3: Wave 070 -->
+  <g transform="translate(800, 142)">
+    <rect width="356" height="156" rx="12" fill="url(#cardBg)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="#A78BFA" />
+    <text x="18" y="29" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">03 • WAVE 070 • ZERO-TRUST PQC ENCLAVES</text>
+    <text x="18" y="68" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="33" font-weight="800">2.733 ms</text>
+    <text x="174" y="60" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">ML-KEM-1024 re-key</text>
+    <text x="174" y="76" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">cap ≤ 3.10 ms (p99)</text>
+    <line x1="18" y1="90" x2="338" y2="90" stroke="#1E3A5F" stroke-width="1" />
+    <text x="18" y="110" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">RATS/DICE: 1.121 ms  •  TEE OH: 2.624%</text>
+    <text x="18" y="128" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">LDP ε p99: 0.5436 (≤0.55) • PII leak: 0.0%</text>
+    <text x="18" y="146" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">95.000% MC (N=1M) • Lean 15/15 • Z3 6/6 UNSAT</text>
+  </g>
+
+  <!-- Bottom progress line -->
+  <text x="44" y="320" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.6">OPO v4.0 &amp; RedComm XG+  •  Doctoral Monograph: 475/475 COMPLETE (S3_Batch_300)  •  CNSA 2.0 design alignment only (NOT FIPS 140-3/CMVP/NIAP cert)  •  Non-clinical R&amp;D only</text>
+</svg>

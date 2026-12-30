@@ -1,0 +1,12 @@
+{
+  "batch_id": "S3_Batch_300",
+  "milestone": "GRAND_FINALE_300_OF_300_CUMULATIVE_475_OF_475",
+  "lean_binary": "/home/spark/.elan/bin/lean",
+  "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "lean_theorems": 7,
+  "lean_sorry": 0,
+  "z3": "Z3_ALL_OK unsat=4/4 sat=4/4",
+  "c11": "C11_GUARD_PASS=10/10",
+  "mc_pass": "1000/1000",
+  "reproduce": "REPRODUCE_ALL_OK"
+}
