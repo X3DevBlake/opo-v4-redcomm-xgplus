@@ -45,7 +45,7 @@
   </rect>
 
   <!-- Eyebrow pill + transparent framing -->
-  <rect x="44" y="36" width="382" height="24" rx="12" fill="#0B2545" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1" />
+  <rect x="44" y="36" width="416" height="24" rx="12" fill="#0B2545" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1" />
   <circle cx="60" cy="48" r="4" fill="#22D3EE">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
   </circle>

@@ -18,7 +18,7 @@
 **[Research Ledger (§3)](#3-dec-2830-2026-verified-research-ledger)** ·
 **[Domains (§4)](#4-scientific-research-domains--empirical-charts)** ·
 **[CAD &amp; Fleet (§5)](#5-physical-prototypes-aerial-fleet--0b2545-blueprints)** ·
-**[6M / 10.85M+ GLBs (§6)](#6-digital-twins--procedural-3d-asset-archive)** ·
+**[6M / 11.99M+ GLBs (§6)](#6-digital-twins--procedural-3d-asset-archive)** ·
 **[OMNI *(In Dev)*](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)** ·
 **[Sponsor &amp; Partner](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html)** ·
 **[MIT License](LICENSE)**
@@ -26,7 +26,7 @@
 <p>
   <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>45/45 Lean 4.37.1 Proofs (Cycle 12)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7,480 Binder Theorems</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>10.85M+ .GLB LODs (578/635 Shards)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>11,998,656 .GLB LODs (635/635 Shards)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
 </p>
 
@@ -46,7 +46,7 @@
 | **[§3. Dec 28–30, 2026 Verified Research Ledger](#3-dec-2830-2026-verified-research-ledger)** | Monograph `475/475`, `7,480` theorems, `SW`/`RSI`/`HW`, swarms | [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md) |
 | **[§4. Scientific Domains &amp; Empirical Charts](#4-scientific-research-domains--empirical-charts)** | 7 engineering tracks + simulation plots | [`media/research_charts/`](media/research_charts/) |
 | **[§5. Aerial Fleet &amp; `#0B2545` CAD Blueprints](#5-physical-prototypes-aerial-fleet--0b2545-blueprints)** | Orb (`OPO-MAR-ORB-08`), Triangle, jets, drones, `129` CAD suites | [`docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md`](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md) |
-| **[§6. Digital Twins &amp; 3D Asset Archive](#6-digital-twins--procedural-3d-asset-archive)** | `6M` `.blend` complete → `10.85M+` live `.glb` LODs (`578/635`) | [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) |
+| **[§6. Digital Twins &amp; 3D Asset Archive](#6-digital-twins--procedural-3d-asset-archive)** | `6M` `.blend` + `11,998,656` `.glb` LODs (`635/635` audited) | [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) |
 | **[§7. OMNI — Agentic Sentient Agent *(In Dev)*](#7-omni--agentic-sentient-agent-in-development)** | Interactive web shell, Neural-Expression HUD, Skynet safety | [`/omni-agent/`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/) |
 | **[§8. Repository Map &amp; Reproducibility](#8-repository-directory-map--reproducibility)** | Directory index, CLI install, offline unit tests &amp; verifiers | [`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md) |
 | **[§9. Roadmap, Citation, Governance &amp; Disclaimers](#9-roadmap-citation-governance--pre-evt-disclaimers)** | Phases I–V, BibTeX, MIT license, mandatory disclaimers | [`LICENSE`](LICENSE) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
@@ -64,7 +64,7 @@
 
 | Pillar | Role in D.S.P. | Scope &amp; Verified Artifacts | Status |
 | :--- | :--- | :--- | :---: |
-| **OPO** *(The Demiurge)* | **Autonomous Creative &amp; Formal Synthesis Engine** | Originates theorems (`7,480` Binder), proofs (`475/475` Doctoral Monograph batches, Cycle 12 `W068–W070`), `OPO_SW_v2.47.0` (`1,125` PASS), `OPO_RSI_v0.90` (`+3` promoted / `0` regressions), `129/129` Cinema v5+ CAD suites, and `6M` procedural `.blend` → `10.85M+` live `.glb` LOD assets. | Pre-EVT R&amp;D |
+| **OPO** *(The Demiurge)* | **Autonomous Creative &amp; Formal Synthesis Engine** | Originates theorems (`7,480` Binder), proofs (`475/475` Doctoral Monograph batches, Cycle 12 `W068–W070`), `OPO_SW_v2.47.0` (`1,125` PASS), `OPO_RSI_v0.90` (`+3` promoted / `0` regressions), `129/129` Cinema v5+ CAD suites, and `6M` procedural `.blend` → **`11,998,656`** `.glb` LOD0/LOD1 assets (`635/635` shards). | Pre-EVT R&amp;D |
 | **OMNI** *(The Agent)* | **Agentic Sentient Agent** *(interface architecture)* | Stateful, expressive front-end agent for D.S.P.: living Neural-Expression HUD, Gemini-spectrum UX, Thinking / Planning / Swarm / Persistence modes, Skynet 2-tier safety (double-Esc kill switch), and local RAG across `12` engines &amp; `19` tools. *(Note: "sentient agent" reflects the project's expressive, autonomous-interface design vision — not a claim of biological consciousness or AGI.)* | **In Development** |
 | **RedComm XG+** *(Infrastructure)* | **Deterministic Comms, Hardware &amp; Edge Fabric** | SCION/optical/RF failover mesh (`< 50 ms` target, MC `1.8 ms` max), `OPO_HW_v0.9.37` (`280` BOM lines, `DEF-HW-071` closed), sub-watt Edge-Node targets (`W068`), `seL4 MCS` deterministic safety/offline failover (`W069`), and zero-trust `ML-KEM-1024` / RATS-DICE enclaves (`W070`). | Pre-EVT R&amp;D |
 
@@ -267,7 +267,7 @@ Sanitized metadata snapshots live in **[`docs/metadata_dec28_30/`](docs/metadata
 </p>
 
 - **`6,000,000` Procedural Cinema v5+ `.blend` Assets (`591.24 GiB`):** `5M` core (`535` ZIPs, `505.79 GiB`) + `1M` expansion (`100` ZIPs, `85.45 GiB`) complete on Google Drive.
-- **`10,858,656` Binary `.glb` LOD0/LOD1 Files Live (`578 / 635` Shards — `90.49%`):** `535/535` `5M` core shards audited spotless (`4,999,328` exported mesh assets; `672` empty/non-mesh prototypes skipped with `0` errors) + `43/100` `1M` shards (`5,429,328 / 6,000,000` total exported mesh assets).
+- **`11,998,656` Binary `.glb` LOD0/LOD1 Files COMPLETE &amp; Audited (`635 / 635` Shards — `272.71 GiB` / `292.82 GB` on Drive):** `535/535` `5M` core (`4,999,328` exported mesh assets, `9,998,656` GLBs, `245.96 GiB`; `672` empty/non-mesh prototypes skipped with `0` errors) + `100/100` `1M` MMORPG (`1,000,000` assets, `2,000,000` GLBs, `26.69 GiB`) = **`5,999,328 / 6,000,000` (`99.99%`, `0` errors; Drive audit: `637/637` live files, `dups=0 zeros=0 extra=0 missing=0`)**.
 - **3D Portal &amp; 1080p Reels:** [Interactive `.glb` Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) (`40` bundled MP4s + `96` on Drive) · [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) (`217` K–PhD STEM titles).
 - **Public Drive Archive Roots:** [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (`129` folders) · [`Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (`4,066` top-level items) · [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s) · [`Contributor Pack`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` drafts).
 
@@ -330,7 +330,7 @@ Full reference: **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 | **Phase I — 129 CAD &amp; 6M `.blend` Archive** | ✅ Done | `129/129` `New opo cad` Cinema v5+ suites, `5M` core + `1M` expansion `.blend` ZIPs (`591.24 GiB`), `1,352+` `#0B2545` blueprints |
 | **Phase II — Monograph &amp; Cycle 12 Formal Proofs** | ✅ Done | `475/475` monograph batches, `3` Cycle 12 formal milestones (`W068–W070`), `7,480` Binder theorems |
 | **Phase III — D.S.P. Research Index &amp; MIT Governance** | ✅ Done | Rebranded **Demiurge Seed Project (D.S.P.)**, MIT License, Contributor Pack, Research Index Site, OMNI *(In Dev)*, Sponsor Hub |
-| **Phase IV — Active `/goal`: 6M `.glb` LOD Factory** | 🚧 Active | **`578 / 635` shards live (`10,858,656` `.glb`s, `90.49%`)** — final `57` shards running (`1M_0044`–`1M_0100`) |
+| **Phase IV — 6M `.glb` LOD Factory** | ✅ Done | **`635 / 635` shards audited clean (`11,998,656` `.glb`s, `5,999,328` mesh assets, `272.71 GiB`, `0` errors)** |
 | **Phase V — EVT Hardware &amp; External Review** | 🎯 Goal | Physical bench runs (power meter, thermocouple, logic analyzer on `W068–W070` targets), `OPO-HUB-08` PCB, peer review |
 
 ### Citation

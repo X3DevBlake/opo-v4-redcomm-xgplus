@@ -15,7 +15,7 @@
     {
       "guid": "opo-v4-redcomm-xgplus",
       "name": "Demiurge Seed Project (D.S.P.)",
-      "description": "Open-source (MIT) research archive, Cycle 12 formal proofs (Lean 4.37.1 / Z3), 475/475 monograph batches, 7,480 theorems, HW v0.9.37 (280 BOM), RSI v0.90, 129 Cinema v5+ CAD suites, and 10.85M+ binary .glb LOD assets (578/635 shards). Unifies OPO (Demiurge), OMNI (agentic interface, in dev), and RedComm XG+ (infrastructure). Archival DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+      "description": "Open-source (MIT) research archive, Cycle 12 formal proofs (Lean 4.37.1 / Z3), 475/475 monograph batches, 7,480 theorems, HW v0.9.37 (280 BOM), RSI v0.90, 129 Cinema v5+ CAD suites, and 11,998,656 binary .glb LOD assets (635/635 shards audited clean, 272.71 GiB). Unifies OPO (Demiurge), OMNI (agentic interface, in dev), and RedComm XG+ (infrastructure). Archival DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
       "webpageUrl": {
         "url": "https://x3devblake.github.io/opo-v4-redcomm-xgplus/"
       },
