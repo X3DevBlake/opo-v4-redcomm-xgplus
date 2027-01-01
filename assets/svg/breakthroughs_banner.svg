@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="OPO Cycle 12 Research Highlights — 3 Verified Simulation &amp; Formal Proof Milestones (Wave 068, Wave 069, Wave 070)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Demiurge Seed Project (D.S.P.) Cycle 12 Research Highlights — Wave 068, Wave 069, Wave 070">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#040814" />
@@ -101,5 +101,5 @@
   </g>
 
   <!-- Bottom progress line -->
-  <text x="44" y="320" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.6">OPO RedComm XG+  •  Monograph: 475/475 COMPLETE  •  HW v0.9.37 (280 BOM)  •  CNSA 2.0 design alignment only (NOT FIPS 140-3/CMVP/NIAP cert)  •  Non-clinical R&amp;D only</text>
+  <text x="44" y="320" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.6">Demiurge Seed Project (D.S.P.)  •  OPO × OMNI × RedComm XG+  •  475/475 Monograph  •  HW v0.9.37 (280 BOM)  •  CNSA 2.0 align only (no FIPS/CMVP/NIAP)  •  Non-clinical R&amp;D</text>
 </svg>

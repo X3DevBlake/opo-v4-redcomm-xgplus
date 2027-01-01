@@ -6,7 +6,7 @@
     "role": "maintainer",
     "name": "Blake Prather",
     "email": "omniguyx3@gmail.com",
-    "description": "Independent researcher and sole proprietor (pre-LLC; free sole proprietorship under legal name Blake Prather, Lawrenceville, GA, USA) maintaining the open-source OPO RedComm XG+ repository. ORCID: https://orcid.org/0009-0006-3507-3172 | Zenodo DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+    "description": "Independent researcher and sole proprietor (pre-LLC; free sole proprietorship under legal name Blake Prather, Lawrenceville, GA, USA) maintaining the open-source Demiurge Seed Project (D.S.P.) repository (OPO · OMNI · RedComm XG+). ORCID: https://orcid.org/0009-0006-3507-3172 | Zenodo DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
     "webpageUrl": {
       "url": "https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html"
     }
@@ -14,8 +14,8 @@
   "projects": [
     {
       "guid": "opo-v4-redcomm-xgplus",
-      "name": "OPO RedComm XG+",
-      "description": "Open-source (MIT) research archive, Cycle 12 formal proofs (Lean 4.37.1 / Z3), 475/475 monograph batches, 7,480 theorems, HW v0.9.37 (280 BOM), RSI v0.90, 129 Cinema v5+ CAD suites, and 5.82M+ binary .glb LOD assets. Archival DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+      "name": "Demiurge Seed Project (D.S.P.)",
+      "description": "Open-source (MIT) research archive, Cycle 12 formal proofs (Lean 4.37.1 / Z3), 475/475 monograph batches, 7,480 theorems, HW v0.9.37 (280 BOM), RSI v0.90, 129 Cinema v5+ CAD suites, and 10.85M+ binary .glb LOD assets (578/635 shards). Unifies OPO (Demiurge), OMNI (agentic interface, in dev), and RedComm XG+ (infrastructure). Archival DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
       "webpageUrl": {
         "url": "https://x3devblake.github.io/opo-v4-redcomm-xgplus/"
       },

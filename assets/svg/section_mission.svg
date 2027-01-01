@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 86" width="960" height="86" role="img" aria-label="MISSION, VISION &amp; SUMMARY">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 86" width="960" height="86" role="img" aria-label="DEMIURGE SEED PROJECT (D.S.P.) — MISSION &amp; ARCHITECTURE">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#040B1A"/>
@@ -66,8 +66,8 @@
     <rect x="0" y="0" width="960" height="3.2" fill="url(#gemAura)"/>
     <path d="M40,24.0 C42.7,36.9 46.1,40.3 59.0,43 C46.1,45.7 42.7,49.1 40,62.0 C37.3,49.1 33.9,45.7 21.0,43 C33.9,40.3 37.3,36.9 40,24.0 Z" fill="url(#gemGrad)" opacity="0.92"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" begin="0s" repeatCount="indefinite"/></path>
     <path d="M922,34.0 C923.3,40.1 924.9,41.7 931.0,43 C924.9,44.3 923.3,45.9 922,52.0 C920.7,45.9 919.1,44.3 913.0,43 C919.1,41.7 920.7,40.1 922,34.0 Z" fill="#38BDF8" opacity="0.92"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></path>
-    <text x="76" y="40" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.8" fill="#F8FAFC">MISSION, VISION &amp; SUMMARY</text>
-    <text x="76" y="65" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#BAE6FD" opacity="0.92">Open pre-EVT hardware, photonic-quantum R&amp;D &amp; 3D digital twins</text>
+    <text x="76" y="40" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.8" fill="#F8FAFC">DEMIURGE SEED PROJECT (D.S.P.)</text>
+    <text x="76" y="65" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#BAE6FD" opacity="0.92">An autonomous creative force  •  OPO (Demiurge) × OMNI (Agent) × RedComm XG+ (Infra)</text>
   </g>
   
   <!-- Breathing Gemini neon border (outer soft halo + crisp animated spectrum + traveling comet) -->
