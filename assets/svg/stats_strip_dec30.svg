@@ -16,29 +16,29 @@
 
   <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" text-anchor="middle">
     <!-- 1 -->
-    <text x="100" y="46" fill="#38BDF8" font-size="25" font-weight="800">7,480</text>
+    <text x="100" y="46" fill="#38BDF8" font-size="25" font-weight="800">8,440</text>
     <text x="100" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">Binder Theorems</text>
-    <text x="100" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">P48 D04 • 48% Ep8</text>
+    <text x="100" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">P53 D02 • 44% Ep9</text>
     <line x1="200" y1="18" x2="200" y2="78" stroke="#1E3A5F" stroke-width="1" />
     <!-- 2 -->
-    <text x="300" y="46" fill="#2DD4BF" font-size="25" font-weight="800">475/475</text>
-    <text x="300" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">Monograph Batches</text>
-    <text x="300" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">S3_Batch_300 FINALE</text>
+    <text x="300" y="46" fill="#2DD4BF" font-size="25" font-weight="800">W116</text>
+    <text x="300" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">Breakthrough Waves</text>
+    <text x="300" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">+46 since W070 • 475/475</text>
     <line x1="400" y1="18" x2="400" y2="78" stroke="#1E3A5F" stroke-width="1" />
     <!-- 3 -->
-    <text x="500" y="46" fill="#4285F4" font-size="25" font-weight="800">18,435</text>
+    <text x="500" y="46" fill="#4285F4" font-size="25" font-weight="800">24,735</text>
     <text x="500" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">100K Sectors Done</text>
-    <text x="500" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">18.43% • Rollup v2</text>
+    <text x="500" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">24.74% • Rollup v2</text>
     <line x1="600" y1="18" x2="600" y2="78" stroke="#1E3A5F" stroke-width="1" />
     <!-- 4 -->
-    <text x="700" y="46" fill="#9B72CB" font-size="25" font-weight="800">1,125</text>
-    <text x="700" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">SW PASS • RSI v0.90</text>
+    <text x="700" y="46" fill="#9B72CB" font-size="25" font-weight="800">1,417</text>
+    <text x="700" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">SW PASS • RSI v0.99</text>
     <text x="700" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">+3 promoted / 0 regr</text>
     <line x1="800" y1="18" x2="800" y2="78" stroke="#1E3A5F" stroke-width="1" />
     <!-- 5 -->
-    <text x="900" y="46" fill="#FBBF24" font-size="25" font-weight="800">280</text>
+    <text x="900" y="46" fill="#FBBF24" font-size="25" font-weight="800">334</text>
     <text x="900" y="67" fill="#CBD5E1" font-size="11.5" font-weight="600">HW BOM Lines</text>
-    <text x="900" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">OPO_HW_v0.9.37</text>
+    <text x="900" y="82" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">OPO_HW_v0.9.55</text>
     <line x1="1000" y1="18" x2="1000" y2="78" stroke="#1E3A5F" stroke-width="1" />
     <!-- 6 -->
     <text x="1100" y="46" fill="#D96570" font-size="25" font-weight="800">11.99M+</text>

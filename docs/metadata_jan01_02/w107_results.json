@@ -1,0 +1,135 @@
+{
+  "wave_id": "Wave_107_Cycle18_Dynamic_Intent_UI_Beyond_A2UI",
+  "cycle": 18,
+  "bottleneck": "5 \u2014 Dynamic intent-to-UI rendering & bandwidth limits (Priority Track 1: Beyond Google A2UI 1.0, Nov 2026)",
+  "date": "2027-01-01",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": [
+    "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  ],
+  "toolchain": {
+    "lean": "4.37.1",
+    "yosys": "0.23",
+    "z3": "5.5.0",
+    "sympy": "1.13.3",
+    "scipy": "1.15.2",
+    "numpy": "2.1.3",
+    "matplotlib": "3.10.1",
+    "cvxpy": "1.10.0",
+    "weasyprint": "70.0",
+    "missing": [
+      "cbmc",
+      "sby",
+      "kani",
+      "verus",
+      "rustc",
+      "clang",
+      "zip"
+    ]
+  },
+  "rtl_formal": {
+    "module": "opo_w107_cap_ui_gate.v",
+    "bmc_20": "PASSED",
+    "k_induction_10": "PASSED (step 8)",
+    "cover_20": "4/4 PASSED (steps 2, 3, 3, 3: UI_IDLE, UI_KILL_BLANK, UI_ONLINE_HYBRID XR, UI_OFFLINE_LOCAL Voice)"
+  },
+  "lean_4": {
+    "file": "opo_w107_lean_proof.lean",
+    "theorems": 15,
+    "elapsed_ms": 581,
+    "sorry_admit_axiom": 0
+  },
+  "z3_checks": [
+    {
+      "name": "tainted_prompt_forgery",
+      "result": "unsat"
+    },
+    {
+      "name": "missing_cap_token_forgery",
+      "result": "unsat"
+    },
+    {
+      "name": "kill_switch_override",
+      "result": "unsat"
+    },
+    {
+      "name": "offline_cloud_leak",
+      "result": "unsat"
+    },
+    {
+      "name": "xr_120hz_budget_breach",
+      "result": "unsat"
+    },
+    {
+      "name": "wire_compaction_violation",
+      "result": "unsat"
+    }
+  ],
+  "a2ui_benchmark": {
+    "direct_json_bytes": 1140,
+    "a2ui_express_bytes": 380,
+    "opo_cap_ui_bytes": 120,
+    "express_vs_json_x": 3.0,
+    "opo_vs_json_x": 9.5,
+    "opo_vs_express_x": 3.17,
+    "opo_reduction_vs_json_pct": 89.47,
+    "opo_reduction_vs_express_pct": 68.42
+  },
+  "cvxpy": {
+    "solver": "CLARABEL",
+    "parse_ms": 0.8,
+    "cap_ms": 0.3,
+    "draw_ms": 2.0,
+    "active_sum_ms": 3.1,
+    "margin_to_8ms": 4.9
+  },
+  "stage1_funnel": {
+    "n_screened": 1000000,
+    "seed": 2027010107,
+    "surviving": 90697,
+    "surviving_pct": 9.07,
+    "killed_total": 909303,
+    "kill_counts": {
+      "exceeds_8ms_xr_frame": 499692,
+      "exceeds_250B_wire": 262781,
+      "exceeds_8mJ_ui_energy": 82624,
+      "exceeds_20ms_surf_sync": 45837,
+      "exceeds_1ms_cap_check": 18369
+    },
+    "survivor_stats": {
+      "frame_mean_ms": 5.003115385765311,
+      "frame_p99_ms": 7.939960986184817,
+      "wire_mean_b": 154.9745030244311,
+      "wire_p99_b": 247.98530401251608,
+      "cap_p99_us": 990.2850076522188,
+      "energy_p99_mj": 7.925255335591562,
+      "sync_p99_ms": 19.81003549032456
+    }
+  },
+  "stage2_mc": {
+    "trials": 20000,
+    "a2ui_json_misses_gt8ms": 20000,
+    "a2ui_express_misses_gt8ms": 19294,
+    "opo_cap_ui_misses_gt8ms": 0,
+    "opo_lat_mean_ms": 3.12,
+    "opo_lat_p99_ms": 4.74,
+    "opo_forgery_bypass_of_20k": 0,
+    "ub_95_fail_prob": 0.00015
+  },
+  "wiring_hooks": {
+    "OPO_50K_Product_Sectors_Catalog_v1": {
+      "mode": "read-only cross-ref",
+      "ui_wire_max_bytes": 250,
+      "xr_frame_max_ms": 8.0,
+      "cap_check_max_us": 1000.0,
+      "ui_energy_max_mj": 8.0,
+      "surface_sync_max_ms": 20.0
+    },
+    "OPO_OS_Cap_UI_Gate": "opo_w107_cap_ui_gate.v",
+    "OPO_100K_Unified_Summary_Rollup_v2": {
+      "mode": "read-only cross-ref",
+      "status_tag": "CYCLE_18_WAVE_107_VERIFIED"
+    }
+  }
+}

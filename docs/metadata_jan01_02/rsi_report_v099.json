@@ -1,0 +1,26 @@
+{
+  "package": "OPO_RSI_v0.99_2027-01-01",
+  "mode": "offline_smoke",
+  "official_live_score": null,
+  "baseline_smoke": "5/5",
+  "candidate_smoke": "5/5",
+  "smoke_delta": "+0 regressions (5/5 PASS across BFCL, Terminal-Bench, SWE-bench, LiveCodeBench, MMLU-Pro)",
+  "promoted_count": 3,
+  "promoted": [
+    "hub08_buck_migration/SKILL.md",
+    "evaluate_hub_buck_telemetry.schema.json",
+    "bench_hub08_wearable_v099.json"
+  ],
+  "quarantined_count": 1,
+  "quarantined": [
+    "rt6365gqw_drop_in_pin_swap.json"
+  ],
+  "c11_module": "c_src/rsi_pinout_gate.c (#013)",
+  "exhaustive_states": 16,
+  "violations": 0,
+  "z3_version": "5.5.0",
+  "z3_proof": "4/4 UNSAT",
+  "secret_hits": 0,
+  "base_weights_disclosure": "Base reasoning weights come from routed frontier/open-weight models; Omni harness, native function calling, test-time compute, swarm verification, and edit-test-debug loops drive parity (NOT training base weights from scratch).",
+  "tooling_gap": "cbmc / clang / gcc not installed in sandbox VM; verified via Python 16-state exhaustive model + Z3 5.5.0 BitVec."
+}

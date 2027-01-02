@@ -1,0 +1,197 @@
+{
+  "wave": "Wave_104_Cycle18_Thermal_Power_Battery",
+  "cycle": 18,
+  "bottleneck": "2 \u2014 Thermal/power/battery envelopes (quantization, KV-cache compression, sparsity, wake-word DSP)",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": {
+    "cnsa2": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "non_clinical": "\"Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification.\""
+  },
+  "toolchain": {
+    "lean": "4.37.1 (-DwarningAsError=true, 15/15, 826 ms, 0 sorry / 0 admit / 0 axiom)",
+    "yosys": "0.23 (yosys-smtbmc + z3; BMC 20 PASS, k-ind 10 step 8 PASS, Cover 20 4/4 step 3 PASS)",
+    "z3": "5.5.0",
+    "sympy": "1.13.3",
+    "scipy": "1.15.2",
+    "numpy": "2.1.3",
+    "cvxpy": "1.10.0",
+    "missing_sandbox_tools": [
+      "cbmc",
+      "sby (SymbiYosys)",
+      "kani",
+      "verus",
+      "rustc/cargo",
+      "clang",
+      "zip CLI"
+    ]
+  },
+  "stage1_mc": {
+    "N": 1000000,
+    "seed": 2027010104,
+    "surviving": 642636,
+    "surviving_pct": 64.264,
+    "killed_total": 357364,
+    "kills": {
+      "exceeds_85C_tj": 16384,
+      "exceeds_300mJ_per_tok": 79676,
+      "below_168h_battery": 104150,
+      "exceeds_60uW_wake_dsp": 65158,
+      "exceeds_1p5pp_acc_drop": 91996
+    },
+    "surv_summary": {
+      "mj_per_tok_mean": 176.3,
+      "mj_per_tok_p99": 293.2,
+      "tj_p99_c": 75.06,
+      "batt_mean_hrs": 273.6,
+      "wake_p99_uw": 58.42
+    }
+  },
+  "z3_checks": {
+    "version": "5.5.0",
+    "total": 6,
+    "unsat_count": 6,
+    "checks": [
+      {
+        "check": "kill_or_therm_crit_kills_npu",
+        "result": "UNSAT",
+        "pass": true
+      },
+      {
+        "check": "wearable_119uA_7day_20mAh",
+        "result": "UNSAT",
+        "pass": true
+      },
+      {
+        "check": "mla_fp8_16x_kv_reduction",
+        "result": "UNSAT",
+        "pass": true
+      },
+      {
+        "check": "warn_or_low_batt_blocks_fp8",
+        "result": "UNSAT",
+        "pass": true
+      },
+      {
+        "check": "g128_int4_544bits_exact",
+        "result": "UNSAT",
+        "pass": true
+      },
+      {
+        "check": "energy_2p1W_9p45toks_under_225mJ",
+        "result": "UNSAT",
+        "pass": true
+      }
+    ]
+  },
+  "sympy_cvxpy": {
+    "sympy_version": "1.13.3",
+    "mla_fp8_ratio": 16.88,
+    "wearable_20mAh_119uA_days": 7.0,
+    "cvxpy": {
+      "available": true,
+      "version": "1.10.0",
+      "solver": "CLARABEL",
+      "status": "optimal",
+      "optimal_mj_per_tok": 184.5,
+      "precision_mix": {
+        "kivi_2bit": 0.2189,
+        "int4_g128": 0.6311,
+        "fp8": 0.15
+      },
+      "expected_acc_drop_pp": 0.5,
+      "expected_mem_mult": 0.342
+    }
+  },
+  "scipy_tail_check": {
+    "scipy_version": "1.15.2",
+    "trials": 20000,
+    "baseline": {
+      "mj_mean": 271.6,
+      "mj_p99": 443.9,
+      "mj_misses_gt_300": 5735,
+      "tj_mean_c": 82.83,
+      "tj_p99_c": 113.08,
+      "tj_misses_gt_85C": 7822
+    },
+    "closed_loop_opt": {
+      "mj_mean": 185.6,
+      "mj_p99": 233.3,
+      "mj_misses_gt_300": 0,
+      "tj_mean_c": 60.9,
+      "tj_p99_c": 70.65,
+      "tj_misses_gt_85C": 0,
+      "upper_95_fail_prob": 0.00015
+    }
+  },
+  "rtl_formal": {
+    "module": "opo_w104_kv_power_governor.v",
+    "bmc_depth": 20,
+    "bmc_status": "PASSED",
+    "kind_depth": 10,
+    "kind_step": 8,
+    "kind_status": "PASSED",
+    "cover_depth": 20,
+    "cover_passed": "4/4 (steps 3, 3, 3, 3)"
+  },
+  "wiring_hooks": {
+    "OPO_50K_Product_Sectors_Catalog_v1": {
+      "read_only": true,
+      "constraints": {
+        "tj_max_c": 85.0,
+        "mj_per_tok_max": 300.0,
+        "wake_dsp_max_uw": 60.0,
+        "wearable_7d_ua_budget": 119
+      }
+    },
+    "OPO_OS_Power_Governor": {
+      "rtl_module": "opo_w104_kv_power_governor.v",
+      "precision_mix": {
+        "kivi_2bit": 0.2189,
+        "int4_g128": 0.6311,
+        "fp8": 0.15
+      }
+    },
+    "OPO_100K_Unified_Summary_Rollup_v2": {
+      "read_only": true,
+      "status_hook": "CYCLE_18_WAVE_104_VERIFIED",
+      "next_queued_wave": "Wave_105_Cycle18_Deterministic_Safety_Offline"
+    }
+  },
+  "references": [
+    {
+      "id": "digitalapplied_kv_2026",
+      "title": "KV Cache Optimization for LLMs 2026: Engineering Guide (Digital Applied, Apr 24, 2026)",
+      "url": "https://www.digitalapplied.com/blog/kv-cache-optimization-techniques-2026-engineering-guide"
+    },
+    {
+      "id": "arxiv_2604_04722",
+      "title": "Don't Waste Bits! Adaptive KV-Cache Quantization for Lightweight LLMs (arXiv:2604.04722v1)",
+      "url": "https://arxiv.org/html/2604.04722v1"
+    },
+    {
+      "id": "mobilint_turboquant_2026",
+      "title": "TurboQuant Explained: Near-Optimal KV Cache Compression (Mobilint, May 27, 2026)",
+      "url": "https://www.mobilint.com/resources/blog/turboquant-explained-near-optimal-kv-cache-compression-and-why-the-theory-breaks-down-in-practice"
+    },
+    {
+      "id": "harvard_cs2680_kivi",
+      "title": "Readings: Efficient LLM Serving \u2014 KIVI & ZipCache Quantization (Harvard CS2680)",
+      "url": "https://cs2680.seas.harvard.edu/readings/nov-30"
+    },
+    {
+      "id": "mikroe_wearable_2026",
+      "title": "Wearable Technology Trends 2026: An Engineer's Guide (MIKROE, Sep 3, 2026)",
+      "url": "https://www.mikroe.com/blog/wearable-technology-trends"
+    },
+    {
+      "id": "promptquorum_silicon_2026",
+      "title": "Edge AI Silicon for Local LLMs 2026: What Fits (PromptQuorum, Dec 13, 2026)",
+      "url": "https://www.promptquorum.com/power-local-llm/edge-ai-hardware-for-local-llms"
+    },
+    {
+      "id": "things_embedded_npu_2026",
+      "title": "NPU vs GPU for Edge AI: TOPS, Power and Which to Choose (Things Embedded, Jun 12, 2026)",
+      "url": "https://things-embedded.com/us/white-paper/gpu-vs-npu-edge-ai/"
+    }
+  ]
+}

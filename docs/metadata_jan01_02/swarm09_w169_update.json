@@ -1,0 +1,48 @@
+{
+  "wave": 169,
+  "pass": "v02",
+  "date": "2027-01-01",
+  "seed": 2026122569,
+  "swarm": "Swarm 09",
+  "anchors": {
+    "S18": 845,
+    "S19": 845,
+    "S20": 845,
+    "target_per_anchor": 4000,
+    "pct_complete": 21.125
+  },
+  "combined_swarm09": {
+    "completed": 2535,
+    "target": 12000
+  },
+  "rotation_pool": {
+    "v01_drawn": 2310,
+    "v01_total": 2310,
+    "v01_status": "COMPLETE",
+    "v02_drawn": 120,
+    "v02_total": 2310,
+    "v02_remaining": 2190,
+    "v02_pct": 5.19
+  },
+  "drawn_sectors_tier_b_p21": [
+    "SEC-41922",
+    "SEC-42144",
+    "SEC-41853",
+    "SEC-41752",
+    "SEC-40933",
+    "SEC-41330",
+    "SEC-41126",
+    "SEC-42254"
+  ],
+  "drawn_sectors_tier_c_p20": [
+    "SEC-40046",
+    "SEC-40191",
+    "SEC-40150",
+    "SEC-40736",
+    "SEC-40284",
+    "SEC-40266",
+    "SEC-40263"
+  ],
+  "mc_summary": "6/7 PASS, 1/7 FAIL (T1_LM2596T5_Thermal 4992/5000, max 138.7105 C)",
+  "z3_summary": "unsat (WC Tj = 118.00 C for Ploss <= 2.10 W)"
+}

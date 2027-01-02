@@ -1,0 +1,141 @@
+{
+  "wave_id": "Wave_105_Cycle18_Deterministic_Safety_Offline",
+  "cycle": 18,
+  "bottleneck": "3 \u2014 Deterministic safety & offline failover (microkernel isolation, formal invariants)",
+  "date": "2027-01-01",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": [
+    "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  ],
+  "toolchain": {
+    "lean": "4.37.1",
+    "yosys": "0.23",
+    "z3": "5.5.0",
+    "sympy": "1.13.3",
+    "scipy": "1.15.2",
+    "numpy": "2.1.3",
+    "matplotlib": "3.10.1",
+    "cvxpy": "1.10.0",
+    "weasyprint": "70.0",
+    "missing": [
+      "cbmc",
+      "sby",
+      "kani",
+      "verus",
+      "rustc",
+      "clang",
+      "zip"
+    ]
+  },
+  "rtl_formal": {
+    "module": "opo_w105_safety_island_watchdog.v",
+    "bmc_20": "PASSED",
+    "k_induction_10": "PASSED (step 8)",
+    "cover_20": "4/4 PASSED (steps 2, 3, 3, 3: ST_ONLINE_MESH, ST_LOCAL_OFFLINE, ST_SAFE_ISOLATED, ST_HW_KILL_LOCK)"
+  },
+  "lean_4": {
+    "file": "opo_w105_lean_proof.lean",
+    "theorems": 15,
+    "elapsed_ms": 1084,
+    "sorry_admit_axiom": 0
+  },
+  "z3_checks": [
+    {
+      "name": "ftti_budget_violation",
+      "result": "unsat"
+    },
+    {
+      "name": "kill_switch_actuator_conflict",
+      "result": "unsat"
+    },
+    {
+      "name": "spfm_asil_d_under_high_dc",
+      "result": "unsat"
+    },
+    {
+      "name": "lfm_asil_d_bound",
+      "result": "unsat"
+    },
+    {
+      "name": "offline_mesh_tx_leak",
+      "result": "unsat"
+    },
+    {
+      "name": "pmhf_1oo2_bound",
+      "result": "unsat"
+    }
+  ],
+  "sympy": {
+    "spfm_at_dc_99p3pct": 99.3,
+    "pmhf_1oo2_fit_at_250fit_2pct_ccf": 5.061,
+    "sil3_rrf": 1000.0
+  },
+  "cvxpy": {
+    "solver": "CLARABEL",
+    "det_ms": 6.0,
+    "iso_ms": 2.0,
+    "latch_ms": 1.5,
+    "active_sum_ms": 9.5,
+    "margin_to_25ms": 15.5
+  },
+  "stage1_funnel": {
+    "n_screened": 1000000,
+    "seed": 2027010105,
+    "surviving": 164622,
+    "surviving_pct": 16.462,
+    "killed_total": 835378,
+    "kill_counts": {
+      "exceeds_25ms_ftti": 69388,
+      "below_99pct_spfm": 520002,
+      "below_90pct_lfm": 131369,
+      "exceeds_10FIT_pmhf": 78615,
+      "exceeds_10us_ipc_iso": 36004
+    },
+    "survivor_stats": {
+      "ftti_mean_ms": 17.651664513685777,
+      "ftti_p99_ms": 24.767665103346083,
+      "spfm_mean_pct": 99.47417366318746,
+      "spfm_min_pct": 99.00000270910442,
+      "lfm_mean_pct": 94.24859571669302,
+      "pmhf_mean_fit": 5.491711348189945,
+      "pmhf_p99_fit": 9.911143364112725,
+      "ipc_p99_us": 9.906771354146914
+    }
+  },
+  "stage2_mc": {
+    "trials": 20000,
+    "baseline": {
+      "ftti_mean_ms": 20.48,
+      "ftti_p99_ms": 31.71,
+      "ftti_misses_gt25ms": 3483,
+      "pmhf_mean_fit": 11.76,
+      "pmhf_p99_fit": 20.3,
+      "pmhf_misses_ge10fit": 13705
+    },
+    "opo_1oo2": {
+      "ftti_mean_ms": 9.55,
+      "ftti_p99_ms": 12.36,
+      "ftti_misses_gt25ms": 0,
+      "pmhf_mean_fit": 5.06,
+      "pmhf_p99_fit": 6.57,
+      "pmhf_misses_ge10fit": 0,
+      "ub_95_fail_prob": 0.00015
+    }
+  },
+  "wiring_hooks": {
+    "OPO_50K_Product_Sectors_Catalog_v1": {
+      "mode": "read-only cross-ref",
+      "ftti_max_ms": 25.0,
+      "spfm_min_pct": 99.0,
+      "lfm_min_pct": 90.0,
+      "pmhf_max_fit": 10.0,
+      "ipc_iso_max_us": 10.0
+    },
+    "OPO_OS_Safety_Island": "opo_w105_safety_island_watchdog.v",
+    "OPO_100K_Unified_Summary_Rollup_v2": {
+      "mode": "read-only cross-ref",
+      "status_tag": "CYCLE_18_WAVE_105_VERIFIED"
+    }
+  }
+}

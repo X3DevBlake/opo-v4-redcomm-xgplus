@@ -1,0 +1,38 @@
+{
+  "wave": 156,
+  "date": "2027-01-01",
+  "sectors": [
+    "SEC-05453 v01",
+    "SEC-35449 v01"
+  ],
+  "track1_o2_diffusion": {
+    "avascular_limit_um": [
+      100.0,
+      200.0
+    ],
+    "r_hydrogel_um": 475.0,
+    "r_gelfree_um": 712.0,
+    "radius_ratio": 1.4989,
+    "volume_ratio": 3.3679
+  },
+  "track2_tsiolkovsky_leo": {
+    "dv_leo_m_s": 9400.0,
+    "mr_rp1_280s": 30.671,
+    "pmf_rp1_pct": 96.74,
+    "mr_ch4_315s": 20.967,
+    "pmf_ch4_pct": 95.23,
+    "mr_lh2_375s": 12.885,
+    "pmf_lh2_pct": 92.24
+  },
+  "digikey_bom_2027_01_01": {
+    "tps7a4700rgwt_stock": 0,
+    "tps7a4700rgwt_usd": 6.75,
+    "iso7721dr_stock": 0,
+    "iso7721dr_usd": 2.66,
+    "si8621ab_b_is_stock": 1057,
+    "si8621ab_b_is_usd": 2.39,
+    "bom_bo_total_usd": 9.41,
+    "bom_alt_total_usd": 9.14
+  },
+  "verifier_summary": "6/6 PASSED"
+}

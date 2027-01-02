@@ -15,7 +15,7 @@
     {
       "guid": "opo-v4-redcomm-xgplus",
       "name": "Demiurge Seed Project (D.S.P.)",
-      "description": "Open-source (MIT) research archive, Cycle 12 formal proofs (Lean 4.37.1 / Z3), 475/475 monograph batches, 7,480 theorems, HW v0.9.37 (280 BOM), RSI v0.90, 129 Cinema v5+ CAD suites, and 11,998,656 binary .glb LOD assets (635/635 shards audited clean, 272.71 GiB). Unifies OPO (Demiurge), OMNI (agentic interface, in dev), and RedComm XG+ (infrastructure). Archival DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+      "description": "Open-source (MIT) research archive, Cycles 12–20 formal proofs (Waves 068–116, Lean 4.37.1 / Z3 / Yosys), 475/475 monograph batches, 8,440 theorems, HW v0.9.55 (334 BOM), SW v2.66.0 (1,417 PASS), RSI v0.99, 24,735/100K sectors, 129 Cinema v5+ CAD suites, and 11,998,656 binary .glb LOD assets (635/635 shards audited clean, 272.71 GiB). Unifies OPO (Demiurge), OMNI (agentic interface, in dev), and RedComm XG+ (infrastructure). Archival DOI: https://doi.org/10.5281/zenodo.25337300. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
       "webpageUrl": {
         "url": "https://x3devblake.github.io/opo-v4-redcomm-xgplus/"
       },
@@ -57,7 +57,7 @@
         "guid": "open-rd-sponsorship",
         "status": "active",
         "name": "Open R&D Sponsorship (GitHub Sponsors)",
-        "description": "Supports open-source tooling, Cycle 12 formal proofs, bench hardware, and verification harnesses. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+        "description": "Supports open-source tooling, Cycles 12–20 formal proofs, bench hardware, and verification harnesses. Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.",
         "amount": 0,
         "currency": "USD",
         "frequency": "one-time",

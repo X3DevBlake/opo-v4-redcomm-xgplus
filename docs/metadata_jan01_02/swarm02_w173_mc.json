@@ -1,0 +1,36 @@
+{
+  "wave": 173,
+  "tier": "Tier 1 (Buildable Near-Term)",
+  "milestone": "v01 2,595-node (32.44%)",
+  "date": "2027-01-01",
+  "seed": 2027010173,
+  "samples": 100000,
+  "numpy_version": "2.1.3",
+  "matplotlib_version": "3.10.1",
+  "cuw_75_25": {
+    "pass_rate_pct": 99.313,
+    "k_mean_w_mk": 202.01,
+    "k_p05_w_mk": 188.5,
+    "rho_mean_g_cm3": 14.901,
+    "cte_mean_ppm_c": 8.95,
+    "cte_p95_ppm_c": 9.44
+  },
+  "macor_mgc": {
+    "pass_rate_pct": 99.454,
+    "mor_mean_mpa": 101.99,
+    "mor_p05_mpa": 94.08,
+    "k_mean_w_mk": 1.46,
+    "tcont_mean_c": 800.0
+  },
+  "si3n4_pecvd": {
+    "pass_rate_pct": 99.652,
+    "n_mean": 2.0,
+    "n_p05": 1.9638,
+    "n_p95": 2.0363,
+    "stress_mean_mpa": -14.99,
+    "stress_p05_mpa": -77.71,
+    "stress_p95_mpa": 47.92,
+    "unif_mean_pct": 3.2
+  },
+  "joint_system_pass_rate_pct": 98.42
+}

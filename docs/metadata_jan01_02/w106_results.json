@@ -1,0 +1,135 @@
+{
+  "wave_id": "Wave_106_Cycle18_Privacy_ZeroTrust_Enclaves",
+  "cycle": 18,
+  "bottleneck": "4 \u2014 Privacy/security & zero-trust enclaves (local data minimization, cryptographic boundaries)",
+  "date": "2027-01-01",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": [
+    "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  ],
+  "toolchain": {
+    "lean": "4.37.1",
+    "yosys": "0.23",
+    "z3": "5.5.0",
+    "sympy": "1.13.3",
+    "scipy": "1.15.2",
+    "numpy": "2.1.3",
+    "matplotlib": "3.10.1",
+    "cvxpy": "1.10.0",
+    "weasyprint": "70.0",
+    "missing": [
+      "cbmc",
+      "sby",
+      "kani",
+      "verus",
+      "rustc",
+      "clang",
+      "zip"
+    ]
+  },
+  "rtl_formal": {
+    "module": "opo_w106_mlkem_enclave_zeroizer.v",
+    "bmc_20": "PASSED",
+    "k_induction_10": "PASSED (step 8)",
+    "cover_20": "4/4 PASSED (steps 2, 3, 3, 4: ENC_LOCKED, ENC_ATTESTED_ACTIVE, ENC_TAMPER_DESTROYED, ENC_ZEROIZING)"
+  },
+  "lean_4": {
+    "file": "opo_w106_lean_proof.lean",
+    "theorems": 15,
+    "elapsed_ms": 2613,
+    "sorry_admit_axiom": 0
+  },
+  "z3_checks": [
+    {
+      "name": "mlkem1024_page_overflow",
+      "result": "unsat"
+    },
+    {
+      "name": "tamper_key_survival",
+      "result": "unsat"
+    },
+    {
+      "name": "offchip_key_exposure",
+      "result": "unsat"
+    },
+    {
+      "name": "egress_minimization_breach",
+      "result": "unsat"
+    },
+    {
+      "name": "zeroize_deadline_breach",
+      "result": "unsat"
+    },
+    {
+      "name": "dp_privacy_budget_breach",
+      "result": "unsat"
+    }
+  ],
+  "sympy": {
+    "mlkem1024_pk_ct_ss_bytes": 3168,
+    "page_4k_headroom_bytes": 928,
+    "bw_overhead_vs_768_pct": 38.03
+  },
+  "cvxpy": {
+    "solver": "CLARABEL",
+    "attest_ms": 1.6,
+    "zeroize_us": 1.0,
+    "egress_pct": 0.5,
+    "dp_epsilon": 0.8
+  },
+  "stage1_funnel": {
+    "n_screened": 1000000,
+    "seed": 2027010106,
+    "surviving": 69011,
+    "surviving_pct": 6.901,
+    "killed_total": 930989,
+    "kill_counts": {
+      "exceeds_5pct_egress": 422836,
+      "exceeds_10us_zeroize": 223289,
+      "exceeds_2p0_dp_eps": 157034,
+      "exceeds_0p15ms_decap": 89482,
+      "exceeds_8ms_attest": 38348
+    },
+    "survivor_stats": {
+      "egress_mean_pct": 2.5996665858922543,
+      "egress_p99_pct": 4.951292496058791,
+      "zeroize_p99_us": 9.902759398746479,
+      "attest_mean_ms": 4.397430846442197,
+      "attest_p99_ms": 7.925645770913624,
+      "dp_eps_mean": 1.2481555028287628,
+      "decap_p99_ms": 0.14882285992110383
+    }
+  },
+  "stage2_mc": {
+    "trials": 20000,
+    "baseline": {
+      "egress_misses_gt5pct": 20000,
+      "zeroize_misses_gt10us": 17148
+    },
+    "opo_enclave": {
+      "egress_mean_pct": 1.8,
+      "egress_p99_pct": 3.06,
+      "egress_misses_gt5pct": 0,
+      "zeroize_mean_us": 2.61,
+      "zeroize_p99_us": 4.21,
+      "zeroize_misses_gt10us": 0,
+      "ub_95_fail_prob": 0.00015
+    }
+  },
+  "wiring_hooks": {
+    "OPO_50K_Product_Sectors_Catalog_v1": {
+      "mode": "read-only cross-ref",
+      "egress_max_pct": 5.0,
+      "zeroize_max_us": 10.0,
+      "dp_eps_max": 2.0,
+      "mlkem1024_decap_max_ms": 0.15,
+      "attest_max_ms": 8.0
+    },
+    "OPO_OS_Enclave_Zeroizer": "opo_w106_mlkem_enclave_zeroizer.v",
+    "OPO_100K_Unified_Summary_Rollup_v2": {
+      "mode": "read-only cross-ref",
+      "status_tag": "CYCLE_18_WAVE_106_VERIFIED"
+    }
+  }
+}

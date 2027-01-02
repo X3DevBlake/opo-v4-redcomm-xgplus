@@ -1,0 +1,112 @@
+{
+  "wave": "Wave_114_Cycle19_Ecosystem_Scaling",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only (strictly pre-EVT modeled until bench-validated)",
+  "versions": {
+    "python": "3.11.2",
+    "numpy": "2.1.3",
+    "scipy": "1.15.2",
+    "sympy": "1.13.3",
+    "z3": "5.5.0",
+    "cvxpy": "1.10.0",
+    "matplotlib": "3.10.1",
+    "lean": "4.37.1",
+    "missing_or_blocked_tools": [
+      "yosys (missing libtcl8.6.so)",
+      "cbmc",
+      "sby",
+      "kani",
+      "verus",
+      "rustc",
+      "clang",
+      "cli zip"
+    ]
+  },
+  "z3": {
+    "unsat_count": 6,
+    "total": 6,
+    "checks": {
+      "kill_revokes_all_grants": "unsat",
+      "invalid_tier_blocked": "unsat",
+      "safety_tier_no_inter_td": "unsat",
+      "safety_tier_requires_full_guard": "unsat",
+      "overload_85_blocked": "unsat",
+      "inter_td_requires_scion_policy": "unsat"
+    }
+  },
+  "sympy_scaling": {
+    "total_nodes": 1000000,
+    "fleet_counts": {
+      "Wearable": 400000,
+      "Phone_XR": 250000,
+      "Laptop_Hub": 100000,
+      "Home_Matter": 150000,
+      "Industrial": 60000,
+      "Vehicle": 40000
+    },
+    "total_active_power_mw": 12.1004,
+    "avg_power_per_node_w": 12.1004,
+    "flat_bgp_entries": 250000,
+    "scion_path_descriptors": 1200,
+    "routing_table_reduction_pct": 99.52,
+    "local_only_pct": 86.4,
+    "cloud_offload_pct": 13.6
+  },
+  "cvxpy_pop_bw": {
+    "status": "optimal",
+    "solver": "CLARABEL",
+    "alloc_mbps": {
+      "Wearable": 40.0,
+      "Phone_XR": 140.0,
+      "Laptop_Hub": 160.0,
+      "Home_Matter": 63.8,
+      "Industrial": 136.7,
+      "Vehicle": 159.5
+    },
+    "total_mbps": 700.0,
+    "cap_mbps": 750.0,
+    "margin_mbps": 50.0
+  },
+  "stage1_funnel": {
+    "N": 1000000,
+    "seed": 2027010114,
+    "killed_admit_lat_gt_6ms": 266980,
+    "killed_hops_gt_6": 73097,
+    "killed_pop_util_gt_85pct": 67096,
+    "killed_attest_gt_4_5ms": 92756,
+    "killed_drop_gt_1pct": 14009,
+    "total_killed": 513938,
+    "surviving": 486062,
+    "survival_pct": 48.61,
+    "survivor_p99": {
+      "admit_lat_ms": 5.94,
+      "inter_td_hops": 5.93,
+      "pop_util_pct": 84.44,
+      "attest_ms": 4.43,
+      "handoff_drop_pct": 0.918
+    }
+  },
+  "stage2_mc": {
+    "trials": 20000,
+    "admit_lat_mean_ms": 3.42,
+    "admit_lat_p99_ms": 5.0,
+    "inter_td_mean_ms": 14.78,
+    "inter_td_p99_ms": 21.67,
+    "isolation_violations": 0,
+    "rule_of_3_95_ub": 0.00015
+  },
+  "wiring_hooks": {
+    "OPO_50K_Product_Sectors_Catalog_v1": {
+      "fleet_benchmark_nodes": 1000000,
+      "scion_routing_table_reduction_pct": 99.52,
+      "local_only_inference_pct": 86.4,
+      "pop_bw_total_mbps": 700.0,
+      "admit_lat_p99_ms": 5.0
+    },
+    "OPO_OS_Fleet_Admission_Gate": "opo_w114_fleet_admission_gate.v",
+    "OPO_100K_Unified_Summary_Rollup_v2": "CYCLE_19_WAVE_114_VERIFIED"
+  },
+  "disclaimers": [
+    "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "batch": "P53_D02_S295_B422",
+  "theorems": "T8421-T8440",
+  "cumulative_theorems": 8440,
+  "epoch_9_pct": 44.0,
+  "python_version": "3.11.2",
+  "z3_status": "unsat",
+  "lean_binary": "unavailable",
+  "tests_passed": 5,
+  "tests_total": 5,
+  "metrics": {
+    "rtt_tn_ms": 10.0,
+    "rtt_ntn_ms": 12.89,
+    "t_failover_ms": 27.89,
+    "sla_margin_ms": 22.11,
+    "mldsa87_bytes": 7219,
+    "mldsa87_8hop_frames": 6,
+    "mldsa87_spare_bytes": 917
+  },
+  "disclaimers": {
+    "cnsa2": "Design alignment only - NOT FIPS 140-3, CMVP, or NIAP certification",
+    "lean_binary": "Unavailable in runtime; cross-verified via Python 3.11.2 + z3"
+  }
+}

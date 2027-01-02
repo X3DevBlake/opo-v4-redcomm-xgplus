@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="#2-cycle-12-formal-research-milestones-wave-068070"><img src="assets/svg/breakthroughs_banner.svg" alt="Demiurge Seed Project (D.S.P.) Cycle 12 Research Highlights — Wave 068, Wave 069, Wave 070" width="100%" /></a>
+<a href="#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot"><img src="assets/svg/breakthroughs_banner.svg" alt="Demiurge Seed Project (D.S.P.) Cycle 12 Research Highlights — Wave 068, Wave 069, Wave 070" width="100%" /></a>
 
 <br />
 
@@ -14,7 +14,7 @@
 
 **[★ Interactive Research Index](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
 **[Architecture (§1)](#1-architecture--executive-summary)** ·
-**[Milestones W068–W070 (§2)](#2-cycle-12-formal-research-milestones-wave-068070)** ·
+**[Waves 071–116 (§2)](#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot)** ·
 **[Research Ledger (§3)](#3-dec-2830-2026-verified-research-ledger)** ·
 **[Domains (§4)](#4-scientific-research-domains--empirical-charts)** ·
 **[CAD &amp; Fleet (§5)](#5-physical-prototypes-aerial-fleet--0b2545-blueprints)** ·
@@ -24,8 +24,8 @@
 **[MIT License](LICENSE)**
 
 <p>
-  <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>45/45 Lean 4.37.1 Proofs (Cycle 12)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>7,480 Binder Theorems</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Waves 071–116 (Cycles 13–20)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>8,440 Binder Theorems</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>11,998,656 .GLB LODs (635/635 Shards)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
 </p>
@@ -42,8 +42,8 @@
 | Section | Focus | Primary Artifact |
 | :--- | :--- | :--- |
 | **[§1. Architecture &amp; Executive Summary](#1-architecture--executive-summary)** | Three-pillar D.S.P. stack (`OPO` · `OMNI` · `RedComm XG+`) | System diagram &amp; mission |
-| **[§2. Cycle 12 Formal Milestones (`W068–W070`)](#2-cycle-12-formal-research-milestones-wave-068070)** | Sub-watt power, safety failover, zero-trust PQC enclaves | [`research/breakthroughs_dec30/`](research/breakthroughs_dec30/) |
-| **[§3. Dec 28–30, 2026 Verified Research Ledger](#3-dec-2830-2026-verified-research-ledger)** | Monograph `475/475`, `7,480` theorems, `SW`/`RSI`/`HW`, swarms | [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md) |
+| **[§2. Cycles 18–20 Breakthroughs (`W071–W116`)](#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot)** | Sub-500B KV, SCION handoff, Intent-UI, 1M-node fleet &amp; CodePilot | [`docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md) |
+| **[§3. Jan 1–2, 2027 Verified Research Ledger](#3-jan-12-2027-verified-research-ledger)** | `8,440` theorems, `24,735/100K`, `HW v0.9.55`, `SW v2.66.0`, `RSI v0.99` | [`docs/metadata_jan01_02/`](docs/metadata_jan01_02/) |
 | **[§4. Scientific Domains &amp; Empirical Charts](#4-scientific-research-domains--empirical-charts)** | 7 engineering tracks + simulation plots | [`media/research_charts/`](media/research_charts/) |
 | **[§5. Aerial Fleet &amp; `#0B2545` CAD Blueprints](#5-physical-prototypes-aerial-fleet--0b2545-blueprints)** | Orb (`OPO-MAR-ORB-08`), Triangle, jets, drones, `129` CAD suites | [`docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md`](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md) |
 | **[§6. Digital Twins &amp; 3D Asset Archive](#6-digital-twins--procedural-3d-asset-archive)** | `6M` `.blend` + `11,998,656` `.glb` LODs (`635/635` audited) | [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) |
@@ -64,9 +64,9 @@
 
 | Pillar | Role in D.S.P. | Scope &amp; Verified Artifacts | Status |
 | :--- | :--- | :--- | :---: |
-| **OPO** *(The Demiurge)* | **Autonomous Creative &amp; Formal Synthesis Engine** | Originates theorems (`7,480` Binder), proofs (`475/475` Doctoral Monograph batches, Cycle 12 `W068–W070`), `OPO_SW_v2.47.0` (`1,125` PASS), `OPO_RSI_v0.90` (`+3` promoted / `0` regressions), `129/129` Cinema v5+ CAD suites, and `6M` procedural `.blend` → **`11,998,656`** `.glb` LOD0/LOD1 assets (`635/635` shards). | Pre-EVT R&amp;D |
+| **OPO** *(The Demiurge)* | **Autonomous Creative &amp; Formal Synthesis Engine** | Originates theorems (`8,440` Binder), proofs (`475/475` Doctoral Monograph batches, Cycles 12–20 **`W068–W116`**), `OPO_SW_v2.66.0` (`1,417` PASS), `OPO_RSI_v0.99` (`+3` promoted / `0` regressions), `129/129` Cinema v5+ CAD suites, and `6M` procedural `.blend` → **`11,998,656`** `.glb` LOD0/LOD1 assets (`635/635` shards). | Pre-EVT R&amp;D |
 | **OMNI** *(The Agent)* | **Agentic Sentient Agent** *(interface architecture)* | Stateful, expressive front-end agent for D.S.P.: living Neural-Expression HUD, Gemini-spectrum UX, Thinking / Planning / Swarm / Persistence modes, Skynet 2-tier safety (double-Esc kill switch), and local RAG across `12` engines &amp; `19` tools. *(Note: "sentient agent" reflects the project's expressive, autonomous-interface design vision — not a claim of biological consciousness or AGI.)* | **In Development** |
-| **RedComm XG+** *(Infrastructure)* | **Deterministic Comms, Hardware &amp; Edge Fabric** | SCION/optical/RF failover mesh (`< 50 ms` target, MC `1.8 ms` max), `OPO_HW_v0.9.37` (`280` BOM lines, `DEF-HW-071` closed), sub-watt Edge-Node targets (`W068`), `seL4 MCS` deterministic safety/offline failover (`W069`), and zero-trust `ML-KEM-1024` / RATS-DICE enclaves (`W070`). | Pre-EVT R&amp;D |
+| **RedComm XG+** *(Infrastructure)* | **Deterministic Comms, Hardware &amp; Edge Fabric** | SCION/optical/RF failover mesh (`< 50 ms` target, MC `1.8 ms` max), `OPO_HW_v0.9.55` (`334` BOM lines, `DEF-HW-089` closed), sub-watt Edge-Node targets (`W068`), `seL4 MCS` deterministic safety/offline failover (`W069`), and zero-trust `ML-KEM-1024` / RATS-DICE enclaves (`W070`). | Pre-EVT R&amp;D |
 
 ```mermaid
 flowchart TB
@@ -88,46 +88,69 @@ flowchart TB
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
-## 2. Cycle 12 Formal Research Milestones (Wave 068–070)
+## 2. Cycles 18–20 Breakthroughs (`Wave 104–109` &amp; `Wave 114–116`) + `CodePilot`
 
-> **Honest Pre-EVT Scientific Framing (`HYPOTHESIS / R&amp;D concept only`):** Each milestone below cleared **`1,000,000` Monte Carlo samples**, **`15/15` Lean `4.37.1` theorems (`0 sorry / 0 admit / 0 axiom`)**, **`6/6` Z3 `5.5.0` `UNSAT`**, and **CVXPY `1.10.0` (`CLARABEL`) optimality**. These are **verified simulation and formal-proof engineering targets — NOT yet measured on physical silicon (power meter, thermocouple, or logic analyzer) and NOT externally peer-reviewed**. Full matrices, BibTeX citations, and scripts live in **[`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md)**.
+> **Honest Pre-EVT Scientific Framing (`HYPOTHESIS / R&amp;D concept only`):** Between Dec 30 and Jan 2 (`05:01Z`), `OPO_Breakthroughs` grew by **`+46` wave folders** (`Wave 070` → **`Wave 116`**, Cycles 13–20). All metrics below are **verified simulation, SMT, formal-proof, and convex-optimization engineering targets — NOT yet measured on physical silicon and NOT externally peer-reviewed**. Full report, tool-gap disclosures, and `Wave 071–116` index live in **[`docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md)** *(prior Cycle 12 archive: [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md))*.
+
+| Wave | Track / Domain | Headline Modeled Result | Formal / MC Checks | Artifacts |
+| :--- | :--- | :--- | :--- | :--- |
+| **`Wave 108`** | Sub-500B KV-Cache &amp; Edge Energy | **`410.0 B/tok`** opt KV (vs. `890` DS-V4.1) · **`119.13 mJ/tok`** whole-sys opt (vs. `425` Pi5+Hailo-10H) | `300K/300K` MC (`0` sink evict) · Z3 `6/6 UNSAT` · CVXPY optimal · C99 guard | [`w108_results.json`](docs/metadata_jan01_02/w108_results.json) |
+| **`Wave 109`** | Latency &amp; SCION KV Handoff | **`43.75 ms`** 4K KV handoff (`1.9×` vs. `82.91` V4.1) · **`134.09 ms`** TTFT p99 (`≤150`) | `0/20K` breaches · ITL `29.81 ms` p99 · CVXPY `112.0 ms` · Z3 `6/6 UNSAT` | [`w109_results.json`](docs/metadata_jan01_02/w109_results.json) · [Fig 1](media/breakthroughs_jan02/fig1_w109_ttft_handoff.png) |
+| **`Wave 107`** | Intent-to-UI Beyond A2UI 1.0 | **`4.74 ms` p99** UI (`≤8 ms`, `0/20K` misses vs. `20K` A2UI JSON) · **`0/20K` forgery** | Yosys `0.23` **BMC20 / k-ind10 / Cover 4/4** · Lean `15/15` (`0 sorry`) | [`w107_results.json`](docs/metadata_jan01_02/w107_results.json) · [Fig 1](media/breakthroughs_jan02/fig1_w107_a2ui_bench.png) |
+| **`Wave 105`** | Deterministic Safety (`1oo2`) | **`12.36 ms` p99 FTTI** (`≤25`) · **`6.57 FIT` p99 PMHF** (`≤10`, `99.3%` SPFM) | Yosys `0.23` **BMC20 / k-ind10 / Cover 4/4** · Lean `15/15` (`0 sorry`) | [`w105_results.json`](docs/metadata_jan01_02/w105_results.json) · [Fig 1](media/breakthroughs_jan02/fig1_w105_ftti_pmhf.png) |
+| **`Wave 106`** | ML-KEM-1024 Enclave Zeroizer | **`4.21 µs` p99 zeroize** (`≤10`) · **`3.06%` p99 egress** (`≤5%`) | Yosys `0.23` **BMC20 / k-ind10 / Cover 4/4** · Lean `15/15` (`0 sorry`) | [`w106_results.json`](docs/metadata_jan01_02/w106_results.json) · [Fig 1](media/breakthroughs_jan02/fig1_w106_egress_zeroize.png) |
+| **`Wave 104`** | Thermal / Power / Battery + RTL | **`176.3 mJ/tok` mean** · **`75.06 °C` Tj p99** · **`273.6 h`** batt mean · **`58.42 µW`** DSP | Yosys `0.23` **BMC20 / k-ind10 / Cover 4/4** · Lean `15/15` (`0 sorry`) | [`w104_results.json`](docs/metadata_jan01_02/w104_results.json) · [Fig 1](media/breakthroughs_jan02/fig1_w104_energy_thermal.png) |
+| **`Wave 114`** | EdgeNode Ecosystem Scaling *(Jan 2)* | **`12.10 MW`** (`1M` nodes) · **`-99.52%`** SCION table vs. `250K` BGP · `5.0 ms` admit p99 | `9/10` PASS: Z3 `6/6` · Lean `10/10` · `0/20K` isol *(Yosys blocked)* | [`w114_results.json`](docs/metadata_jan01_02/w114_results.json) · [Fig 1](media/breakthroughs_jan02/fig1_w114_fleet_scaling.png) |
+| **`Wave 115`** | EdgeNode Latency Budgets *(Jan 2)* | Hybrid SCION **`215 ms` p99** (`-48.81%` vs. cloud) · Edge NPU **`95.45 ms` p99** | `9/10` PASS: Z3 `6/6` · Lean `10/10` · `0/20K` arb *(Yosys blocked)* | [`DEC_30_JAN_02...md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md) |
+| **`Wave 116`** | EdgeNode Thermal/KV/KWS *(Jan 2)* | **`27.4 µA` (`30.41 d` ring)** · **`41.22 mJ/tok` mean** · **`411.7 B/tok` mean KV** | `9/10` PASS: Z3 `6/6` · Lean `10/10` · `0/20K` ctrl *(Yosys blocked)* | [`DEC_30_JAN_02...md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md) |
+| **`CodePilot`** | RedComm Failover State Machine | **`480 / 480` C99** transitions (`gcc -O2 -Werror`) · **`7/7` Z3 BitVec UNSAT** | Lean `4.37.1` PASS (`981 ms`, `0 sorry`; `sby/cbmc` absent) | [`codepilot_rc_manifest.json`](docs/metadata_jan01_02/codepilot_rc_manifest.json) |
+
+| Wave 109 — TTFT &amp; SCION KV Handoff | Wave 107 — Intent-UI Beyond A2UI | Wave 114 — 1M-Node Fleet Scaling |
+| :---: | :---: | :---: |
+| [![Wave 109 Fig 1](media/breakthroughs_jan02/fig1_w109_ttft_handoff.png)](media/breakthroughs_jan02/fig1_w109_ttft_handoff.png) | [![Wave 107 Fig 1](media/breakthroughs_jan02/fig1_w107_a2ui_bench.png)](media/breakthroughs_jan02/fig1_w107_a2ui_bench.png) | [![Wave 114 Fig 1](media/breakthroughs_jan02/fig1_w114_fleet_scaling.png)](media/breakthroughs_jan02/fig1_w114_fleet_scaling.png) |
+
+<details>
+<summary><strong>Expand Additional Jan 1–2 Plots (W104 Thermal, W105 FTTI/PMHF, W106 Zeroizer, W109 Funnel, W114 Isolation, Swarm 02 W173)</strong></summary>
+<br />
+
+| Wave 104 — Energy &amp; Thermal | Wave 105 — FTTI &amp; PMHF | Wave 106 — Zeroizer &amp; Egress |
+| :---: | :---: | :---: |
+| [![W104 Fig 1](media/breakthroughs_jan02/fig1_w104_energy_thermal.png)](media/breakthroughs_jan02/fig1_w104_energy_thermal.png) | [![W105 Fig 1](media/breakthroughs_jan02/fig1_w105_ftti_pmhf.png)](media/breakthroughs_jan02/fig1_w105_ftti_pmhf.png) | [![W106 Fig 1](media/breakthroughs_jan02/fig1_w106_egress_zeroize.png)](media/breakthroughs_jan02/fig1_w106_egress_zeroize.png) |
+
+| Wave 109 — TTFT Funnel | Wave 114 — Isolation Funnel | Swarm 02 Wave 173 Dashboard |
+| :---: | :---: | :---: |
+| [![W109 Fig 2](media/breakthroughs_jan02/fig2_w109_funnel_ttft.png)](media/breakthroughs_jan02/fig2_w109_funnel_ttft.png) | [![W114 Fig 2](media/breakthroughs_jan02/fig2_w114_funnel_isolation.png)](media/breakthroughs_jan02/fig2_w114_funnel_isolation.png) | [![Swarm 02 W173](media/breakthroughs_jan02/w173_swarm02_dashboard.png)](media/breakthroughs_jan02/w173_swarm02_dashboard.png) |
+
+</details>
+
+<details>
+<summary><strong>Expand Archived Cycle 12 Formal Milestones (`Wave 068–070`, Dec 30, 2026)</strong></summary>
+<br />
 
 | # | Breakthrough Milestone | D.S.P. Pillar | Headline Modeled Result (p99 / p01) | Formal Checks | Reproducible Artifacts |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| **01** | **Wave 068 — Sub-Watt Edge-Node Thermal / Power / Battery** | RedComm XG+ / OPO | **`4.877 mJ/tok`** (**`61.0×` lower** vs. `297.3 mJ/tok` GPU baseline) · `828.615 mW` (`≤840`) · `35.519 °C` (`≤35.80`) · `212.453 µW` DSP · **`43.162 h`** batt p01 | `97.164%` MC (`N=1M`) · Lean `15/15` · Z3 `6/6 UNSAT` · CVXPY `840.0 mW` | [Lean](research/breakthroughs_dec30/wave_068/OPO_W068_Proof.lean) · [Verify](research/breakthroughs_dec30/wave_068/verify_opo_edgenode_w068.py) · [JSON](research/breakthroughs_dec30/wave_068/OPO_W068_Results_Index.json) · [Bib](research/breakthroughs_dec30/wave_068/OPO_W068_References.bib) |
-| **02** | **Wave 069 — Deterministic Safety &amp; Offline Failover** | RedComm XG+ / OMNI | **`15.997 ms`** offline failover (`≤16.50`) · **`413.668 ns`** IPC (`≤420`) · `1.431 ms` HW kill-switch · `3.262 ms` E-stop · `7.904 ms` watchdog | `96.710%` MC (`N=1M`) · Lean `15/15` · Z3 `6/6 UNSAT` · CVXPY `16.50 ms` | [Lean](research/breakthroughs_dec30/wave_069/OPO_W069_Proof.lean) · [Verify](research/breakthroughs_dec30/wave_069/verify_opo_edgenode_w069.py) · [JSON](research/breakthroughs_dec30/wave_069/OPO_W069_Results_Index.json) · [Bib](research/breakthroughs_dec30/wave_069/OPO_W069_References.bib) |
-| **03** | **Wave 070 — Zero-Trust PQC Enclaves &amp; LDP Privacy** | RedComm XG+ | **`2.733 ms`** ML-KEM-1024 re-key (`≤3.10`) · `1.121 ms` RATS/DICE attest · `2.624%` TEE OH · `ε = 0.5436` (`≤0.55`) · **`0.000%` raw PII leak** | `95.000%` MC (`N=1M`) · Lean `15/15` · Z3 `6/6 UNSAT` · CVXPY `2.900 ms` | [Lean](research/breakthroughs_dec30/wave_070/opo_w070_proof.lean) · [Verify](research/breakthroughs_dec30/wave_070/opo_w070_verify.py) · [JSON](research/breakthroughs_dec30/wave_070/opo_w070_results.json) · [Bib](research/breakthroughs_dec30/wave_070/opo_w070_refs.bib) |
-
-| Wave 068 — Thermal / Power | Wave 069 — Safety / Failover | Wave 070 — PQC Enclave Latency |
-| :---: | :---: | :---: |
-| [![Wave 068 Fig 1](media/breakthroughs_dec30/OPO_W068_Fig1_Thermal_Power.png)](media/breakthroughs_dec30/OPO_W068_Fig1_Thermal_Power.png) | [![Wave 069 Fig 1](media/breakthroughs_dec30/OPO_W069_Fig1_Safety_Failover.png)](media/breakthroughs_dec30/OPO_W069_Fig1_Safety_Failover.png) | [![Wave 070 Fig 1](media/breakthroughs_dec30/opo_w070_fig1_enclave_latency.png)](media/breakthroughs_dec30/opo_w070_fig1_enclave_latency.png) |
-
-<details>
-<summary><strong>Expand Fig 2 Convex Budgets, Funnel Screening &amp; Privacy Frontier Plots (Wave 068–070)</strong></summary>
-<br />
-
-| Wave 068 — 840 mW Funnel | Wave 069 — 16.50 ms Funnel | Wave 070 — Privacy Frontier |
-| :---: | :---: | :---: |
-| [![Wave 068 Fig 2](media/breakthroughs_dec30/OPO_W068_Fig2_Power_Funnel.png)](media/breakthroughs_dec30/OPO_W068_Fig2_Power_Funnel.png) | [![Wave 069 Fig 2](media/breakthroughs_dec30/OPO_W069_Fig2_Safety_Funnel.png)](media/breakthroughs_dec30/OPO_W069_Fig2_Safety_Funnel.png) | [![Wave 070 Fig 2](media/breakthroughs_dec30/opo_w070_fig2_privacy_frontier.png)](media/breakthroughs_dec30/opo_w070_fig2_privacy_frontier.png) |
+| **01** | **Wave 068 — Sub-Watt Edge-Node Thermal / Power / Battery** | RedComm XG+ / OPO | `4.877 mJ/tok` (`61.0×` lower vs. `297.3` GPU) · `828.6 mW` · `43.16 h` batt p01 | `97.164%` MC · Lean `15/15` · Z3 `6/6` | [Lean](research/breakthroughs_dec30/wave_068/OPO_W068_Proof.lean) · [Verify](research/breakthroughs_dec30/wave_068/verify_opo_edgenode_w068.py) · [JSON](research/breakthroughs_dec30/wave_068/OPO_W068_Results_Index.json) |
+| **02** | **Wave 069 — Deterministic Safety &amp; Offline Failover** | RedComm XG+ / OMNI | `15.997 ms` failover · `413.7 ns` IPC · `1.431 ms` kill-switch | `96.710%` MC · Lean `15/15` · Z3 `6/6` | [Lean](research/breakthroughs_dec30/wave_069/OPO_W069_Proof.lean) · [Verify](research/breakthroughs_dec30/wave_069/verify_opo_edgenode_w069.py) · [JSON](research/breakthroughs_dec30/wave_069/OPO_W069_Results_Index.json) |
+| **03** | **Wave 070 — Zero-Trust PQC Enclaves &amp; LDP Privacy** | RedComm XG+ | `2.733 ms` ML-KEM-1024 re-key · `ε = 0.5436` · `0.000%` raw PII leak | `95.000%` MC · Lean `15/15` · Z3 `6/6` | [Lean](research/breakthroughs_dec30/wave_070/opo_w070_proof.lean) · [Verify](research/breakthroughs_dec30/wave_070/opo_w070_verify.py) · [JSON](research/breakthroughs_dec30/wave_070/opo_w070_results.json) |
 
 </details>
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
-## 3. Dec 28–30, 2026 Verified Research Ledger
+## 3. Jan 1–2, 2027 Verified Research Ledger
 
-Sanitized metadata snapshots live in **[`docs/metadata_dec28_30/`](docs/metadata_dec28_30/)** and **[`docs/metadata_dec27_28/`](docs/metadata_dec27_28/)**. Prior milestones are archived in **[`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md)** and **[`CHANGELOG.md`](CHANGELOG.md)**.
+Latest sanitized metadata snapshots live in **[`docs/metadata_jan01_02/`](docs/metadata_jan01_02/)** (prior: [`docs/metadata_dec28_30/`](docs/metadata_dec28_30/) and **[`docs/metadata_dec27_28/`](docs/metadata_dec27_28/)**. Prior milestones are archived in **[`docs/DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md)** and **[`CHANGELOG.md`](CHANGELOG.md)**.
 
-| Workstream | D.S.P. Pillar | Dec 28 | Dec 30 Verified (`20:48 UTC`) | Evidence / Snapshot |
+| Workstream | D.S.P. Pillar | Dec 30 | Jan 2 Verified (`05:01 UTC`) | Evidence / Snapshot |
 | :--- | :---: | :---: | :---: | :--- |
 | **Doctoral Monograph Phase IV** | OPO | `320/475` | **`475/475` (`100.00%`)** | **`S3_Batch_300` GRAND FINALE**: Series 1 `75/75` + Series 2 `100/100` + Series 3 `300/300` (Lean `4.37.1`, Z3 `4/4 unsat`, C11 `10/10`, MC `1000/1000`) · [`s3_300_verify.json`](docs/metadata_dec28_30/s3_300_verify.json) |
-| **Master Binder Theorems (`Epoch 8`)** | OPO | `~6,900` | **`7,480` theorems** | `P48_D04_S247_T7461–T7480` (`48.0%` Ep8; Python `3.11.2` + `z3` `unsat`; `lean` binary unavailable in Mission Control runtime) · [`p48_d04_results.json`](docs/metadata_dec28_30/p48_d04_results.json) |
-| **100K Swarms Rollup v2** | OPO | `11,505` | **`18,435 / 100,000`** | **`18.43%`** across `25` active sectors · Swarm 02 `W130` (`100K` MC, `99.85%`) · Swarm 09 `W121` (`15.13%`, `7/7` MC) · [`swarm02_w130_mc.json`](docs/metadata_dec28_30/swarm02_w130_mc.json) · [`swarm09_w121_mc.json`](docs/metadata_dec28_30/swarm09_w121_mc.json) |
-| **OPO Software &amp; CLI** | OPO / RedComm | `955` PASS | **`1,125` PASS (`v2.47.0`)** | SEP-2356 `opo file-preflight`, RedComm failover MC `100.0%` / `1.8 ms` max, `5/5` offline smoke (`live=null`), `secrets=0` · [`sw_test_report_v2470.json`](docs/metadata_dec28_30/sw_test_report_v2470.json) |
-| **Recursive Self-Improvement (`RSI`)** | OPO / OMNI | `v0.80` | **`OPO_RSI_v0.90`** | `+3` promoted / `1` quarantined / `0` regressions, `5/5` offline smoke, `official_live_status: SKIPPED_NO_LIVE_KEY` · [`rsi_eval_v090.json`](docs/metadata_dec28_30/rsi_eval_v090.json) |
-| **Hardware &amp; BOM** | RedComm XG+ | `232` BOM | **`280` BOM (`v0.9.37`)** | `DEF-HW-071` closed (`8/8` PASS): `XFL4020-222MEB` EOL cross-ref → `XGL4020-222ME_`, `0.094 W` DCR loss, `0.265 A` avg / `0.327 A` max ripple MC · [`hw_verify_v0937.json`](docs/metadata_dec28_30/hw_verify_v0937.json) |
-| **Core Rev B &amp; Ecosystem CAD** | OPO / RedComm | `P800` | **`P850` + `B69`** | `850` Rev B milestone plates (`OPO-REV-174`..`175`) + `ECO-CAD-B68`..`B69` + **`129/129`** `New opo cad` Cinema v5+ folders |
-| **BioSim &amp; Aerospace** | OPO | Dec 28 | **`Wave 112` (`6/6 PASS`)** | Non-clinical `SEC-05321` rapid endotoxin (rFC/rCR vs LAL) &amp; `SEC-35317` riblets/NLF cruise drag reduction · [`biosim_w112.json`](docs/metadata_dec28_30/biosim_w112.json) |
+| **Master Binder Theorems (`Epoch 9`)** | OPO | `7,480` | **`8,440` theorems** | `P53_D02_S295_T8421–T8440` (`44.0%` Ep9, **`+960`**; Phase 52 capstone complete; Python + `z3 unsat`) · [`p53_d02_results.json`](docs/metadata_jan01_02/p53_d02_results.json) |
+| **100K Swarms Rollup v2** | OPO | `18,435` | **`24,735 / 100,000`** | **`24.74%`** (`+6,300` sectors!) · S02 `W173` (`98.42%` MC) · S09 `W169` (`21.13%`, `6/7` MC, `1` thermal flag) · [`swarm02_w173_mc.json`](docs/metadata_jan01_02/swarm02_w173_mc.json) · [`swarm09_w169_update.json`](docs/metadata_jan01_02/swarm09_w169_update.json) |
+| **OPO Software &amp; CLI** | OPO / RedComm | `1,125` PASS | **`1,417` PASS (`v2.66.0`)** | `GAP-PAR-15..18` closed, C11 `#015`, Z3 `4/4 UNSAT`, `0` secrets, `offline_smoke_only` · [`sw_verify_v2660.json`](docs/metadata_jan01_02/sw_verify_v2660.json) |
+| **Recursive Self-Improvement (`RSI`)** | OPO / OMNI | `v0.90` | **`OPO_RSI_v0.99`** | `+3` promoted / `1` quarantined / `0` regressions (`5/5` smoke, `official_live_score: null`, Z3 `4/4 UNSAT`) · [`rsi_report_v099.json`](docs/metadata_jan01_02/rsi_report_v099.json) |
+| **Hardware &amp; BOM** | RedComm XG+ | `280` BOM | **`334` BOM (`v0.9.55`)** | `DEF-HW-089` closed (`8/8` PASS): removed EOL `TMP117AIDRVT`, `10K/10K` MC, Z3 `4/4 UNSAT` · [`hw_verify_v0955.json`](docs/metadata_jan01_02/hw_verify_v0955.json) |
+| **CAD Plates, Campus &amp; Edu** | OPO / RedComm | `P850`, `790` sh | **`2,330` plates · `1,230` sh** | Rev B **`P960`** + Eco **`E1370`** · Textbooks **`55,848 pp` / `537` vols** · Cleanroom `SEC-49189` Run 60 (`5/5`) · [`sec49189_run60.json`](docs/metadata_jan01_02/sec49189_run60.json) |
+| **BioSim &amp; Aerospace** | OPO | `Wave 112` | **`Wave 156` (`6/6 PASS`)** | Non-clinical `SEC-05453` organoid O₂ diffusion &amp; `SEC-35449` water-to-orbit Tsiolkovsky budgets · [`biosim_w156_results.json`](docs/metadata_jan01_02/biosim_w156_results.json) |
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -269,7 +292,7 @@ Sanitized metadata snapshots live in **[`docs/metadata_dec28_30/`](docs/metadata
 - **`6,000,000` Procedural Cinema v5+ `.blend` Assets (`591.24 GiB`):** `5M` core (`535` ZIPs, `505.79 GiB`) + `1M` expansion (`100` ZIPs, `85.45 GiB`) complete on Google Drive.
 - **`11,998,656` Binary `.glb` LOD0/LOD1 Files COMPLETE &amp; Audited (`635 / 635` Shards — `272.71 GiB` / `292.82 GB` on Drive):** `535/535` `5M` core (`4,999,328` exported mesh assets, `9,998,656` GLBs, `245.96 GiB`; `672` empty/non-mesh prototypes skipped with `0` errors) + `100/100` `1M` MMORPG (`1,000,000` assets, `2,000,000` GLBs, `26.69 GiB`) = **`5,999,328 / 6,000,000` (`99.99%`, `0` errors; Drive audit: `637/637` live files, `dups=0 zeros=0 extra=0 missing=0`)**.
 - **3D Portal &amp; 1080p Reels:** [Interactive `.glb` Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) (`40` bundled MP4s + `96` on Drive) · [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) (`217` K–PhD STEM titles).
-- **Public Drive Archive Roots:** [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (`129` folders) · [`Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (`4,066` top-level items) · [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s) · [`Contributor Pack`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` drafts).
+- **Public Drive Archive Roots:** [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (`129` folders) · [`Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (`4,834` top-level items) · [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s) · [`Contributor Pack`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` drafts).
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 

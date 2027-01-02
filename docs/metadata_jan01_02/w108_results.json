@@ -1,0 +1,102 @@
+{
+  "wave": 108,
+  "title": "KV-Cache Compression (<500 B/tok) & Whole-System Edge Energy (<=150 mJ/tok)",
+  "track": "Priority Research Track 2 (Jan 1, 2027)",
+  "icd_version": "OPO-ICD-INFTHERM-1.0.107",
+  "hal_registers": {
+    "base": "0x4F4",
+    "stat": "0x4F8",
+    "err": "0x4FC"
+  },
+  "boot_flags_ext3_bit": 31,
+  "next_wave_allocations": {
+    "wave": 109,
+    "icd_version": "OPO-ICD-INFTHERM-1.0.108",
+    "hal_range": "0x500..0x508",
+    "boot_flags": "boot_flags_ext4 bit 0 (0x1)",
+    "gats": "GAT-INF-434..437"
+  },
+  "benchmarks_reference": {
+    "deepseek_v2_mla_kv_reduction_pct": 93.3,
+    "deepseek_v41_flash_hbm_bytes_per_tok": 890,
+    "pi5_hailo10h_measured_llm_mean_mj_per_tok": 425.0,
+    "pi5_hailo10h_measured_long_prompt_mj_per_tok": 323.0,
+    "pi5_hailo10h_measured_vlm_mj_per_tok": 676.0,
+    "kivi_2bit_coqa_drop_pts_approx": 1.0,
+    "kivi_2bit_mistral7b_gsm8k_drop_pts": 2.35
+  },
+  "z3_checks": [
+    {
+      "name": "z1_zero_sink_eviction",
+      "status": "unsat"
+    },
+    {
+      "name": "z2_kv_lt_500_and_dsv41",
+      "status": "unsat"
+    },
+    {
+      "name": "z3_whole_sys_energy_breakout",
+      "status": "unsat"
+    },
+    {
+      "name": "z4_acc_drop_bound",
+      "status": "unsat"
+    },
+    {
+      "name": "z5_thermal_brownout_mutual_exclusion",
+      "status": "unsat"
+    },
+    {
+      "name": "z6_hal_disjoint_and_ext3_bit31",
+      "status": "unsat"
+    }
+  ],
+  "z3_summary": "6/6 UNSAT",
+  "cvxpy_optimization": {
+    "status": "optimal",
+    "solver": "CLARABEL",
+    "optimal_total_mj_per_tok": 119.13,
+    "accel_mj_per_tok": 54.0,
+    "dram_mj_per_tok": 39.85,
+    "host_ic_mj_per_tok": 25.28,
+    "optimal_kv_bytes_per_tok": 410.0,
+    "optimal_residual_tail_frac": 0.05,
+    "modeled_acc_drop_pp": 0.42
+  },
+  "monte_carlo": {
+    "trials": 300000,
+    "passed": 300000,
+    "sink_tokens_evicted_total": 0,
+    "sink_evict_attempts_blocked": 150205,
+    "nominal_sub500_sub150mj_count": 15122,
+    "kv_cap_triggered": 119814,
+    "energy_cap_triggered": 75684,
+    "acc_drop_cap_triggered": 103331,
+    "brownout_triggered": 60098,
+    "thermal_throttle_triggered": 108738,
+    "thermal_shutdown_triggered": 44718,
+    "mean_total_mj_per_tok": 138.995,
+    "p99_total_mj_per_tok": 173.216
+  },
+  "missing_vm_tools": [
+    "clang",
+    "rustc",
+    "cargo",
+    "cbmc",
+    "yosys",
+    "yosys-smtbmc",
+    "sby",
+    "kani",
+    "verus"
+  ],
+  "honest_gaps": [
+    "Sub-FP8 / 2-bit KV-cache accuracy beyond 13B parameters remains unmeasured on physical silicon.",
+    "Whole-system <=150 mJ/tok budget is strictly pre-EVT analytical/modeled until HIL bench telemetry.",
+    "CBMC/SymbiYosys/Kani/Verus are not installed in the VM sandbox; C11 module was tested via gcc -std=c11 -Wall -Wextra -Werror -O2 and mirrored by Lean 4 + Z3."
+  ],
+  "disclaimers": [
+    "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment ONLY \u2014 NOT FIPS 140-3, CMVP, or NIAP certification.",
+    "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  ],
+  "overall_exit_code": 0
+}

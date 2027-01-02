@@ -1,0 +1,95 @@
+{
+  "pilot_id": "OPO_Code_Level_Verification_Pilot_RedComm_Failover",
+  "target_module": "RedComm XG+ Failover & Physical Kill-Switch State Machine",
+  "timestamp_utc": "2026-12-31T16:22:15Z",
+  "disclaimer": "Pre-EVT and pre-compliance design alignment only \u2014 not official FCC, UL, IEC, NERC CIP, or lab approvals.",
+  "installed_tools": {
+    "gcc": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lake": "Lake version 5.0.0-src+6be762c (Lean version 4.37.1)",
+    "z3": "Z3 version 5.5.0 - 64 bit",
+    "python_sympy": "1.13.3"
+  },
+  "missing_tools": [
+    "yosys",
+    "sby (SymbiYosys)",
+    "yosys-smtbmc",
+    "cbmc",
+    "kani",
+    "verus",
+    "rustc",
+    "cargo",
+    "clang",
+    "iverilog",
+    "vvp",
+    "verilator",
+    "cvc5",
+    "boolector",
+    "bitwuzla",
+    "esbmc",
+    "cpachecker"
+  ],
+  "verification_runs": {
+    "c_gcc_exhaustive": {
+      "command": "gcc -O2 -Wall -Wextra -Werror -std=c99 redcomm_failover.c test_redcomm_exhaustive.c -o test_redcomm_exhaustive && ./test_redcomm_exhaustive",
+      "status": "PASS",
+      "total_transitions": 480,
+      "p1_kill_checks": 120,
+      "p2_mutex_checks": 480,
+      "p3_bounded_failover_checks": 3,
+      "p3_no_lockout_checks": 15,
+      "p4_reset_checks": 241,
+      "invalid_state_checks": 3,
+      "compile_time_ms": 96,
+      "exec_time_ms": 1
+    },
+    "z3_smt_bitvector": {
+      "command": "python3 verify_z3_redcomm.py",
+      "z3_version": "5.5.0",
+      "status": "PASS",
+      "properties_checked": 7,
+      "properties_passed": 7,
+      "total_solver_time_ms": 26.474,
+      "properties": [
+        "P1_kill_switch_dominance: PROVED_UNSAT (3.297 ms)",
+        "P2_no_dual_active_tx: PROVED_UNSAT (0.694 ms)",
+        "P3a_bounded_failover_3_cycles: PROVED_UNSAT (0.371 ms)",
+        "P3b_no_lockout_recovery_2_cycles: PROVED_UNSAT (0.504 ms)",
+        "P4_safe_reset: PROVED_UNSAT (0.546 ms)",
+        "INV_valid_state_and_counter_bound: PROVED_UNSAT (20.073 ms)",
+        "DEF_invalid_state_recovery: PROVED_UNSAT (0.989 ms)"
+      ]
+    },
+    "lean4_kernel": {
+      "command": "lean redcomm_failover_proof.lean",
+      "lean_version": "4.37.1",
+      "status": "PASS",
+      "exit_code": 0,
+      "check_time_ms": 981,
+      "sorry_count": 0,
+      "axiom_count": 0,
+      "theorems_proved": [
+        "p4_safe_reset",
+        "p1_kill_dominance",
+        "p2_no_dual_active",
+        "p2_no_dual_active_step",
+        "p3a_bounded_failover_3_cycles",
+        "p3b_no_lockout_recovery",
+        "inv_fail_cnt_bounded"
+      ]
+    },
+    "systemverilog_sby": {
+      "status": "NOT_EXECUTED_TOOL_MISSING",
+      "reason": "yosys, sby (SymbiYosys), verilator, and iverilog are not installed in this sandbox. redcomm_failover.sv with inline ifdef FORMAL assertions is included ready-to-run."
+    },
+    "cbmc_c_ast": {
+      "status": "NOT_EXECUTED_TOOL_MISSING",
+      "reason": "cbmc is not installed in this sandbox. #ifdef __CPROVER__ harness is included directly inside redcomm_failover.c ready-to-run."
+    }
+  },
+  "honest_gaps": [
+    "No direct C AST/LLVM IR model checker (CBMC/ESBMC) or RTL formal model checker (SymbiYosys/Yosys) is installed in this sandbox.",
+    "Z3 and Lean 4 proofs check an exact 1-to-1 structural mirror of redcomm_failover.c rather than parsing C directly; equivalence between C and the mirrors was validated by matching logic and exhaustive compiled C execution over 100% of valid state-input transitions (480/480).",
+    "This pilot covers a single self-contained finite state machine; extending to larger C modules, pointers, concurrency, or FPGA RTL requires installing CBMC/Kani/Verus/SymbiYosys in a CI container."
+  ]
+}

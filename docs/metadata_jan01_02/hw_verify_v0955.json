@@ -1,0 +1,22 @@
+{
+  "package": "OPO_HW_v0.9.55_2027-01-01",
+  "bom_milestone": 334,
+  "bom_delta": [
+    "BOM-332",
+    "BOM-333",
+    "BOM-334"
+  ],
+  "defect_closed": "DEF-HW-089",
+  "eol_caught_and_removed": "TMP117AIDRVT (EOL 09-Nov-2023)",
+  "live_stock_bridge": "INA226AIDGST (277 in stock DK US, 26w)",
+  "oos_long_lead": "TPS3808G33QDBVRQ1 (0 DK stock, 1,951 due 05-Apr-2027, 26w)",
+  "rtl_module": "rtl/core_sensor_bus_arb_fsm.sv (#013)",
+  "fsm_transitions": 64,
+  "fsm_violations": 0,
+  "z3_version": "5.5.0",
+  "z3_proof": "4/4 UNSAT",
+  "mc_trials": 10000,
+  "mc_pass": 10000,
+  "gates_passed": "8/8",
+  "tooling_gap": "yosys / sby / verilator absent in sandbox VM; verified via Python exhaustive model + Z3 5.5.0 BitVec."
+}

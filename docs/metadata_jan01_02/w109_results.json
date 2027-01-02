@@ -1,0 +1,113 @@
+{
+  "wave": "Wave_109_Cycle19_Latency_SCION_KV_Handoff",
+  "cycle": 19,
+  "bottleneck": "1 \u2014 Latency & tail-latency budgets (edge NPU + SCION multipath handoff vs. pure cloud streaming; Track 2 deepening)",
+  "epistemic_tag": "HYPOTHESIS / R&D concept only",
+  "disclaimers": {
+    "cnsa": "ML-KEM-1024 enclave reflects CNSA 2.0 design alignment only, NOT FIPS 140-3/CMVP/NIAP certification.",
+    "non_clinical": "Non-clinical R&D engineering concept only \u2014 NOT medical advice, clinical approval, or FDA/IEC 60601 certification."
+  },
+  "missing_sandbox_tools": [
+    "cbmc",
+    "sby",
+    "kani",
+    "verus",
+    "rustc",
+    "clang",
+    "zip"
+  ],
+  "z3_checks": [
+    [
+      "Z1_kill_switch_blocks_tx",
+      "unsat"
+    ],
+    [
+      "Z2_all_paths_down_no_tx",
+      "unsat"
+    ],
+    [
+      "Z3_ttft_le_150ms_voice",
+      "unsat"
+    ],
+    [
+      "Z4_itl_le_50ms",
+      "unsat"
+    ],
+    [
+      "Z5_4k_kv_handoff_under_50ms",
+      "unsat"
+    ],
+    [
+      "Z6_e2e_64tok_under_2s",
+      "unsat"
+    ]
+  ],
+  "sympy_migration_model": {
+    "formula_ms": "bpt*n/(125*bw_mbps) + rtt",
+    "suffix_tokens": 4096,
+    "bw_mbps": 400.0,
+    "rtt_ms": 10.0,
+    "opo_412B_handoff_ms": 43.75,
+    "v41_890B_handoff_ms": 82.91,
+    "v2_bf16_70KB_handoff_ms": 5744.4,
+    "speedup_vs_v41": 1.9
+  },
+  "cvxpy_ttft": {
+    "solver": "CLARABEL",
+    "status": "optimal",
+    "t_npu_prefill_ms": 38.0,
+    "t_scion_handoff_ms": 44.0,
+    "t_enclave_auth_ms": 11.0,
+    "t_queue_guard_ms": 19.0,
+    "ttft_total_ms": 112.0,
+    "voice_target_ms": 150.0,
+    "text_target_ms": 300.0,
+    "margin_to_voice_ms": 38.0
+  },
+  "stage1_funnel": {
+    "N_screened": 1000000,
+    "seed": 2027010109,
+    "killed_total": 967666,
+    "counts": {
+      "surviving_feasible": 32334,
+      "killed_exceeds_150ms_ttft": 641062,
+      "killed_exceeds_50ms_itl": 119621,
+      "killed_exceeds_63pct_util": 102922,
+      "killed_exceeds_0p60pct_loss": 81116,
+      "killed_exceeds_25ms_failover": 22945
+    },
+    "survivor_tails": {
+      "ttft_mean_ms": 129.39,
+      "ttft_p99_ms": 149.67,
+      "itl_p99_ms": 49.64,
+      "loss_p99_pct": 0.594,
+      "util_p99": 0.627,
+      "failover_p99_ms": 24.79
+    }
+  },
+  "stage2_validation": {
+    "trials": 20000,
+    "opo_ttft_mean_ms": 111.93,
+    "opo_ttft_p99_ms": 134.09,
+    "opo_ttft_breach_150ms": 0,
+    "opo_itl_p99_ms": 29.81,
+    "cloud_ttft_mean_ms": 266.11,
+    "cloud_ttft_p99_ms": 673.25,
+    "cloud_ttft_breach_150ms": 17041,
+    "cloud_itl_p99_ms": 85.97,
+    "tx_on_bad_path": 0,
+    "tx_bad_path_95_ub": 0.00015,
+    "all_down_local_fallbacks": 0
+  },
+  "wiring_hooks": {
+    "OPO_50K_Product_Sectors_Catalog_v1": {
+      "ttft_voice_max_ms": 150.0,
+      "ttft_modeled_ms": 112.0,
+      "itl_p99_max_ms": 50.0,
+      "kv_4k_handoff_ms": 43.75,
+      "scion_max_util": 0.63
+    },
+    "OPO_RedComm_SCION_KV_Handoff": "opo_w109_scion_kv_handoff.v",
+    "OPO_100K_Unified_Summary_Rollup_v2": "CYCLE_19_WAVE_109_VERIFIED"
+  }
+}

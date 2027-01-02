@@ -1,0 +1,21 @@
+{
+  "package": "OPO_SW_v2.66.0_2027-01-01",
+  "previous_cumulative_pass": 1401,
+  "new_tests_passed": 16,
+  "cumulative_pass": 1417,
+  "gaps_closed": [
+    "GAP-PAR-15",
+    "GAP-PAR-16",
+    "GAP-PAR-17",
+    "GAP-PAR-18"
+  ],
+  "c11_module": "c_src/external_scope_gate.c (#015)",
+  "exhaustive_states": 16,
+  "violations": 0,
+  "z3_version": "5.5.0",
+  "z3_proof": "4/4 UNSAT",
+  "secret_hits": 0,
+  "offline_smoke_only": true,
+  "official_live_score": null,
+  "tooling_gap": "cbmc / clang / gcc / rustc / kani / verus absent in sandbox VM; verified via Python 16-state model + Z3 5.5.0 BitVec."
+}

@@ -1,0 +1,37 @@
+{
+  "manifest_version": "2027-01-01",
+  "entries": [
+    {
+      "id": "tiger-lab-mmlu-pro",
+      "license": "MIT (HF card) / Apache-2.0 (GitHub)",
+      "use": "eval",
+      "domain": "STEM & multi-task reasoning",
+      "status": "APPROVED",
+      "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/blob/main/README.md"
+    },
+    {
+      "id": "shishirpatil-gorilla-bfcl",
+      "license": "Apache-2.0",
+      "use": "eval",
+      "domain": "function calling",
+      "status": "APPROVED",
+      "url": "https://github.com/ShishirPatil/gorilla/blob/main/LICENSE"
+    },
+    {
+      "id": "nist-fips-203-ml-kem",
+      "license": "US Government Public Domain",
+      "use": "rag_corpus",
+      "domain": "PQC / RedComm XG+",
+      "status": "APPROVED",
+      "url": "https://csrc.nist.gov/pubs/fips/203/final"
+    },
+    {
+      "id": "swe-bench-verified",
+      "license": "MIT (upstream repo; HF card omits tag)",
+      "use": "eval_internal_ref",
+      "domain": "software engineering",
+      "status": "REVIEW_REQUIRED_FOR_REDIST",
+      "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified"
+    }
+  ]
+}
