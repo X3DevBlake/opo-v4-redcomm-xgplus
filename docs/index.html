@@ -1290,6 +1290,143 @@
     body.motion-paused .status-dot {
       animation-play-state: paused !important;
     }
+
+    /* Immersive Neural Bento Grid & 47-Manifest Archive Boxes */
+    .svg-strip {
+      display: block;
+      width: 100%;
+      margin: 0 0 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      background: #040B1A;
+    }
+    .svg-strip img { display: block; width: 100%; height: auto; }
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 13px;
+      margin-bottom: 18px;
+    }
+    .bento-box {
+      position: relative;
+      padding: 16px;
+      border-radius: 16px;
+      background: linear-gradient(155deg, var(--surface) 0%, var(--surface-alt) 100%);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      overflow: hidden;
+      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.22s ease;
+    }
+    .bento-box::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: var(--b-accent, var(--gem-grad));
+    }
+    .bento-box:hover {
+      transform: translateY(-2px);
+      border-color: var(--b-accent, var(--border-strong));
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28), 0 0 22px color-mix(in srgb, var(--b-accent, #38BDF8) 20%, transparent);
+    }
+    .bento-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .bento-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: color-mix(in srgb, var(--b-accent, #38BDF8) 14%, var(--surface-strong));
+      border: 1px solid color-mix(in srgb, var(--b-accent, #38BDF8) 42%, transparent);
+      flex: none;
+    }
+    .bento-ico img { width: 22px; height: 22px; display: block; }
+    .bento-top .b-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--b-accent, var(--gem-sky));
+    }
+    .bento-box h3 { margin: 0; font-size: 0.98rem; line-height: 1.25; }
+    .bento-box p { margin: 0; font-size: 0.79rem; color: var(--ink-muted); flex: 1; }
+    .bento-foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .bento-foot a, .bento-foot button {
+      font: inherit;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-strong);
+      color: var(--gem-sky);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .bento-foot a:hover, .bento-foot button:hover { border-color: var(--b-accent, var(--gem-sky)); }
+    .manifest-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 13px;
+      margin-bottom: 18px;
+    }
+    .manifest-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+      display: grid;
+      align-content: start;
+      gap: 10px;
+    }
+    .manifest-box header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .manifest-box h3 { margin: 0; font-size: 0.95rem; }
+    .manifest-pills { display: flex; flex-wrap: wrap; gap: 5px; }
+    .manifest-pills a {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      padding: 3px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--ink-soft);
+      text-decoration: none;
+    }
+    .manifest-pills a:hover { border-color: var(--gem-sky); color: var(--gem-sky); }
+    .pillar-ico {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: color-mix(in srgb, var(--p-accent, #38BDF8) 14%, var(--surface-strong));
+      border: 1px solid color-mix(in srgb, var(--p-accent, #38BDF8) 45%, transparent);
+    }
+    .pillar-ico img { width: 20px; height: 20px; display: block; }
   </style>
 </head>
 <body id="top">
@@ -1481,6 +1618,11 @@
       </div>
     </div>
 
+    <!-- Animated Neural Expression State Strip (Gemini SVG) -->
+    <div class="svg-strip">
+      <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/neural_pulse_card_strip.svg" alt="Animated Neural Expression HUD state strip" loading="eager" />
+    </div>
+
     <!-- §1 · Blended Neural Expression UI × Google A2UI 1.0 Dynamic Intent Studio -->
     <section id="intent-lab" tabindex="-1">
       <div class="section-head">
@@ -1509,6 +1651,8 @@
           <button type="button" class="chip intent-chip" data-intent="hw-safety" aria-pressed="false">HW v0.9.55, Safety &amp; PQC</button>
           <button type="button" class="chip intent-chip" data-intent="rollup-fleet" aria-pressed="false">1M Fleet &amp; 100K Rollup</button>
           <button type="button" class="chip intent-chip" data-intent="bio-data" aria-pressed="false">BioSim W156 &amp; Open Data</button>
+          <button type="button" class="chip intent-chip" data-intent="frontier-quantum" aria-pressed="false">Frontier, Quantum &amp; Hologram</button>
+          <button type="button" class="chip intent-chip" data-intent="comms-zenodo" aria-pressed="false">RedComm, OS, HIL &amp; Zenodo</button>
         </div>
 
         <!-- Declarative A2UI Surface (structure decoupled from RFC 6901 dataModel) -->
@@ -1541,21 +1685,24 @@
         </h2>
         <span class="section-meta">OPO (Demiurge) · OMNI (Agent, In Dev) · RedComm XG+ (Infrastructure)</span>
       </div>
+      <div class="svg-strip">
+        <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/neural_architecture_flow.svg" alt="Animated D.S.P. Three-Pillar Neural Expression Architecture" loading="lazy" />
+      </div>
       <div class="pillars-grid">
         <article class="pillar-card" style="--p-accent:#38BDF8">
-          <span class="p-role">01 · The Demiurge</span>
+          <div style="display:flex;align-items:center;gap:9px"><span class="pillar-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/proof_lean.svg" alt="" /></span><span class="p-role">01 · The Demiurge</span></div>
           <h3>OPO — Autonomous Creative &amp; Proof Engine</h3>
           <p>Formal synthesis engine producing <strong>8,440</strong> Binder theorems (<code>P53_D02</code>), <strong>475/475</strong> Doctoral Monograph batches, Cycles 12–20 (<code>W068–W116</code>), <code>OPO_SW_v2.66.0</code> (1,417 PASS), <code>RSI v0.99</code> (+3 promoted / 0 regr), <strong>2,330</strong> CAD plates (<code>P960</code> + <code>E1370</code>), and <strong>5,999,328</strong> procedural mesh assets.</p>
           <div class="p-foot"><span>Pre-EVT Formal R&amp;D</span><a href="#ledger">Master Ledger →</a></div>
         </article>
         <article class="pillar-card" style="--p-accent:#9B72CB">
-          <span class="p-role">02 · Agentic Sentient Agent · In Dev</span>
+          <div style="display:flex;align-items:center;gap:9px"><span class="pillar-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/neural_core.svg" alt="" /></span><span class="p-role">02 · Agentic Sentient Agent · In Dev</span></div>
           <h3>OMNI — Expressive Dynamic-Intent Interface</h3>
           <p>Stateful companion shell blending living <strong>Neural-Expression HUD</strong> states with declarative <strong>Intent-to-UI</strong> surfaces (<code>W107</code>: 120 B wire vs. 1,140 B JSON), Thinking / Planning / Swarm / Persistence modes, and 2-tier Skynet safety (double-Esc kill switch). <em>("Sentient" describes UX vision — not biological consciousness or AGI.)</em></p>
           <div class="p-foot"><span>In Active Development</span><a href="./omni-agent/">Open Preview →</a></div>
         </article>
         <article class="pillar-card" style="--p-accent:#2DD4BF">
-          <span class="p-role">03 · The Infrastructure</span>
+          <div style="display:flex;align-items:center;gap:9px"><span class="pillar-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/shield.svg" alt="" /></span><span class="p-role">03 · The Infrastructure</span></div>
           <h3>RedComm XG+ — Comms, Hardware &amp; Edge</h3>
           <p>Deterministic backbone: SCION multipath KV handoff (<code>W109</code>: 43.75 ms 4K suffix; <code>W114</code>: <code>-99.52%</code> routing table vs. flat BGP), <code>OPO_HW_v0.9.55</code> (334 BOM, <code>DEF-HW-089</code> closed), <code>CodePilot_RC</code> C99/Z3/Lean failover FSM, <code>1oo2</code> safety (<code>W105</code>), and ML-KEM-1024 zeroizers (<code>W106</code>).</p>
           <div class="p-foot"><span>CNSA 2.0 Align Only</span><a href="#breakthroughs">W071–W116 →</a></div>
@@ -1963,6 +2110,196 @@
             <span class="asset-tag">3D &amp; .GLB Pipeline</span>
             <h3>6M Assets: v4 → v5+ Cinema PBR</h3>
             <p>5,999,328 procedural <code>.blend</code> assets converted to 11,998,656 binary LOD0/LOD1 <code>.glb</code> files (<code>dups=0 zeros=0 extra=0</code>).</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- §5b · Complete Research Universe Bento Grid & All 47 JSON Manifests -->
+    <section id="archive" tabindex="-1">
+      <div class="section-head">
+        <h2>
+          <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/quantum_orbit.svg" width="22" height="22" alt="" />
+          §5b · Complete Research Universe (8 Domains · 47 JSON Manifests)
+        </h2>
+        <span class="section-meta">Dec 27, 2026 → Jan 2, 2027 · Zero secrets · Zero chain-link icons</span>
+      </div>
+
+      <div class="svg-strip">
+        <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/research_domain_matrix.svg" alt="Complete 8-Box Demiurge Seed Project Research Archive Matrix" loading="lazy" />
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-box" style="--b-accent:#38BDF8">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/proof_lean.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 01 · Formal Proofs</div><h3>Cycles 12–20 &amp; Monograph</h3></div>
+          </div>
+          <p><code>W068–W116</code> (+46 waves), <code>8,440</code> Binder theorems (<code>P53_D02</code>, 44% Ep9), <code>475/475</code> Doctoral Monograph batches, Lean <code>4.37.1</code> / Z3 / Yosys.</p>
+          <div class="bento-foot">
+            <button type="button" data-jump-intent="w108-energy">Intent Lab</button>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md">Jan 2 Report</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#2DD4BF">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/shield.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 02 · Systems &amp; Safety</div><h3>RedComm, Microkernel &amp; HIL</h3></div>
+          </div>
+          <p><code>RCXG v1.25–1.26</code> (<code>99.98%/99.97%</code> MC), <code>OPO-OS v1.25</code> (<code>seL4 MCS</code> 500K sweep), <code>HIL W026–27</code>, <code>InfTherm W023–25</code>, <code>CodePilot_RC</code> (480/480 C99).</p>
+          <div class="bento-foot">
+            <button type="button" data-jump-intent="comms-zenodo">Inspect</button>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/redcomm_xg_w026_w027_summary.json">RCXG JSON</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#9B72CB">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/quantum_orbit.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 03 · Frontier Physics</div><h3>Quantum, Coanda &amp; Hologram</h3></div>
+          </div>
+          <p><code>Wave 036</code> Coanda (78,677/200K surviving) &amp; BB144 qLDPC, <code>Wave 038</code> Alon-Boppana, Quantum Stack (<code>6/6 PASS</code>), Hologram <code>W001</code>, <code>100K</code> BT Catalog.</p>
+          <div class="bento-foot">
+            <button type="button" data-jump-intent="frontier-quantum">Inspect</button>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/frontier_science_summary_dec28.json">Frontier JSON</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#34D399">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/bio_helix.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 04 · Non-Clinical Bio</div><h3>BioSim &amp; Pathogen / GAS</h3></div>
+          </div>
+          <p><code>BioSim W111/112/156</code> (<code>SEC-05453</code> O₂ 475/712 µm; <code>SEC-35449</code> LEO Δv), <code>GAS W062/63/65</code> (SIRV, EIS/SPR/LAMP), Cleanroom <code>Run 60</code>. <em>Non-clinical only.</em></p>
+          <div class="bento-foot">
+            <button type="button" data-jump-intent="bio-data">Inspect</button>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/pathogen_gas_summary_dec28.json">GAS JSON</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#4285F4">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/chip_hw.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 05 · HW / SW / RSI</div><h3>Releases &amp; 100K Swarms</h3></div>
+          </div>
+          <p><code>SW v2.29→v2.66.0</code> (<code>1,417</code> PASS), <code>HW v0.9.19→v0.9.55</code> (<code>334</code> BOM), <code>RSI v0.90→v0.99</code> (+3/0 regr), <code>Rollup v2</code> (<code>24,735/100K</code>), <code>S02 W173</code> / <code>S09 W169</code>.</p>
+          <div class="bento-foot">
+            <button type="button" data-jump-intent="hw-safety">Inspect</button>
+            <a href="#ledger">Ledger</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#FBBF24">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/sparkle.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 06 · Publishing &amp; Edu</div><h3>Zenodo, Campus &amp; K–PhD</h3></div>
+          </div>
+          <p><code>86</code>-batch Zenodo manifest (<code>2</code> live DOIs, <code>82</code> queued), Campus <code>W77/W121</code> (<code>1,230</code> sh), K–PhD <code>55,848 pp / 537 vols</code>, NASA SBIR align, Open Datasets.</p>
+          <div class="bento-foot">
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/zenodo_86_manifest_public.json">Zenodo JSON</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/campus_cm_flags_nasa_summary_dec28.json">Campus JSON</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#D96570">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/telescope_cosmos.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 07 · Aerial &amp; CAD</div><h3>Wingless Fleet &amp; Blueprints</h3></div>
+          </div>
+          <p><code>OPO-MAR-ORB-08</code> (wingless aerospace R&amp;D), Triangle, jets, drones, <code>OPO-EV-01</code>, <code>129</code> CAD suites, <code>2,330</code> plates (<code>P960</code> + <code>E1370</code>).</p>
+          <div class="bento-foot">
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md">Aerial Fleet</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/EV01_MATCHED_SUITE.md">EV-01</a>
+          </div>
+        </article>
+
+        <article class="bento-box" style="--b-accent:#38BDF8">
+          <div class="bento-top">
+            <span class="bento-ico"><img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/assets/svg/icons/cad_cube.svg" alt="" /></span>
+            <div><div class="b-kicker">Box 08 · 6M Twins &amp; UI</div><h3>11.99M+ GLBs &amp; OMNI</h3></div>
+          </div>
+          <p><code>635/635</code> audited shards (<code>11,998,656</code> binary <code>.glb</code> LODs, <code>272.71 GiB</code>, <code>0</code> errors), <code>v4→v5+</code> Cinema PBR, <code>OMNI</code> preview <em>(In Dev)</em>.</p>
+          <div class="bento-foot">
+            <a href="./omni-agent/">OMNI (Dev)</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/VIDEO_SHOWCASES.md">Videos</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- 3-Box Complete 47-Manifest Index -->
+      <div class="manifest-grid">
+        <article class="manifest-box">
+          <header>
+            <h3>Jan 1–2, 2027 Manifests</h3>
+            <span class="proof-badge pass">17 JSONs</span>
+          </header>
+          <div class="manifest-pills">
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w104_results.json">w104</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w105_results.json">w105</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w106_results.json">w106</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w107_results.json">w107</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w108_results.json">w108</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w109_results.json">w109</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/w114_results.json">w114</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/codepilot_rc_manifest.json">codepilot_rc</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/p53_d02_results.json">p53_d02</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/hw_verify_v0955.json">hw_v0955</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/sw_verify_v2660.json">sw_v2660</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/rsi_report_v099.json">rsi_v099</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/biosim_w156_results.json">biosim_w156</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/swarm02_w173_mc.json">swarm02_w173</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/swarm09_w169_update.json">swarm09_w169</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/sec49189_run60.json">sec49189_r60</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/open_datasets_jan01.json">open_datasets</a>
+          </div>
+        </article>
+
+        <article class="manifest-box">
+          <header>
+            <h3>Dec 28–30, 2026 Manifests</h3>
+            <span class="proof-badge info">14 JSONs</span>
+          </header>
+          <div class="manifest-pills">
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/s3_300_verify.json">s3_300</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/p48_d04_results.json">p48_d04</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/index_100k_w132_sanitized.json">index_100k_w132</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/sw_test_report_v2470.json">sw_v2470</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/rsi_eval_v090.json">rsi_v090</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/hw_verify_v0936.json">hw_v0936</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/hw_verify_v0937.json">hw_v0937</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/biosim_w111.json">biosim_w111</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/biosim_w112.json">biosim_w112</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/swarm02_w130_mc.json">swarm02_w130</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/swarm09_w120.json">swarm09_w120</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/swarm09_w121_mc.json">swarm09_w121</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/swarm09_w121_sync_sanitized.json">swarm09_sync</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec28_30/telemetry_B373_P850.json">telemetry_B373</a>
+          </div>
+        </article>
+
+        <article class="manifest-box">
+          <header>
+            <h3>Dec 27–28, 2026 Manifests</h3>
+            <span class="proof-badge info">16 JSONs</span>
+          </header>
+          <div class="manifest-pills">
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/frontier_science_summary_dec28.json">frontier_science</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/pathogen_gas_summary_dec28.json">pathogen_gas</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/zenodo_86_manifest_public.json">zenodo_86</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/campus_cm_flags_nasa_summary_dec28.json">campus_cm_nasa</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/redcomm_xg_w026_w027_summary.json">redcomm_w026_27</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/microkernel_w026_summary.json">microkernel_w026</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/hil_w026_w027_summary.json">hil_w026_27</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/inftherm_w023_w025_summary.json">inftherm_w023_25</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/omni_edge_w027_w028_summary.json">omni_edge_w027_28</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/swarms_100k_rollup_summary_dec28.json">swarms_100k</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/opo_5m_v5p_verified_index.json">opo_5m_v5p</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/opo_sw_v2_29_0_results.json">sw_v2_29</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/opo_sw_v2_30_0_results.json">sw_v2_30</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/opo_hw_v0_9_19_sim.json">hw_v0_9_19</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/opo_hw_v0_9_20_sim.json">hw_v0_9_20</a>
+            <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_dec27_28/opo_hw_v0_9_21_sim.json">hw_v0_9_21</a>
           </div>
         </article>
       </div>
@@ -2593,6 +2930,73 @@
               { lbl: 'sec49189_run60.json', url: REPO + 'docs/metadata_jan01_02/sec49189_run60.json' }
             ]
           }
+        },
+        'frontier-quantum': {
+          keywords: ['quantum', 'hologram', 'laser', 'coanda', 'wingless', 'ramanujan', 'alon', 'boppana', 'qldpc', 'bb144', 'gas', 'strep', 'pathogen', 'frontier', 'wave 036', 'wave 038'],
+          neuro: 'synthesizing',
+          kicker: 'A2UI SURFACE · surfaceId=frontier-quantum · Tier 1 vs Tier 2',
+          title: 'Frontier Physics, Quantum Stack, Hologram W001 & GAS Modeling',
+          stateLabel: 'STATE: SYNTHESIZING · HONEST TIERS',
+          badgeClass: 'info',
+          components: [
+            { id: 'c_metrics', type: 'MetricRow', bind: '/metrics' },
+            { id: 'c_badges', type: 'BadgeRow', bind: '/proofs' },
+            { id: 'c_note', type: 'DisclosureBanner', bind: '/note' },
+            { id: 'c_links', type: 'ArtifactList', bind: '/links' }
+          ],
+          dataModel: {
+            metrics: [
+              { val: '78,677', lbl: 'W036 Coanda Surviving', sub: 'of 200K screened (39.34%)', color: '#9B72CB' },
+              { val: '51,378', lbl: 'W038 Alon-Boppana', sub: 'of 200K Ramanujan sweeps', color: '#38BDF8' },
+              { val: '6 / 6 PASS', lbl: 'Quantum Stack Audit', sub: 'Tier 1 vs Tier 2 separated', color: '#2DD4BF' },
+              { val: '124 rows', lbl: 'Tier 0 Grand Challenges', sub: '100K BT Targets Catalog v1', color: '#FBBF24' }
+            ],
+            proofs: [
+              { t: 'Hologram Wave 001 Feasibility (Lean/Z3)', k: 'pass' },
+              { t: 'GAS W062/W063/W065 (Non-clinical SIRV/EIS)', k: 'info' },
+              { t: 'Disputed claims flagged provisional', k: 'warn' }
+            ],
+            note: 'Established peer-reviewed physics and standards-aligned engineering are strictly separated from Tier 2 / R&D concepts. Non-clinical R&D engineering concept only — NOT medical advice, clinical approval, or FDA/IEC 60601 certification.',
+            links: [
+              { lbl: 'frontier_science_summary_dec28.json', url: REPO + 'docs/metadata_dec27_28/frontier_science_summary_dec28.json' },
+              { lbl: 'pathogen_gas_summary_dec28.json', url: REPO + 'docs/metadata_dec27_28/pathogen_gas_summary_dec28.json' }
+            ]
+          }
+        },
+        'comms-zenodo': {
+          keywords: ['redcomm', 'rcxg', 'microkernel', 'sel4', 'hil', 'intherm', 'inftherm', 'zenodo', 'doi', 'campus', 'nasa', 'sbir', 'rfc 9000', 'rfc 9001', '802.1q'],
+          neuro: 'verifying',
+          kicker: 'A2UI SURFACE · surfaceId=comms-zenodo · Dec 27–28 Foundations',
+          title: 'RedComm XG+, OPO-OS Microkernel, HIL, Campus & Zenodo 86-Batch',
+          stateLabel: 'STATE: VERIFYING · 47 JSON ARCHIVE',
+          badgeClass: 'pass',
+          components: [
+            { id: 'c_metrics', type: 'MetricRow', bind: '/metrics' },
+            { id: 'c_badges', type: 'BadgeRow', bind: '/proofs' },
+            { id: 'c_note', type: 'DisclosureBanner', bind: '/note' },
+            { id: 'c_links', type: 'ArtifactList', bind: '/links' }
+          ],
+          dataModel: {
+            metrics: [
+              { val: '99.98%', lbl: 'RCXG W026 MC Pass', sub: 'W027: 99.97% (500K each)', color: '#2DD4BF' },
+              { val: '500K / 500K', lbl: 'OPO-OS v1.25 MCS', sub: 'Z3 10/10 UNSAT · Lean 0.53s', color: '#38BDF8' },
+              { val: '86 batches', lbl: 'Zenodo DOI Manifest', sub: '2 live · 1 draft · 1 staged · 82 queued', color: '#9B72CB' },
+              { val: '46 / 46', lbl: 'Campus W77 Verify', sub: '790 sh Dec 28 → 1,230 sh Jan 2', color: '#FBBF24' }
+            ],
+            proofs: [
+              { t: 'HIL W026/W027 (LM358/TPS3823)', k: 'pass' },
+              { t: 'InfTherm W023–W025 (MEMS/LoRa/UFS)', k: 'pass' },
+              { t: 'B01 & B02 Zenodo PUBLISHED_LIVE', k: 'pass' },
+              { t: 'Public NASA SBIR alignment only', k: 'info' }
+            ],
+            note: 'Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals. CNSA 2.0 / ML-KEM-1024 design alignment only — NOT FIPS 140-3, CMVP, or NIAP certification.',
+            links: [
+              { lbl: 'redcomm_xg_w026_w027_summary.json', url: REPO + 'docs/metadata_dec27_28/redcomm_xg_w026_w027_summary.json' },
+              { lbl: 'microkernel_w026_summary.json', url: REPO + 'docs/metadata_dec27_28/microkernel_w026_summary.json' },
+              { lbl: 'zenodo_86_manifest_public.json', url: REPO + 'docs/metadata_dec27_28/zenodo_86_manifest_public.json' },
+              { lbl: 'campus_cm_flags_nasa_summary_dec28.json', url: REPO + 'docs/metadata_dec27_28/campus_cm_flags_nasa_summary_dec28.json' }
+            ]
+          }
         }
       };
 
@@ -2903,6 +3307,9 @@
         { label: 'Intent: HW v0.9.55, W105 Safety & W106 PQC', hint: 'HW', run: () => { switchIntent('hw-safety', true); document.getElementById('intent-lab').scrollIntoView(); } },
         { label: 'Intent: 1M-Node Fleet & 100K Rollup v2', hint: 'Swarms', run: () => { switchIntent('rollup-fleet', true); document.getElementById('intent-lab').scrollIntoView(); } },
         { label: 'Intent: BioSim W156 & Open-Datasets Manifest', hint: 'Bio', run: () => { switchIntent('bio-data', true); document.getElementById('intent-lab').scrollIntoView(); } },
+        { label: 'Intent: Frontier, Quantum, Coanda & Hologram', hint: 'Quantum', run: () => { switchIntent('frontier-quantum', true); document.getElementById('intent-lab').scrollIntoView(); } },
+        { label: 'Intent: RedComm, Microkernel, HIL & Zenodo', hint: 'Archive', run: () => { switchIntent('comms-zenodo', true); document.getElementById('intent-lab').scrollIntoView(); } },
+        { label: 'Jump to §5b Complete 47-Manifest Research Archive', hint: '47 JSONs', run: () => document.getElementById('archive').scrollIntoView() },
         { label: 'Jump to §3 Breakthrough Waves (W071–W116)', hint: 'Section', run: () => document.getElementById('breakthroughs').scrollIntoView() },
         { label: 'Jump to §4 Sortable Master Binder Ledger', hint: 'Table', run: () => document.getElementById('ledger').scrollIntoView() },
         { label: 'Jump to §5 25-Sector Rollup & 11.99M+ GLBs', hint: 'Section', run: () => document.getElementById('rollup').scrollIntoView() },

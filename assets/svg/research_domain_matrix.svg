@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="Complete Demiurge Seed Project 8-Box Research Archive Matrix">
+  <defs>
+    <linearGradient id="dmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030816"/>
+      <stop offset="100%" stop-color="#0A1732"/>
+    </linearGradient>
+    <linearGradient id="dmEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="286" rx="18" fill="url(#dmBg)" stroke="url(#dmEdge)" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="600" y="34" text-anchor="middle" fill="#E0F2FE" font-family="ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="2.2">COMPLETE RESEARCH UNIVERSE • 47 SANITIZED JSON MANIFESTS • 3 SYNC REPORTS</text>
+  <line x1="80" y1="48" x2="1120" y2="48" stroke="#38BDF8" stroke-opacity="0.25"/>
+
+  <!-- Row 1: 4 Boxes -->
+  <g transform="translate(24,62)">
+    <rect width="276" height="96" rx="14" fill="#081A38" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#38BDF8"/>
+    <text x="16" y="26" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">01 • FORMAL PROOFS &amp; WAVES</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">W068–W116 · 8,440 thms</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">Cycles 12–20 · P53_D02 · 475/475</text>
+    <text x="16" y="86" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10">Lean 4.37.1 · Z3 5.5.0 · Yosys 0.23</text>
+  </g>
+  <g transform="translate(316,62)">
+    <rect width="276" height="96" rx="14" fill="#081A38" stroke="#2DD4BF" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#2DD4BF"/>
+    <text x="16" y="26" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">02 • REDCOMM, OS &amp; HIL</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">CodePilot · seL4 · SCION</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">RCXG v1.25–1.26 · OPO-OS v1.25</text>
+    <text x="16" y="86" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="10">480/480 C99 · HIL W026–27 · InfTherm</text>
+  </g>
+  <g transform="translate(608,62)">
+    <rect width="276" height="96" rx="14" fill="#0E1538" stroke="#9B72CB" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#9B72CB"/>
+    <text x="16" y="26" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">03 • QUANTUM &amp; FRONTIER</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Coanda · qLDPC · Hologram</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">W036/038 · Quantum 6/6 · Laser W001</text>
+    <text x="16" y="86" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="10">100K Breakthrough Targets Catalog</text>
+  </g>
+  <g transform="translate(900,62)">
+    <rect width="276" height="96" rx="14" fill="#081C2E" stroke="#34D399" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#34D399"/>
+    <text x="16" y="26" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">04 • BIOSIM &amp; PATHOGEN</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">BioSim W156 · GAS W062–65</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">SEC-05453 O₂ · SEC-35449 LEO Δv</text>
+    <text x="16" y="86" fill="#A7F3D0" font-family="ui-monospace, monospace" font-size="10">Non-clinical R&amp;D modeling ONLY</text>
+  </g>
+
+  <!-- Row 2: 4 Boxes -->
+  <g transform="translate(24,172)">
+    <rect width="276" height="96" rx="14" fill="#081A38" stroke="#4285F4" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#4285F4"/>
+    <text x="16" y="26" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">05 • SWARMS &amp; RELEASES</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">24,735 / 100K (24.74%)</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">SW v2.66.0 (1,417) · RSI v0.99 (+3/0)</text>
+    <text x="16" y="86" fill="#BFDBFE" font-family="ui-monospace, monospace" font-size="10">HW v0.9.55 (334 BOM) · S02 W173</text>
+  </g>
+  <g transform="translate(316,172)">
+    <rect width="276" height="96" rx="14" fill="#161428" stroke="#FBBF24" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#FBBF24"/>
+    <text x="16" y="26" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">06 • CAMPUS, EDU &amp; ZENODO</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">55,848 pp · 86 DOIs Queued</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">Campus W121 (1,230 sh) · 537 vols</text>
+    <text x="16" y="86" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="10">SEC-49189 Run 60 · Open Datasets</text>
+  </g>
+  <g transform="translate(608,172)">
+    <rect width="276" height="96" rx="14" fill="#1A1228" stroke="#D96570" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="#D96570"/>
+    <text x="16" y="26" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">07 • AERIAL &amp; #0B2545 CAD</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">129 Suites · 2,330 Plates</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">OPO-MAR-ORB-08 · Triangle · EV-01</text>
+    <text x="16" y="86" fill="#FECDD3" font-family="ui-monospace, monospace" font-size="10">Rev B P960 + Eco E1370 Blueprints</text>
+  </g>
+  <g transform="translate(900,172)">
+    <rect width="276" height="96" rx="14" fill="#0A1836" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <rect width="276" height="3.5" rx="2" fill="url(#dmEdge)"/>
+    <text x="16" y="26" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">08 • 6M TWINS &amp; OMNI UI</text>
+    <text x="16" y="50" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">11,998,656 .GLB LODs</text>
+    <text x="16" y="70" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10.5">635/635 shards · 272.71 GiB · 0 err</text>
+    <text x="16" y="86" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="10">OMNI Preview (In Dev) · A2UI 1.0</text>
+  </g>
+  <!-- Traveling telemetry dot along bottom border -->
+  <circle cy="285" r="3" fill="#38BDF8">
+    <animate attributeName="cx" values="30;1170;30" dur="9s" repeatCount="indefinite"/>
+  </circle>
+</svg>

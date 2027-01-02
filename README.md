@@ -4,7 +4,11 @@
 
 <br />
 
-<a href="#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot"><img src="assets/svg/breakthroughs_banner.svg" alt="Demiurge Seed Project (D.S.P.) Cycle 12 Research Highlights — Wave 068, Wave 069, Wave 070" width="100%" /></a>
+<img src="assets/svg/neural_pulse_card_strip.svg" alt="Demiurge Seed Project (D.S.P.) Animated Neural Expression State Strip" width="100%" />
+
+<br />
+
+<a href="#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot"><img src="assets/svg/breakthroughs_banner.svg" alt="Demiurge Seed Project (D.S.P.) Waves 071–116 Research Highlights — W108, W109, W107, W114–W116 &amp; CodePilot" width="100%" /></a>
 
 <br />
 
@@ -12,10 +16,10 @@
 
 <br />
 
-**[★ Interactive Research Index](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
+**[★ Interactive Research Portal](https://x3devblake.github.io/opo-v4-redcomm-xgplus/)** ·
 **[Architecture (§1)](#1-architecture--executive-summary)** ·
 **[Waves 071–116 (§2)](#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot)** ·
-**[Research Ledger (§3)](#3-dec-2830-2026-verified-research-ledger)** ·
+**[Research Ledger &amp; 47 JSONs (§3)](#3-jan-12-2027-verified-research-ledger)** ·
 **[Domains (§4)](#4-scientific-research-domains--empirical-charts)** ·
 **[CAD &amp; Fleet (§5)](#5-physical-prototypes-aerial-fleet--0b2545-blueprints)** ·
 **[6M / 11.99M+ GLBs (§6)](#6-digital-twins--procedural-3d-asset-archive)** ·
@@ -24,10 +28,12 @@
 **[MIT License](LICENSE)**
 
 <p>
-  <img src="assets/svg/icons/photonics.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Waves 071–116 (Cycles 13–20)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/sparkle.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>8,440 Binder Theorems</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/cad_cube.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>11,998,656 .GLB LODs (635/635 Shards)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/shield.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>CNSA 2.0 Design Alignment</strong>
+  <img src="assets/svg/icons/neural_core.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>Neural Expression × A2UI 1.0</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/proof_lean.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>8,440 Theorems (W068–W116)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/quantum_orbit.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>47 Sanitized JSONs</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/chip_hw.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>HW v0.9.55 (334 BOM)</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/bio_helix.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>Non-Clinical BioSim W156</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/cad_cube.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>11.99M+ .GLB LODs</strong>
 </p>
 
 </div>
@@ -37,20 +43,65 @@
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
-## Contents
+## Research Navigation Hub (8 Quick-Jump Boxes)
 
-| Section | Focus | Primary Artifact |
-| :--- | :--- | :--- |
-| **[§1. Architecture &amp; Executive Summary](#1-architecture--executive-summary)** | Three-pillar D.S.P. stack (`OPO` · `OMNI` · `RedComm XG+`) | System diagram &amp; mission |
-| **[§2. Cycles 18–20 Breakthroughs (`W071–W116`)](#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot)** | Sub-500B KV, SCION handoff, Intent-UI, 1M-node fleet &amp; CodePilot | [`docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md) |
-| **[§3. Jan 1–2, 2027 Verified Research Ledger](#3-jan-12-2027-verified-research-ledger)** | `8,440` theorems, `24,735/100K`, `HW v0.9.55`, `SW v2.66.0`, `RSI v0.99` | [`docs/metadata_jan01_02/`](docs/metadata_jan01_02/) |
-| **[§4. Scientific Domains &amp; Empirical Charts](#4-scientific-research-domains--empirical-charts)** | 7 engineering tracks + simulation plots | [`media/research_charts/`](media/research_charts/) |
-| **[§5. Aerial Fleet &amp; `#0B2545` CAD Blueprints](#5-physical-prototypes-aerial-fleet--0b2545-blueprints)** | Orb (`OPO-MAR-ORB-08`), Triangle, jets, drones, `129` CAD suites | [`docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md`](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md) |
-| **[§6. Digital Twins &amp; 3D Asset Archive](#6-digital-twins--procedural-3d-asset-archive)** | `6M` `.blend` + `11,998,656` `.glb` LODs (`635/635` audited) | [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) |
-| **[§7. OMNI — Agentic Sentient Agent *(In Dev)*](#7-omni--agentic-sentient-agent-in-development)** | Interactive web shell, Neural-Expression HUD, Skynet safety | [`/omni-agent/`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/) |
-| **[§8. Repository Map &amp; Reproducibility](#8-repository-directory-map--reproducibility)** | Directory index, CLI install, offline unit tests &amp; verifiers | [`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md) |
-| **[§9. Roadmap, Citation, Governance &amp; Disclaimers](#9-roadmap-citation-governance--pre-evt-disclaimers)** | Phases I–V, BibTeX, MIT license, mandatory disclaimers | [`LICENSE`](LICENSE) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
-| **[§10. Sponsorship &amp; Partnerships](#10-sponsorship--partnerships)** | GitHub Sponsors + separate SOW, waitlist &amp; equity lanes | [`sponsor.html`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html) |
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/proof_lean.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot">01 · Formal Proofs &amp; Waves</a></strong><br />
+      <sub><code>W068–W116</code> (Cycles 12–20), <code>8,440</code> theorems (<code>P53_D02</code>), <code>475/475</code> Monograph, Lean <code>4.37.1</code> / Z3 / Yosys.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/shield.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#complete-47-manifest-research-archive">02 · RedComm, OS &amp; HIL</a></strong><br />
+      <sub><code>CodePilot_RC</code> (<code>480/480</code> C99), <code>RCXG v1.25–1.26</code>, <code>OPO-OS v1.25</code> (<code>seL4 MCS</code>), HIL <code>W026–27</code>, InfTherm <code>W023–25</code>.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/quantum_orbit.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#4-scientific-research-domains--empirical-charts">03 · Quantum &amp; Frontier</a></strong><br />
+      <sub>Coanda <code>W036</code>, Ramanujan <code>W038</code>, Quantum Stack (<code>6/6</code>), Hologram <code>W001</code>, <code>100K</code> BT Catalog, <code>7</code> SVG charts.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/bio_helix.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#complete-47-manifest-research-archive">04 · BioSim &amp; GAS (R&amp;D)</a></strong><br />
+      <sub><code>BioSim W111/112/156</code> (<code>SEC-05453</code> / <code>SEC-35449</code>), <code>GAS W062/63/65</code>, Cleanroom <code>Run 60</code>. <em>Non-clinical only.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/chip_hw.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#3-jan-12-2027-verified-research-ledger">05 · Swarms &amp; Releases</a></strong><br />
+      <sub>Rollup v2 (<code>24,735/100K</code>, <code>24.74%</code>), <code>SW v2.66.0</code> (<code>1,417</code> PASS), <code>RSI v0.99</code>, <code>HW v0.9.55</code> (<code>334</code> BOM).</sub>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/sparkle.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#complete-47-manifest-research-archive">06 · Campus, Edu &amp; Zenodo</a></strong><br />
+      <sub>Campus <code>W77/W121</code> (<code>1,230</code> sh), K–PhD <code>55,848 pp</code>, <code>86</code>-batch Zenodo manifest, NASA SBIR align, Open Datasets.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/telescope_cosmos.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="#5-physical-prototypes-aerial-fleet--0b2545-blueprints">07 · Aerial &amp; #0B2545 CAD</a></strong><br />
+      <sub>Orb (<code>OPO-MAR-ORB-08</code>), Triangle, jets, drones, <code>OPO-EV-01</code>, <code>129</code> CAD suites, <code>2,330</code> plates.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/svg/icons/neural_core.svg" width="22" height="22" alt="" /><br />
+      <strong><a href="https://x3devblake.github.io/opo-v4-redcomm-xgplus/">08 · Live Portal &amp; Twins</a></strong><br />
+      <sub>Dynamic Intent Studio (A2UI 1.0), <code>11.99M+</code> <code>.glb</code> LODs, <a href="#7-omni--agentic-sentient-agent-in-development">OMNI <em>(In Dev)</em></a>, <a href="#10-sponsorship--partnerships">Sponsor Hub</a>.</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Full Section Directory (§1–§10)</strong></summary>
+
+- [§1. Architecture &amp; Executive Summary](#1-architecture--executive-summary) · [§2. Cycles 18–20 Breakthroughs (`W071–W116` + `CodePilot`)](#2-cycles-1820-breakthroughs-wave-104109--wave-114116--codepilot)
+- [§3. Jan 1–2, 2027 Verified Research Ledger &amp; All 47 Manifests](#3-jan-12-2027-verified-research-ledger) · [§4. Scientific Research Domains &amp; Empirical Charts](#4-scientific-research-domains--empirical-charts)
+- [§5. Physical Prototypes, Aerial Fleet &amp; `#0B2545` Blueprints](#5-physical-prototypes-aerial-fleet--0b2545-blueprints) · [§6. Digital Twins &amp; Procedural 3D Asset Archive](#6-digital-twins--procedural-3d-asset-archive)
+- [§7. OMNI — Agentic Sentient Agent *(In Dev)*](#7-omni--agentic-sentient-agent-in-development) · [§8. Repository Map &amp; Reproducibility](#8-repository-directory-map--reproducibility)
+- [§9. Roadmap, Citation, Governance &amp; Disclaimers](#9-roadmap-citation-governance--pre-evt-disclaimers) · [§10. Sponsorship &amp; Partnerships](#10-sponsorship--partnerships)
+
+</details>
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -68,12 +119,14 @@
 | **OMNI** *(The Agent)* | **Agentic Sentient Agent** *(interface architecture)* | Stateful, expressive front-end agent for D.S.P.: living Neural-Expression HUD, Gemini-spectrum UX, Thinking / Planning / Swarm / Persistence modes, Skynet 2-tier safety (double-Esc kill switch), and local RAG across `12` engines &amp; `19` tools. *(Note: "sentient agent" reflects the project's expressive, autonomous-interface design vision — not a claim of biological consciousness or AGI.)* | **In Development** |
 | **RedComm XG+** *(Infrastructure)* | **Deterministic Comms, Hardware &amp; Edge Fabric** | SCION/optical/RF failover mesh (`< 50 ms` target, MC `1.8 ms` max), `OPO_HW_v0.9.55` (`334` BOM lines, `DEF-HW-089` closed), sub-watt Edge-Node targets (`W068`), `seL4 MCS` deterministic safety/offline failover (`W069`), and zero-trust `ML-KEM-1024` / RATS-DICE enclaves (`W070`). | Pre-EVT R&amp;D |
 
+<img src="assets/svg/neural_architecture_flow.svg" alt="Demiurge Seed Project (D.S.P.) Animated Three-Pillar Neural Expression Architecture" width="100%" />
+
 ```mermaid
 flowchart TB
     DSP["Demiurge Seed Project (D.S.P.)<br/>An Autonomous Creative Force"]
-    OPO["OPO — The Demiurge<br/>Formal Proofs (Lean 4 / Z3) • RSI v0.90 • 129 CAD • 6M Assets"]
-    OMNI["OMNI — Agentic Sentient Agent (In Dev)<br/>Neural-Expression HUD • Planning • Swarm • Skynet Safety"]
-    RC["RedComm XG+ — Infrastructure<br/>SCION Failover • HW v0.9.37 (280 BOM) • seL4 MCS • ML-KEM-1024"]
+    OPO["OPO — The Demiurge<br/>8,440 thms • W068–W116 • SW v2.66.0 • RSI v0.99 • 129 CAD • 11.99M+ GLBs"]
+    OMNI["OMNI — Agentic Sentient Agent (In Dev)<br/>Neural-Expression HUD • A2UI 1.0 Intent-UI • Swarm • Skynet Safety"]
+    RC["RedComm XG+ — Infrastructure<br/>SCION Handoff • HW v0.9.55 (334 BOM) • CodePilot C99 • ML-KEM-1024"]
     PIPE["Reproducible Output Pipeline<br/>Simulation → #0B2545 Blueprint → Exploded → .GLB Twin → EVT Bench"]
 
     DSP --> OPO
@@ -154,6 +207,27 @@ Latest sanitized metadata snapshots live in **[`docs/metadata_jan01_02/`](docs/m
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
+### Complete 47-Manifest Research Archive
+
+<a name="complete-47-manifest-research-archive"></a>
+
+<img src="assets/svg/research_domain_matrix.svg" alt="Complete 8-Box Demiurge Seed Project Research Archive Matrix (47 Sanitized JSON Manifests)" width="100%" />
+
+<details>
+<summary><strong>Browse ALL 47 Sanitized JSON Manifests, 3 Sync Reports &amp; 10 Engineering Catalogs</strong></summary>
+<br />
+
+| Sync Window | Report | Sanitized JSON Manifests |
+| :--- | :--- | :--- |
+| **Dec 30 → Jan 2, 2027** *(`17` JSONs)* | [`DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md) | [`w104`](docs/metadata_jan01_02/w104_results.json) · [`w105`](docs/metadata_jan01_02/w105_results.json) · [`w106`](docs/metadata_jan01_02/w106_results.json) · [`w107`](docs/metadata_jan01_02/w107_results.json) · [`w108`](docs/metadata_jan01_02/w108_results.json) · [`w109`](docs/metadata_jan01_02/w109_results.json) · [`w114`](docs/metadata_jan01_02/w114_results.json) · [`codepilot_rc`](docs/metadata_jan01_02/codepilot_rc_manifest.json) · [`p53_d02`](docs/metadata_jan01_02/p53_d02_results.json) · [`hw_v0955`](docs/metadata_jan01_02/hw_verify_v0955.json) · [`sw_v2660`](docs/metadata_jan01_02/sw_verify_v2660.json) · [`rsi_v099`](docs/metadata_jan01_02/rsi_report_v099.json) · [`biosim_w156`](docs/metadata_jan01_02/biosim_w156_results.json) · [`swarm02_w173`](docs/metadata_jan01_02/swarm02_w173_mc.json) · [`swarm09_w169`](docs/metadata_jan01_02/swarm09_w169_update.json) · [`sec49189_r60`](docs/metadata_jan01_02/sec49189_run60.json) · [`open_datasets`](docs/metadata_jan01_02/open_datasets_jan01.json) |
+| **Dec 28 → Dec 30, 2026** *(`14` JSONs)* | [`DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md) | [`s3_300`](docs/metadata_dec28_30/s3_300_verify.json) · [`p48_d04`](docs/metadata_dec28_30/p48_d04_results.json) · [`index_100k_w132`](docs/metadata_dec28_30/index_100k_w132_sanitized.json) · [`sw_v2470`](docs/metadata_dec28_30/sw_test_report_v2470.json) · [`rsi_v090`](docs/metadata_dec28_30/rsi_eval_v090.json) · [`hw_v0936`](docs/metadata_dec28_30/hw_verify_v0936.json) · [`hw_v0937`](docs/metadata_dec28_30/hw_verify_v0937.json) · [`biosim_w111`](docs/metadata_dec28_30/biosim_w111.json) · [`biosim_w112`](docs/metadata_dec28_30/biosim_w112.json) · [`swarm02_w130`](docs/metadata_dec28_30/swarm02_w130_mc.json) · [`swarm09_w120`](docs/metadata_dec28_30/swarm09_w120.json) · [`swarm09_w121`](docs/metadata_dec28_30/swarm09_w121_mc.json) · [`swarm09_sync`](docs/metadata_dec28_30/swarm09_w121_sync_sanitized.json) · [`telemetry_B373`](docs/metadata_dec28_30/telemetry_B373_P850.json) |
+| **Dec 27 → Dec 28, 2026** *(`16` JSONs)* | [`DEC_27_28_2026_SYNC_REPORT.md`](docs/DEC_27_28_2026_SYNC_REPORT.md) | [`frontier_science`](docs/metadata_dec27_28/frontier_science_summary_dec28.json) · [`pathogen_gas`](docs/metadata_dec27_28/pathogen_gas_summary_dec28.json) · [`zenodo_86`](docs/metadata_dec27_28/zenodo_86_manifest_public.json) · [`campus_cm_nasa`](docs/metadata_dec27_28/campus_cm_flags_nasa_summary_dec28.json) · [`redcomm_w026_27`](docs/metadata_dec27_28/redcomm_xg_w026_w027_summary.json) · [`microkernel_w026`](docs/metadata_dec27_28/microkernel_w026_summary.json) · [`hil_w026_27`](docs/metadata_dec27_28/hil_w026_w027_summary.json) · [`inftherm_w023_25`](docs/metadata_dec27_28/inftherm_w023_w025_summary.json) · [`omni_edge_w027_28`](docs/metadata_dec27_28/omni_edge_w027_w028_summary.json) · [`swarms_100k`](docs/metadata_dec27_28/swarms_100k_rollup_summary_dec28.json) · [`opo_5m_v5p`](docs/metadata_dec27_28/opo_5m_v5p_verified_index.json) · [`sw_v2_29`](docs/metadata_dec27_28/opo_sw_v2_29_0_results.json) · [`sw_v2_30`](docs/metadata_dec27_28/opo_sw_v2_30_0_results.json) · [`hw_v0_9_19`](docs/metadata_dec27_28/opo_hw_v0_9_19_sim.json) · [`hw_v0_9_20`](docs/metadata_dec27_28/opo_hw_v0_9_20_sim.json) · [`hw_v0_9_21`](docs/metadata_dec27_28/opo_hw_v0_9_21_sim.json) |
+| **Engineering Catalogs** | [`docs/`](docs/) | [`AERIAL_AND_FULL_PRODUCT_SHOWCASE`](docs/AERIAL_AND_FULL_PRODUCT_SHOWCASE.md) · [`CAD_BLUEPRINT_SHOWCASE`](docs/CAD_BLUEPRINT_SHOWCASE.md) · [`EV01_MATCHED_SUITE`](docs/EV01_MATCHED_SUITE.md) · [`NEW_OPO_CAD_CATALOG`](docs/NEW_OPO_CAD_CATALOG.md) · [`OPO_5M_WORLD_ATLAS_AND_CAD_STUDIO`](docs/OPO_5M_WORLD_ATLAS_AND_CAD_STUDIO.md) · [`TEXTBOOKS_CATALOG`](docs/TEXTBOOKS_CATALOG.md) · [`VIDEO_SHOWCASES`](docs/VIDEO_SHOWCASES.md) · [`CLI_V1_4_REFERENCE`](docs/CLI_V1_4_REFERENCE.md) · [`DRIVE_FOLDERS_MASTER`](docs/DRIVE_FOLDERS_MASTER.md) · [`FULL_DRIVE_INDEX`](docs/FULL_DRIVE_INDEX.md) |
+
+</details>
+
+<img src="assets/svg/neural_divider.svg" alt="" width="100%" />
+
 ## 4. Scientific Research Domains &amp; Empirical Charts
 
 <img src="assets/svg/cosmic_matrix_backdrop.svg" alt="Animated Demiurge Seed Project (D.S.P.) Photonic Quantum Matrix" width="100%" />
@@ -167,7 +241,7 @@ Latest sanitized metadata snapshots live in **[`docs/metadata_jan01_02/`](docs/m
 | **03** | **Distributed Systems &amp; CRDT Lattices** | RedComm XG+ | CXL / EgWalker / ShoalBFT simulation notes, deterministic BFT quorum (`bft_quorum.py`) |
 | **04** | **SCION Routing &amp; RedComm XG+ Mesh** | RedComm XG+ | Optical/subsea/RF failover simulation targeting `< 50 ms` switchover (`redcomm_xgplus_failover.py`) |
 | **05** | **Quantum Photonics &amp; Hybrid QKD** | RedComm XG+ | Hybrid QKD rotation modeling (`qkd_hybrid.py`), `OPO-QKD-12` CAD twin, OCS switch architecture |
-| **06** | **Synthetic Biology &amp; Epigenomics** | OPO | BioSim non-clinical R&amp;D concepts &amp; Monte Carlo shear/diffusion sweeps (`Wave 112`) |
+| **06** | **Synthetic Biology &amp; Epigenomics** | OPO | BioSim non-clinical R&amp;D concepts &amp; Monte Carlo sweeps (`Wave 111/112/156`, `GAS W062/63/65`) |
 | **07** | **Sovereign Verification &amp; CNSA 2.0 Alignment** | RedComm XG+ | ML-KEM-1024 / ML-DSA-87 design alignment notes (SLH-DSA disabled in Approved Mode; design alignment only) |
 
 <img src="assets/svg/sub_charts.svg" alt="Master-Binder Engineering SVG Charts" width="100%" />
@@ -291,7 +365,7 @@ Latest sanitized metadata snapshots live in **[`docs/metadata_jan01_02/`](docs/m
 
 - **`6,000,000` Procedural Cinema v5+ `.blend` Assets (`591.24 GiB`):** `5M` core (`535` ZIPs, `505.79 GiB`) + `1M` expansion (`100` ZIPs, `85.45 GiB`) complete on Google Drive.
 - **`11,998,656` Binary `.glb` LOD0/LOD1 Files COMPLETE &amp; Audited (`635 / 635` Shards — `272.71 GiB` / `292.82 GB` on Drive):** `535/535` `5M` core (`4,999,328` exported mesh assets, `9,998,656` GLBs, `245.96 GiB`; `672` empty/non-mesh prototypes skipped with `0` errors) + `100/100` `1M` MMORPG (`1,000,000` assets, `2,000,000` GLBs, `26.69 GiB`) = **`5,999,328 / 6,000,000` (`99.99%`, `0` errors; Drive audit: `637/637` live files, `dups=0 zeros=0 extra=0 missing=0`)**.
-- **3D Portal &amp; 1080p Reels:** [Interactive `.glb` Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) (`40` bundled MP4s + `96` on Drive) · [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) (`217` K–PhD STEM titles).
+- **3D Portal &amp; 1080p Reels:** [Interactive `.glb` Portal](https://opo-omni-portal-383767842377.us-east1.run.app/opo-website/index.html) · [`docs/VIDEO_SHOWCASES.md`](docs/VIDEO_SHOWCASES.md) (`40` bundled MP4s + `96` on Drive) · [`docs/TEXTBOOKS_CATALOG.md`](docs/TEXTBOOKS_CATALOG.md) (`217` bundled STEM titles; live Master Binder Jan 2 at `55,848 pp / 537 active vols / 179 Lab ZIPs`).
 - **Public Drive Archive Roots:** [`New opo cad`](https://drive.google.com/drive/folders/1cgH8ZmJK7eU6OpIF0TOtRbvTFOKikdOR) (`129` folders) · [`Master Binder`](https://drive.google.com/drive/folders/1fUopuxHmErbOmVaTthEKkglVm7z9tPaR) (`4,834` top-level items) · [`OPO product showcase`](https://drive.google.com/drive/folders/1FYHXySyVYO4melUbOATXJxOSKFk_Uf1V) (`96` MP4s) · [`Contributor Pack`](https://drive.google.com/drive/folders/1CaI997xo1ViVyTOK9t0KwGBrXiG1NH2P) (`8` drafts).
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
@@ -351,10 +425,10 @@ Full reference: **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 | Phase | Status | Focus |
 | :--- | :---: | :--- |
 | **Phase I — 129 CAD &amp; 6M `.blend` Archive** | ✅ Done | `129/129` `New opo cad` Cinema v5+ suites, `5M` core + `1M` expansion `.blend` ZIPs (`591.24 GiB`), `1,352+` `#0B2545` blueprints |
-| **Phase II — Monograph &amp; Cycle 12 Formal Proofs** | ✅ Done | `475/475` monograph batches, `3` Cycle 12 formal milestones (`W068–W070`), `7,480` Binder theorems |
-| **Phase III — D.S.P. Research Index &amp; MIT Governance** | ✅ Done | Rebranded **Demiurge Seed Project (D.S.P.)**, MIT License, Contributor Pack, Research Index Site, OMNI *(In Dev)*, Sponsor Hub |
+| **Phase II — Monograph &amp; Cycles 12–20 Proofs** | ✅ Done | `475/475` monograph batches, **`W068–W116`**, `CodePilot_RC` (`480/480` C99), **`8,440`** Binder theorems (`P53_D02`), **`24,735/100K`** Rollup v2 |
+| **Phase III — D.S.P. Research Portal &amp; MIT Governance** | ✅ Done | Rebranded **Demiurge Seed Project (D.S.P.)**, Neural × A2UI 1.0 Portal, `47`-manifest archive, animated Gemini SVGs, Sponsor Hub |
 | **Phase IV — 6M `.glb` LOD Factory** | ✅ Done | **`635 / 635` shards audited clean (`11,998,656` `.glb`s, `5,999,328` mesh assets, `272.71 GiB`, `0` errors)** |
-| **Phase V — EVT Hardware &amp; External Review** | 🎯 Goal | Physical bench runs (power meter, thermocouple, logic analyzer on `W068–W070` targets), `OPO-HUB-08` PCB, peer review |
+| **Phase V — EVT Hardware &amp; External Review** | 🎯 Goal | Physical bench runs (power meter, thermocouple, logic analyzer on `W068–W116` targets), CI `cbmc/sby/yosys`, `OPO-HUB-08` PCB, peer review |
 
 ### Citation
 
@@ -380,4 +454,4 @@ Full reference: **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 
 ## 10. Sponsorship &amp; Partnerships
 
-Support ongoing open R&amp;D, bench hardware, and formal verification tooling for **Demiurge Seed Project (D.S.P.)** via **[GitHub Sponsors — X3DevBlake](https://github.com/sponsors/X3DevBlake)**, or review separate pathways for **custom consulting (SOW), pre-compliance readiness reviews, non-binding EVT pilot waitlists, and formal equity/investment inquiries** on the **[Interactive Sponsor &amp; Partner Hub (`sponsor.html`)](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html)**.
+Support ongoing open R&amp;D, bench hardware, and formal verification tooling for **Demiurge Seed Project (D.S.P.)** via **[GitHub Sponsors — X3DevBlake](https://github.com/sponsors/X3DevBlake)** *(featured-work display managed in [GitHub Sponsors Dashboard](https://github.com/sponsors/X3DevBlake/dashboard/profile))*, or review separate pathways for **custom consulting (SOW), pre-compliance readiness reviews, non-binding EVT pilot waitlists, and formal equity/investment inquiries** on the clean, zero-featured-product **[Interactive Sponsor &amp; Partner Hub (`sponsor.html`)](https://x3devblake.github.io/opo-v4-redcomm-xgplus/sponsor.html)**.
