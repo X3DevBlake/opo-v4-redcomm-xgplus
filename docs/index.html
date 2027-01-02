@@ -186,13 +186,13 @@
     }
     .site-header.is-measuring * { transition: none !important; }
     .header-inner {
-      max-width: 1260px;
+      max-width: 1360px;
       margin: 0 auto;
-      padding: 10px 18px;
+      padding: 9px 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px;
     }
     .header-inner > * { flex-shrink: 0; white-space: nowrap; }
     .brand {
@@ -203,7 +203,7 @@
       color: var(--ink);
       font-weight: 800;
       letter-spacing: -0.025em;
-      font-size: 0.96rem;
+      font-size: 0.88rem;
     }
     .brand svg { width: 22px; height: 22px; flex: none; }
     .brand-tag {
@@ -261,11 +261,11 @@
       display: flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.8rem;
+      font-size: 0.74rem;
       font-weight: 600;
       text-decoration: none;
       color: var(--ink-soft);
-      padding: 7px 12px;
+      padding: 6px 8px;
       border-radius: 999px;
       border: 1px solid transparent;
       transition: border-color 0.2s, background-color 0.2s, color 0.2s;
@@ -780,7 +780,7 @@
       display: block;
       width: 100%;
     }
-    .plot-btn img { display: block; width: 100%; height: 155px; object-fit: cover; transition: transform 0.22s; }
+    .plot-btn img { display: block; width: 100%; height: auto; max-height: 215px; object-fit: contain; background: #FFFFFF; transition: transform 0.22s; }
     .plot-btn:hover img { transform: scale(1.03); }
     .plot-cap {
       display: block;
@@ -797,9 +797,11 @@
       border-radius: 12px;
       padding: 12px;
       overflow: auto;
-      max-block-size: 420px;
+      max-block-size: 460px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       line-height: 1.45;
       color: #E2E8F0;
       margin: 0;
@@ -1055,6 +1057,7 @@
       padding: 18px;
       backdrop-filter: blur(8px);
       display: grid;
+      align-content: start;
       gap: 12px;
     }
     .progress-track {
@@ -1327,14 +1330,14 @@
           <span>Menu</span>
         </button>
         <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="#intent-lab">Intent Lab</a></li>
-          <li><a href="#architecture">Architecture</a></li>
-          <li><a href="#breakthroughs">W071–W116</a></li>
+          <li><a href="#intent-lab">Intent</a></li>
+          <li><a href="#architecture">Pillars</a></li>
+          <li><a href="#breakthroughs">W071–116</a></li>
           <li><a href="#ledger">Ledger</a></li>
-          <li><a href="#rollup">100K Rollup</a></li>
+          <li><a href="#rollup">Rollup</a></li>
           <li><a href="#directory">Artifacts</a></li>
-          <li><a href="#disclosures">Disclosures</a></li>
-          <li><a href="./omni-agent/">OMNI <small style="opacity:.7">(In Dev)</small></a></li>
+          <li><a href="#disclosures">Gaps</a></li>
+          <li><a href="./omni-agent/">OMNI <small style="opacity:.7">(Dev)</small></a></li>
           <li><a href="./sponsor.html">Sponsor</a></li>
         </ul>
       </nav>
@@ -1914,7 +1917,7 @@
           <strong>Swarm 02 Wave 173 · Joint MC Dashboard</strong>
           <p style="margin:0;font-size:0.8rem;color:var(--ink-muted)">Tier 1 Materials (<code>N=100,000</code>): CuW 75/25 (99.31%), Macor MGC (99.45%), Si₃N₄ PECVD (99.65%), <strong>98.42% joint pass rate</strong>.</p>
           <button type="button" class="plot-btn" data-src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_jan02/w173_swarm02_dashboard.png" data-title="Swarm 02 Wave 173 — Materials Monte Carlo Dashboard">
-            <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_jan02/w173_swarm02_dashboard.png" alt="Swarm 02 Wave 173 Materials Dashboard" loading="lazy" style="height:220px" />
+            <img src="https://raw.githubusercontent.com/X3DevBlake/opo-v4-redcomm-xgplus/main/media/breakthroughs_jan02/w173_swarm02_dashboard.png" alt="Swarm 02 Wave 173 Materials Dashboard" loading="lazy" />
           </button>
           <div class="links-row">
             <a href="https://github.com/X3DevBlake/opo-v4-redcomm-xgplus/blob/main/docs/metadata_jan01_02/swarm02_w173_mc.json">swarm02_w173_mc.json</a>
