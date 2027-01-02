@@ -259,6 +259,7 @@
     }
     .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3.5px; background: var(--accent, var(--gem-grad)); }
     .card:hover { border-color: var(--border-strong); transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,0,0,.28); }
+    .card[hidden] { display: none; }
     .pill-tag {
       align-self: flex-start;
       font-family: var(--font-mono);
@@ -359,10 +360,14 @@
       .eyebrow { justify-content: center; }
     }
     @media (max-width: 680px) {
+      header { flex-wrap: nowrap; gap: 5px; padding: 10px 0; }
+      .brand { font-size: 0.85rem; gap: 5px; }
+      .brand img { width: 24px; height: 24px; }
       .brand-full { display: none; }
       .brand-short { display: inline; }
+      nav { flex-wrap: nowrap; gap: 4px; }
       .nav-hide-sm { display: none; }
-      nav a, .btn { padding: 5px 10px; font-size: 0.74rem; }
+      nav a, .btn { padding: 5px 8px; font-size: 0.71rem; }
     }
   </style>
 </head>

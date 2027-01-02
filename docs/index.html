@@ -138,7 +138,7 @@
       pointer-events: none;
       opacity: 0.96;
     }
-    :root[data-theme="light"] #intentMesh3D { opacity: 0.42; }
+    :root[data-theme="light"] #intentMesh3D { opacity: 0.62; }
 
     /* Top scroll hairline */
     .scroll-progress {
@@ -284,7 +284,9 @@
       background: transparent;
       box-shadow: none;
     }
+    .site-header.is-wide .site-menu a { padding: 5px 8px; font-size: 0.725rem; }
     .site-header.is-wide .site-menu::backdrop { display: none; }
+    @media (max-width: 1340px) { .brand-tag { display: none; } }
 
     .btn, .icon-btn {
       display: inline-flex;
@@ -906,6 +908,7 @@
 
     .manifest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 13px; }
     .manifest-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 15px; display: grid; align-content: start; gap: 10px; backdrop-filter: blur(12px); }
+    .manifest-box[hidden] { display: none; }
     .manifest-box header { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
     .manifest-box h3 { margin: 0; font-size: 0.95rem; }
     .manifest-pills { display: flex; flex-wrap: wrap; gap: 5px; }
@@ -2390,12 +2393,16 @@
         e.currentTarget.setAttribute('aria-pressed', String(pinsOnly));
         syncPins();
       });
+      const TL_LABELS = { all: 'All 47 manifests visible', jan02: 'Filtered: Jan 1–2 (17 JSONs)', dec30: 'Filtered: Dec 28–30 (14 JSONs)', dec28: 'Filtered: Dec 27–28 (16 JSONs)' };
       document.querySelectorAll('.tl-btn').forEach(btn => btn.addEventListener('click', () => {
         const tl = btn.dataset.tl;
         document.querySelectorAll('.tl-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
         document.querySelectorAll('#manifestGrid .manifest-box').forEach(box => {
-          box.hidden = !(tl === 'all' || box.dataset.tl === tl);
+          const show = (tl === 'all' || box.dataset.tl === tl);
+          box.hidden = !show;
+          if (show) box.removeAttribute('hidden'); else box.setAttribute('hidden', '');
         });
+        showToast(TL_LABELS[tl] || 'Archive updated');
         if (tl !== 'all') document.getElementById('archive').scrollIntoView({ behavior: mqReduce.matches ? 'auto' : 'smooth' });
       }));
       syncPins();
