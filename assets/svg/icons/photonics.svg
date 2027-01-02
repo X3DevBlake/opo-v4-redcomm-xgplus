@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="p" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs><circle cx="12" cy="12" r="3" fill="url(#p)" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)" stroke="url(#p)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)" stroke="#A78BFA"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <defs><linearGradient id="ph" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#2DD4BF"><animate attributeName="stop-color" values="#2DD4BF;#38BDF8;#9B72CB;#2DD4BF" dur="4.2s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#9B72CB"/>
+  </linearGradient></defs>
+  <circle cx="12" cy="12" r="2.8" fill="url(#ph)" stroke="none"><animate attributeName="r" values="2.2;3.2;2.2" dur="2.2s" repeatCount="indefinite"/></circle>
+  <ellipse cx="12" cy="12" rx="10" ry="4" stroke="url(#ph)"><animateTransform attributeName="transform" type="rotate" from="30 12 12" to="390 12 12" dur="8s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="12" cy="12" rx="10" ry="4" stroke="#D96570"><animateTransform attributeName="transform" type="rotate" from="-30 12 12" to="-390 12 12" dur="10s" repeatCount="indefinite"/></ellipse>
+</svg>

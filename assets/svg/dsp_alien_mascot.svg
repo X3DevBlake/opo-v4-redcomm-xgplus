@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Demiurge Seed Project 3D Waving Alien Mascot">
+  <defs>
+    <!-- Gemini-spectrum fluid orbital gradient -->
+    <linearGradient id="gemOrb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#9B72CB;#D96570;#2DD4BF;#38BDF8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#4285F4">
+        <animate attributeName="stop-color" values="#4285F4;#38BDF8;#9B72CB;#D96570;#4285F4" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#D96570">
+        <animate attributeName="stop-color" values="#D96570;#2DD4BF;#4285F4;#9B72CB;#D96570" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- 3D volumetric iridescent alien head shading -->
+    <radialGradient id="alienHead3D" cx="38%" cy="28%" r="68%" fx="34%" fy="24%">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="22%" stop-color="#34D399"/>
+      <stop offset="52%" stop-color="#0D9488"/>
+      <stop offset="80%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </radialGradient>
+
+    <!-- 3D torso suit shading -->
+    <radialGradient id="alienBody3D" cx="40%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="45%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#090F24"/>
+    </radialGradient>
+
+    <!-- 3D arm shading -->
+    <linearGradient id="alienArm3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <!-- Glossy obsidian eye depth -->
+    <radialGradient id="eye3D" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="45%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+
+    <!-- Back halo aura -->
+    <radialGradient id="haloGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="42%" stop-color="#9B72CB" stop-opacity="0.24"/>
+      <stop offset="76%" stop-color="#D96570" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Hover floor shadow -->
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#9B72CB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Specular rim highlight -->
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#67E8F9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadowDrop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient 3D Halo Aura -->
+  <circle cx="140" cy="136" r="126" fill="url(#haloGlow)">
+    <animate attributeName="r" values="118;132;118" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Back 3D Orbit Ring -->
+  <g transform="translate(140,142) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="108" ry="30" fill="none" stroke="url(#gemOrb)" stroke-width="2" stroke-opacity="0.55" stroke-dasharray="18 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3.4s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- Ground Levitation Caustic Shadow -->
+  <ellipse cx="140" cy="248" rx="64" ry="13" fill="url(#floorShadow)">
+    <animate attributeName="rx" values="64;52;64" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.55;0.9" dur="3.4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Main Floating 3D Alien Group -->
+  <g filter="url(#shadowDrop)">
+    <animateTransform attributeName="transform" type="translate" values="0,4; 0,-8; 0,4" dur="3.4s" repeatCount="indefinite"/>
+
+    <!-- Left Resting 3D Arm -->
+    <g transform="translate(96,178) rotate(18)">
+      <path d="M0,0 C-14,14 -20,30 -16,44 C-12,51 -2,49 1,41 C5,30 12,18 16,8 Z" fill="url(#alienArm3D)" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="1"/>
+      <ellipse cx="-10" cy="44" rx="8" ry="6" fill="#34D399"/>
+      <ellipse cx="-13" cy="41" rx="3" ry="1.8" fill="#CCFBF1" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Right Articulated WAVING 3D Arm + Fingers -->
+    <g transform="translate(178,176)">
+      <animateTransform attributeName="transform" type="rotate" additive="sum" values="-12; 22; -8; 24; -12" dur="1.55s" repeatCount="indefinite"/>
+      <!-- Upper & Forearm -->
+      <path d="M-4,4 C14,-4 28,-24 32,-48 C34,-56 44,-55 44,-46 C43,-18 28,8 4,18 Z" fill="url(#alienArm3D)" stroke="#67E8F9" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Specular arm ridge -->
+      <path d="M8,3 C20,-7 30,-23 34,-44" fill="none" stroke="#E0F2FE" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+      <!-- Waving Hand & 3 Iconic Fingers -->
+      <g transform="translate(38,-50)">
+        <animateTransform attributeName="transform" type="rotate" additive="sum" values="-8; 16; -12; 16; -8" dur="0.78s" repeatCount="indefinite"/>
+        <ellipse cx="0" cy="-2" rx="10.5" ry="9" fill="#34D399" stroke="#A5F3FC" stroke-width="0.9"/>
+        <ellipse cx="-7" cy="-12" rx="3.2" ry="9" transform="rotate(-18 -7 -12)" fill="#5EEAD4"/>
+        <ellipse cx="0" cy="-15" rx="3.3" ry="10.5" fill="#6EE7B7"/>
+        <ellipse cx="7.5" cy="-11" rx="3.1" ry="8.5" transform="rotate(20 7.5 -11)" fill="#5EEAD4"/>
+        <ellipse cx="-10" cy="-3" rx="3" ry="5.5" transform="rotate(-52 -10 -3)" fill="#2DD4BF"/>
+        <!-- Palm Specular -->
+        <ellipse cx="-3" cy="-4" rx="4" ry="2.4" fill="#FFFFFF" fill-opacity="0.5"/>
+      </g>
+    </g>
+
+    <!-- 3D Wave Ripples Next to Waving Hand -->
+    <g transform="translate(226,112)" fill="none" stroke="#38BDF8" stroke-linecap="round" stroke-width="2" filter="url(#glowSoft)">
+      <path d="M0,-12 A16,16 0 0 1 8,10">
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.55s" repeatCount="indefinite"/>
+      </path>
+      <path d="M9,-18 A25,25 0 0 1 18,14" stroke="#9B72CB">
+        <animate attributeName="opacity" values="0;0.8;0" begin="0.18s" dur="1.55s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- 3D Suit Torso & Collar -->
+    <path d="M104,168 C100,204 106,232 140,235 C174,232 180,204 176,168 C166,158 114,158 104,168 Z" fill="url(#alienBody3D)" stroke="url(#gemOrb)" stroke-width="1.6"/>
+    <!-- Chest Gemini Spark Emblem -->
+    <g transform="translate(140,196)">
+      <circle r="13" fill="#071226" stroke="url(#gemOrb)" stroke-width="1.5"/>
+      <path d="M0,-8 C1.3,-2.8 2.8,-1.3 8,0 C2.8,1.3 1.3,2.8 0,8 C-1.3,2.8 -2.8,1.3 -8,0 C-2.8,-1.3 -1.3,-2.8 0,-8 Z" fill="url(#gemOrb)" filter="url(#glowSoft)">
+        <animateTransform attributeName="transform" type="scale" values="1;1.15;1" dur="2.1s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Slender 3D Neck -->
+    <path d="M128,150 L152,150 L156,168 C146,174 134,174 124,168 Z" fill="#0F766E"/>
+
+    <!-- Glowing Dual Antennae -->
+    <g stroke="#2DD4BF" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M108,74 Q94,50 86,44">
+        <animate attributeName="d" values="M108,74 Q94,50 86,44; M108,74 Q92,48 82,47; M108,74 Q94,50 86,44" dur="2.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M172,74 Q186,50 194,44">
+        <animate attributeName="d" values="M172,74 Q186,50 194,44; M172,74 Q188,48 198,47; M172,74 Q186,50 194,44" dur="2.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <circle cx="85" cy="43" r="6" fill="#38BDF8" filter="url(#glowSoft)">
+      <animate attributeName="r" values="5.2;7.2;5.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="195" cy="43" r="6" fill="#D96570" filter="url(#glowSoft)">
+      <animate attributeName="r" values="5.2;7.2;5.2" begin="0.4s" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Iconic Volumetric 3D Alien Head -->
+    <path d="M140,46 C188,46 206,80 198,118 C191,148 164,164 140,164 C116,164 89,148 82,118 C74,80 92,46 140,46 Z" fill="url(#alienHead3D)" stroke="#67E8F9" stroke-opacity="0.52" stroke-width="1.3"/>
+    <!-- Top 3D Subsurface Specular Dome -->
+    <ellipse cx="122" cy="70" rx="34" ry="15" transform="rotate(-18 122 70)" fill="url(#rimLight)"/>
+    <!-- Side Rim Backlight -->
+    <path d="M193,92 C196,112 187,138 166,154" fill="none" stroke="#E879F9" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Glossy 3D Almond Eyes with Animated Blink -->
+    <g transform="translate(115,112) rotate(14)">
+      <animateTransform attributeName="transform" type="scale" additive="sum" values="1,1; 1,1; 1,0.08; 1,1; 1,1" keyTimes="0; 0.86; 0.90; 0.94; 1" dur="4.6s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="0" rx="19" ry="26" fill="url(#eye3D)" stroke="#67E8F9" stroke-opacity="0.65" stroke-width="1.2"/>
+      <ellipse cx="1" cy="6" rx="11" ry="13" fill="#0EA5E9" fill-opacity="0.16"/>
+      <ellipse cx="-6" cy="-10" rx="5.5" ry="9" transform="rotate(-18 -6 -10)" fill="#FFFFFF" fill-opacity="0.92"/>
+      <circle cx="6" cy="9" r="2.8" fill="#A5F3FC" fill-opacity="0.72"/>
+    </g>
+    <g transform="translate(165,112) rotate(-14)">
+      <animateTransform attributeName="transform" type="scale" additive="sum" values="1,1; 1,1; 1,0.08; 1,1; 1,1" keyTimes="0; 0.86; 0.90; 0.94; 1" dur="4.6s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="0" rx="19" ry="26" fill="url(#eye3D)" stroke="#C4B5FD" stroke-opacity="0.65" stroke-width="1.2"/>
+      <ellipse cx="-1" cy="6" rx="11" ry="13" fill="#A855F7" fill-opacity="0.18"/>
+      <ellipse cx="-6" cy="-10" rx="5.5" ry="9" transform="rotate(-18 -6 -10)" fill="#FFFFFF" fill-opacity="0.92"/>
+      <circle cx="6" cy="9" r="2.8" fill="#F5D0FE" fill-opacity="0.72"/>
+    </g>
+
+    <!-- Friendly Subtle 3D Smile -->
+    <path d="M131,146 Q140,152 149,146" fill="none" stroke="#CCFBF1" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.88"/>
+  </g>
+
+  <!-- Front Orbiting Gemini Spark Satellites -->
+  <g transform="translate(140,142) rotate(-18)">
+    <path d="M-108,0 A108,30 0 0 0 108,0" fill="none" stroke="url(#gemOrb)" stroke-width="2.2" stroke-opacity="0.9"/>
+    <circle r="4.5" fill="#FFFFFF" filter="url(#glowSoft)">
+      <animateMotion dur="5.2s" repeatCount="indefinite" path="M-108,0 A108,30 0 1 0 108,0 A108,30 0 1 0 -108,0"/>
+    </circle>
+  </g>
+
+  <!-- Corner Animated Gemini Sparkle Stars -->
+  <g transform="translate(46,72)">
+    <path d="M0,-12 C2,-4 4,-2 12,0 C4,2 2,4 0,12 C-2,4 -4,2 -12,0 C-4,-2 -2,-4 0,-12 Z" fill="url(#gemOrb)" filter="url(#glowSoft)">
+      <animateTransform attributeName="transform" type="scale" values="0.75;1.15;0.75" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(238,200)">
+    <path d="M0,-9 C1.5,-3 3,-1.5 9,0 C3,1.5 1.5,3 0,9 C-1.5,3 -3,1.5 -9,0 C-3,-1.5 -1.5,-3 0,-9 Z" fill="#38BDF8" filter="url(#glowSoft)">
+      <animateTransform attributeName="transform" type="scale" values="1.1;0.7;1.1" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

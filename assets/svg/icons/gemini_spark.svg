@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <defs>
+    <linearGradient id="gmFlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285F4">
+        <animate attributeName="stop-color" values="#4285F4;#38BDF8;#9B72CB;#D96570;#4285F4" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#9B72CB">
+        <animate attributeName="stop-color" values="#9B72CB;#D96570;#4285F4;#38BDF8;#9B72CB" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#D96570">
+        <animate attributeName="stop-color" values="#D96570;#2DD4BF;#38BDF8;#9B72CB;#D96570" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <g transform="translate(12,12)">
+    <path d="M0,-10 C0.8,-4.2 4.2,-0.8 10,0 C4.2,0.8 0.8,4.2 0,10 C-0.8,4.2 -4.2,0.8 -10,0 C-4.2,-0.8 -0.8,-4.2 0,-10 Z" fill="url(#gmFlow)">
+      <animateTransform attributeName="transform" type="scale" values="1;1.08;0.96;1" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cx="19" cy="5" r="1.4" fill="#38BDF8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

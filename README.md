@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="assets/svg/neural_pulse_card_strip.svg" alt="Demiurge Seed Project (D.S.P.) Animated Neural Expression State Strip" width="100%" />
+<a href="https://x3devblake.github.io/opo-v4-redcomm-xgplus/"><img src="assets/svg/dsp_alien_mascot.svg" width="144" height="144" alt="Demiurge Seed Project (D.S.P.) 3D Waving Alien Mascot" /></a>
 
 <br />
 
@@ -28,9 +28,9 @@
 **[MIT License](LICENSE)**
 
 <p>
-  <img src="assets/svg/icons/neural_core.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>Neural Expression × A2UI 1.0</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/alien_wave.svg" width="20" height="20" align="absmiddle" alt="" /> <strong>D.S.P. Interactive Portal × A2UI 1.0</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/proof_lean.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>8,440 Theorems (W068–W116)</strong> &nbsp;•&nbsp;
-  <img src="assets/svg/icons/quantum_orbit.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>47 Sanitized JSONs</strong> &nbsp;•&nbsp;
+  <img src="assets/svg/icons/gemini_spark.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>47 Sanitized JSONs</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/chip_hw.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>HW v0.9.55 (334 BOM)</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/bio_helix.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>Non-Clinical BioSim W156</strong> &nbsp;•&nbsp;
   <img src="assets/svg/icons/cad_cube.svg" width="18" height="18" align="absmiddle" alt="" /> <strong>11.99M+ .GLB LODs</strong>
@@ -85,7 +85,7 @@
       <sub>Orb (<code>OPO-MAR-ORB-08</code>), Triangle, jets, drones, <code>OPO-EV-01</code>, <code>129</code> CAD suites, <code>2,330</code> plates.</sub>
     </td>
     <td width="25%" valign="top">
-      <img src="assets/svg/icons/neural_core.svg" width="22" height="22" alt="" /><br />
+      <img src="assets/svg/icons/gemini_spark.svg" width="22" height="22" alt="" /><br />
       <strong><a href="https://x3devblake.github.io/opo-v4-redcomm-xgplus/">08 · Live Portal &amp; Twins</a></strong><br />
       <sub>Dynamic Intent Studio (A2UI 1.0), <code>11.99M+</code> <code>.glb</code> LODs, <a href="#7-omni--agentic-sentient-agent-in-development">OMNI <em>(In Dev)</em></a>, <a href="#10-sponsorship--partnerships">Sponsor Hub</a>.</sub>
     </td>
@@ -99,7 +99,7 @@
 - [§3. Jan 1–2, 2027 Verified Research Ledger &amp; All 47 Manifests](#3-jan-12-2027-verified-research-ledger) · [§4. Scientific Research Domains &amp; Empirical Charts](#4-scientific-research-domains--empirical-charts)
 - [§5. Physical Prototypes, Aerial Fleet &amp; `#0B2545` Blueprints](#5-physical-prototypes-aerial-fleet--0b2545-blueprints) · [§6. Digital Twins &amp; Procedural 3D Asset Archive](#6-digital-twins--procedural-3d-asset-archive)
 - [§7. OMNI — Agentic Sentient Agent *(In Dev)*](#7-omni--agentic-sentient-agent-in-development) · [§8. Repository Map &amp; Reproducibility](#8-repository-directory-map--reproducibility)
-- [§9. Roadmap, Citation, Governance &amp; Disclaimers](#9-roadmap-citation-governance--pre-evt-disclaimers) · [§10. Sponsorship &amp; Partnerships](#10-sponsorship--partnerships)
+- [§9. Roadmap, Citation &amp; Governance](#9-roadmap-citation--governance) · [§10. Sponsorship &amp; Partnerships](#10-sponsorship--partnerships)
 
 </details>
 
@@ -116,16 +116,16 @@
 | Pillar | Role in D.S.P. | Scope &amp; Verified Artifacts | Status |
 | :--- | :--- | :--- | :---: |
 | **OPO** *(The Demiurge)* | **Autonomous Creative &amp; Formal Synthesis Engine** | Originates theorems (`8,440` Binder), proofs (`475/475` Doctoral Monograph batches, Cycles 12–20 **`W068–W116`**), `OPO_SW_v2.66.0` (`1,417` PASS), `OPO_RSI_v0.99` (`+3` promoted / `0` regressions), `129/129` Cinema v5+ CAD suites, and `6M` procedural `.blend` → **`11,998,656`** `.glb` LOD0/LOD1 assets (`635/635` shards). | Pre-EVT R&amp;D |
-| **OMNI** *(The Agent)* | **Agentic Sentient Agent** *(interface architecture)* | Stateful, expressive front-end agent for D.S.P.: living Neural-Expression HUD, Gemini-spectrum UX, Thinking / Planning / Swarm / Persistence modes, Skynet 2-tier safety (double-Esc kill switch), and local RAG across `12` engines &amp; `19` tools. *(Note: "sentient agent" reflects the project's expressive, autonomous-interface design vision — not a claim of biological consciousness or AGI.)* | **In Development** |
+| **OMNI** *(The Agent)* | **Agentic Sentient Agent** *(interface architecture)* | Stateful, expressive front-end agent for D.S.P.: animated Gemini-spectrum UX, Thinking / Planning / Swarm / Persistence modes, Skynet 2-tier safety (double-Esc kill switch), and local RAG across `12` engines &amp; `19` tools. *(Note: "sentient agent" reflects the project's expressive, autonomous-interface design vision — not a claim of biological consciousness or AGI.)* | **In Development** |
 | **RedComm XG+** *(Infrastructure)* | **Deterministic Comms, Hardware &amp; Edge Fabric** | SCION/optical/RF failover mesh (`< 50 ms` target, MC `1.8 ms` max), `OPO_HW_v0.9.55` (`334` BOM lines, `DEF-HW-089` closed), sub-watt Edge-Node targets (`W068`), `seL4 MCS` deterministic safety/offline failover (`W069`), and zero-trust `ML-KEM-1024` / RATS-DICE enclaves (`W070`). | Pre-EVT R&amp;D |
 
-<img src="assets/svg/neural_architecture_flow.svg" alt="Demiurge Seed Project (D.S.P.) Animated Three-Pillar Neural Expression Architecture" width="100%" />
+<img src="assets/svg/neural_architecture_flow.svg" alt="Demiurge Seed Project (D.S.P.) Animated Three-Pillar Architecture" width="100%" />
 
 ```mermaid
 flowchart TB
     DSP["Demiurge Seed Project (D.S.P.)<br/>An Autonomous Creative Force"]
     OPO["OPO — The Demiurge<br/>8,440 thms • W068–W116 • SW v2.66.0 • RSI v0.99 • 129 CAD • 11.99M+ GLBs"]
-    OMNI["OMNI — Agentic Sentient Agent (In Dev)<br/>Neural-Expression HUD • A2UI 1.0 Intent-UI • Swarm • Skynet Safety"]
+    OMNI["OMNI — Agentic Sentient Agent (In Dev)<br/>Gemini-Spectrum UX • A2UI 1.0 Intent-UI • Swarm • Skynet Safety"]
     RC["RedComm XG+ — Infrastructure<br/>SCION Handoff • HW v0.9.55 (334 BOM) • CodePilot C99 • ML-KEM-1024"]
     PIPE["Reproducible Output Pipeline<br/>Simulation → #0B2545 Blueprint → Exploded → .GLB Twin → EVT Bench"]
 
@@ -143,7 +143,7 @@ flowchart TB
 
 ## 2. Cycles 18–20 Breakthroughs (`Wave 104–109` &amp; `Wave 114–116`) + `CodePilot`
 
-> **Honest Pre-EVT Scientific Framing (`HYPOTHESIS / R&amp;D concept only`):** Between Dec 30 and Jan 2 (`05:01Z`), `OPO_Breakthroughs` grew by **`+46` wave folders** (`Wave 070` → **`Wave 116`**, Cycles 13–20). All metrics below are **verified simulation, SMT, formal-proof, and convex-optimization engineering targets — NOT yet measured on physical silicon and NOT externally peer-reviewed**. Full report, tool-gap disclosures, and `Wave 071–116` index live in **[`docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md)** *(prior Cycle 12 archive: [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md))*.
+> **Modeled Pre-EVT Engineering Targets:** Between Dec 30 and Jan 2 (`05:01Z`), `OPO_Breakthroughs` grew by **`+46` wave folders** (`Wave 070` → **`Wave 116`**, Cycles 13–20). All metrics below are simulation, SMT, formal-proof, and convex-optimization results (not yet bench-measured silicon). Full report and `Wave 071–116` index: **[`docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_30_JAN_02_2027_RESEARCH_AND_BREAKTHROUGHS.md)** *(prior Cycle 12 archive: [`docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md`](docs/DEC_28_30_2026_RESEARCH_AND_BREAKTHROUGHS.md))*.
 
 | Wave | Track / Domain | Headline Modeled Result | Formal / MC Checks | Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
@@ -376,7 +376,7 @@ OMNI serves as the **agentic sentient agent interface** of the **Demiurge Seed P
 
 - **Live Preview *(In Dev)*:** [`https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/`](https://x3devblake.github.io/opo-v4-redcomm-xgplus/omni-agent/)
 - **Source:** [`web/omni-agent/`](web/omni-agent/) (mirrored to [`docs/omni-agent/`](docs/omni-agent/)) · Flutter shell: `apps/omni_app/`
-- **Design Framing:** Features a living Neural-Expression SVG HUD (`Idle`, `Thinking`, `Planning`, `Swarming`, `Verifying`, `Acting`, `Done`), Skynet 2-tier safety with double-`Esc` kill switch, session persistence, and local RAG (`12` engines, `19` tools). Described as an *agentic sentient agent* in the architectural/UX sense (expressive, stateful, autonomous interface) — **not** a claim of biological consciousness or AGI.
+- **Design Framing:** Features an animated Gemini-spectrum interface (`Idle`, `Thinking`, `Planning`, `Swarming`, `Verifying`, `Acting`, `Done`), Skynet 2-tier safety with double-`Esc` kill switch, session persistence, and local RAG (`12` engines, `19` tools). Described as an *agentic sentient agent* in the architectural/UX sense (expressive, stateful, autonomous interface) — **not** a claim of biological consciousness or AGI.
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
@@ -418,7 +418,7 @@ Full reference: **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 
 <img src="assets/svg/neural_divider.svg" alt="" width="100%" />
 
-## 9. Roadmap, Citation, Governance &amp; Pre-EVT Disclaimers
+## 9. Roadmap, Citation &amp; Governance
 
 <img src="assets/svg/section_roadmap.svg" alt="Achievements, Roadmap, Active R&amp;D &amp; Goals" width="100%" />
 
@@ -426,7 +426,7 @@ Full reference: **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 | :--- | :---: | :--- |
 | **Phase I — 129 CAD &amp; 6M `.blend` Archive** | ✅ Done | `129/129` `New opo cad` Cinema v5+ suites, `5M` core + `1M` expansion `.blend` ZIPs (`591.24 GiB`), `1,352+` `#0B2545` blueprints |
 | **Phase II — Monograph &amp; Cycles 12–20 Proofs** | ✅ Done | `475/475` monograph batches, **`W068–W116`**, `CodePilot_RC` (`480/480` C99), **`8,440`** Binder theorems (`P53_D02`), **`24,735/100K`** Rollup v2 |
-| **Phase III — D.S.P. Research Portal &amp; MIT Governance** | ✅ Done | Rebranded **Demiurge Seed Project (D.S.P.)**, Neural × A2UI 1.0 Portal, `47`-manifest archive, animated Gemini SVGs, Sponsor Hub |
+| **Phase III — D.S.P. Research Portal &amp; MIT Governance** | ✅ Done | Rebranded **Demiurge Seed Project (D.S.P.)**, 3D Intent Mesh Portal, `47`-manifest archive, animated Gemini SVGs, waving alien mascot, Sponsor Hub |
 | **Phase IV — 6M `.glb` LOD Factory** | ✅ Done | **`635 / 635` shards audited clean (`11,998,656` `.glb`s, `5,999,328` mesh assets, `272.71 GiB`, `0` errors)** |
 | **Phase V — EVT Hardware &amp; External Review** | 🎯 Goal | Physical bench runs (power meter, thermocouple, logic analyzer on `W068–W116` targets), CI `cbmc/sby/yosys`, `OPO-HUB-08` PCB, peer review |
 
@@ -442,15 +442,13 @@ Full reference: **[`docs/CLI_V1_4_REFERENCE.md`](docs/CLI_V1_4_REFERENCE.md)**.
 }
 ```
 
-<img src="assets/svg/section_community.svg" alt="Contribute, Governance &amp; Pre-EVT Disclaimers" width="100%" />
+<img src="assets/svg/section_community.svg" alt="Contribute &amp; Governance" width="100%" />
 
 - **License &amp; Governance:** [`LICENSE`](LICENSE) (MIT) · [`CONTRIBUTING.md`](CONTRIBUTING.md) · [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) · [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md) · [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md) · [PR Template](.github/PULL_REQUEST_TEMPLATE.md)
 - **Author:** Blake Prather, Founder &amp; Global Executive Officer, **Demiurge Seed Project (D.S.P.)** / OPO RedComm XG+ (`@X3DevBlake`) · ORCID: [`https://orcid.org/0009-0006-3507-3172`](https://orcid.org/0009-0006-3507-3172) · Zenodo: [`https://doi.org/10.5281/zenodo.25337300`](https://doi.org/10.5281/zenodo.25337300)
-- **Mandatory Verbatim Disclaimers:**
-  - Non-clinical R&amp;D engineering concept only — NOT medical advice, clinical approval, or FDA/IEC 60601 certification.
-  - CNSA 2.0 / ML-KEM-1024 design alignment only — NOT FIPS 140-3, CMVP, or NIAP certification.
-  - Pre-EVT and pre-compliance design alignment only — not official FCC, UL, IEC, NERC CIP, or lab approvals.
-- **Repository Hygiene:** Restricted Google Drive links remain governed by their Drive sharing settings; no secrets, private emails, EIN/tax prep files, draft grant proposals, pre-NDA packets, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed in this repository.
+- **Repository Hygiene:** Restricted Drive links remain governed by their sharing settings; no secrets, private emails, NDAs, RFQs, outreach trackers, or raw heavy binaries are committed.
+
+<sub><em>Pre-EVT R&amp;D concepts only — not FDA/IEC 60601 clinical approvals, FIPS 140-3/CMVP/NIAP certification, or FCC/UL/IEC/NERC CIP approvals.</em></sub>
 
 ## 10. Sponsorship &amp; Partnerships
 
